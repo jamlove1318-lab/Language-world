@@ -44,7 +44,7 @@
 | [Source Audit](SOURCE_AUDIT.md) | Reference repository inventory and audit scope | Ongoing |
 | [Foundation](FOUNDATION.md) | Initial product principles | Established foundation |
 | [Architecture Decisions](ARCHITECTURE_DECISIONS.md) | Accepted constraints and unresolved choices | Maintained |
-| [Engine Evaluation](ENGINE_EVALUATION.md) | Engine comparison and Android proof plan | Preliminary; no engine selected |
+| [Engine Evaluation](ENGINE_EVALUATION.md) | Unity 6 + URP prototype direction and Android proof gate | Provisional selection recorded; production lock pending device proof |
 | [Cinematic Experience Blueprint](CINEMATIC_EXPERIENCE_BLUEPRINT.md) | First-open, travel, character reveals, sequence lifecycle and cinematic quality gates | Working draft strengthened; runtime and content authoring still require review |
 | [Asset Handoff Standard](ASSET_HANDOFF_STANDARD.md) | Designer delivery, semantic IDs, animation and replacement rules | Working draft strengthened with validation and authoritative boundaries |
 | [Asset and Cinematic Pipeline](ASSET_AND_CINEMATIC_PIPELINE.md) | Replaceable asset contracts and engine-neutral cinematic pipeline | Working draft strengthened with ownership, versioning and independent-pipeline rules |
@@ -132,7 +132,7 @@ Create and review in dependency order:
 11. [x] `NARRATIVE_AND_STORY_CONTINUITY_SPEC.md` — working draft created; canon, mysteries, choices, resident autonomy, quests, journal/re-entry and durable events defined.
 12. [x] `PERSISTENCE_PRIVACY_AND_SYNC.md` — working draft created; identity, local-first behaviour, sync, security, privacy, export, deletion and recovery defined.
 13. [x] `CREATIVE_EXPERIENCES_AND_PERSONAL_ARCHIVE.md` — working draft created; archive families, editable source, media lifecycle, ownership, privacy, cultural review and acceptance tests defined.
-14. [x] `TECHNICAL_ARCHITECTURE.md` — working engine-neutral draft created; domain boundaries, runtime, data, event, privacy, content and test contracts defined; review pending.
+14. [x] `TECHNICAL_ARCHITECTURE.md` — working draft created; domain boundaries, runtime, data, event, privacy, content, test contracts and Unity integration direction defined; review pending.
 15. [x] `UX_AND_ACCESSIBILITY_SPEC.md` — working draft created; user journeys, navigation principles, activity lifecycle, accessibility, localization and recovery UX defined; final journey mapping and review pending.
 16. [ ] `PRODUCTION_AND_QUALITY_PLAN.md` — production roles, content workflows, acceptance criteria, testing and release gates.
 
