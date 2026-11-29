@@ -384,3 +384,12 @@ Onboarding must ask the learner to choose the language they want Emerald Valley 
 - Provide adjustable target-language immersion and support-language hints/translations, with captions and accessible alternatives. Do not assume that the selected support language is the learner's native language.
 
 The launch support-language list, fallback UX, translation coverage, and per-content localization policy remain open. A language must not be advertised as fully supported until its interface and relevant content have passed localization and quality review.
+
+## 21. First-open sequence: one language choice, then Cassidy's cinematic welcome
+
+Initial onboarding contains **one language choice only**: “Which language would you like to use in Emerald Valley?” This determines the home/support language for the opening experience, Cassidy's welcome, home-world conversations, guidance and supported interface content. Do not ask which language the learner wants to study at this point.
+
+After the learner makes this choice, transition into the authored cinematic first-open experience. Cassidy welcomes the learner in the selected language, introduces herself, and guides them through the intended discovery of Emerald Valley, her home and the wider universe. The experience should feel like entering a story, not completing a setup wizard. Only after the welcome and initial home-world introduction does Cassidy naturally ask which language the learner wants to learn. That second choice happens in-world, as part of Cassidy's character interaction, and offers the target languages/worlds currently available. French is the first target.
+
+The target-language choice must not be moved back into the initial onboarding screen merely for implementation convenience. If the learner postpones the choice, provide a graceful way to return to it with Cassidy or the world-travel interface. Keep the Emerald Valley language and target language as separate, changeable settings.
+
