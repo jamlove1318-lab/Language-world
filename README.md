@@ -90,3 +90,7 @@ The product direction also includes a fixed but varied learning progression (cha
 - [Cassidy Home and Character Experience](docs/CASSIDY_HOME_AND_CHARACTER_EXPERIENCE.md) — first encounter, Cassidy's house, daily life, embodiment and boundaries.
 - [Learning Journey Sequence](docs/LEARNING_JOURNEY_SEQUENCE.md) — fixed-but-varied core curriculum sequence and authoring contract.
 - [Production and Quality Plan](docs/PRODUCTION_AND_QUALITY_PLAN.md) — production workstreams, asset workflow, QA, acceptance criteria and release gates.
+
+
+- [AI, Voice, and Character Governance](docs/AI_VOICE_AND_CHARACTER_GOVERNANCE.md) — AI capability boundaries, character canon, voice consent, privacy and safety.
+- [First-Release Experience Portfolio](docs/FIRST_RELEASE_EXPERIENCE_PORTFOLIO.md) — candidate end-to-end first release, content boundaries and scope decisions.
