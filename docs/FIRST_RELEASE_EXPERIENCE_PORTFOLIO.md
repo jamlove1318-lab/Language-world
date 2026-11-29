@@ -1,6 +1,6 @@
 # Language-world — First-Release Experience Portfolio
 
-**Status:** Candidate portfolio framework v0.1 — not an approved scope commitment  
+**Status:** Candidate portfolio framework v0.2 — not an approved scope commitment  
 **Depends on:** Master Blueprint, Product Scope and Release Definition, Experience Catalogue, Learning Design, Learning Journey Sequence, Emerald Valley Blueprint, Cassidy Experience, Travel and World Bibles  
 **Purpose:** Define the smallest coherent first release that can express the Language-world promise without attempting to ship the entire universe.
 
@@ -9,6 +9,14 @@
 The first release must feel like a complete, satisfying beginning to a much larger universe. It should demonstrate the relationship between home, character, exploration, learning, story, and travel without shipping every proposed feature.
 
 A feature belongs in the first release only if it contributes to a complete learner journey, is feasible to author and maintain, and can meet quality, accessibility, privacy and performance requirements.
+
+This document distinguishes three things that must not be conflated:
+
+1. **Established product requirements:** long-term pillars already stated by the product owner, including Emerald Valley as home, Cassidy as a human character, a fixed-but-varied learning path, animated experiences, and a progression concept that lets meaningful learning support visible world development.
+2. **Recommended first-release proof points:** small examples that demonstrate those pillars without attempting their full long-term scope.
+3. **Open scope decisions:** choices such as the exact first language, whether a complete second world ships, and how much content can be produced and supported.
+
+A feature being deferred in its full form does not mean its underlying product requirement has been rejected.
 
 ## 2. Candidate end-to-end journey
 
@@ -20,10 +28,11 @@ This is a proposed shape for discussion, not a final content list.
 4. **First learning encounter:** meet a new character in a purposeful situation.
 5. **Varied core cycle:** short story scenes, listening/audio, a retrieval check, puzzle or game, and a later transfer interaction.
 6. **Free home activity:** explore a location, meet a resident, discover a small story, or use a creative activity.
-7. **Visible home development:** complete a modest, non-coercive building/decoration or upgrade action if the economy is approved.
-8. **World travel reveal:** discover the travel gateway and understand that other language worlds exist.
-9. **Destination journey:** if the first destination world is included in release scope, complete one full journey with departure, travel, arrival and handoff.
-10. **Return session:** learner can return later, understand meaningful continuity and resume without penalty.
+7. **Visible home development:** earn points through meaningful participation and use them in at least one small, transparent, visible building or scenario improvement.
+8. **Personal space proof:** encounter at least one intentional empty plot or space and, if the final first-release scope permits, acquire/place a simple learner-owned item or structure. This is distinct from upgrading a shared public building and from Cassidy's own home.
+9. **World travel reveal:** discover the travel gateway and understand that other language worlds exist.
+10. **Destination journey:** if the first destination world is included in release scope, complete one full journey with departure, travel, arrival and handoff.
+11. **Return session:** learner can return later, understand meaningful continuity and resume without penalty.
 
 The release may choose a smaller destination-world slice if the complete journey is too costly, but it must not advertise inaccessible or unfinished travel as a shipped feature.
 
@@ -37,13 +46,15 @@ The following categories are recommended for consideration; counts are deliberat
 - One meaningful interior.
 - A small but distinct resident cast and a few repeatable everyday interactions.
 - One local discovery/story thread.
-- A small set of empty plots and one approved build/upgrade example, if progression ships at launch.
+- Intentional empty plots/spaces should be visible in the home-world design. The exact number, acquisition model and first-release buildable catalogue remain open.
+- At least one small, persistent, visible improvement to a shared building or scenario is recommended as the first-release proof of the wider upgrade pillar.
 
 ### Cassidy
 - Approved human character design and a credible placeholder-to-production pipeline.
 - First introduction and a short return interaction.
 - House exterior and a carefully chosen initial room set.
 - A small authored routine/availability model with privacy and absence safeguards.
+- Cassidy's home remains her own; it is not a learner purchase, shared-building upgrade, or relationship reward.
 
 ### Learning
 - One complete authored curriculum sequence with varied formats.
@@ -58,10 +69,18 @@ The following categories are recommended for consideration; counts are deliberat
 - A few optional activities that are meaningfully different from the core path.
 - Clear pause, replay and re-entry behaviour.
 
+### Progression and world development
+- The long-term product direction includes earning points through meaningful learning/participation and spending them on visible building, location and scenario improvements.
+- The first-release recommendation is to demonstrate one modest end-to-end loop: eligible activity → transparent point award → clear upgrade choice → visible persistent change.
+- A scenario improvement should add a meaningful option, variant or richer interaction where feasible; it must not be only a cosmetic number change.
+- Learner-owned plots/items, shared/public building upgrades, and Cassidy's private residence must remain separate ownership/state concepts.
+- Exact economy, point names, costs, reward rates, upgrade trees, build limits and whether personal construction ships at launch remain open.
+
 ### Travel and destination world
 - Decide whether the first release includes a complete second language world or only a fully authored preview/arrival experience.
 - If included, it must have a distinct world identity and a complete small learning/exploration loop.
 - Travel must persist through interruption and not be only a non-interactive video.
+- If a second world is deferred, the first release should still establish that Emerald Valley is one home world within a larger universe; do not present the valley as the entire learning destination.
 
 ### Platform and trust
 - Android device matrix and tested quality profiles.
@@ -82,8 +101,9 @@ The following categories are recommended for consideration; counts are deliberat
 - Every game seed in the Experience Catalogue.
 - Every creative/archive format.
 - Advanced account sync if the offline/local-first promise has not been validated.
+- A large personal construction catalogue or complex free-placement building editor.
 
-These exclusions are scope-control recommendations, not permanent product rejections.
+These exclusions are scope-control recommendations, not permanent product rejections. In particular, excluding a large construction system does not remove the long-term requirement for intentional buildable spaces and learner ownership.
 
 ## 5. Session quality targets
 
@@ -108,6 +128,8 @@ The first release is coherent only when a learner can:
 - Use the app with the approved accessibility and device support.
 - Understand what is local, synced, stored and optional.
 
+The recommended progression proof is complete only when the learner can see a transparent reward, choose an understandable improvement, and later observe that improvement persisted. This should be tested without requiring grinding or making core learning inaccessible.
+
 If a second world is marketed as part of the release, the learner must be able to reach and meaningfully experience it.
 
 ## 7. Decisions required to freeze scope
@@ -118,9 +140,20 @@ If a second world is marketed as part of the release, the learner must be able t
 - Exact world region, locations, residents and Cassidy room scope.
 - Number and type of curriculum cycles and reviewed content volume.
 - Story, puzzle, game and creative portfolio.
-- Points, building and upgrade economy or explicit deferral.
+- Exact first-release depth of progression: shared-building/scenario upgrade proof, learner-owned plot placement, or both.
+- Points, building and upgrade economy details.
 - Device baseline, performance budgets and offline promise.
 - Account, privacy, AI/voice and service scope.
 - Team capacity, content budget and support/operations model.
 
 **Status:** Candidate first-release shape established for review. It is not a delivery commitment or authorization to implement.
+
+## 8. Reconciliation note
+
+Earlier drafts used phrases such as “if progression ships at launch” and “if the economy is approved” without distinguishing whether the long-term progression pillar itself was optional. That wording could be read as weakening the product owner's stated direction.
+
+This revision clarifies the intended distinction:
+- The progression/building/scenario-upgrade concept remains part of the product vision.
+- A small visible upgrade loop is recommended as a first-release proof point because it demonstrates that vision.
+- The exact scope of personal plot construction and the final economy remain decisions to resolve.
+- No detailed economy, construction editor or production implementation is approved by this document.
