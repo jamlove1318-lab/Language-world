@@ -322,3 +322,10 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [ ] Author a complete sample French chapter mapped across specific locations and activity anchors.
 - [ ] Decide first-release content volume and home/world connection rewards.
 - [ ] Keep implementation blocked pending full blueprint approval and Android prototype gate.
+
+## Physical exploration clarification
+- [x] Record physical, walkable, enterable buildings and solid collision as a foundational product requirement in the Master Blueprint.
+- [x] Specify complete building exteriors/interiors, solid walls and doors, collision categories, door transitions, camera profiles and Android route acceptance in the visual architecture.
+- [x] Expand Emerald Valley and technical architecture specifications for physical exploration and interior continuity.
+- [ ] Prototype third-person movement, camera orbit, collision, door entry, indoor navigation and exterior/interior streaming on representative Android devices.
+- [ ] Define detailed camera/control settings, accessible movement alternatives, collision authoring guidelines and measurable performance budgets.
