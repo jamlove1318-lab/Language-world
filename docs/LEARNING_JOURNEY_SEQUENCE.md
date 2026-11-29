@@ -143,3 +143,32 @@ The French curriculum's regional variety, initial proficiency range, and immersi
 The learner's initial onboarding asks only which language they want Emerald Valley to use. The target learning language is not asked alongside it. The first-open cinematic welcome then unfolds with Cassidy in the selected home/support language. After Cassidy has welcomed the learner and introduced Emerald Valley and the wider universe, she asks which language the learner wants to learn. The learner chooses an available target world at that point; French is first.
 
 This sequence separates a simple initial preference from a meaningful in-world decision. It also gives Cassidy a natural narrative reason to introduce travel and language worlds. The target-language choice can be postponed and revisited later without losing the learner's selected Emerald Valley language.
+
+## 12. Spatial placement of learning experiences
+
+The companion [Home and Language World Spatial Progression Blueprint](HOME_AND_LANGUAGE_WORLD_SPATIAL_PROGRESSION_BLUEPRINT.md) defines how learning experiences are anchored to the geography rather than displayed as a row of generic lesson nodes.
+
+Use five complementary anchors:
+- **Character:** a person introduces a meaningful communication situation.
+- **Story:** a scene or chapter occurs in a place that makes narrative sense.
+- **Activity:** audio, practice, quiz, puzzle or game belongs to a venue, object or event.
+- **Environment:** signs, menus, letters, maps, objects and clues provide contextual language.
+- **Transfer:** a later interaction uses the same capability in a new context, with different phrasing or intent.
+
+The map should distinguish the core curriculum invitation from optional side experiences and story-only places. It should show visited places and meaningful changes without becoming overloaded with icons. Curriculum completion is stored in the learning domain, never inferred from the learner's map position or the continued existence of a rendered marker.
+
+## 13. Chapter and region progression
+
+A chapter may span several connected locations rather than one lesson room. A sample chapter could introduce a character in a neighbourhood, continue through a story at a library, use audio at a station, place a puzzle in a market, and end with a less-scripted transfer conversation in another setting. The next chapter should change the context, cast, emotional tone and activity mix while intentionally revisiting useful language.
+
+The core sequence remains authored and predictable in its educational logic; the world route can include optional branches and discoveries. A learner can revisit completed locations and activities. Optional exploration does not silently reorder the core path, and a wrong answer does not lock the entire region.
+
+## 14. Evidence-led progression and learner support
+
+Progression is based on the intended capability and evidence gathered in context. Keep curriculum position, attempt state, capability evidence, review needs, story state, location discovery and home rewards separate. Completion does not always mean perfect accuracy; the completion record must describe what was actually demonstrated.
+
+When a learner struggles, offer an appropriate next support: replay, slower audio, transcript, vocabulary hint, simpler example, explanation in the selected support language, or a related practice experience. Revisit important language later with different speakers, settings and communicative purposes. Never claim speaking or pronunciation mastery from listening or multiple-choice evidence alone.
+
+## 15. First-release world-learning slice
+
+The first coherent destination slice should contain a connected micro-region, a small recurring cast, several purposeful locations, at least one real researched place and one clearly fictional place, and enough complete cycles to demonstrate encounter, story, listening, practice, puzzle/game, transfer and review. Exact locations, variety, proficiency range, cycle count and content volume remain open pending language and cultural research.
