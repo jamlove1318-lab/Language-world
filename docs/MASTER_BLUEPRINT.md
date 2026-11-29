@@ -68,7 +68,7 @@ Avoid guilt-driven streaks, manipulative emotional dependency, artificial scarci
 
 ## 3. Audience, use context, and product boundaries
 
-**Open decisions:** Define primary learner groups, age policy, supported proficiency ranges, accessibility needs, expected session lengths, online/offline expectations, supported platforms beyond the initial Android target, and whether the product is single-player, connected, or selectively social.
+**Established audience direction:** Language-world is for all ages—children, teenagers and adults—within one shared universe and product identity. The experience must use age-appropriate content, presentation, privacy and safeguards rather than assuming identical feature access for every age group. **Open decisions:** Define detailed age bands, age assurance and guardian/consent model, supported proficiency ranges, accessibility conformance target, expected session lengths, online/offline expectations, supported platforms beyond the initial Android target, and whether the product is single-player, connected, or selectively social.
 
 These decisions affect safety, privacy, content, architecture, moderation, account design, and production scope. They must be resolved before implementation.
 
@@ -787,3 +787,15 @@ It establishes that AI output is not canon and cannot independently grant learni
 The [First-Release Experience Portfolio](FIRST_RELEASE_EXPERIENCE_PORTFOLIO.md) proposes a coherent learner journey that demonstrates home, Cassidy, varied learning, stories, optional activities, visible world development and potentially a first destination world without attempting to ship the whole universe.
 
 It defines candidate content categories, recommended exclusions, short/long/return session quality, release acceptance and the decisions required to freeze scope. It is a scope-control framework, not an approved feature list, content count, schedule or delivery commitment.
+
+
+## 59. All-ages audience direction
+
+**Established by the product owner:** Language-world is intended for all ages: children, teenagers and adults.
+
+This is one shared universe, not separate child and adult products. The defining experience remains consistent—Cassidy, Emerald Valley, distinct language worlds, exploration, stories, games, puzzles, travel, everyday interactions and structured language learning. Presentation, scaffolding, content boundaries, privacy and feature access must be age-appropriate.
+
+The phrase "all ages" is not permission to make every feature unrestricted or to assume that one interface, reading level, content rating or safety policy fits everyone. The detailed age bands, age assurance, guardian/consent model, jurisdictional requirements, accessibility target and age-aware content review process remain open.
+
+Until those details are approved, do not commit to open public chat, direct messaging, multiplayer communication, public user-generated content, unrestricted AI conversation or retained voice recordings. Core learning, navigation and world participation must have safe non-AI alternatives.
+
