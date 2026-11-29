@@ -134,7 +134,7 @@ If a second world is marketed as part of the release, the learner must be able t
 
 ## 7. Decisions required to freeze scope
 
-- Audience/age and accessibility target.
+- Detailed age bands, age assurance/guardian-consent policy, age-aware content rules, and accessibility target (broad all-ages audience direction is established).
 - Initial language, region/variety and starting proficiency.
 - First-release promise and whether a second world is included.
 - Exact world region, locations, residents and Cassidy room scope.
@@ -157,3 +157,10 @@ This revision clarifies the intended distinction:
 - A small visible upgrade loop is recommended as a first-release proof point because it demonstrates that vision.
 - The exact scope of personal plot construction and the final economy remain decisions to resolve.
 - No detailed economy, construction editor or production implementation is approved by this document.
+
+
+## 9. All-ages release design implication
+
+The broad target audience is established as children, teenagers and adults in one shared universe. The first-release experience should preserve one coherent world identity while reviewing its onboarding, reading demands, story themes, dialogue, progression feedback, privacy and feature access for age appropriateness.
+
+The first-release scope must not assume that open social features, unrestricted AI conversation, voice retention or public user-generated content are necessary to serve an all-ages audience. Such capabilities require separate safety, consent, moderation, privacy and operational approval. Exact age bands and guardian/consent arrangements remain open.
