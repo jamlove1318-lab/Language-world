@@ -408,3 +408,66 @@ The exact region, locations, content count, home plot count and curriculum volum
 - Device orientation, camera, touch and performance budgets.
 
 **Implementation remains blocked until the complete blueprint and prototype scope receive explicit product-owner approval.**
+
+## 17. Physical, walkable and fully explorable world requirement
+
+**Established product-owner clarification:** Nearby explorable environments must feel physically present. The learner controls a character who can walk through streets, approach full buildings, enter them, explore their interiors and interact with physical objects. Buildings must not be transparent shells, flat façades, menu triggers or scenery that the learner can walk through.
+
+### 17.1 Physical building standard
+
+A building intended to be entered must be authored as a complete spatial structure:
+- Exterior walls, façade, roof, foundation, doors, windows, steps, balconies and other designed architectural elements.
+- A real entrance and a connected interior layout.
+- Physically solid walls, floors, ceilings, stairs, doors and architectural boundaries.
+- Rooms and corridors with believable dimensions, navigation clearance and collision.
+- Interior furnishings and props with appropriate physical presence and interaction.
+- Exterior and interior identity/state continuity: the learner enters the same building they approached, not an unrelated menu or visibly disconnected backdrop.
+
+Do not use see-through walls or transparent buildings to reveal interiors from outside. The exterior should read as a complete building. When the learner enters, the camera and rendering should transition to a properly lit interior with solid walls and objects. Interior camera framing, room streaming and selective ceiling/roof occlusion may be used to keep the view readable, but must not turn walls into transparent x-ray surfaces. If a roof section must be hidden for an indoor camera, treat this as an explicit camera/visibility rule while retaining the physical roof and collision, not as a transparent building effect.
+
+Not every distant building needs a complete explorable interior. Distant scenery may be illustrated 2D or 2.5D. A location presented as physically enterable, however, must meet the complete-building standard and must not mislead the learner with a fake door.
+
+### 17.2 Collision and object interaction
+
+The environment runtime must distinguish:
+- **Solid world geometry:** terrain, building shells, walls, floors, ceilings, fences, rocks, trees, furniture and other objects that block movement where physically appropriate.
+- **Dynamic physical objects:** selected movable objects with bounded physics, such as a ball, lightweight prop or movable chair.
+- **Interactable objects:** objects with a defined action such as open, close, sit, read, pick up, inspect, use, place, operate or activate.
+- **Decorative/static objects:** objects that may not have a special action but still have appropriate collision and cannot be walked through when they occupy physical space.
+- **Nonphysical effects:** particles, light, weather, distant scenery and explicitly intangible elements.
+
+Every object needs an authored collision decision. Do not attach expensive dynamic physics to every leaf, flower or decorative detail; use appropriate static collision, simplified collision volumes or non-colliding visual detail. But do not let a visible solid wall, table, tree trunk, fence or building façade behave like empty air.
+
+Interaction must be deliberate and readable. Proximity, contextual prompts, touch/focus and animation communicate what can be used. The learner should not accidentally open every object by brushing past it.
+
+### 17.3 Doors, rooms and transitions
+
+Doors should be physical objects with appropriate states and animations: closed, opening, open, closing and locked where the story requires it. Doorways must connect to valid walkable space. The learner should be able to approach, open and pass through a door when permitted.
+
+Interior transitions should preserve position and orientation where appropriate, restore the correct door state, and avoid loading flashes or camera jumps where the device budget allows. Interior and exterior may be streamed as separate technical scene chunks, but they must behave as one coherent building to the learner. Re-entry, interruption and save/resume must restore consistent state.
+
+### 17.4 Character movement and camera
+
+The default exploration view is proposed as third-person follow with user-controlled camera orbit. Camera profiles should also support close interaction framing, indoor navigation, cinematic sequences and the two-axis valley overview. First-person view may be evaluated later but is not a launch commitment.
+
+Character locomotion should support natural walking/running, turning, stopping, slopes, stairs, doorways, sitting and contextual interaction where authored. Camera collision and occlusion must prevent clipping through walls and furniture. Indoor camera bounds should maintain spatial readability without making rooms feel artificially tiny.
+
+### 17.5 Physicality without making everything a physics simulation
+
+"Physical world" means coherent spatial presence, collision and authored interaction—not every visual element needs a dynamic rigidbody or can be picked up. Use static colliders for architecture and stable props, simplified collision for complex meshes, and dynamic physics only for objects whose movement matters. Performance, accessibility and predictable control take priority over simulation for its own sake.
+
+### 17.6 Acceptance criteria for an explorable location
+
+A location is not accepted as fully explorable until a test learner can:
+1. Approach it from a connected outdoor route.
+2. Walk around its exterior without passing through solid architecture or props.
+3. Inspect its façades and entrances from multiple camera angles.
+4. Open an intended door and physically cross the threshold.
+5. Navigate the interior rooms and corridors without walking through walls, floors, furniture or ceilings.
+6. Interact with the authored objects using clear, reliable actions.
+7. Return outside and continue along the connected world route.
+8. Pause, leave and re-enter without losing the correct world/building state.
+9. Complete the same route on the supported Android performance tier.
+10. Use supported accessibility alternatives for movement, camera and interaction.
+
+This requirement applies to Emerald Valley and every destination language world.
