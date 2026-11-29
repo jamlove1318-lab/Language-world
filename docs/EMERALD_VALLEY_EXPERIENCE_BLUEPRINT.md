@@ -167,3 +167,35 @@ Emerald Valley must not become a template copied into every language world. The 
 - Which activities are core release content versus future expansion.
 
 **Status:** The home-world experience contract is defined at design level. Geography, canon, content volume, economy and launch scope still require product-owner approval.
+
+## 13. Detailed plot, placement, ownership and home-life direction
+
+The companion [Home and Language World Spatial Progression Blueprint](HOME_AND_LANGUAGE_WORLD_SPATIAL_PROGRESSION_BLUEPRINT.md) defines the proposed plot taxonomy, placement rules, home inventory categories and relationship between personal, shared, protected and future spaces.
+
+The valley should use a hybrid geography model: fixed terrain and public routes; authored buildable plots; socket-based outdoor decorations; bounded interior placement zones; and protected natural areas. Learners may add houses, approved extensions, gardens, plants, paths, fences, lighting, furniture, display pieces, seasonal decorations and selected hobby spaces. The exact catalogue is a product-owner decision. Objects must fit valid footprints and preserve paths, entrances, accessibility clearance, sightlines and neighbouring lots.
+
+**Important ownership distinction:**
+- Learner-owned home and plots belong to the learner.
+- Cassidy's residence and personal rooms remain Cassidy's own home and are never purchasable or transferable.
+- Shared facilities and community projects belong to the world and use authored upgrade milestones.
+- Protected natural spaces and reserved future sites are not personal build plots.
+
+Placement should be previewable, reversible before confirmation, understandable without precise drag gestures, and saved reliably. Construction animations are skippable and have reduced-motion alternatives. The points economy is not finalized; no cost, timer, monetization or refund rule is implied.
+
+## 14. Proposed valley layout and first-release balance
+
+The proposed district framework is Home Meadow, Cassidy's Lane, Village Square, River and Gardens, Forest Edge/Emerald Rise, Station Quarter and Open Valley/Expansion Lands. This is a geography proposal, not approved canon. The final map needs a coherent top-down pass covering terrain, river flow, elevation, paths, landmarks, buildable footprints, protected ecology and expansion.
+
+The first release should favor a small, coherent, inhabited central area over a huge empty map: a learner starter home/plot, Cassidy's distinct home, a few purposeful shared places, one nature route, a station, a small number of buildable plots and at least one visible shared improvement opportunity. Exact counts remain open.
+
+## 15. Home-life loop and world progression
+
+A healthy home visit can be: arrive → notice meaningful changes → choose a visit, conversation, activity, decoration or quiet exploration → optionally follow an invitation → leave at any time. No missed-task backlog, expiring home rewards, building decay or resident guilt.
+
+Home progression includes personal placement, personalization, optional facility improvements, collections and community projects. It is separate from curriculum position, capability evidence, story state and travel access. Home upgrades may create optional activities, but never gate the required language curriculum or Cassidy's care.
+
+## 16. Cross-world spatial authoring contract
+
+Every world uses the same spatial hierarchy—world, region, location, placeable site, building/interior, experience zone and interactable—but not the same visual identity or map template. Every location is anchored to a real geographic and narrative purpose. Distant 2D, semi-distant 2.5D and nearby 3D are selected by interaction need, not a blanket rendering rule.
+
+See the companion spatial progression blueprint for the detailed placement contract, language-world learning anchors, curriculum progression, review, and first-release slice.
