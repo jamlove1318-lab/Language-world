@@ -177,3 +177,29 @@ The prototype must show:
 - Save/relaunch recovery and measured performance on the agreed device tiers.
 
 **Status:** Visual direction is established; exact art style bible, device budgets, orientation behaviour, and engine production lock remain subject to review and prototype evidence.
+
+## 10. Physical exploration, solid architecture and interior continuity
+
+**Established product-owner clarification:** the learner must be able to explore nearby environments as a physical place, not merely tap a building façade or view an interior through transparent walls. The default nearby experience is a controllable character moving through the world, approaching complete buildings, entering them and navigating their interiors.
+
+An enterable building must be a complete spatial structure: exterior walls, roof, foundation, doors, windows, floors, ceilings, corridors, rooms and connected interior. Solid architectural elements and physically present props require appropriate collision. The learner must not pass through a visible wall, closed door, fence, tree trunk, table or building. Doors use explicit open/closed/locked states and animations, and an accessible threshold connects outdoor and indoor navigation.
+
+Do not use transparent or x-ray walls to expose interiors from outside. The exterior should read as a whole building. Indoor camera framing, room streaming and carefully authored ceiling/roof visibility may keep rooms readable, while the actual walls and architectural collision remain solid. If technical streaming divides an interior and exterior into separate scene chunks, the learner must experience them as one coherent building with consistent state, orientation and re-entry.
+
+Every visible object receives a collision/physicality decision. Static colliders and simplified collision shapes are preferred for stable architecture and complex props. Dynamic rigidbody simulation is reserved for objects whose movement matters. Decorative details may be non-colliding when appropriate, but must not make substantial visible solid objects behave like empty air. "Physical" does not mean every leaf or ornament must be movable.
+
+### 10.1 Camera and locomotion profiles
+
+Default nearby exploration is proposed as third-person follow with user-controlled orbit. Support distinct profiles for outdoor traversal, indoor movement, close interaction, cinematic scenes and the two-axis valley overview. First-person exploration may be evaluated later but is not a launch commitment.
+
+Camera collision/occlusion must avoid clipping through walls, ceilings and furniture. Character locomotion and navigation must account for slopes, stairs, thresholds, doorways, furniture clearance and valid walkable surfaces. Movement and camera sensitivity must be adjustable, with accessible alternatives to precision gestures.
+
+### 10.2 Presentation-tier boundary
+
+Distant 2D and semi-distant 2.5D scenery remain valid and desirable. They are used for places the learner observes rather than freely traverses. When a place is presented as enterable or walkable, its nearby playable representation must satisfy the physical 3D standard. A distant illustrated building must not promise an accessible door or interior that does not exist.
+
+### 10.3 Acceptance gate
+
+A physical location must pass a route test: approach from a connected path, walk around the exterior, inspect from multiple camera angles, open an intended door, cross the threshold, navigate rooms without clipping through solid geometry, interact with authored objects, exit to the same connected world, and pause/re-enter with state intact. The complete test must pass on the supported Android performance tier.
+
+These requirements apply to Cassidy's house, the learner's home, selected Emerald Valley public buildings, and explorable buildings/locations in every language world.
