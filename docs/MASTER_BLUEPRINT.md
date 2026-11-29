@@ -411,13 +411,13 @@ Changes that affect canon, user experience, architecture, privacy, or scope must
 - The product includes experiences beyond residents and conversation: exploration, stories, mysteries, games, creativity, culture, and learning.
 - First-open introduction and cinematic world travel are important experiences.
 - Temporary assets are acceptable if final assets can replace them through stable contracts.
-- Engine selection remains open and must be evidence-led.
+- Unity 6 Personal + URP is the current prototype/working architecture direction; production lock remains evidence-led and requires physical Android proof.
 - No application implementation before blueprint approval.
 
 # Work still required before this blueprint can be approved
 
 1. Reconcile the existing Master Blueprint and supporting specifications; see BLUEPRINT_RECONCILIATION.md.
-2. Complete the engine-neutral Technical Architecture, UX/accessibility/navigation, AI/voice governance, product scope, and production/quality specifications.
+2. Complete and reconcile the Unity-integrated Technical Architecture, UX/accessibility/navigation, AI/voice governance, product scope, and production/quality specifications.
 3. Resolve or explicitly defer audience/age policy, first-release scope, language/world scope, account/offline promise, engine/backend/service choices, progression/monetization, and operational model.
 4. Complete and approve the Emerald Valley and first destination world bibles; approve Cassidy canon and performance boundaries.
 5. Author a small, coherent first-release experience portfolio with complete user journeys and acceptance criteria.
@@ -690,7 +690,7 @@ The reconciliation also identifies stale work-order language, supporting-documen
 This reconciliation does not approve features, select an engine/backend, or authorize implementation. The product owner must review the open decisions and approve the complete blueprint explicitly.
 
 
-## 47. Engine-neutral Technical Architecture
+## 47. Technical Architecture and Unity integration
 
 The working [Technical Architecture](TECHNICAL_ARCHITECTURE.md) consolidates domain ownership, logical layers, state classes, commands/events, durable cross-domain operations, runtime lifecycle, time domains, offline/sync boundaries, content packs, semantic asset resolution, cinematic/travel integration, AI/voice boundaries, privacy/security, operations, testing, and the Unity 6 + URP integration boundary.
 
