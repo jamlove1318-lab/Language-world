@@ -511,3 +511,21 @@ The [Android Hybrid Rendering Prototype](ANDROID_HYBRID_RENDERING_PROTOTYPE.md) 
 - [Engine evaluation](ENGINE_EVALUATION.md)
 - [Architecture decisions](ARCHITECTURE_DECISIONS.md)
 - [Asset and cinematic pipeline](ASSET_AND_CINEMATIC_PIPELINE.md)
+
+## 14. Physical world runtime and building continuity
+
+The presentation/world runtime must support physical exploration in nearby playable locations. It owns character locomotion, camera collision/occlusion, navigation surfaces, physics/collision, interaction reach, door animation/state presentation, indoor/outdoor visibility, scene streaming and spatial audio. Domain services continue to own durable facts such as building identity, access rules, plot ownership, object state and story consequences.
+
+### 14.1 Collision and interaction contracts
+
+Authored environment content must classify objects as solid static geometry, dynamic physical objects, interactables, decorative/static props or nonphysical effects. Architecture and substantial props receive suitable collision; complex meshes should use simplified collision shapes rather than expensive per-triangle dynamic simulation. Dynamic physics is used only where motion matters. Interaction adapters expose semantic actions (open, close, sit, inspect, read, pick up, use, place, operate) and report commands to the owning domain; GameObjects and colliders do not become authoritative product state.
+
+### 14.2 Complete building and interior lifecycle
+
+An enterable building has stable building identity, exterior presentation, entrance/exit anchors, interior layout/room graph, collision/navigation data, access rules, asset dependencies and persistent object state. Exterior and interior may be loaded as separate technical chunks for memory management, but must preserve one coherent learner experience: valid door threshold, position/orientation continuity, door state, interruption recovery and re-entry.
+
+No transparent x-ray façade is used to reveal rooms from outside. Indoor camera profiles, room streaming and carefully authored roof/ceiling visibility may maintain framing without removing physical walls or collision. Camera collision and occlusion prevent the camera from passing through architecture.
+
+### 14.3 Physicality and performance
+
+Do not simulate every decorative element. Use static collision for stable geometry, simplified shapes for complex props, and bounded dynamic rigidbodies for meaningful movable objects. Navigation must account for stairs, slopes, doorways, furniture clearance and accessible routes. Streaming, occlusion culling, LOD and active-object budgets must preserve a stable Android frame-time and memory profile. Physical route acceptance tests are part of each location's QA and performance gate.
