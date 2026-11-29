@@ -259,7 +259,7 @@ A first-release scope is acceptable only when:
 
 Do not invent answers to these questions:
 - Primary audience, age range, and age/safety policy.
-- Initial language and proficiency scope.
+- French regional variety, initial proficiency scope, and supported Emerald Valley languages.
 - Which world beyond Emerald Valley is the first authored destination.
 - Exact first-release location, resident, story, game, quiz, puzzle, and learning portfolio.
 - Exact building upgrade trees, tiers, point names, award rules, costs, caps, and balancing.
@@ -347,3 +347,11 @@ The broad audience decision does not yet define:
 
 Until these are reviewed and approved, unrestricted AI chat, public social communication, direct messaging, public user-generated content and retained voice recordings remain outside launch commitments. Core learning and navigation must remain usable without these features.
 
+
+## 16. French as the first target and learner-selected Emerald Valley language
+
+**Established product-owner decisions:** French is the first language-learning target/world to be developed. Emerald Valley must use the language chosen by the learner, rather than one universal default. The two choices are independent: a learner can choose Hindi, English, or another supported language for Emerald Valley and still learn French in the French World.
+
+Emerald Valley's selected language is the learner's home/support language for Cassidy and resident interactions, explanations, guidance, and supported interface content. It must be changeable. It is not necessarily the learner's native language, nationality, or strongest language. The target language remains French in the first destination curriculum. Learning experiences should let learners adjust how much French exposure versus support-language scaffolding they receive.
+
+**Open decisions:** French regional variety and cultural/geographic scope; first-release support-language list; translation and audio coverage; initial proficiency range; and immersion defaults. These require language/cultural research and qualified review. Do not silently substitute a default language when a requested support language is unavailable.
