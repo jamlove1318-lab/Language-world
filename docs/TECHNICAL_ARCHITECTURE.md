@@ -3,7 +3,7 @@
 **Status:** Working architecture specification v0.2 — Unity 6 + URP integration direction added; Android proof and product approval remain required  
 **Date:** 26 November 2026  
 **Depends on:** Master Blueprint, Blueprint Reconciliation, Architecture Decisions, Engine Evaluation, domain specifications  
-**Purpose:** Define how the product's systems fit together without selecting an engine, backend, database, or service prematurely.
+**Purpose:** Define how the product's systems fit together, preserving engine-independent domain contracts while documenting Unity 6 + URP as the current presentation/runtime direction. Backend, database, and external service selections remain open.
 
 ---
 
@@ -439,7 +439,7 @@ These are not blockers to completing product design, but they are blockers to im
 - [ ] Engine/backend decisions remain open until evidence and approvals exist.
 - [ ] Product owner reviews this architecture before implementation.
 
-**Current decision:** architecture design only. This document is a working specification, not an engine selection or authorization to create a project, prototype, or production asset.
+**Current decision:** architecture design only. Unity 6 + URP is the current prototype/working direction; production lock requires physical Android proof. This document does not authorize a Unity project, application implementation, or production asset creation.
 
 
 ## 12. Unity 6 + URP runtime integration direction
