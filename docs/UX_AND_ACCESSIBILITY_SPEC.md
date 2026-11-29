@@ -36,17 +36,17 @@ The interface must never make a learner feel trapped, behind, guilty, or forced 
 
 ## 3. Audience and accessibility assumptions
 
-The product-owner audience direction is established as all ages: children, teenagers and adults, within one shared universe. Detailed age bands, age policy, learner proficiency range, and exact accessibility target remain open. This specification establishes inclusive requirements without assuming age or ability.
+The primary audience, age policy, learner proficiency range, and exact accessibility target are open product decisions. This specification therefore establishes inclusive requirements without assuming age or ability.
 
 Before implementation, define:
-- Detailed age bands, age assurance, guardian/consent model and regional policy.
+- Primary learner profile and age range.
 - Supported languages and proficiency range.
 - Target Android device tiers and input modes.
 - Accessibility conformance target and test protocol.
 - Whether classroom/family/managed accounts are in scope.
 - Whether external keyboard, controller, switch access, or other input is supported.
 
-Because children and teens are in scope alongside adults, onboarding, account, social, voice, AI, analytics, notifications, and guardian/parent controls require an age-appropriate policy before launch. The shared universe must not imply identical content or feature access for every age.
+If children or teens are in scope, onboarding, account, social, voice, AI, analytics, notifications, and parental controls require a separate age-appropriate policy before launch.
 
 ## 4. Information architecture
 
@@ -333,8 +333,7 @@ Record observed task completion, confusion, recovery success, accessibility barr
 
 ## 15. Approval checklist
 
-- [x] Broad audience direction: all ages in one shared universe.
-- [ ] Detailed age policy, age assurance, guardian/consent model and age-aware feature rules are defined.
+- [ ] Audience and age policy are defined.
 - [ ] First-launch and return journeys are reviewed.
 - [ ] World, map, archive, experience and settings navigation is coherent.
 - [ ] Activity lifecycle covers pause, exit, interruption, save and re-entry.
