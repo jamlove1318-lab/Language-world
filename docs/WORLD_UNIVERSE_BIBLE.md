@@ -295,3 +295,25 @@ Emerald Valley remains home, not the curriculum destination. The language-learni
 **Established product-owner decision:** French is the first language-learning world to be developed. This confirms the target language, not a complete geographic or cultural definition of the world. The French World Bible must still decide its geographic scope, regions, communities, historical and contemporary settings, language variety/varieties, registers, and cultural review process. French must not be treated as synonymous with one nationality or a single stereotyped setting; the wider Francophone world requires thoughtful, researched representation.
 
 Emerald Valley is separate from this target world and uses the learner's chosen home/support language. That choice may be different from French and must not be replaced by a universal default. The learner's home/support language is a personalization/localization setting, not a statement about their nationality or native language.
+
+## 18. Real and fictional geography across every language world
+
+**Established product-owner direction:** Every language world should combine real-world places and original fictional locations. The exact ratio is a world-by-world creative decision; neither all-real documentary maps nor all-fictional theme parks should be imposed as a universal template.
+
+- **Real locations** provide grounded geography, everyday contexts, regional variety and cultural depth. Their names, geography, language use, history and representation must be researched. Clearly identify them as real.
+- **Fictional locations** provide original storytelling, mysteries, characters, adventures and places that can be shaped around the universe's canon. Clearly identify them as fictional within the world's presentation and supporting lore.
+- **Blended journeys** may move between real and fictional locations, but the transition and status of each place must remain understandable. Do not invent landmarks, customs or historical claims and attribute them to real communities.
+- Each world should have its own coherent geography, transport, ecology, architecture, sound, stories and local identities. Do not simply reuse one map template and recolour it for another language.
+- A language's geography is not limited to one nation-state. Represent the places and communities where the language is used, while accurately showing multilingual societies and differences in usage.
+
+### 18.1 French World — wider Francophone scope
+
+The first French World is not a France-only world. Its research and world bible should consider the diversity of Francophone places and communities across the globe, including France; French-speaking regions and communities in Canada, including Quebec and other relevant communities; Belgium; Switzerland; countries and communities across Africa; the Caribbean; and other places where French is used.
+
+This is a scope principle, not a claim that every country or region listed is uniformly French-speaking. For each selected real location, the world team must establish what languages are used locally, which French variety/register is relevant, how French coexists with other languages, and which local perspectives should shape representation. Avoid treating a whole country as linguistically or culturally uniform, or presenting one accent as universal.
+
+The French World should also contain original fictional places—towns, neighbourhoods, rural areas, islands, transit stops, landscapes and story settings—designed to fit its own geography and narrative canon. These fictional places can connect real-world-inspired regions through original adventures, but must not be misrepresented as actual locations.
+
+### 18.2 Rule for future language worlds
+
+Apply the same standard to every future language world. Research the language's actual global distribution, regional varieties, multilingual communities and lived contexts; choose a thoughtful set of real locations; and create original fictional locations that expand the world's stories and exploration. Do not assume a language belongs to only the country most commonly associated with it.
