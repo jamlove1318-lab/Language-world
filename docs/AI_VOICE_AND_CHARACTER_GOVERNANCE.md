@@ -1,6 +1,6 @@
 # Language-world — AI, Voice, and Character Governance
 
-**Status:** Working governance specification v0.1 — audience, provider and launch scope decisions open  
+**Status:** Working governance specification v0.2 — all-ages audience direction established; detailed age policy, provider and launch scope decisions remain open  
 **Depends on:** Cassidy Character Bible, Learning Design, Persistence/Privacy/Sync, Audio/Voice/Soundscape, UX & Accessibility, Product Scope  
 **Purpose:** Establish safe, honest boundaries for AI-assisted dialogue, character behaviour, speech/audio features and generated content without selecting a vendor or assuming these features ship in the first release.
 
@@ -95,14 +95,37 @@ Every AI/voice feature declares:
 
 Do not put raw private conversations, audio, personal writing or sensitive learner content into analytics or debug logs by default. Account switching and deletion must include derived transcripts, caches, queues and provider-side retention where contractually supported.
 
-## 8. Safety and age policy
+## 8. All-ages audience and age-appropriate safety policy
 
-The product audience and age policy must be decided before enabling open-ended AI conversation, social features, voice storage or user-generated content. Until then:
-- Keep AI features out of launch commitments.
-- Prefer authored and bounded interactions.
-- Do not assume the product is adults-only or child-directed.
-- Define escalation and reporting for harmful, sexual, self-harm, exploitative or otherwise unsafe content before open-ended interaction is enabled.
-- Avoid collecting identity or personal details that are unnecessary to learning.
+**Established product-owner direction:** Language-world is intended for all ages: children, teenagers and adults. The product should share one coherent universe and core identity rather than splitting into unrelated child and adult products.
+
+"All ages" does not mean every feature, conversation, story, or social capability is unrestricted or identical for every learner. The experience must be age-appropriate, privacy-preserving, accessible, and safe by design.
+
+### 8.1 Shared universe, age-aware presentation
+- Keep the same core world, Cassidy, exploration, stories, travel, games and language-learning identity.
+- Adapt explanations, reading complexity, vocabulary, activity scaffolding, content presentation and recommendations to learner needs and the applicable age experience.
+- Do not assume age determines ability, interests, reading level or preferred play style; allow appropriate learner choice and accessibility settings.
+- Avoid patronizing adults or making younger learners navigate adult-oriented presentation.
+- Establish content ratings and review rules for stories, humour, conflict, fear, romance, violence, user-created material and character dialogue.
+- Avoid manipulative engagement, emotional dependency, shame, streak pressure and monetization patterns that exploit younger or vulnerable learners.
+
+### 8.2 Age bands and account model — still to be designed
+The broad audience decision is established, but exact age bands, age assurance, account ownership, family/guardian roles, consent flows and jurisdiction-specific requirements remain open. Do not invent a birth-date gate or assume that self-declared age is sufficient. Obtain qualified privacy/legal review for the regions where the product will operate.
+
+### 8.3 Feature access and safeguarding
+- Keep open public chat, direct messaging, multiplayer communication and public user-generated content out of launch commitments until moderation, reporting, blocking, guardian controls where appropriate, abuse response and operational ownership are proven.
+- Any AI-assisted character dialogue must use age-appropriate boundaries and a constrained canon/knowledge base; do not enable unrestricted generative conversation by default.
+- Microphone, camera, location and other sensitive permissions must be purpose-specific, optional where feasible, explained at the moment of use, and governed by age-appropriate consent.
+- Do not silently record ambient audio or expose a learner's personal details to characters or other users.
+- Provide reporting and escalation paths for harmful, sexual, self-harm, exploitative, bullying or otherwise unsafe content before enabling features that can surface such content.
+- Provide non-social and non-AI alternatives for essential learning and navigation.
+- Do not use targeted advertising, behavioural profiling or monetization mechanics that exploit children's attention or personal data; any commercial model requires separate privacy, legal and ethical review.
+
+Until the detailed policy is approved:
+- Keep AI, voice retention, social and public user-generated features out of launch commitments.
+- Prefer authored, bounded interactions.
+- Do not treat "all ages" as permission for unrestricted content.
+- Minimize collection of identity and personal details.
 
 ## 9. Reliability, cost and operations
 
@@ -131,6 +154,6 @@ No AI/voice feature ships until:
 
 ## 11. Open decisions
 
-Audience and age range; AI at launch or later; which characters use generated responses; supported languages/dialects; voice input/output scope; speech recognition and pronunciation assessment scope; provider/on-device strategy; retention and consent; moderation/escalation; operating cost and service owner.
+Detailed age bands, age assurance and guardian/consent model; AI at launch or later; which characters use generated responses; supported languages/dialects; voice input/output scope; speech recognition and pronunciation assessment scope; provider/on-device strategy; retention and consent; moderation/escalation; operating cost and service owner.
 
 **Status:** Governance boundaries documented. No AI provider, speech provider, open-ended character chat, or voice feature is selected or authorized for launch.
