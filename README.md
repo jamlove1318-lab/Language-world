@@ -2,6 +2,10 @@
 
 A living, explorable universe where people learn languages by inhabiting distinct worlds, meeting people, discovering places, and sharing meaningful experiences.
 
+## Audience
+
+Language World is intended for all ages—children, teenagers and adults—within one shared universe. The core experience stays consistent, while content, presentation, privacy and feature safeguards must be age-appropriate. Detailed age bands, guardian/consent flows and regional policy remain under design.
+
 ## Core vision
 
 This is not a conventional language-learning dashboard with a world map attached. The world is the primary experience. Learning happens through exploration, stories and mysteries, games, conversations, creative work, cultural experiences, discovery, and everyday life. Cassidy is the heart of this universe; residents are one part of its much larger cast and world—not the whole experience.
@@ -21,8 +25,8 @@ Her canonical design and character details are maintained in the GoPAL-AI refere
 
 ## Technology principles
 
-- **No Expo.** The engine/runtime is an explicit architecture decision and must be selected through Android proof-of-concept testing.
-- Evaluate suitable candidates (including Godot, Unity, and Unreal) against real device performance, rendering, animation, interaction, scene transitions, loading, memory, battery/thermal behavior, build size, and low-end fallbacks.
+- **No Expo.** Current working direction: Unity 6 Personal + URP, with production lock conditional on a representative physical Android prototype.
+- Use one Unity project for hybrid 2D, 2.5D and 3D presentation. Validate rendering, animation, interaction, transitions, loading, memory, battery/thermal behaviour, build size and low-end fallbacks on real devices.
 - Use 2D, 2.5D, and 3D where each is appropriate.
 - Start with replaceable low-poly/placeholders; establish asset manifests, dimensions, origins, collision, animation, and scene contracts before polishing content.
 - Keep simulation/domain logic independent from rendering.
@@ -34,7 +38,7 @@ GoPAL-AI is a **read-only idea reference**. Transfer product ideas, experience p
 
 ## Project status
 
-The project is in foundation and source-audit stage. No engine has been selected yet. The first implementation milestone is a measured Android vertical slice, not a large speculative scaffold.
+The project remains in blueprint/design. Unity 6 Personal + URP is the current prototype and working architecture direction; the production engine lock requires measured Android proof. No application implementation is authorized until the blueprint is reviewed and explicitly approved.
 
 See [Foundation](docs/FOUNDATION.md), [Architecture Decisions](docs/ARCHITECTURE_DECISIONS.md), [Source Audit](docs/SOURCE_AUDIT.md), and [Roadmap](docs/ROADMAP.md).
 
@@ -43,7 +47,7 @@ See [Foundation](docs/FOUNDATION.md), [Architecture Decisions](docs/ARCHITECTURE
 - [Source repository audit](docs/SOURCE_AUDIT.md)
 - [GoPAL-AI Idea Recovery and Transfer Audit](docs/GOPAL_IDEA_RECOVERY_AUDIT.md) — recovered product ideas, experience patterns, evidence limits, failure lessons, and explicit no-assets transfer decisions.
 - [Blueprint Reconciliation](docs/BLUEPRINT_RECONCILIATION.md) — missing product decisions, document inconsistencies, and the remaining approval path.
-- [Technical Architecture](docs/TECHNICAL_ARCHITECTURE.md) — engine-neutral domain, runtime, data, event, content, privacy, and testing architecture.
+- [Technical Architecture](docs/TECHNICAL_ARCHITECTURE.md) — domain/runtime boundaries and Unity 6 integration direction.
 - [UX and Accessibility](docs/UX_AND_ACCESSIBILITY_SPEC.md) — user journeys, navigation principles, accessibility, localization, and recovery UX.
 - [Product systems audit — Cassidy, living world, relationships, and learning](docs/PRODUCT_SYSTEMS_AUDIT.md)
 - [Architecture decisions](docs/ARCHITECTURE_DECISIONS.md)
@@ -80,3 +84,17 @@ The new build preserves the valuable product ideas from the original repository 
 
 
 The product direction also includes a fixed but varied learning progression (character meetings, stories, audio, quizzes, puzzles, games, and renewed resident interactions), a two-axis scrollable Emerald Valley map, learner-buildable plots and houses/items, Cassidy's own home, and animated experiences throughout. See the Product Scope, Experience Catalogue, World Objects and Spaces, UX, Cassidy, and World Universe specifications for details.
+
+
+## Visual production and next design specifications
+
+- [Visual and Rendering Architecture](docs/VISUAL_AND_RENDERING_ARCHITECTURE.md) — Unity 6 + URP, hybrid 2D/2.5D/3D tiers, camera, lighting, Android quality profiles, asset replacement and performance.
+- [Android Hybrid Rendering Prototype](docs/ANDROID_HYBRID_RENDERING_PROTOTYPE.md) — physical-device proof plan before production engine lock.
+- [Emerald Valley Experience Blueprint](docs/EMERALD_VALLEY_EXPERIENCE_BLUEPRINT.md) — home-world geography framework, map, locations, Cassidy's neighbourhood, empty plots, activities and upgrades.
+- [Cassidy Home and Character Experience](docs/CASSIDY_HOME_AND_CHARACTER_EXPERIENCE.md) — first encounter, Cassidy's house, daily life, embodiment and boundaries.
+- [Learning Journey Sequence](docs/LEARNING_JOURNEY_SEQUENCE.md) — fixed-but-varied core curriculum sequence and authoring contract.
+- [Production and Quality Plan](docs/PRODUCTION_AND_QUALITY_PLAN.md) — production workstreams, asset workflow, QA, acceptance criteria and release gates.
+
+
+- [AI, Voice, and Character Governance](docs/AI_VOICE_AND_CHARACTER_GOVERNANCE.md) — AI capability boundaries, character canon, voice consent, privacy and safety.
+- [First-Release Experience Portfolio](docs/FIRST_RELEASE_EXPERIENCE_PORTFOLIO.md) — candidate end-to-end first release, content boundaries and scope decisions.

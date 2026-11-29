@@ -1,9 +1,9 @@
 # Language-world — Technical Architecture
 
-**Status:** Working architecture specification v0.1 — engine/backend neutral; not approved for implementation  
+**Status:** Working architecture specification v0.2 — Unity 6 + URP integration direction added; Android proof and product approval remain required  
 **Date:** 26 November 2026  
 **Depends on:** Master Blueprint, Blueprint Reconciliation, Architecture Decisions, Engine Evaluation, domain specifications  
-**Purpose:** Define how the product's systems fit together without selecting an engine, backend, database, or service prematurely.
+**Purpose:** Define how the product's systems fit together, preserving engine-independent domain contracts while documenting Unity 6 + URP as the current presentation/runtime direction. Backend, database, and external service selections remain open.
 
 ---
 
@@ -439,4 +439,75 @@ These are not blockers to completing product design, but they are blockers to im
 - [ ] Engine/backend decisions remain open until evidence and approvals exist.
 - [ ] Product owner reviews this architecture before implementation.
 
-**Current decision:** architecture design only. This document is a working specification, not an engine selection or authorization to create a project, prototype, or production asset.
+**Current decision:** architecture design only. Unity 6 + URP is the current prototype/working direction; production lock requires physical Android proof. This document does not authorize a Unity project, application implementation, or production asset creation.
+
+
+## 12. Unity 6 + URP runtime integration direction
+
+### 12.1 Engine boundary
+
+The current working engine direction is Unity 6 Personal with URP. Use one Unity project for all visual tiers. Unity-specific systems belong behind adapters at the presentation/runtime boundary; domain rules and durable state remain engine-independent.
+
+Unity owns:
+- Scene and asset instantiation.
+- Cameras, rendering, lighting, materials and effects.
+- Physics, navigation and spatial input adapters.
+- Character rig/animation evaluation and Timeline presentation.
+- Audio playback/mixing and platform lifecycle integration.
+- Asset loading, memory lifecycle and quality-profile application.
+
+Unity does not own:
+- Canonical world, character, story, learning, relationship, travel or inventory state.
+- Curriculum order or evidence of language capability.
+- Learner identity, consent, privacy, or account ownership.
+- Durable consequences merely because a Timeline marker or animation event played.
+
+### 12.2 Scene and content composition
+
+Use independently addressable locations and additive composition only where profiling and recovery tests support it. A location may be:
+- A 2D scene composition with layered sprites/illustrations and parallax.
+- A 2.5D composition with layered artwork and selected 3D meshes/actors.
+- A 3D explorable environment with navigation, interaction anchors, and interiors.
+- A mixed composition where the boundary is explicit and tested.
+
+A location profile identifies its presentation tier, camera profile, content dependencies, interaction mode, audio profile, memory budget, quality variants, accessibility alternatives, and entry/exit/recovery rules.
+
+Use Addressables as a candidate asset-delivery mechanism, not an unquestioned requirement. Prove dependency management, offline caching, bundle updates, rollback, memory release, and failure handling in the prototype before adopting it.
+
+### 12.3 Semantic asset contract
+
+Unity prefabs, GameObjects, materials, clips, and scene paths are implementation bindings. Product content references stable semantic asset IDs and versioned manifests. A resolver maps those IDs to Unity assets for the current platform/quality profile.
+
+The asset contract must include provenance/licence, source and runtime outputs, scale/units, origin/pivot, bounds, collision, material slots, rig/action compatibility, LODs, memory/size budgets, dependencies, checksums, fallback and version. Replacing an asset must not require changes to domain logic.
+
+### 12.4 Character and cinematic adapters
+
+Character domains emit semantic performance intent. Unity Animator, rig constraints, blend trees, facial systems and Timeline implement those intents. Clip names and Animator state names are not domain API.
+
+Timeline may orchestrate camera, actor staging, dialogue, subtitles, animation, audio and environmental cues. Timeline markers can notify presentation progress; they cannot independently commit durable story, travel, relationship, or learner outcomes. On skip, interruption or failure, the owning domain determines the durable result and the presentation layer restores a valid state.
+
+### 12.5 Android graphics and quality profiles
+
+Create Performance, Balanced and High profiles. Exact render scale, shadow, light, texture, particle, LOD and post-processing values must be derived from physical-device measurements.
+
+Profile the effects of URP render path, depth/opaque textures, shadow distance/resolution, additional lights, MSAA, camera count, render scale, SRP Batcher, shader variants, and post-processing. Do not enable features globally without measuring their CPU/GPU/memory cost.
+
+Android graphics API support varies by device. Record and test Vulkan/OpenGL ES compatibility and provide an agreed fallback strategy.
+
+### 12.6 Orientation and interaction
+
+All locations use horizontal/landscape-oriented compositions. Emerald Valley map navigation pans in both axes. Individual locations may scroll horizontally. Device orientation lock/rotation policy remains open pending device and accessibility testing.
+
+Touch input must support camera movement and interaction without relying on precise gestures alone. Provide accessible place selection, focus, and alternative navigation.
+
+### 12.7 Prototype gate
+
+The [Android Hybrid Rendering Prototype](ANDROID_HYBRID_RENDERING_PROTOTYPE.md) validates the engine integration. The [Visual and Rendering Architecture](VISUAL_AND_RENDERING_ARCHITECTURE.md) owns the tiered visual contract. Production engine lock requires the prototype's physical-device acceptance criteria and explicit product-owner review.
+
+## 13. Implementation references
+
+- [Visual and rendering architecture](VISUAL_AND_RENDERING_ARCHITECTURE.md)
+- [Android hybrid rendering prototype](ANDROID_HYBRID_RENDERING_PROTOTYPE.md)
+- [Engine evaluation](ENGINE_EVALUATION.md)
+- [Architecture decisions](ARCHITECTURE_DECISIONS.md)
+- [Asset and cinematic pipeline](ASSET_AND_CINEMATIC_PIPELINE.md)

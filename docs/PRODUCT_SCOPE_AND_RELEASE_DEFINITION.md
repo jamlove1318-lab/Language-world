@@ -329,3 +329,21 @@ Every animated experience needs interruption-safe state, deterministic or recove
 The candidate first-release slice should demonstrate at least one short varied learning sequence, a two-axis scrollable home map, a small number of meaningful empty/buildable plots, a first personal purchase/placement or equivalent ownership experience, Cassidy's distinct home with a small set of enterable rooms, and representative animation across the core experience. These are proposed proof points; exact quantities and release inclusion remain subject to scope and performance review.
 
 Open decisions include the learning path's exact cadence and assessment model; the mobile orientation strategy; map scale and camera model; plot ownership and limits; points/currency and item pricing; whether houses are fully enterable/customizable; and which Cassidy rooms are accessible in the first release.
+
+
+## 15. All-ages audience direction
+
+**Established product-owner decision:** Language-world is intended for children, teenagers and adults. It should remain one coherent universe with one recognizable product identity, not split into unrelated child and adult products.
+
+Age-appropriate presentation and safeguards must be designed across onboarding, Cassidy's dialogue, resident interactions, stories, games, learning scaffolding, privacy, account setup and any future social/AI/voice capability. Do not assume that all learners in an age band have the same reading ability, interests, proficiency or accessibility needs.
+
+The broad audience decision does not yet define:
+- Exact age bands and minimum age for account creation.
+- Age assurance and guardian/parent account or consent model.
+- Region-specific legal/privacy requirements.
+- Content ratings and rules for themes, fear, conflict, humour and romance.
+- Whether and how AI, microphone, social, multiplayer or user-generated features vary by age.
+- Accessibility conformance and learner-specific adaptation.
+
+Until these are reviewed and approved, unrestricted AI chat, public social communication, direct messaging, public user-generated content and retained voice recordings remain outside launch commitments. Core learning and navigation must remain usable without these features.
+

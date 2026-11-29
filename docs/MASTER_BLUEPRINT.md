@@ -68,7 +68,7 @@ Avoid guilt-driven streaks, manipulative emotional dependency, artificial scarci
 
 ## 3. Audience, use context, and product boundaries
 
-**Open decisions:** Define primary learner groups, age policy, supported proficiency ranges, accessibility needs, expected session lengths, online/offline expectations, supported platforms beyond the initial Android target, and whether the product is single-player, connected, or selectively social.
+**Established audience direction:** Language-world is for all ages—children, teenagers and adults—within one shared universe and product identity. The experience must use age-appropriate content, presentation, privacy and safeguards rather than assuming identical feature access for every age group. **Open decisions:** Define detailed age bands, age assurance and guardian/consent model, supported proficiency ranges, accessibility conformance target, expected session lengths, online/offline expectations, supported platforms beyond the initial Android target, and whether the product is single-player, connected, or selectively social.
 
 These decisions affect safety, privacy, content, architecture, moderation, account design, and production scope. They must be resolved before implementation.
 
@@ -304,7 +304,7 @@ Specify interaction patterns for touch, controller/keyboard if relevant, text si
 
 ## 20. Technical architecture
 
-**Established constraints:** No Expo. No reuse of the legacy GoPAL 3D pipeline. No engine has been selected.
+**Established constraints:** No Expo. No reuse of the legacy GoPAL 3D pipeline. Current working direction: Unity 6 Personal + URP, with production lock conditional on a representative Android prototype.
 
 The architecture must be designed around clear ownership and boundaries for:
 - World and scene lifecycle.
@@ -323,9 +323,7 @@ Persistent records require explicit learner/account scope. Cross-system effects 
 
 ### 20.1 Engine decision
 
-Godot, Unity, Unreal, and any relevant alternatives remain candidates until representative Android prototypes are measured. The comparison must cover character animation, cinematics, world streaming, tooling, asset workflows, developer productivity, licensing, package size, device compatibility, performance, and long-term maintenance.
-
-No selection based only on reputation, screenshots, or a simple demo.
+Unity 6 Personal + URP is the current product-owner-approved direction for the first prototype and working architecture. Godot remains the primary contingency; Unreal may be reconsidered if evidence warrants it. The production engine lock requires a representative hybrid 2D/2.5D/3D Android prototype measured on physical target devices. Compare character animation, cinematics, world loading, tooling, asset workflows, developer productivity, licensing, package size, compatibility, performance, and long-term maintenance. Do not treat a direction decision as proof of performance.
 
 ### 20.2 Android proof
 
@@ -413,13 +411,13 @@ Changes that affect canon, user experience, architecture, privacy, or scope must
 - The product includes experiences beyond residents and conversation: exploration, stories, mysteries, games, creativity, culture, and learning.
 - First-open introduction and cinematic world travel are important experiences.
 - Temporary assets are acceptable if final assets can replace them through stable contracts.
-- Engine selection remains open and must be evidence-led.
+- Unity 6 Personal + URP is the current prototype/working architecture direction; production lock remains evidence-led and requires physical Android proof.
 - No application implementation before blueprint approval.
 
 # Work still required before this blueprint can be approved
 
 1. Reconcile the existing Master Blueprint and supporting specifications; see BLUEPRINT_RECONCILIATION.md.
-2. Complete the engine-neutral Technical Architecture, UX/accessibility/navigation, AI/voice governance, product scope, and production/quality specifications.
+2. Complete and reconcile the Unity-integrated Technical Architecture, UX/accessibility/navigation, AI/voice governance, product scope, and production/quality specifications.
 3. Resolve or explicitly defer audience/age policy, first-release scope, language/world scope, account/offline promise, engine/backend/service choices, progression/monetization, and operational model.
 4. Complete and approve the Emerald Valley and first destination world bibles; approve Cassidy canon and performance boundaries.
 5. Author a small, coherent first-release experience portfolio with complete user journeys and acceptance criteria.
@@ -692,11 +690,11 @@ The reconciliation also identifies stale work-order language, supporting-documen
 This reconciliation does not approve features, select an engine/backend, or authorize implementation. The product owner must review the open decisions and approve the complete blueprint explicitly.
 
 
-## 47. Engine-neutral Technical Architecture
+## 47. Technical Architecture and Unity integration
 
-The working [Technical Architecture](TECHNICAL_ARCHITECTURE.md) consolidates domain ownership, logical layers, state classes, commands/events, durable cross-domain operations, runtime lifecycle, time domains, offline/sync boundaries, content packs, semantic asset resolution, cinematic/travel integration, AI/voice boundaries, privacy/security, operations, and testing.
+The working [Technical Architecture](TECHNICAL_ARCHITECTURE.md) consolidates domain ownership, logical layers, state classes, commands/events, durable cross-domain operations, runtime lifecycle, time domains, offline/sync boundaries, content packs, semantic asset resolution, cinematic/travel integration, AI/voice boundaries, privacy/security, operations, testing, and the Unity 6 + URP integration boundary.
 
-It intentionally does not select an engine, backend, database, AI provider, or speech service. It translates the product requirements into architecture constraints while preserving the existing decisions: no Expo, no GoPAL-AI implementation or assets, renderer-independent domain truth, and Android evidence before engine selection.
+It keeps domain truth renderer-independent while defining Unity as the current presentation/runtime direction. Backend, database, AI provider, speech service and content-delivery choices remain open. The production engine lock depends on the physical Android proof.
 
 This is a working architecture draft. It must be reconciled with UX/accessibility, product scope, AI/voice governance, and production/quality specifications before the blueprint can be approved.
 
@@ -731,3 +729,73 @@ The product owner has clarified four connected requirements:
 Animation is a product-wide presentation requirement across characters, environments, travel, building upgrades, objects, stories, games, puzzles, learning feedback, and transitions. Motion must remain purposeful, replaceable, performant, interruptible, and accessible, with reduced-motion alternatives and non-motion cues.
 
 Supporting drafts updated: Product Scope and Release Definition, Experience Catalogue, World Objects and Spaces, UX and Accessibility, Cassidy Character Bible, and World & Universe Bible. Exact learning cadence, plot count, item catalogue/economy, Cassidy room access, map scale, and device-orientation policy remain open. No implementation is authorized.
+
+
+# Part XI — Visual production and first complete experience
+
+## 51. Unity 6 + URP working direction
+
+The product owner has agreed to proceed with Unity 6 Personal and URP as the current prototype and working architecture direction. This replaces the earlier "engine not selected" planning state. It is a provisional technical selection, not a claim that the engine has passed device validation or a production lock.
+
+The project uses one Unity application/runtime for a hybrid visual universe:
+- Distant scenery and selected scenes may be authored as 2D.
+- Semi-distant scenic compositions may combine layered illustration with selected 3D elements (2.5D).
+- Nearby explorable locations, buildings, interiors, characters and interactive objects use 3D where spatial interaction benefits the experience.
+
+The [Engine Evaluation](ENGINE_EVALUATION.md), [Architecture Decisions](ARCHITECTURE_DECISIONS.md), and [Technical Architecture](TECHNICAL_ARCHITECTURE.md) must retain the same status and terminology. The [Android Hybrid Rendering Prototype](ANDROID_HYBRID_RENDERING_PROTOTYPE.md) is the production-lock gate. If the prototype fails approved device budgets, revise the visual budget or reopen engine selection with evidence.
+
+## 52. Visual and rendering architecture
+
+The [Visual and Rendering Architecture](VISUAL_AND_RENDERING_ARCHITECTURE.md) defines presentation tiers, one-project Unity structure, location profiles, camera and landscape composition, lighting/material/atmosphere, semantic animation, Android quality profiles, asset replacement, loading, memory and performance validation.
+
+The key rule is that visual fidelity is not achieved by rendering everything in 3D or enabling every effect. Each location uses the presentation tier that best supports its purpose. Domain state, character canon, learning evidence and story truth remain independent of Unity scenes, prefabs, Animator states and Timeline clips.
+
+## 53. Emerald Valley home-world experience
+
+The [Emerald Valley Experience Blueprint](EMERALD_VALLEY_EXPERIENCE_BLUEPRINT.md) expands the valley into a proposed geography framework: home district, Cassidy's neighbourhood, village centre, nature/discovery region, travel district and expansion edge. It defines map behaviour, location contracts, candidate activities, empty plots, building/upgrade lifecycle, bounded simulation, first visit and return experience.
+
+This is a design framework, not a final map. Districts, building list, resident cast, location count, plot rules, economy and first-release content remain product-owner decisions. Emerald Valley remains a home and living place, not the learning goal or a gate to other language worlds.
+
+## 54. Cassidy's home and embodied experience
+
+The [Cassidy Home and Character Experience](CASSIDY_HOME_AND_CHARACTER_EXPERIENCE.md) translates her central role into a first encounter, personal house, candidate rooms, daily life, agency, semantic performance, conversation boundaries and relationship continuity.
+
+Cassidy remains a human character. Her home is her own persistent residence, distinct from learner-owned build plots. Her schedule and memory must never pressure learners for absence, imply surveillance, or claim knowledge she does not possess. The Character Bible remains authoritative for canon.
+
+## 55. Fixed learning journey sequence
+
+The [Learning Journey Sequence](LEARNING_JOURNEY_SEQUENCE.md) turns the product-owner's fixed-but-varied learning requirement into an authored cycle: encounter, notice, story, listening, check, investigation, play, transfer and reflection/review. Not every cycle uses every beat. Learners retain freedom to explore and revisit optional experiences without silently changing the core curriculum order.
+
+Curriculum position, activity completion, capability evidence, review schedule, story state and home-development points remain separate. Points or time spent do not prove language mastery.
+
+## 56. Production, quality and Android proof
+
+The [Production and Quality Plan](PRODUCTION_AND_QUALITY_PLAN.md) defines workstreams, concept/greybox/vertical-slice/production/release pipelines, asset provenance, functional/visual/learning/accessibility/performance/privacy quality, test layers, definition of done and release gates.
+
+The [Android Hybrid Rendering Prototype](ANDROID_HYBRID_RENDERING_PROTOTYPE.md) defines the test scenes and measurements needed before production engine lock. Physical Android devices are mandatory; Editor-only or emulator-only results are insufficient. Device models and performance budgets must be agreed before thresholds are frozen.
+
+**No application implementation is authorized by these documentation updates.** The next gate is product-owner review of the expanded blueprint package, closure or explicit deferral of blocking decisions, and approval of the prototype scope.
+
+## 57. AI, voice, and character governance
+
+The [AI, Voice, and Character Governance](AI_VOICE_AND_CHARACTER_GOVERNANCE.md) specification defines the boundary between authored dialogue, bounded character behaviour, retrieval, generated responses, audio playback, microphone capture, transcription, speech interaction and pronunciation assessment.
+
+It establishes that AI output is not canon and cannot independently grant learning mastery or commit world/story/economy changes. Cassidy remains a human fictional character with bounded knowledge, authored identity, privacy-respecting memory and no guilt or absence pressure. Voice features require purpose-specific consent, clear retention/provider rules, accessible alternatives, age-policy review and non-AI fallback. No provider or AI/voice launch capability is selected.
+
+## 58. First-release experience portfolio
+
+The [First-Release Experience Portfolio](FIRST_RELEASE_EXPERIENCE_PORTFOLIO.md) proposes a coherent learner journey that demonstrates home, Cassidy, varied learning, stories, optional activities, visible world development and potentially a first destination world without attempting to ship the whole universe.
+
+It defines candidate content categories, recommended exclusions, short/long/return session quality, release acceptance and the decisions required to freeze scope. It is a scope-control framework, not an approved feature list, content count, schedule or delivery commitment.
+
+
+## 59. All-ages audience direction
+
+**Established by the product owner:** Language-world is intended for all ages: children, teenagers and adults.
+
+This is one shared universe, not separate child and adult products. The defining experience remains consistent—Cassidy, Emerald Valley, distinct language worlds, exploration, stories, games, puzzles, travel, everyday interactions and structured language learning. Presentation, scaffolding, content boundaries, privacy and feature access must be age-appropriate.
+
+The phrase "all ages" is not permission to make every feature unrestricted or to assume that one interface, reading level, content rating or safety policy fits everyone. The detailed age bands, age assurance, guardian/consent model, jurisdictional requirements, accessibility target and age-aware content review process remain open.
+
+Until those details are approved, do not commit to open public chat, direct messaging, multiplayer communication, public user-generated content, unrestricted AI conversation or retained voice recordings. Core learning, navigation and world participation must have safe non-AI alternatives.
+

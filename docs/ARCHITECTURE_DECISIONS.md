@@ -32,13 +32,17 @@ Geography, climate, ecosystems, architecture, inhabitants, culture, soundscape, 
 
 Cassidy is human and female. Her canonical design and character facts are sourced from GoPAL-AI reference materials. The new project must preserve that canon. Her runtime intelligence is separated from rendering.
 
-## ADR-006 — Engine/runtime selection requires Android evidence
+## ADR-006 — Unity 6 + URP is the provisional production direction
 
-**Status:** Open pending proof
+**Status:** Provisional selection for prototype; production lock pending Android proof
 
-Candidates include Godot, Unity, and Unreal; other viable options may be evaluated. Compare them with the same representative vertical slice and target Android hardware. Do not choose based on marketing, familiarity, or desktop-only results.
+**Decision:** Use Unity 6 Personal with the Universal Render Pipeline (URP) as the working engine and rendering baseline for the first representative prototype and architecture planning. This reflects the product owner's current direction. It does not claim that the engine has passed target-device performance testing.
 
-Required measurements: frame time and stability, memory, load/transition time, build size, animation and interaction correctness, thermal/battery behavior during sustained use, tooling workflow, asset pipeline, and low-end fallback feasibility.
+The visual architecture is hybrid: distant 2D, semi-distant 2.5D, and nearby explorable 3D. Use one Unity project and one URP-based runtime. Do not split the product into separate 2D and 3D engines.
+
+**Production lock gate:** Build the representative hybrid prototype and validate it on agreed physical Android devices. Measure frame pacing, CPU/GPU, memory, loading, build/content size, thermal behaviour, battery impact, touch interaction, animation, asset replacement, persistence and interruption recovery. Reopen engine selection only if material requirements fail or a new constraint warrants comparison.
+
+Godot remains the primary contingency candidate; Unreal remains a high-fidelity alternative for targeted comparison if evidence requires it. No alternative is being developed in parallel by default.
 
 ## ADR-007 — Hybrid 2D/2.5D/3D presentation
 
@@ -119,6 +123,27 @@ The experience includes authored cinematic sequences: Cassidy's first-launch wel
 
 ## Implementation references
 
+- [Visual and rendering architecture](VISUAL_AND_RENDERING_ARCHITECTURE.md)
+- [Android hybrid rendering prototype](ANDROID_HYBRID_RENDERING_PROTOTYPE.md)
+- [Engine evaluation](ENGINE_EVALUATION.md)
+
+
+
 - [Replaceable assets and cinematic pipeline](ASSET_AND_CINEMATIC_PIPELINE.md)
 - [Cinematic experience blueprint](CINEMATIC_EXPERIENCE_BLUEPRINT.md)
 - [Graphics and asset handoff standard](ASSET_HANDOFF_STANDARD.md)
+
+
+## ADR-017 — Unity 6 URP hybrid visual architecture
+
+**Status:** Accepted as the prototype and working architecture direction; production lock conditional on device proof
+
+**Decision:** Build the first Language-world rendering prototype in Unity 6 Personal using URP. Use one project for distant 2D, semi-distant 2.5D and nearby explorable 3D. Keep product/domain state renderer-independent and use stable semantic IDs for content and assets.
+
+**Rationale:** This is the current product-owner-approved direction and provides a coherent route for Android rendering, character animation, cinematic staging, asset import and profiling. URP is supported on Android and is intended to scale across mobile and higher-end platforms. Device performance is not assumed; it must be measured.
+
+**Constraints:** No reuse of GoPAL-AI 3D pipeline or artifacts. Start with replaceable proxy assets. Pin editor/package versions. Profile real devices. Do not lock device orientation until usability and accessibility testing.
+
+**Verification:** Pass the Android Hybrid Rendering Prototype acceptance criteria before production engine lock. If the proof fails, adjust the quality budget or reopen the engine comparison with evidence.
+
+References: [URP documentation](https://docs.unity.com/en-us/engine/6000.0/manual/render-pipelines/universal-render-pipeline), [Android compatibility](https://docs.unity.com/en-us/engine/6000.7/manual/platform-specific/android/introducing/requirements-and-compatibility), [URP performance guidance](https://docs.unity.com/en-us/engine/6000.0/manual/render-pipelines/universal-render-pipeline/introduction/configure-for-better-performance).

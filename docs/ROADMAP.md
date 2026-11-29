@@ -1,109 +1,136 @@
-# Project Roadmap
+# Language-world — Development Roadmap
 
-This roadmap is evidence-led. Each phase has an exit gate; do not skip the engine and Android proof merely to produce a large scaffold.
+**Status:** Blueprint/design roadmap — no application implementation authorized  
+**Principle:** Complete and approve the design foundation, validate the technical direction on physical Android devices, then implement in measured vertical slices. Do not skip gates to produce a large scaffold.
 
 ## Phase 0 — Repository and product foundation
 
 - [x] Establish Language-world as an independent project.
-- [x] Record the no-Expo constraint.
-- [x] Establish GoPAL-AI as read-only reference.
-- [x] Establish Emerald Valley as home world, with distinct worlds per language.
+- [x] Record no-Expo constraint and GoPAL-AI ideas-only/reference-only boundary.
+- [x] Establish Emerald Valley as home world and distinct language worlds.
 - [x] Establish Cassidy as a canonical human female character.
-- [x] Record initial architecture decisions and audit baseline.
-- [ ] Add contribution rules, decision log conventions, and validation policy.
-- [ ] Establish repository CI and documentation navigation.
+- [x] Establish hybrid 2D/2.5D/3D visual direction.
+- [x] Create Master Blueprint and supporting-specification structure.
+- [ ] Complete contribution rules, decision log conventions, validation policy and documentation navigation.
+- [ ] Establish repository CI and documentation checks.
 
-**Exit gate:** the product boundary and non-negotiable principles are documented.
+**Exit gate:** product boundary, vision and non-negotiable principles are coherent.
 
-## Phase 1 — Complete reference audit
+## Phase 1 — Product and universe blueprint completion
 
-- [x] Retrieve the complete repository tree and inventory the reference archive.
-- [x] Review principal product specifications and the early/later idea catalogues.
-- [x] Inspect selected high-value source domains and record evidence limits.
-- [x] Consolidate the ideas-only transfer matrix and failure lessons in GOPAL_IDEA_RECOVERY_AUDIT.md.
-- [ ] Perform only targeted follow-up research where a concrete Language-world product question requires it.
+- [x] Consolidate recovered product ideas and transfer boundaries.
+- [x] Define broad experience catalogue and learning principles.
+- [x] Define Emerald Valley as home rather than the learning goal.
+- [x] Define fixed-but-varied core learning path requirement.
+- [x] Define home building upgrades, empty plots and scenario progression as design requirements.
+- [x] Create Emerald Valley Experience Blueprint.
+- [x] Create Cassidy Home and Character Experience specification.
+- [x] Create Learning Journey Sequence specification.
+- [ ] Approve audience, age policy, supported proficiency range and accessibility target.
+- [ ] Approve first-release promise and deliberately bounded content portfolio.
+- [ ] Approve Emerald Valley geography, locations, cast, room access and first destination world.
+- [ ] Approve progression/economy boundaries or explicitly defer them.
+- [ ] Approve AI/voice and character-memory governance.
 
-**Exit gate:** major product idea families have a documented adopt/redesign/defer/reject decision. This is not a line-by-line source audit or runtime validation; legacy assets and pipeline inspection are out of scope.
+**Exit gate:** product owner approves the universe, audience, first-release experience and safety boundaries.
 
-## Phase 2 — Engine/runtime evaluation
+## Phase 2 — Technical and visual design completion
 
-- [ ] Define target Android device tiers and minimum supported hardware.
-- [ ] Select comparable test scenes and a repeatable measurement protocol.
-- [ ] Prototype the same small scene in Godot, Unity, and any other credible candidate.
-- [ ] Test character animation, interactions, camera, lighting, scene loading, and transitions.
-- [ ] Measure frame-time distribution, memory, build size, load time, thermal behavior, and battery impact.
-- [ ] Evaluate asset pipeline, iteration speed, debugging, accessibility, audio, and long-term maintainability.
-- [ ] Record results and choose an engine with an ADR.
+- [x] Record Unity 6 Personal + URP as current prototype and working architecture direction.
+- [x] Define hybrid 2D/2.5D/3D rendering tiers and one-project architecture.
+- [x] Define replaceable semantic asset contracts and designer handoff principles.
+- [x] Define Android Performance/Balanced/High quality-profile strategy.
+- [x] Create Android Hybrid Rendering Prototype plan.
+- [x] Update Architecture Decisions, Engine Evaluation, Technical Architecture and Master Blueprint to use consistent provisional-selection language.
+- [ ] Agree minimum-supported, representative and reference Android device(s).
+- [ ] Define measurable performance, thermal, battery, memory, loading and package budgets.
+- [ ] Complete architecture reconciliation across UX, persistence, product scope, AI/voice and production.
+- [ ] Approve backend/account/offline decisions or explicitly defer non-launch services.
+- [ ] Approve device-orientation and touch/camera interaction policy.
 
-**Exit gate:** engine choice is supported by real Android evidence. No Expo.
+**Exit gate:** technical design is approved and the Android prototype has an agreed device matrix and acceptance budget.
 
-## Phase 3 — Technical vertical slice
+## Phase 3 — Unity 6 + URP Android proof
 
-- [ ] Establish project structure and automated build/test pipeline.
-- [ ] Establish coordinate, camera, scene, collision, navigation, and interaction conventions.
-- [ ] Establish replaceable asset manifests and import/validation pipeline using lightweight prototype assets first.
-- [ ] Define asset tiers, provenance/licensing, semantic IDs, rig/animation contracts, and designer handoff requirements.
-- [ ] Prove that a higher-quality asset can replace a prototype without gameplay/story code changes.
-- [ ] Prototype Cassidy's first-launch welcome and Emerald Valley introduction with proxy assets.
-- [ ] Prototype a directed cinematic sequence with camera, character staging, animation, dialogue/captions, audio, skip/replay, and interruption recovery.
-- [ ] Run a graphics-designer handoff exercise: replace a proxy character/prop with an upgraded asset without gameplay/story code changes.
-- [ ] Prototype a complete transport journey with departure, vehicle boarding, journey, arrival, and durable world transition.
-- [ ] Create one small explorable Emerald Valley location.
-- [ ] Add player movement and a small set of world interactions.
-- [ ] Add one environmental loop (time/weather/ambient motion).
-- [ ] Add a contextual learning interaction with feedback and replay.
-- [ ] Add save/restore and background/resume behavior.
-- [ ] Measure on target Android tiers and implement fallbacks.
+This is a future implementation/prototype phase, not authorized by the current documentation work.
 
-**Exit gate:** a stable, measurable, playable slice with replaceable assets, one working cinematic, one complete travel sequence, and no architectural dependency on a polished content library.
+- [ ] Create a clean Unity 6 project with pinned editor and package versions.
+- [ ] Build distant 2D parallax scene.
+- [ ] Build semi-distant 2.5D scene with selected 3D elements.
+- [ ] Build nearby explorable 3D exterior and interior.
+- [ ] Add a fresh human placeholder character and semantic animation intents.
+- [ ] Add touch navigation, interaction, camera bounds and accessibility alternatives.
+- [ ] Demonstrate one cinematic and one transport transition.
+- [ ] Demonstrate placeholder-to-replacement asset workflow using new semantic IDs.
+- [ ] Demonstrate save, force-close, relaunch and state recovery.
+- [ ] Measure all required device, quality and thermal metrics on physical Android devices.
+- [ ] Publish reproducible results and update Engine Evaluation/ADR.
 
-## Phase 4 — Cassidy foundation
+**Exit gate:** prototype passes approved device budgets and production engine lock is explicitly approved. If it fails, revise the visual budget or reopen engine selection.
 
-- [ ] When the user is ready, receive or locate the user's own approved canonical Cassidy design material for the independent Language-world production process.
-- [ ] Verify provenance and usage permission for user-designated material. Do not copy GoPAL-AI repository artwork, models, rigs, animation, or other assets.
-- [ ] Define engine-neutral character identity and state contracts.
-- [ ] Prototype the human model/rig/animation pipeline using canonical design.
-- [ ] Implement movement, attention, expressions, and world interaction.
-- [ ] Build personality, perception, dialogue, and bounded autonomy as separate domain systems.
-- [ ] Design episodic memory, consent controls, and relationship continuity.
-- [ ] Validate character readability and performance on Android.
+## Phase 4 — Technical foundation and production pipeline
 
-**Exit gate:** Cassidy is recognizably canonical, embodied, interactive, and independent of renderer-owned intelligence.
+- [ ] Establish clean project/repository structure, CI, build automation and test conventions.
+- [ ] Implement domain/runtime boundaries and persistence contracts.
+- [ ] Implement location loading, asset registry, semantic resolver and content versioning.
+- [ ] Implement camera/input, interaction, accessibility and audio adapters.
+- [ ] Implement save/recovery, lifecycle, offline behaviour and error handling.
+- [ ] Establish asset import/validation, licence/provenance and replacement workflow.
+- [ ] Establish performance profiling and device regression suite.
 
-## Phase 5 — Home-world life and contextual learning
+**Exit gate:** the technical foundation supports repeatable content production and recovery without coupling domain state to Unity scene objects.
 
-- [ ] Build a coherent Emerald Valley home location and nearby discoverable places.
-- [ ] Add a small cast of inhabitants with believable schedules and interactions.
-- [ ] Integrate learning into errands, conversations, signs, objects, stories, and activities.
-- [ ] Add journal/discovery and meaningful world-state changes.
-- [ ] Ensure focused study remains available without replacing the living-world experience.
+## Phase 5 — First complete experience and Cassidy
 
-**Exit gate:** the learner can return to a persistent place where people and activities remember meaningful events.
+- [ ] Produce approved Cassidy character asset from the independent designer workflow.
+- [ ] Implement Cassidy movement, attention, expressions, semantic actions and interaction.
+- [ ] Build her house and approved initial room set.
+- [ ] Implement first-open introduction and Emerald Valley orientation.
+- [ ] Implement bounded daily life, dialogue and memory boundaries.
+- [ ] Complete one end-to-end first-visit/return journey with persistence and accessibility.
 
-## Phase 6 — First distinct language world
+**Exit gate:** Cassidy is recognizably canonical, embodied and coherent; first-time and return experiences work end-to-end.
 
-- [ ] Choose the first target language/world based on product priorities and content readiness.
-- [ ] Author its geography, climate, ecosystems, architecture, settlements, inhabitants, and cultural context independently.
-- [ ] Design language-specific learning situations and progression.
-- [ ] Build meaningful travel from Emerald Valley.
-- [ ] Test that the world is not a reskinned Emerald Valley.
+## Phase 6 — Emerald Valley first playable slice
 
-**Exit gate:** the first language world has a distinct identity and a complete small playable loop.
+- [ ] Build the approved map and first district with a coherent spatial layout.
+- [ ] Add a small resident cast and independent everyday activities.
+- [ ] Add one public building with interior and meaningful interaction.
+- [ ] Add empty plots and a minimal tested build/upgrade flow if included in first release.
+- [ ] Add bounded time/weather/ambient life and meaningful local discoveries.
+- [ ] Add first core learning cycle and optional non-curriculum activity.
+- [ ] Add save/re-entry, quality tiers and physical-device validation.
 
-## Phase 7 — Expand the universe
+**Exit gate:** learner can return to a coherent home world, explore, interact, learn and resume without pressure or data loss.
 
-- Add further language worlds with their own authored identity.
-- Expand stories, characters, wildlife, festivals, activities, and travel.
-- Improve localization, voice, accessibility, and low-end device support.
-- Add shared universe systems only where they genuinely improve coherence.
+## Phase 7 — First destination language world and travel
+
+- [ ] Approve the first destination language, regional variety and world bible.
+- [ ] Author distinct geography, architecture, climate, ecology, inhabitants and cultural context.
+- [ ] Build the first complete train journey from Emerald Valley station to the destination.
+- [ ] Implement destination arrival, world-state handoff and interruption recovery.
+- [ ] Deliver a complete first destination learning cycle and activity portfolio.
+- [ ] Validate that the world is not a reskin of Emerald Valley.
+
+**Exit gate:** one distinct language world is connected by a complete durable journey and provides a satisfying learning/exploration loop.
+
+## Phase 8 — First-release completion and expansion
+
+- [ ] Complete the approved first-release experience portfolio.
+- [ ] Add content operations, localization, privacy, support and release processes.
+- [ ] Complete accessibility, device, security, performance and regression testing.
+- [ ] Prepare store/release assets and user support.
+- [ ] Expand worlds, transport, stories, games and creative experiences only after first-release quality is stable.
+
+**Exit gate:** release readiness is approved against the product promise and quality plan.
 
 ## Continuous quality gates
 
 Every feature must have:
-- A documented owner and state model.
-- Tests for core domain behavior.
-- Explicit lifecycle and persistence behavior.
-- Accessibility and localization considerations.
-- Performance budgets and lower-end fallbacks.
-- Asset provenance/licence and replacement metadata where relevant.
-- A clear distinction between implemented, tested, and merely planned.
+- A documented product purpose, owner and domain state model.
+- Acceptance criteria and automated/human tests.
+- Explicit entry, exit, pause, interruption and recovery behaviour.
+- Accessibility, localization, privacy and safety review.
+- Physical Android performance budgets and lower-end fallbacks.
+- Asset provenance/licence, semantic identity and replacement metadata.
+- A clear distinction between planned, implemented, tested and approved.
