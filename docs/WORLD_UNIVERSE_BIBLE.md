@@ -234,7 +234,7 @@ The universe must support:
 - Geography and time/distance consistency.
 - Destination reveal and a playable handoff into the new world.
 
-The user's established example—travelling from Emerald Valley to a Spanish-language world by train—remains a product requirement to design. The Spanish world itself is not defined in this draft. Planes may serve longer routes; cars and buses may serve local or regional travel where appropriate to the world.
+The established first destination is the French-language world. The earlier train-to-Spanish example is not the selected first target. Travel from Emerald Valley to the French World should still be designed as a meaningful cinematic journey; the specific route and transport choice remain to be approved. Planes may serve longer routes; cars and buses may serve local or regional travel where appropriate to the world.
 
 ## 9. What must not happen
 
@@ -251,12 +251,12 @@ The user's established example—travelling from Emerald Valley to a Spanish-lan
 
 ## 10. Open universe decisions
 
-1. Which language worlds are in the first release, and which are later expansions?
+1. What is the geographic and cultural scope of the first French World, and which additional language worlds are later expansions?
 2. Which languages and locales are supported in each world, including dialect/register treatment?
 3. Is the first Spanish-language world the next destination after Emerald Valley, and what is its identity?
 4. How much real geography versus fictional geography should each world contain?
 5. What is the canonical universe history and why are these worlds connected?
-6. Which transport hubs and route network connect the first worlds?
+6. Which transport hubs and route network connect Emerald Valley and the French World?
 7. Which world-specific creatures and ecological systems are essential to the initial universe?
 8. What is the product's target audience and how does that affect content boundaries?
 9. What cultural review process and expert contributors are available?
@@ -289,3 +289,9 @@ Each authored location should support a horizontal, landscape-oriented mobile pr
 ## 15. Learning route within the wider universe
 
 Emerald Valley remains home, not the curriculum destination. The language-learning journey is a separate, intentionally sequenced progression that can use experiences located in Emerald Valley and other worlds. The path should alternate social interaction, stories, audio, quizzes, puzzles, games, and renewed resident conversations in a deliberate rhythm, while home exploration and everyday life remain open and optional.
+
+## 17. First target world and language identity
+
+**Established product-owner decision:** French is the first language-learning world to be developed. This confirms the target language, not a complete geographic or cultural definition of the world. The French World Bible must still decide its geographic scope, regions, communities, historical and contemporary settings, language variety/varieties, registers, and cultural review process. French must not be treated as synonymous with one nationality or a single stereotyped setting; the wider Francophone world requires thoughtful, researched representation.
+
+Emerald Valley is separate from this target world and uses the learner's chosen home/support language. That choice may be different from French and must not be replaced by a universal default. The learner's home/support language is a personalization/localization setting, not a statement about their nationality or native language.
