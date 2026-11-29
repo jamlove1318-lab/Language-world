@@ -799,3 +799,14 @@ The phrase "all ages" is not permission to make every feature unrestricted or to
 
 Until those details are approved, do not commit to open public chat, direct messaging, multiplayer communication, public user-generated content, unrestricted AI conversation or retained voice recordings. Core learning, navigation and world participation must have safe non-AI alternatives.
 
+
+## 60. First target language and learner-selected home language
+
+**Established product-owner decisions:** French is the first language-learning world to be developed. Emerald Valley must speak the language the learner chooses, rather than imposing a single default language. These are independent axes:
+
+- **Emerald Valley language / learner support language:** chosen by the learner during onboarding; used for Cassidy's and residents' home-world communication, explanations, guidance, and supported interface content. It can be changed later.
+- **Target language:** the language being learned in a destination world. The first target is French.
+
+For example, a learner may choose Hindi for Emerald Valley and learn French in the French World, with appropriate Hindi-language explanations and support. Another learner may choose English and learn the same French curriculum with English support. The selected home language must not be assumed to be the learner's native language or nationality. If a requested support language is not yet available, explain the limitation and offer supported alternatives with the learner's consent; never silently substitute a default.
+
+**Still open:** the French world's regional variety/varieties, geographic and cultural scope, script/audio conventions where relevant, initial learner proficiency range, supported Emerald Valley languages at launch, and the exact degree of target-language immersion. The first world must not equate French with one nationality or reduce the wider Francophone world to a stereotype. Language and cultural decisions require qualified review.
