@@ -100,3 +100,13 @@ A Cassidy experience is ready when:
 Final house layout and room list; exact first encounter script; daily routine and schedule granularity; voice and AI scope; memory retention/controls; private-space boundaries; initial interaction portfolio; character asset/rig and animation style.
 
 **Status:** Experience requirements documented; character canon and final production decisions remain subject to review.
+
+## 10. First-open onboarding relationship and target-language invitation
+
+The learner makes only one language choice during initial onboarding: the language they want Emerald Valley to use. Do not ask the target learning language in the initial setup.
+
+After that choice, the first-open cinematic experience begins. Cassidy welcomes the learner in the selected home/support language, introduces herself, and personally guides the learner into Emerald Valley. Her welcome should unfold as a character-led experience with atmosphere, animation, environmental reveals and time to take in the home world—not as a rapid list of features or a tutorial checklist.
+
+Once the learner has been welcomed and has begun to understand Emerald Valley and the wider universe, Cassidy naturally asks which language they would like to learn. This is an in-world conversation and a meaningful invitation to choose a destination, not a second onboarding form. French is the first available target world. The script should make clear that Emerald Valley remains home regardless of which language world the learner chooses.
+
+The exact cinematic beats, script, camera language, animation, and timing remain to be authored and approved.
