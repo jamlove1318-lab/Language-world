@@ -324,6 +324,15 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [ ] Keep implementation blocked pending full blueprint approval and Android prototype gate.
 
 ## Physical exploration clarification
+
+## Emerald Valley master geography draft
+- [x] Create `EMERALD_VALLEY_MASTER_GEOGRAPHY.md` with a coherent valley landform proposal, drainage concept, district placement, route adjacencies, landmarks, geography-led learning profiles, production tiers, map-authoring order and acceptance tests.
+- [x] Link the geography draft from the README and Master Blueprint.
+- [ ] Review and approve or revise the proposed valley landform, river direction, district relationships and route network.
+- [ ] Create an overhead blockout with relative geometry, then validate traversal, camera sightlines, accessibility and physical Android performance.
+- [ ] Only after topology review, define exact coordinates, dimensions, building footprints, bridge placements and learner plot footprints.
+
+
 - [x] Record physical, walkable, enterable buildings and solid collision as a foundational product requirement in the Master Blueprint.
 - [x] Specify complete building exteriors/interiors, solid walls and doors, collision categories, door transitions, camera profiles and Android route acceptance in the visual architecture.
 - [x] Expand Emerald Valley and technical architecture specifications for physical exploration and interior continuity.
