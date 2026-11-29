@@ -140,7 +140,8 @@ Create and review in dependency order:
 
 These are intentionally unresolved; do not invent answers.
 
-- [ ] Primary audience, age range, age policy, and supported proficiency levels.
+- [x] Primary audience direction: all ages (children, teenagers and adults) in one shared universe.
+- [ ] Detailed age bands, age assurance, guardian/consent model, age-appropriate content policy, and supported proficiency levels.
 - [ ] First target Android device(s) and minimum supported device class.
 - [ ] Online/offline product promise and account model.
 - [ ] Single-player versus optional connected/social experiences.
@@ -156,7 +157,8 @@ These are intentionally unresolved; do not invent answers.
 ## Approval gates
 
 ### Gate A — Product definition
-- [ ] Complete product vision and audience.
+- [x] Product vision and broad audience direction (all ages).
+- [ ] Detailed age policy, accessibility target and learner-group requirements.
 - [ ] Universe structure and world identity rules.
 - [ ] Cassidy and character canon.
 - [ ] Experience catalogue and learning philosophy.
@@ -284,3 +286,16 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [ ] Decide whether AI/voice features are included at launch or deferred.
 - [ ] Approve first-release language, destination-world scope, curriculum volume and content portfolio.
 - [ ] Approve or defer progression economy, building catalogue and monetization.
+
+
+## All-ages audience decision checkpoint
+
+- [x] Product owner established the intended audience as all ages: children, teenagers and adults.
+- [x] Record one shared universe and consistent core product identity rather than separate child/adult products.
+- [x] Establish age-appropriate presentation, content, privacy and feature-safeguard principles in AI/Voice Governance and Master Blueprint.
+- [ ] Define detailed age bands, age assurance, account ownership and guardian/consent flows with qualified review.
+- [ ] Define age-aware content ratings, moderation, reporting and operational response before social or open-ended AI features.
+- [ ] Review UX, accessibility, privacy, learning design and first-release scope against the all-ages direction.
+- [ ] Reconcile regional legal/privacy requirements for intended launch markets.
+
+**Decision status:** Broad audience direction is established. Detailed age policy and feature permissions remain open. This decision does not authorize AI, voice, social features or implementation.
