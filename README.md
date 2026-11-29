@@ -102,3 +102,9 @@ The product direction also includes a fixed but varied learning progression (cha
 ## Language selection model
 
 **Established product-owner decisions:** French is the first language-learning world to develop. Emerald Valley must use the language the learner chooses as their preferred home/support language; it must not impose one universal default. These are separate settings: the chosen Emerald Valley language supports home-world conversations, explanations, guidance and interface content, while the destination world's target language is what the learner is studying. A learner may therefore choose Hindi or English for Emerald Valley while learning French, for example. The chosen home/support language must be changeable, and the app must clearly explain when a requested language is not yet supported rather than silently substituting another. The French world's specific regional variety, geography and cultural scope remain open for research and approval.
+
+## First-open flow and language-world geography
+
+Initial onboarding asks for only one language choice: the learner's preferred language for Emerald Valley. The app then moves into Cassidy's cinematic welcome and home-world introduction. After that experience, Cassidy asks which language the learner wants to learn; French is the first target world. This target choice is made in-world, not in the initial onboarding form.
+
+All language worlds combine carefully researched real places with original fictional locations. The French World represents the wider Francophone world rather than France alone, and future worlds follow the same global, culturally careful approach.
