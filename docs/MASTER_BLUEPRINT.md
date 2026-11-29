@@ -846,3 +846,10 @@ The proposed default camera is third-person follow with user-controlled orbit, s
 A location must pass exterior navigation, multiple-angle inspection, door entry, interior traversal, object interaction, exit and save/re-entry tests on supported Android devices. See the detailed physical-world requirements in the spatial progression, visual architecture and technical architecture specifications.
 
 **Status:** Product requirement established; movement controls, camera details, collision authoring standards, device budgets and implementation design remain to be prototyped and approved.
+
+## Emerald Valley master geography — working proposal
+
+A dedicated [Emerald Valley Master Geography](EMERALD_VALLEY_MASTER_GEOGRAPHY.md) draft now proposes one connected valley landscape: northern and north-western highlands and forest, Cassidy's Lane north-west of the settlement, Village Square on a central terrace, Home Meadow to the south-west, River and Gardens along the eastern side, Station Quarter to the east/south-east, and reserved Open Valley expansion land to the south/south-east. It also defines a provisional river/drainage concept, district adjacencies, route loops, landmarks, geography-led learning profiles, map-authoring order and geography acceptance tests.
+
+This is a draft topology only. Exact dimensions, coordinates, river bends, terrain elevations, bridge positions, plot footprints and final district boundaries remain open until a visual blockout and traversal/accessibility review. The geography proposal must not be treated as approved canon or as an implementation-ready map.
+
