@@ -98,3 +98,7 @@ The product direction also includes a fixed but varied learning progression (cha
 
 - [AI, Voice, and Character Governance](docs/AI_VOICE_AND_CHARACTER_GOVERNANCE.md) — AI capability boundaries, character canon, voice consent, privacy and safety.
 - [First-Release Experience Portfolio](docs/FIRST_RELEASE_EXPERIENCE_PORTFOLIO.md) — candidate end-to-end first release, content boundaries and scope decisions.
+
+## Language selection model
+
+**Established product-owner decisions:** French is the first language-learning world to develop. Emerald Valley must use the language the learner chooses as their preferred home/support language; it must not impose one universal default. These are separate settings: the chosen Emerald Valley language supports home-world conversations, explanations, guidance and interface content, while the destination world's target language is what the learner is studying. A learner may therefore choose Hindi or English for Emerald Valley while learning French, for example. The chosen home/support language must be changeable, and the app must clearly explain when a requested language is not yet supported rather than silently substituting another. The French world's specific regional variety, geography and cultural scope remain open for research and approval.
