@@ -199,3 +199,15 @@ Home progression includes personal placement, personalization, optional facility
 Every world uses the same spatial hierarchy—world, region, location, placeable site, building/interior, experience zone and interactable—but not the same visual identity or map template. Every location is anchored to a real geographic and narrative purpose. Distant 2D, semi-distant 2.5D and nearby 3D are selected by interaction need, not a blanket rendering rule.
 
 See the companion spatial progression blueprint for the detailed placement contract, language-world learning anchors, curriculum progression, review, and first-release slice.
+
+## 17. Physical exploration and complete buildings
+
+**Established product-owner clarification:** Emerald Valley is a walkable place to inhabit, not only a map from which users open building menus. Nearby explorable locations use a controllable character and camera. The learner can approach a house, move around its exterior, use its door, enter and physically explore connected rooms, then return outside.
+
+Every enterable home or public building must have a complete exterior and a connected interior. Walls, floors, ceilings, doors, windows, stairs and substantial furniture/props have appropriate solid collision. Do not use transparent or x-ray façades to show interiors. Indoor camera framing and room streaming may support visibility, but the building remains physically coherent. A technical scene-loading boundary must not feel like a disconnected building or menu transition.
+
+Visible objects receive explicit collision and interaction decisions. Static colliders are appropriate for stable architecture and props; dynamic physics is reserved for objects whose movement matters. Decorative detail need not all be movable, but substantial solid objects must not behave like empty air.
+
+Default exploration camera is proposed as third-person follow with orbit control, with indoor, close-interaction and cinematic camera profiles. First-person mode is an optional future evaluation, not a launch commitment. A location is accepted only after exterior navigation, door entry, interior traversal, object interaction, exit and save/re-entry tests pass on supported Android devices.
+
+Distant scenery may remain 2D and semi-distant areas may remain 2.5D. However, anything presented as a walkable/enterable place must resolve to a full nearby physical environment. Do not show fake doors or promise interiors that cannot be explored.
