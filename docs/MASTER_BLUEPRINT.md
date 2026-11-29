@@ -822,3 +822,15 @@ After this one choice, onboarding gives way to the authored cinematic first-open
 The French World must represent the wider Francophone world, not France alone. Its researched scope should include relevant French-speaking communities and regions in France, Canada (including Quebec and other relevant Francophone communities), Belgium, Switzerland, countries and communities across Africa, the Caribbean, and other parts of the world where French is used. The world should include varied real locations alongside original fictional towns, landscapes, neighbourhoods and story locations. It must not imply that all residents of a country speak French, that French is used identically everywhere, or that one accent/register represents all French speakers. Regional varieties, multilingual realities, local identities and cultural context require qualified review.
 
 Apply the same approach to every future language world: represent the language's real geographic and community diversity accurately, and create original fictional places that belong coherently to that world. A language world is not restricted to one country, and a country's borders must not be treated as the boundaries of a language.
+
+## 62. Home-world building, spatial learning placement, and progression architecture
+
+The new [Home and Language World Spatial Progression Blueprint](HOME_AND_LANGUAGE_WORLD_SPATIAL_PROGRESSION_BLUEPRINT.md) defines the connected spatial model for Emerald Valley and destination language worlds.
+
+Emerald Valley is developed as the learner's personal home: a coherent geography with a learner-owned home, Cassidy's separate residence, shared community facilities, nature and quiet spaces, authored buildable plots, protected natural areas and reserved future sites. Learners may add approved houses, extensions, gardens, plants, furniture, paths, decorations, display pieces and selected hobby spaces. Placement uses valid plot footprints, sockets and bounded interior zones while preserving routes, entrances, accessibility and map readability. Personal property, Cassidy's home and shared/public upgrades have separate ownership and state.
+
+Language worlds use the same spatial hierarchy but distinct geography and identity. Learning is placed through character, story, activity, environmental and transfer anchors. A chapter can travel through several meaningful locations; it is not a row of generic lesson bubbles. The authored curriculum remains clear and fixed in educational logic while optional side experiences, revisits and exploration remain open.
+
+Progression records remain separate: curriculum sequence, activity attempts, capability evidence, review needs, narrative state, world discovery, home rewards and plot/building state. Points and decorations never prove mastery or gate required curriculum. The document proposes a compact first-release slice across both spaces while leaving final maps, plot counts, economy, French region, curriculum volume and content scope open.
+
+**Status:** Working design proposal added; product-owner review and approval still required. No implementation is authorized.
