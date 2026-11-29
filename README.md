@@ -2,6 +2,10 @@
 
 A living, explorable universe where people learn languages by inhabiting distinct worlds, meeting people, discovering places, and sharing meaningful experiences.
 
+## Audience
+
+Language World is intended for all ages—children, teenagers and adults—within one shared universe. The core experience stays consistent, while content, presentation, privacy and feature safeguards must be age-appropriate. Detailed age bands, guardian/consent flows and regional policy remain under design.
+
 ## Core vision
 
 This is not a conventional language-learning dashboard with a world map attached. The world is the primary experience. Learning happens through exploration, stories and mysteries, games, conversations, creative work, cultural experiences, discovery, and everyday life. Cassidy is the heart of this universe; residents are one part of its much larger cast and world—not the whole experience.
