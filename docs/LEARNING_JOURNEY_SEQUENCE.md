@@ -47,7 +47,7 @@ Each core experience in the path must define:
 
 ## 4. Example first cycle template
 
-This is a structural example only; it does not choose the first target language, character, vocabulary or canonical story.
+This is a structural example only; French is the established first target language, but the character, vocabulary, regional variety and canonical story are not yet approved.
 
 | Beat | Format | Design purpose | Example interaction |
 |---|---|---|---|
@@ -131,3 +131,9 @@ Before implementation, decide:
 - First-release content authoring and reviewer capacity.
 
 **Status:** The sequence architecture is defined; actual curriculum content and release volume remain open.
+
+## 10. First target language and support-language separation
+
+**Established:** The first curriculum/world to be authored is French. The learner's chosen Emerald Valley language is a separate support-language preference, not a second name for the target language. Lessons, stories, audio, quizzes, puzzles, games and character interactions teach French; explanations, hints, instructions and optional translations may use the learner's selected support language according to the learner's settings and proficiency. The support language can differ from French and must be changeable.
+
+The French curriculum's regional variety, initial proficiency range, and immersion progression remain open and require qualified language review. Do not assume that every French learner wants the same translation level: provide a clear, adjustable balance between French exposure and support-language scaffolding.
