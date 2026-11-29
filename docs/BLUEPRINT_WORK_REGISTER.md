@@ -145,7 +145,9 @@ These are intentionally unresolved; do not invent answers.
 - [ ] First target Android device(s) and minimum supported device class.
 - [ ] Online/offline product promise and account model.
 - [ ] Single-player versus optional connected/social experiences.
-- [ ] First language worlds and launch scope.
+- [x] First target language: French.
+- [x] Emerald Valley language: learner-selected home/support language, separate from the target language.
+- [ ] French regional variety, world geography/cultural scope, supported home-language list and launch scope.
 - [ ] First release experience scope and content volume.
 - [x] Record Unity 6 Personal + URP as the current prototype/working direction.
 - [ ] Production engine lock after representative physical-device testing.
@@ -284,7 +286,8 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [x] Create First-Release Experience Portfolio with candidate end-to-end journey, minimum coherent content, recommended exclusions, session quality and scope-freeze decisions.
 - [ ] Decide audience/age policy before open-ended AI, voice retention or social features.
 - [ ] Decide whether AI/voice features are included at launch or deferred.
-- [ ] Approve first-release language, destination-world scope, curriculum volume and content portfolio.
+- [x] Record French as the first target language and learner-selected Emerald Valley language as a separate setting.
+- [ ] Approve French regional variety, destination-world scope, curriculum volume, supported home-language list and content portfolio.
 - [ ] Approve or defer progression economy, building catalogue and monetization.
 
 
