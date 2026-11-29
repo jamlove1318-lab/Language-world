@@ -10,7 +10,7 @@
 - All new product design, specifications, assets, architecture, and implementation belong in Language-world.
 - No Expo.
 - No reuse of the legacy GoPAL 3D pipeline or its models, rigs, animations, scripts, tools, exporters, validators, or pipeline-specific contracts.
-- Engine selection remains open pending representative Android evaluation.
+- Unity 6 Personal + URP is the current prototype and working architecture direction; production lock remains conditional on physical Android proof.
 - Temporary assets are acceptable; the asset architecture must support reliable replacement.
 - No application implementation until the Master Blueprint and required supporting specifications are reviewed and explicitly approved.
 
@@ -32,7 +32,13 @@
 | [Narrative and Story Continuity](NARRATIVE_AND_STORY_CONTINUITY_SPEC.md) | Story canon, mysteries, clues, choices, resident autonomy, quests, journal and re-entry | Working draft v0.1; initial story portfolio and canon remain open |
 | [Persistence, Privacy, and Synchronization](PERSISTENCE_PRIVACY_AND_SYNC.md) | Learner identity, local-first data, sync, conflicts, memory, privacy, security, export, deletion, recovery | Working draft v0.1; identity, backend, offline promise, and policies remain open |
 | [Creative Experiences and Personal Archive](CREATIVE_EXPERIENCES_AND_PERSONAL_ARCHIVE.md) | Journal, phrasebook, postcards, comics, boards, museum, capsules, conversation archive, editable source and media lifecycle | Working draft v0.1; launch scope, sharing, and creative workflow decisions remain open |
-| [Technical Architecture](TECHNICAL_ARCHITECTURE.md) | Domain ownership, runtime, data/event contracts, offline, content, security and testing | Working draft v0.1; engine/backend-neutral; review pending |
+| [Technical Architecture](TECHNICAL_ARCHITECTURE.md) | Domain ownership, runtime, data/event contracts, offline, content, security and testing | Working draft v0.2; Unity integration direction added; review pending |
+| [Visual and Rendering Architecture](VISUAL_AND_RENDERING_ARCHITECTURE.md) | Hybrid 2D/2.5D/3D tiers, Unity URP presentation, Android quality, assets and performance | Working draft v0.1; physical-device proof pending |
+| [Android Hybrid Rendering Prototype](ANDROID_HYBRID_RENDERING_PROTOTYPE.md) | Representative Android proof plan for Unity 6 + URP | Proposed; device matrix and budgets not yet approved |
+| [Emerald Valley Experience Blueprint](EMERALD_VALLEY_EXPERIENCE_BLUEPRINT.md) | Home-world geography framework, map, places, plots, activities and return experience | Working draft v0.1; geography and launch scope require review |
+| [Cassidy Home and Character Experience](CASSIDY_HOME_AND_CHARACTER_EXPERIENCE.md) | First encounter, Cassidy's house, daily life, performance and boundaries | Working draft v0.1; character/room canon review pending |
+| [Learning Journey Sequence](LEARNING_JOURNEY_SEQUENCE.md) | Fixed-but-varied core curriculum cycle and authoring contract | Working draft v0.1; language and lesson portfolio open |
+| [Production and Quality Plan](PRODUCTION_AND_QUALITY_PLAN.md) | Roles, pipelines, QA, acceptance, device testing and release gates | Working draft v0.1; team, device and scope decisions open |
 | [UX and Accessibility](UX_AND_ACCESSIBILITY_SPEC.md) | User journeys, navigation, activity lifecycle, accessibility, localization and recovery UX | Working draft v0.1; journey maps and review pending |
 | [Product Scope and Release Definition](PRODUCT_SCOPE_AND_RELEASE_DEFINITION.md) | Product promise, Emerald Valley as home, learning choice, points, building/scenario upgrades, first-release framework and exclusions | Working draft v0.1; audience, economy, launch portfolio and approval remain open |
 | [Source Audit](SOURCE_AUDIT.md) | Reference repository inventory and audit scope | Ongoing |
@@ -140,7 +146,8 @@ These are intentionally unresolved; do not invent answers.
 - [ ] Single-player versus optional connected/social experiences.
 - [ ] First language worlds and launch scope.
 - [ ] First release experience scope and content volume.
-- [ ] Engine choice after representative device testing.
+- [x] Record Unity 6 Personal + URP as the current prototype/working direction.
+- [ ] Production engine lock after representative physical-device testing.
 - [ ] Backend, sync, voice, speech recognition, and privacy architecture.
 - [ ] Cultural review model and language-quality assurance process.
 - [ ] Accessibility requirements and test methodology.
@@ -247,3 +254,23 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [ ] Product-owner review and approval; implementation remains blocked.
 
 - [x] Update Learning Design to specify a fixed, varied curriculum sequence while preserving optional home-world exploration, review, pause, and retry.
+
+
+## Unity and visual-production expansion checkpoint
+
+- [x] Record the product owner's current direction: Unity 6 Personal + URP.
+- [x] Clarify that the engine decision is provisional for prototype/working architecture; production lock requires physical Android proof.
+- [x] Replace stale engine-neutral/no-engine-selected wording in Master Blueprint, Architecture Decisions, Engine Evaluation and Technical Architecture.
+- [x] Create Visual and Rendering Architecture for 2D, 2.5D and 3D tiers, one Unity project, location profiles, quality tiers, asset replacement and profiling.
+- [x] Create Android Hybrid Rendering Prototype plan with 2D, 2.5D, 3D exterior/interior, cinematic, travel, replacement and recovery tests.
+- [x] Create Emerald Valley Experience Blueprint covering geography framework, two-axis map, landscape location scenes, Cassidy's home, activities, plots and upgrades.
+- [x] Create Cassidy Home and Character Experience covering first encounter, residence, daily life, agency, performance and boundaries.
+- [x] Create Learning Journey Sequence covering the fixed-but-varied curriculum rhythm.
+- [x] Create Production and Quality Plan.
+- [x] Align Roadmap with blueprint approval, Android proof, and implementation gates.
+- [ ] Product-owner review of new specifications and unresolved decisions.
+- [ ] Agree physical Android device matrix and numerical performance budgets.
+- [ ] Approve first-release scope, audience/age policy, language world, learning content and economy.
+- [ ] Approve production engine lock after the prototype passes.
+
+**Implementation status:** No Unity project, application code, assets, or prototype was created by this documentation update. Work was performed on a dedicated Git branch for review.
