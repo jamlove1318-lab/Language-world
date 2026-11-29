@@ -308,3 +308,17 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [x] Establish real plus fictional locations as a standard for every language world; French World scope includes the wider Francophone world, not France alone.
 - [ ] Research and approve the French World's selected real regions, language varieties, cultural contributors and fictional geography.
 - [ ] Author and approve the detailed cinematic first-open sequence and Cassidy's exact dialogue.
+
+## Home-world and language-world spatial progression checkpoint
+
+- [x] Create `HOME_AND_LANGUAGE_WORLD_SPATIAL_PROGRESSION_BLUEPRINT.md` covering the Emerald Valley layout, learner-owned plots, building placement, ownership boundaries, home-life loops, language-world geography, learning anchors, curriculum progression, review and first-release slice.
+- [x] Expand `EMERALD_VALLEY_EXPERIENCE_BLUEPRINT.md` with plot categories, placement hierarchy, ownership, first-release balance and non-punitive home progression.
+- [x] Expand `LEARNING_JOURNEY_SEQUENCE.md` with spatial learning anchors, chapter/region progression, evidence-led support and first-release world-learning slice.
+- [x] Link the new spatial progression specification from the Master Blueprint.
+- [ ] Review and approve the proposed Emerald Valley district layout and geography.
+- [ ] Decide learner starter home, plot categories/counts, placement and relocation rules.
+- [ ] Approve building catalogue, home-point economy, upgrade paths and monetization boundary.
+- [ ] Research and approve the first French World micro-region, real locations, fictional geography, language variety and cultural reviewers.
+- [ ] Author a complete sample French chapter mapped across specific locations and activity anchors.
+- [ ] Decide first-release content volume and home/world connection rewards.
+- [ ] Keep implementation blocked pending full blueprint approval and Android prototype gate.
