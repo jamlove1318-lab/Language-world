@@ -105,6 +105,11 @@ The product direction also includes a fixed but varied learning progression (cha
 
 ## First-open flow and language-world geography
 
+## Emerald Valley geography
+
+The first dedicated [Emerald Valley Master Geography](docs/EMERALD_VALLEY_MASTER_GEOGRAPHY.md) draft proposes the valley landform, river system, district placement, route relationships, landmarks, and a location-based learning profile. It is a working proposal for review, not an approved final map or coordinate plan.
+
+
 Initial onboarding asks for only one language choice: the learner's preferred language for Emerald Valley. The app then moves into Cassidy's cinematic welcome and home-world introduction. After that experience, Cassidy asks which language the learner wants to learn; French is the first target world. This target choice is made in-world, not in the initial onboarding form.
 
 All language worlds combine carefully researched real places with original fictional locations. The French World represents the wider Francophone world rather than France alone, and future worlds follow the same global, culturally careful approach.
