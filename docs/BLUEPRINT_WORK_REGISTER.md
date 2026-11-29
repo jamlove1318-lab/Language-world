@@ -302,3 +302,9 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [ ] Reconcile regional legal/privacy requirements for intended launch markets.
 
 **Decision status:** Broad audience direction is established. Detailed age policy and feature permissions remain open. This decision does not authorize AI, voice, social features or implementation.
+
+- [x] Set initial onboarding to one language choice only: the learner-selected Emerald Valley language.
+- [x] Place target-language choice later in Cassidy's cinematic first-open welcome as an in-world question.
+- [x] Establish real plus fictional locations as a standard for every language world; French World scope includes the wider Francophone world, not France alone.
+- [ ] Research and approve the French World's selected real regions, language varieties, cultural contributors and fictional geography.
+- [ ] Author and approve the detailed cinematic first-open sequence and Cassidy's exact dialogue.
