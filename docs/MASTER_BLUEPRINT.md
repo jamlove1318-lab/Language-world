@@ -775,3 +775,15 @@ The [Production and Quality Plan](PRODUCTION_AND_QUALITY_PLAN.md) defines workst
 The [Android Hybrid Rendering Prototype](ANDROID_HYBRID_RENDERING_PROTOTYPE.md) defines the test scenes and measurements needed before production engine lock. Physical Android devices are mandatory; Editor-only or emulator-only results are insufficient. Device models and performance budgets must be agreed before thresholds are frozen.
 
 **No application implementation is authorized by these documentation updates.** The next gate is product-owner review of the expanded blueprint package, closure or explicit deferral of blocking decisions, and approval of the prototype scope.
+
+## 57. AI, voice, and character governance
+
+The [AI, Voice, and Character Governance](AI_VOICE_AND_CHARACTER_GOVERNANCE.md) specification defines the boundary between authored dialogue, bounded character behaviour, retrieval, generated responses, audio playback, microphone capture, transcription, speech interaction and pronunciation assessment.
+
+It establishes that AI output is not canon and cannot independently grant learning mastery or commit world/story/economy changes. Cassidy remains a human fictional character with bounded knowledge, authored identity, privacy-respecting memory and no guilt or absence pressure. Voice features require purpose-specific consent, clear retention/provider rules, accessible alternatives, age-policy review and non-AI fallback. No provider or AI/voice launch capability is selected.
+
+## 58. First-release experience portfolio
+
+The [First-Release Experience Portfolio](FIRST_RELEASE_EXPERIENCE_PORTFOLIO.md) proposes a coherent learner journey that demonstrates home, Cassidy, varied learning, stories, optional activities, visible world development and potentially a first destination world without attempting to ship the whole universe.
+
+It defines candidate content categories, recommended exclusions, short/long/return session quality, release acceptance and the decisions required to freeze scope. It is a scope-control framework, not an approved feature list, content count, schedule or delivery commitment.
