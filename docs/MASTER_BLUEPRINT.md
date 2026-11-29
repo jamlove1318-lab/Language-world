@@ -834,3 +834,15 @@ Language worlds use the same spatial hierarchy but distinct geography and identi
 Progression records remain separate: curriculum sequence, activity attempts, capability evidence, review needs, narrative state, world discovery, home rewards and plot/building state. Points and decorations never prove mastery or gate required curriculum. The document proposes a compact first-release slice across both spaces while leaving final maps, plot counts, economy, French region, curriculum volume and content scope open.
 
 **Status:** Working design proposal added; product-owner review and approval still required. No implementation is authorized.
+
+## 63. Physical, walkable and enterable world requirement
+
+**Established product-owner clarification:** nearby environments must be physically explorable. Learners control a character, walk through connected spaces, approach complete buildings, inspect them from multiple camera angles, open doors, enter rooms, interact with objects and walk back outside. This is a foundational requirement for Emerald Valley and all destination language worlds.
+
+An enterable building must be a complete structure with exterior and connected interior. Walls, floors, ceilings, doors, windows, stairs and substantial props receive appropriate collision; learners must not pass through visible solid objects. Transparent/x-ray façades are not acceptable. Indoor camera framing and room streaming may help visibility, but must preserve solid architecture and a coherent building experience. Distant scenery can remain 2D and semi-distant scenery 2.5D; any place represented as enterable/walkable must resolve to a full nearby physical environment.
+
+The proposed default camera is third-person follow with user-controlled orbit, supplemented by indoor, close-interaction and cinematic profiles. First-person mode remains an optional future evaluation. Physical interaction does not mean every leaf or ornament needs dynamic physics: use static collision for stable objects, simplified colliders for complex shapes and dynamic simulation only when movement matters.
+
+A location must pass exterior navigation, multiple-angle inspection, door entry, interior traversal, object interaction, exit and save/re-entry tests on supported Android devices. See the detailed physical-world requirements in the spatial progression, visual architecture and technical architecture specifications.
+
+**Status:** Product requirement established; movement controls, camera details, collision authoring standards, device budgets and implementation design remain to be prototyped and approved.
