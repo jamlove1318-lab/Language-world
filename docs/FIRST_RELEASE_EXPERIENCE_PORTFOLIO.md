@@ -14,7 +14,7 @@ This document distinguishes three things that must not be conflated:
 
 1. **Established product requirements:** long-term pillars already stated by the product owner, including Emerald Valley as home, Cassidy as a human character, a fixed-but-varied learning path, animated experiences, and a progression concept that lets meaningful learning support visible world development.
 2. **Recommended first-release proof points:** small examples that demonstrate those pillars without attempting their full long-term scope.
-3. **Open scope decisions:** choices such as the exact first language, whether a complete second world ships, and how much content can be produced and supported.
+3. **Open scope decisions:** choices such as the exact regional variety and scope of the French world, whether a complete second world ships, and how much content can be produced and supported.
 
 A feature being deferred in its full form does not mean its underlying product requirement has been rejected.
 
@@ -164,3 +164,9 @@ This revision clarifies the intended distinction:
 The broad target audience is established as children, teenagers and adults in one shared universe. The first-release experience should preserve one coherent world identity while reviewing its onboarding, reading demands, story themes, dialogue, progression feedback, privacy and feature access for age appropriateness.
 
 The first-release scope must not assume that open social features, unrestricted AI conversation, voice retention or public user-generated content are necessary to serve an all-ages audience. Such capabilities require separate safety, consent, moderation, privacy and operational approval. Exact age bands and guardian/consent arrangements remain open.
+
+## 10. Confirmed language direction
+
+French is the first target language and the first destination language world to be developed. Emerald Valley uses a separate language selected by the learner as their preferred home/support language. The learner may, for example, use Hindi or English in Emerald Valley while learning French in the destination world. The chosen support language should inform Cassidy's and residents' home-world dialogue, guidance, explanations and supported interface content, and remain changeable. It is not assumed to be the learner's native language.
+
+The French world's regional variety, cultural/geographic scope, initial proficiency, exact first-release language support list, and immersion settings remain open. First-release planning must not silently treat English as the default or claim support for languages that have not been properly localized and reviewed.
