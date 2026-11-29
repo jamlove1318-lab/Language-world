@@ -274,3 +274,13 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [ ] Approve production engine lock after the prototype passes.
 
 **Implementation status:** No Unity project, application code, assets, or prototype was created by this documentation update. Work was performed on a dedicated Git branch for review.
+
+
+## AI governance and first-release scope checkpoint
+
+- [x] Create AI, Voice, and Character Governance specification with capability distinctions, canon/knowledge boundaries, voice consent, privacy, safety, reliability and release gates.
+- [x] Create First-Release Experience Portfolio with candidate end-to-end journey, minimum coherent content, recommended exclusions, session quality and scope-freeze decisions.
+- [ ] Decide audience/age policy before open-ended AI, voice retention or social features.
+- [ ] Decide whether AI/voice features are included at launch or deferred.
+- [ ] Approve first-release language, destination-world scope, curriculum volume and content portfolio.
+- [ ] Approve or defer progression economy, building catalogue and monetization.
