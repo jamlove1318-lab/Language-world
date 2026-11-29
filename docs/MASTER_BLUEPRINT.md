@@ -304,7 +304,7 @@ Specify interaction patterns for touch, controller/keyboard if relevant, text si
 
 ## 20. Technical architecture
 
-**Established constraints:** No Expo. No reuse of the legacy GoPAL 3D pipeline. No engine has been selected.
+**Established constraints:** No Expo. No reuse of the legacy GoPAL 3D pipeline. Current working direction: Unity 6 Personal + URP, with production lock conditional on a representative Android prototype.
 
 The architecture must be designed around clear ownership and boundaries for:
 - World and scene lifecycle.
@@ -323,9 +323,7 @@ Persistent records require explicit learner/account scope. Cross-system effects 
 
 ### 20.1 Engine decision
 
-Godot, Unity, Unreal, and any relevant alternatives remain candidates until representative Android prototypes are measured. The comparison must cover character animation, cinematics, world streaming, tooling, asset workflows, developer productivity, licensing, package size, device compatibility, performance, and long-term maintenance.
-
-No selection based only on reputation, screenshots, or a simple demo.
+Unity 6 Personal + URP is the current product-owner-approved direction for the first prototype and working architecture. Godot remains the primary contingency; Unreal may be reconsidered if evidence warrants it. The production engine lock requires a representative hybrid 2D/2.5D/3D Android prototype measured on physical target devices. Compare character animation, cinematics, world loading, tooling, asset workflows, developer productivity, licensing, package size, compatibility, performance, and long-term maintenance. Do not treat a direction decision as proof of performance.
 
 ### 20.2 Android proof
 
@@ -694,9 +692,9 @@ This reconciliation does not approve features, select an engine/backend, or auth
 
 ## 47. Engine-neutral Technical Architecture
 
-The working [Technical Architecture](TECHNICAL_ARCHITECTURE.md) consolidates domain ownership, logical layers, state classes, commands/events, durable cross-domain operations, runtime lifecycle, time domains, offline/sync boundaries, content packs, semantic asset resolution, cinematic/travel integration, AI/voice boundaries, privacy/security, operations, and testing.
+The working [Technical Architecture](TECHNICAL_ARCHITECTURE.md) consolidates domain ownership, logical layers, state classes, commands/events, durable cross-domain operations, runtime lifecycle, time domains, offline/sync boundaries, content packs, semantic asset resolution, cinematic/travel integration, AI/voice boundaries, privacy/security, operations, testing, and the Unity 6 + URP integration boundary.
 
-It intentionally does not select an engine, backend, database, AI provider, or speech service. It translates the product requirements into architecture constraints while preserving the existing decisions: no Expo, no GoPAL-AI implementation or assets, renderer-independent domain truth, and Android evidence before engine selection.
+It keeps domain truth renderer-independent while defining Unity as the current presentation/runtime direction. Backend, database, AI provider, speech service and content-delivery choices remain open. The production engine lock depends on the physical Android proof.
 
 This is a working architecture draft. It must be reconciled with UX/accessibility, product scope, AI/voice governance, and production/quality specifications before the blueprint can be approved.
 
@@ -731,3 +729,49 @@ The product owner has clarified four connected requirements:
 Animation is a product-wide presentation requirement across characters, environments, travel, building upgrades, objects, stories, games, puzzles, learning feedback, and transitions. Motion must remain purposeful, replaceable, performant, interruptible, and accessible, with reduced-motion alternatives and non-motion cues.
 
 Supporting drafts updated: Product Scope and Release Definition, Experience Catalogue, World Objects and Spaces, UX and Accessibility, Cassidy Character Bible, and World & Universe Bible. Exact learning cadence, plot count, item catalogue/economy, Cassidy room access, map scale, and device-orientation policy remain open. No implementation is authorized.
+
+
+# Part XI — Visual production and first complete experience
+
+## 51. Unity 6 + URP working direction
+
+The product owner has agreed to proceed with Unity 6 Personal and URP as the current prototype and working architecture direction. This replaces the earlier "engine not selected" planning state. It is a provisional technical selection, not a claim that the engine has passed device validation or a production lock.
+
+The project uses one Unity application/runtime for a hybrid visual universe:
+- Distant scenery and selected scenes may be authored as 2D.
+- Semi-distant scenic compositions may combine layered illustration with selected 3D elements (2.5D).
+- Nearby explorable locations, buildings, interiors, characters and interactive objects use 3D where spatial interaction benefits the experience.
+
+The [Engine Evaluation](ENGINE_EVALUATION.md), [Architecture Decisions](ARCHITECTURE_DECISIONS.md), and [Technical Architecture](TECHNICAL_ARCHITECTURE.md) must retain the same status and terminology. The [Android Hybrid Rendering Prototype](ANDROID_HYBRID_RENDERING_PROTOTYPE.md) is the production-lock gate. If the prototype fails approved device budgets, revise the visual budget or reopen engine selection with evidence.
+
+## 52. Visual and rendering architecture
+
+The [Visual and Rendering Architecture](VISUAL_AND_RENDERING_ARCHITECTURE.md) defines presentation tiers, one-project Unity structure, location profiles, camera and landscape composition, lighting/material/atmosphere, semantic animation, Android quality profiles, asset replacement, loading, memory and performance validation.
+
+The key rule is that visual fidelity is not achieved by rendering everything in 3D or enabling every effect. Each location uses the presentation tier that best supports its purpose. Domain state, character canon, learning evidence and story truth remain independent of Unity scenes, prefabs, Animator states and Timeline clips.
+
+## 53. Emerald Valley home-world experience
+
+The [Emerald Valley Experience Blueprint](EMERALD_VALLEY_EXPERIENCE_BLUEPRINT.md) expands the valley into a proposed geography framework: home district, Cassidy's neighbourhood, village centre, nature/discovery region, travel district and expansion edge. It defines map behaviour, location contracts, candidate activities, empty plots, building/upgrade lifecycle, bounded simulation, first visit and return experience.
+
+This is a design framework, not a final map. Districts, building list, resident cast, location count, plot rules, economy and first-release content remain product-owner decisions. Emerald Valley remains a home and living place, not the learning goal or a gate to other language worlds.
+
+## 54. Cassidy's home and embodied experience
+
+The [Cassidy Home and Character Experience](CASSIDY_HOME_AND_CHARACTER_EXPERIENCE.md) translates her central role into a first encounter, personal house, candidate rooms, daily life, agency, semantic performance, conversation boundaries and relationship continuity.
+
+Cassidy remains a human character. Her home is her own persistent residence, distinct from learner-owned build plots. Her schedule and memory must never pressure learners for absence, imply surveillance, or claim knowledge she does not possess. The Character Bible remains authoritative for canon.
+
+## 55. Fixed learning journey sequence
+
+The [Learning Journey Sequence](LEARNING_JOURNEY_SEQUENCE.md) turns the product-owner's fixed-but-varied learning requirement into an authored cycle: encounter, notice, story, listening, check, investigation, play, transfer and reflection/review. Not every cycle uses every beat. Learners retain freedom to explore and revisit optional experiences without silently changing the core curriculum order.
+
+Curriculum position, activity completion, capability evidence, review schedule, story state and home-development points remain separate. Points or time spent do not prove language mastery.
+
+## 56. Production, quality and Android proof
+
+The [Production and Quality Plan](PRODUCTION_AND_QUALITY_PLAN.md) defines workstreams, concept/greybox/vertical-slice/production/release pipelines, asset provenance, functional/visual/learning/accessibility/performance/privacy quality, test layers, definition of done and release gates.
+
+The [Android Hybrid Rendering Prototype](ANDROID_HYBRID_RENDERING_PROTOTYPE.md) defines the test scenes and measurements needed before production engine lock. Physical Android devices are mandatory; Editor-only or emulator-only results are insufficient. Device models and performance budgets must be agreed before thresholds are frozen.
+
+**No application implementation is authorized by these documentation updates.** The next gate is product-owner review of the expanded blueprint package, closure or explicit deferral of blocking decisions, and approval of the prototype scope.
