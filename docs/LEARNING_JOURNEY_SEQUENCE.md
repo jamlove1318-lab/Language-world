@@ -137,3 +137,9 @@ Before implementation, decide:
 **Established:** The first curriculum/world to be authored is French. The learner's chosen Emerald Valley language is a separate support-language preference, not a second name for the target language. Lessons, stories, audio, quizzes, puzzles, games and character interactions teach French; explanations, hints, instructions and optional translations may use the learner's selected support language according to the learner's settings and proficiency. The support language can differ from French and must be changeable.
 
 The French curriculum's regional variety, initial proficiency range, and immersion progression remain open and require qualified language review. Do not assume that every French learner wants the same translation level: provide a clear, adjustable balance between French exposure and support-language scaffolding.
+
+## 11. Language choice timing in the first-open journey
+
+The learner's initial onboarding asks only which language they want Emerald Valley to use. The target learning language is not asked alongside it. The first-open cinematic welcome then unfolds with Cassidy in the selected home/support language. After Cassidy has welcomed the learner and introduced Emerald Valley and the wider universe, she asks which language the learner wants to learn. The learner chooses an available target world at that point; French is first.
+
+This sequence separates a simple initial preference from a meaningful in-world decision. It also gives Cassidy a natural narrative reason to introduce travel and language worlds. The target-language choice can be postponed and revisited later without losing the learner's selected Emerald Valley language.
