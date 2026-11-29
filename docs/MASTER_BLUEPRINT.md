@@ -853,3 +853,6 @@ A dedicated [Emerald Valley Master Geography](EMERALD_VALLEY_MASTER_GEOGRAPHY.md
 
 This is a draft topology only. Exact dimensions, coordinates, river bends, terrain elevations, bridge positions, plot footprints and final district boundaries remain open until a visual blockout and traversal/accessibility review. The geography proposal must not be treated as approved canon or as an implementation-ready map.
 
+A companion [Emerald Valley Overhead Blockout](EMERALD_VALLEY_OVERHEAD_BLOCKOUT.md) provides a conceptual overhead relationship diagram, provisional spatial proportions, river and terrain blockout logic, path hierarchy, plot/building zones and character-led traversal tests. It remains a relative layout proposal; no final coordinates, scale or production terrain are approved.
+
+
