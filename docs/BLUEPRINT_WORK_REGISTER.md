@@ -331,6 +331,11 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [ ] Review and approve or revise the proposed valley landform, river direction, district relationships and route network.
 - [ ] Create an overhead blockout with relative geometry, then validate traversal, camera sightlines, accessibility and physical Android performance.
 - [ ] Only after topology review, define exact coordinates, dimensions, building footprints, bridge placements and learner plot footprints.
+- [x] Create `EMERALD_VALLEY_OVERHEAD_BLOCKOUT.md` with relative district arrangement, river logic, path hierarchy, building/plot zones and greybox validation scenarios.
+- [x] Link the overhead blockout from the README and Master Blueprint.
+- [ ] Review the overhead arrangement and decide whether to revise the river corridor, district positions, route loops or expansion areas.
+- [ ] Build and test the greybox in-engine before approving exact dimensions and coordinates.
+
 
 
 - [x] Record physical, walkable, enterable buildings and solid collision as a foundational product requirement in the Master Blueprint.
