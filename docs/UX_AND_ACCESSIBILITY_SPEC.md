@@ -371,3 +371,16 @@ All important state changes need a non-motion cue. Support reduced motion, pause
 ## 19. Orientation and location behaviour — open decision
 
 The required design direction is horizontal/landscape-oriented mobile locations with horizontal scrolling where needed, while Emerald Valley's map scrolls in both axes. Final device-orientation behaviour (orientation lock, rotation on entering a location, or landscape scene viewport) remains open until target-device usability, accessibility, and performance testing. Do not infer a final orientation lock from the visual design requirement alone.
+
+## 20. Learner-selected Emerald Valley language and target-language separation
+
+Onboarding must ask the learner to choose the language they want Emerald Valley and its home-world guidance to use. Do not silently assign English, Hindi, or another universal default. This preference is independent of the language the learner wants to study.
+
+- Emerald Valley language is the learner-selected home/support language for Cassidy, home residents, guidance, explanations and supported interface content.
+- The target language belongs to the destination learning world; the first target is French.
+- A learner can use one supported language in Emerald Valley while learning another language in a destination world.
+- The support-language choice must be visible in settings and changeable without resetting learning progress.
+- If a selected language is not yet supported for a particular content type, explain the limitation and offer supported alternatives; do not silently substitute a default.
+- Provide adjustable target-language immersion and support-language hints/translations, with captions and accessible alternatives. Do not assume that the selected support language is the learner's native language.
+
+The launch support-language list, fallback UX, translation coverage, and per-content localization policy remain open. A language must not be advertised as fully supported until its interface and relevant content have passed localization and quality review.
