@@ -872,3 +872,11 @@ The [Emerald Valley Terrain and River Topology](EMERALD_VALLEY_TERRAIN_AND_RIVER
 ## 65. Emerald Valley visual direction and first-impression standard
 
 The [Emerald Valley Visual Direction and First-Impression Standard](EMERALD_VALLEY_VISUAL_DIRECTION.md) draft sets the desired emotional first impression, premium stylized storybook direction, foreground/midground/background composition, landmark hierarchy, environmental storytelling, physically credible architecture, lighting, landscape camera, first-reveal sequence and Android quality constraints. Generated concept images are mood references only and must not override reviewed coordinates or technical specifications. Product-owner review and a representative Unity/Android scene prototype remain required.
+
+
+## Spatial placement and building-entry register
+The first district/building anchor points have been expanded into a provisional spatial authoring dataset:
+- [Emerald Valley Spatial Placement Register](EMERALD_VALLEY_SPATIAL_PLACEMENT_REGISTER.md) defines building pivots, footprint estimates, entrance thresholds, approach clearances, access tiers, physical collision expectations, review sequence and acceptance tests.
+- `../data/worlds/emerald-valley/placements.v1.json` contains stable placement IDs and structured transforms/entrances/path connections for the first ten landmarks and buildings.
+
+This dataset is a greybox planning aid, not a production map. All footprints, entrances, elevations and orientations require terrain/path conflict review and physical-device testing. A location marked fully explorable must have a complete solid exterior, a real stateful doorway, connected walkable interior and safe return path. Open market/shelter structures are explicitly not enclosed buildings.
