@@ -408,3 +408,12 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [x] Preserve the distinction between approved overall direction and unapproved image-specific details (e.g. waterfalls, balloons, windmills, exact architecture and geography).
 - [ ] Reconcile the accepted visual direction with a coordinate-accurate Unity greybox and artist handoff.
 - [ ] Validate the visual target on representative Android devices.
+
+
+### Emerald Valley spatial reconciliation
+- [x] Cross-check the coordinate plan, terrain topology, building placements and route graph.
+- [x] Record the later coordinate plan as the provisional river/bridge baseline and explicitly supersede conflicting older terrain anchors.
+- [x] Record entrance-to-path spur requirements for accessible buildings.
+- [x] Preserve woodland and waterside loop gaps as unresolved rather than implying completed routes.
+- [ ] Validate terrain, banks, bridge decks, path slopes and building clearances in a physical greybox.
+- [ ] Walk the primary route and every building entrance in both directions on Android.
