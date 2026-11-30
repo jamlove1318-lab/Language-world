@@ -355,3 +355,13 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [x] Draft the Emerald Valley world-space coordinate convention and provisional spatial anchor register.
 - [ ] Validate the coordinate proposal against terrain topology, route slopes, sightlines, building footprints and accessible circulation.
 - [ ] Test the coordinate layout and orientation handoff in a representative Android greybox.
+
+
+## Terrain and river topology checkpoint
+
+- [x] Draft `EMERALD_VALLEY_TERRAIN_AND_RIVER_TOPOLOGY.md` with relative elevation bands, valley cross-section, northern stream catchment, provisional river centreline, bridge reaches, district terrain envelopes, visual-tier boundaries, traversal/accessibility tests and greybox sequence.
+- [x] Link the terrain/river topology draft from the Master Blueprint.
+- [ ] Review and revise elevation bands, stream sources, river spline, outlet and bridge reaches against the overhead blockout and coordinate plan.
+- [ ] Create a terrain-only greybox and test downhill flow, floodplain separation, two-way traversal, accessible routes, camera collision and physical Android performance.
+- [ ] Reconcile terrain results with district/building footprints and publish revised coordinate anchors only after review.
+- [ ] Keep production terrain and implementation blocked pending product-owner approval and the Android proof gate.
