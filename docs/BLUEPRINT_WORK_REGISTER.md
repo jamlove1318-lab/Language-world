@@ -391,3 +391,12 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [x] Add `data/worlds/emerald-valley/routes.v1.json` with stable route/node/crossing IDs and provisional centre-line data.
 - [x] Explicitly record the waterside return as unresolved; it is not a closed loop until terrain greybox proves the connection.
 - [ ] Validate bidirectional navigation, route widths, gradients, accessible alternatives, bridge approaches, camera clearance and travel times in Unity.
+
+
+### Emerald Valley Unity greybox construction
+- [x] Add `docs/EMERALD_VALLEY_UNITY_GREYBOX_CONSTRUCTION_SPEC.md` with staged terrain, hydrology, route, building, interior, player/camera, orientation and Android proof gates.
+- [x] Add `data/worlds/emerald-valley/greybox-build.v1.json` as a structured stage/dependency/exit-gate manifest.
+- [x] Define a deliberately small first playable proof slice and explicit deferred scope.
+- [ ] Review the construction specification and approve the pre-implementation gate.
+- [ ] Select the first Android test device(s), accessibility control alternatives and first complete interior.
+- [ ] Only after approval, create the clean Unity 6 + URP project and implement Stage 0 onward.
