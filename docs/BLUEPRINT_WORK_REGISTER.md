@@ -330,11 +330,13 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [x] Link the geography draft from the README and Master Blueprint.
 - [ ] Review and approve or revise the proposed valley landform, river direction, district relationships and route network.
 - [ ] Create an overhead blockout with relative geometry, then validate traversal, camera sightlines, accessibility and physical Android performance.
-- [ ] Only after topology review, define exact coordinates, dimensions, building footprints, bridge placements and learner plot footprints.
-- [x] Create `EMERALD_VALLEY_OVERHEAD_BLOCKOUT.md` with relative district arrangement, river logic, path hierarchy, building/plot zones and greybox validation scenarios.
-- [x] Link the overhead blockout from the README and Master Blueprint.
-- [ ] Review the overhead arrangement and decide whether to revise the river corridor, district positions, route loops or expansion areas.
-- [ ] Build and test the greybox in-engine before approving exact dimensions and coordinates.
+- [x] Create a provisional world-space coordinate convention and first coordinate register for district anchors, landmarks, buildings, candidate plots, river control points, bridges and paths.
+- [x] Create `EMERALD_VALLEY_COORDINATE_AND_ORIENTATION_PLAN.md` with the coordinate proposal and dual-orientation experience contract.
+- [x] Link the coordinate/orientation plan from the Master Blueprint and README.
+- [ ] Review and revise proposed coordinates against the terrain and overhead blockout; resolve any conflicts before greyboxing.
+- [ ] Define building footprints, entrances, door clearances, interior transforms, collision envelopes and final learner plot boundaries.
+- [ ] Build and test the terrain, river, path and building-footprint greybox in-engine before approving final dimensions and placements.
+- [ ] Prototype landscape-to-portrait-to-landscape handoff, Android orientation-lock behaviour and world/camera-state restoration on physical devices.
 
 
 
@@ -343,3 +345,13 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [x] Expand Emerald Valley and technical architecture specifications for physical exploration and interior continuity.
 - [ ] Prototype third-person movement, camera orbit, collision, door entry, indoor navigation and exterior/interior streaming on representative Android devices.
 - [ ] Define detailed camera/control settings, accessible movement alternatives, collision authoring guidelines and measurable performance budgets.
+
+
+## Dual-orientation and coordinate planning
+
+- [x] Record landscape as the primary orientation for physical world exploration and portrait as the primary orientation for focused structured learning.
+- [x] Define in-world learning as a supported landscape presentation where context matters; require activity-level orientation metadata.
+- [x] Define state-preserving orientation transitions and Android lifecycle/orientation-lock validation requirements.
+- [x] Draft the Emerald Valley world-space coordinate convention and provisional spatial anchor register.
+- [ ] Validate the coordinate proposal against terrain topology, route slopes, sightlines, building footprints and accessible circulation.
+- [ ] Test the coordinate layout and orientation handoff in a representative Android greybox.
