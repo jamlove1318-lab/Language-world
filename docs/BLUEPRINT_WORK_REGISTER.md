@@ -374,3 +374,13 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [ ] Reconcile the visual composition with reviewed terrain topology and coordinate placements.
 - [ ] Produce an actual Unity greybox screenshot and validate the visual target on representative Android hardware.
 - [ ] Keep generated images as mood references only; do not treat them as production assets or exact coordinate maps.
+
+
+### Emerald Valley spatial placement register
+- [x] Add `docs/EMERALD_VALLEY_SPATIAL_PLACEMENT_REGISTER.md` with provisional building footprints, entrance/threshold rules, access tiers, collision expectations, placement review sequence and a physical acceptance route.
+- [x] Add `data/worlds/emerald-valley/placements.v1.json` as structured greybox placement data with stable semantic IDs, transforms, footprint estimates, entrance/approach coordinates, path connections and replaceable asset-manifest placeholders.
+- [ ] Validate all proposed footprints, entrance approaches, terrain pads, path clearances, camera sightlines and interior layouts in a Unity greybox.
+- [ ] Review the first full-interior test set (bakery, library, Cassidy's house, learner home and station) on supported physical Android devices.
+- [ ] Decide whether the garden pavilion and forest lookout shelter remain after terrain and sightline review.
+
+**Status note:** The placement records are proposals only. No Unity scene, code, asset or playable prototype has been created. The PR remains a draft and no changes have been merged to `main`.
