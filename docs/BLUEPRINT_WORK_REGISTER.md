@@ -426,3 +426,7 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [ ] Review district/building/route clearances and make coordinated source-data corrections where needed.
 - [ ] Regenerate the map after every approved coordinate-register revision.
 - [ ] Validate the layout in a physical Unity greybox on Android.
+
+
+- [x] Run a preliminary pairwise plan-view overlap check on all ten registered building footprints; no rectangle overlaps detected.
+- [ ] Validate building-to-path clearances, door swings, seating, platform/train envelope and terrain/floodplain fit in the greybox.
