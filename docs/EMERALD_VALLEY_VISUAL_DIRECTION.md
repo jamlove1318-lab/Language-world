@@ -1,7 +1,7 @@
 # Emerald Valley Visual Direction and First-Impression Standard
-## Draft 0.1 — Art direction proposal
+## Draft 0.2 — Initial visual direction accepted
 
-**Status:** Visual target proposal for review. The accompanying generated concept images are mood and composition references only; they are not production assets, exact coordinate renderings, or evidence of an implemented Unity scene.
+**Status:** The product owner has accepted the overall visual direction and emotional target as the initial baseline. This is not final production art or a locked asset specification. The accompanying generated concept image is a mood and composition reference only; it is not a production asset, exact coordinate rendering, or evidence of an implemented Unity scene.
 
 ## 1. Desired first impression
 
@@ -104,6 +104,12 @@ Before production art:
 - Replace temporary placeholders through semantic asset IDs and the asset handoff standard.
 - Review final work for physical correctness, accessibility, cultural fit, Android performance and consistency.
 
-## 11. Approval status
+## 11. Approval status and controlled expansion
 
-This is a proposed art direction, not approved visual canon. Product-owner review, artist input and a representative Android scene prototype remain required. No application implementation or production asset creation is authorized by this document.
+**Accepted baseline:** The product owner has accepted the generated Emerald Valley concept and has approved its overall look and feeling as the first visual direction: a warm, colourful, premium stylized storybook world with a lively village, river, gardens, surrounding forests and mountains, and a strong sense of discovery.
+
+**Not individually approved:** Every object or decorative feature visible in the concept image. Specific details such as waterfalls, balloons, windmills, exact architecture, building positions, river geometry and terrain must still be reconciled with the geography, coordinate, placement and route specifications. The image does not override those documents.
+
+**Expansion principle:** Build a coherent, polished first village slice, then expand the world in stages. Later improvements may add richer districts, more distinctive architecture, deeper interiors, residents and ambient life, seasonal variation, weather, lighting, environmental storytelling and new distant discoveries. Expansion must preserve visual coherence, physical credibility, accessibility and Android performance.
+
+**Still required:** Artist review, a coordinate-accurate greybox, replaceable production assets, and a representative Android scene prototype. This visual approval does not approve the overall Master Blueprint or authorize application implementation.
