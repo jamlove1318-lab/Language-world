@@ -164,3 +164,51 @@ The terrain topology is ready for a reviewed greybox only when:
 - Whether a small natural pond or wetland is justified by the final drainage design; neither is assumed in this draft.
 
 **Next dependency:** review this topology with the overhead blockout and coordinate plan, then create a terrain-only greybox. Do not begin detailed building placement until the terrain, river and route network pass traversal and accessibility review.
+
+
+---
+
+## Reconciliation addendum — coordinate baseline alignment (Draft 0.2)
+
+**Purpose:** Resolve conflicts between the earlier terrain sketch and the later coordinate/orientation register before any Unity terrain or bridge greybox is authored.
+
+**Working precedence:** For the next greybox planning pass, use the river and crossing coordinates in [Emerald Valley Coordinate and Orientation Plan](EMERALD_VALLEY_COORDINATE_AND_ORIENTATION_PLAN.md) as the current provisional spatial baseline. This is a planning reconciliation, not surveyed hydrology or final approval.
+
+### Superseded river control points
+
+The R0–R8 centreline table in Section 4 above is retained as historical design material but is **superseded for current placement work**. Use the following later control points from the coordinate plan:
+
+| Point | X | Water Y | Z | Role |
+|---|---:|---:|---:|---|
+| EV-R01 | -45 | +42 | +455 | Western/north-west source stream |
+| EV-R02 | +65 | +38 | +435 | Eastern source stream |
+| EV-R03 | +5 | +25 | +370 | Tributary junction / woodland stream |
+| EV-R04 | +35 | +12 | +315 | Main confluence zone |
+| EV-R05 | +65 | +5 | +235 | Upper forest river |
+| EV-R06 | +88 | -1 | +145 | River bend north of village |
+| EV-R07 | +105 | -6 | +55 | Village Bridge crossing zone |
+| EV-R08 | +132 | -8 | -45 | East-side garden corridor |
+| EV-R09 | +165 | -11 | -155 | Garden Footbridge crossing zone |
+| EV-R10 | +205 | -15 | -255 | Lower valley bend |
+| EV-R11 | +235 | -20 | -355 | Southern drainage continuation |
+
+These remain spline/control anchors, not a rendered polyline. Terrain shaping must establish the actual banks, floodplain, flow direction and water surface.
+
+### Superseded bridge candidates
+
+The earlier candidates in Section 5 (+112, -2, +22 and +72, -1, +92) are **retired from the current placement baseline**. They conflict with the later river and route registers.
+
+Use these provisional crossing centres instead:
+
+- **EV-X01 Village Bridge:** (+105, -2, +55), crossing EV-R07.
+- **EV-X02 Garden Footbridge:** (+165, -8, -155), crossing EV-R09.
+
+The bridge centres intentionally coincide in X/Z with the corresponding river centreline anchors. Their Y values are provisional deck/approach targets, not confirmed bank or deck elevations. Final bridge geometry must be solved from both bank surfaces and accessible approach grades.
+
+### Direction and connectivity correction
+
+The Garden Footbridge is now the **downstream/southern** crossing relative to the Village Bridge. The older description of it as an upstream/northern garden crossing is no longer current. Route EV-RT-01 and the structured route manifest provide the intended sequence: Village Square → Village Bridge → River Gardens → Garden Footbridge → Station approach.
+
+### Greybox reconciliation rule
+
+Do not mix the retired bridge coordinates or old R0–R8 river anchors with the current coordinate plan. If terrain sculpting proves the current anchors unsuitable, revise the coordinate plan, this document, bridge records and route nodes together under one versioned change. No bridge or route is considered validated until both bank approaches and the connected paths are physically walked in both directions.
