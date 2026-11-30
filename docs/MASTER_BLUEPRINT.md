@@ -867,3 +867,8 @@ The same document establishes a provisional world-space coordinate convention (X
 ## 64. Emerald Valley terrain and river topology
 
 The [Emerald Valley Terrain and River Topology](EMERALD_VALLEY_TERRAIN_AND_RIVER_TOPOLOGY.md) draft defines a provisional elevation framework, northern stream catchment, main river centreline anchors, candidate bridge reaches, district terrain envelopes, hybrid presentation boundaries, two-way traversal/accessibility tests and a terrain-greybox sequence. Elevations are relative to the Village Square datum, and river coordinates are provisional centreline anchors; none are surveyed or approved production values. The preferred downstream continuation is a lower southern meadow basin for now, not a coastline. Review and terrain-only greybox validation are required before building footprints or production terrain are finalized. No implementation is authorized.
+
+
+## 65. Emerald Valley visual direction and first-impression standard
+
+The [Emerald Valley Visual Direction and First-Impression Standard](EMERALD_VALLEY_VISUAL_DIRECTION.md) draft sets the desired emotional first impression, premium stylized storybook direction, foreground/midground/background composition, landmark hierarchy, environmental storytelling, physically credible architecture, lighting, landscape camera, first-reveal sequence and Android quality constraints. Generated concept images are mood references only and must not override reviewed coordinates or technical specifications. Product-owner review and a representative Unity/Android scene prototype remain required.
