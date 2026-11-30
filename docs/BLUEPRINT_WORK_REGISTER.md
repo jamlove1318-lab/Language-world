@@ -430,3 +430,16 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 
 - [x] Run a preliminary pairwise plan-view overlap check on all ten registered building footprints; no rectangle overlaps detected.
 - [ ] Validate building-to-path clearances, door swings, seating, platform/train envelope and terrain/floodplain fit in the greybox.
+
+
+## Emerald Valley art-first redesign checkpoint
+
+- [x] Create EMERALD_VALLEY_ART_FIRST_WORLD_DESIGN.md to establish the breathtaking first-impression target, signature panorama, landform-before-district workflow, organic village composition, visual-distance tiers, environmental life, cinematic reveal and physical/accessibility requirements.
+- [x] Reframe the coordinate plan, placement register, route graph and overhead SVG as subordinate engineering aids rather than the visual design target.
+- [x] Preserve the accepted premium stylized storybook direction while explicitly allowing current provisional coordinates, district envelopes, building pivots, river spline and route geometry to change when the composition requires it.
+- [ ] Develop a new annotated landscape composition proposal showing foreground, village/river middle distance, background ridges, natural landmarks, station visibility and cinematic arrival viewpoint.
+- [ ] Rework terrain and hydrology from landform first; only then revise district positions, building placements, bridges and path connections.
+- [ ] Regenerate the overhead SVG from approved revised source data and rerun footprint, entrance, route, accessibility and crossing checks.
+- [ ] Review the redesigned composition with the product owner and graphics designer; validate a representative visual slice on Android before production commitment.
+
+**Direction change:** The overhead map is a coordination artifact, not a beauty benchmark. Previous no-overlap and spatial checks apply only to the old provisional geometry. No Unity project, application code, production asset or prototype is authorized.
