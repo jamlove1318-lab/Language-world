@@ -893,3 +893,9 @@ This dataset is a greybox planning aid, not a production map. All footprints, en
 - `../data/worlds/emerald-valley/greybox-build.v1.json` records the proposed build stages, dependencies, deliverables, exit gates and deferred scope.
 - The first implementation proof is intentionally a small central-village slice with one complete interior and a real exterior/interior/exterior traversal loop. The full valley is not to be built all at once.
 - **Implementation remains unauthorized** until the blueprint approval gate and device/accessibility decisions are completed.
+
+
+## Emerald Valley visual direction — initial baseline accepted
+The product owner has accepted the overall visual feeling of the Emerald Valley concept image as the initial art-direction baseline: warm, colourful, premium stylized storybook presentation; a lively village; a winding river and gardens; surrounding forest and mountain scenery; and a strong sense of discovery. This approval is intentionally at the level of overall look and feeling, not every object or decorative feature in the image.
+
+See [Emerald Valley Visual Direction](EMERALD_VALLEY_VISUAL_DIRECTION.md) for the accepted baseline, constraints and controlled expansion principle. The concept image does not override coordinate, terrain, placement or route data. Waterfalls, balloons, windmills, exact architecture and other image-specific details remain unapproved until separately reconciled. The first build should establish a coherent polished village slice, then expand in stages. This visual approval does not approve the full Master Blueprint or authorize implementation.
