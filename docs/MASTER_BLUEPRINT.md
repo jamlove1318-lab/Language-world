@@ -915,3 +915,12 @@ The map is a review and coordination aid, not a terrain render or proof of physi
 
 ### Preliminary footprint geometry check
 The ten current rotated rectangular building footprints were checked pairwise in plan view; no pairwise overlap was detected. This does not validate terrain fit, route clearance, door swings, outdoor seating, platforms, floodplain separation or final art dimensions. See Section 8 of [Spatial Reconciliation QA](EMERALD_VALLEY_SPATIAL_RECONCILIATION_QA.md).
+
+
+## 66. Emerald Valley art-first world composition
+
+The new [Emerald Valley Art-First World Design](EMERALD_VALLEY_ART_FIRST_WORLD_DESIGN.md) strengthens the accepted visual baseline and changes the order of the next design pass: landform and cinematic composition come before district coordinates, building pads and route geometry. Emerald Valley must feel like a breathtaking, welcoming place to inhabit—not a tidy collection of map markers.
+
+The coordinate plan, placement register, route graph and overhead SVG remain useful engineering aids, but they are subordinate to the emotional and visual target. Current district anchors, river spline, building pivots, footprints, crossings and route nodes remain provisional. If they compromise beauty, believable geography, accessibility or coherent exploration, revise the source data and record what was superseded rather than preserving arbitrary coordinates.
+
+The art-first brief defines a layered signature panorama, landform-before-district workflow, organic village composition, memorable landmarks, hybrid-distance visual quality, environmental life, cinematic first reveal and accessibility/physical-world constraints. It does not approve specific new landmarks or authorize implementation. The next spatial work is to redesign the landscape composition and hydrology, then reconcile districts, buildings, paths and the overhead map to that composition. No Unity project or application implementation is authorized.
