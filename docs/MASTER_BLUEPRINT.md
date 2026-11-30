@@ -886,3 +886,10 @@ This dataset is a greybox planning aid, not a production map. All footprints, en
 - [Emerald Valley Path Network and Traversal Register](EMERALD_VALLEY_PATH_NETWORK_AND_TRAVERSAL.md) defines the initial route families, node geometry, crossing requirements and accessibility/navigation acceptance.
 - `../data/worlds/emerald-valley/routes.v1.json` stores the provisional route nodes, path IDs and bridge connections.
 - The waterside return connection remains unresolved and must not be represented as a completed loop until validated in the terrain greybox.
+
+
+## Unity greybox construction plan
+- [Emerald Valley Unity Greybox Construction Specification](EMERALD_VALLEY_UNITY_GREYBOX_CONSTRUCTION_SPEC.md) defines the staged build order, scene/runtime structure, hybrid visual tiers, physical building and door contract, player/camera requirements, dual-orientation handoff, Android proof and first test route.
+- `../data/worlds/emerald-valley/greybox-build.v1.json` records the proposed build stages, dependencies, deliverables, exit gates and deferred scope.
+- The first implementation proof is intentionally a small central-village slice with one complete interior and a real exterior/interior/exterior traversal loop. The full valley is not to be built all at once.
+- **Implementation remains unauthorized** until the blueprint approval gate and device/accessibility decisions are completed.
