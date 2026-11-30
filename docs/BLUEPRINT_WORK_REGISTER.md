@@ -417,3 +417,12 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [x] Preserve woodland and waterside loop gaps as unresolved rather than implying completed routes.
 - [ ] Validate terrain, banks, bridge decks, path slopes and building clearances in a physical greybox.
 - [ ] Walk the primary route and every building entrance in both directions on Android.
+
+
+### Emerald Valley overhead spatial map
+- [x] Generate a north-up coordinate-based SVG map from the current placement and route registers.
+- [x] Show district envelopes, building footprints/pivots, entrance markers, river spline, crossings, routes and coordinate grid.
+- [x] Document map interpretation, provisional status and greybox validation requirements.
+- [ ] Review district/building/route clearances and make coordinated source-data corrections where needed.
+- [ ] Regenerate the map after every approved coordinate-register revision.
+- [ ] Validate the layout in a physical Unity greybox on Android.
