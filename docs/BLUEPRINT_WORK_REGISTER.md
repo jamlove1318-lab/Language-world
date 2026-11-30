@@ -384,3 +384,10 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [ ] Decide whether the garden pavilion and forest lookout shelter remain after terrain and sightline review.
 
 **Status note:** The placement records are proposals only. No Unity scene, code, asset or playable prototype has been created. The PR remains a draft and no changes have been merged to `main`.
+
+
+### Emerald Valley path network and traversal
+- [x] Add `docs/EMERALD_VALLEY_PATH_NETWORK_AND_TRAVERSAL.md` with route families, route geometry rules, crossing requirements and navigation/accessibility acceptance.
+- [x] Add `data/worlds/emerald-valley/routes.v1.json` with stable route/node/crossing IDs and provisional centre-line data.
+- [x] Explicitly record the waterside return as unresolved; it is not a closed loop until terrain greybox proves the connection.
+- [ ] Validate bidirectional navigation, route widths, gradients, accessible alternatives, bridge approaches, camera clearance and travel times in Unity.
