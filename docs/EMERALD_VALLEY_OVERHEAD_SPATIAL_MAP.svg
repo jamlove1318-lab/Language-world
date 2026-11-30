@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1480" viewBox="0 0 1320 1480">
+<defs><pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M 60 0 L 0 0 0 60" fill="none" stroke="#d9dfd5" stroke-width="1"/></pattern><pattern id="minor" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M 12 0 L 0 0 0 12" fill="none" stroke="#edf0e9" stroke-width=".7"/></pattern></defs>
+<rect width="100%" height="100%" fill="#f6f4e9"/><text x="55" y="55" font-size="30" font-family="sans-serif" font-weight="700" fill="#263c32">EMERALD VALLEY · OVERHEAD SPATIAL PLAN</text><text x="55" y="86" font-size="15" font-family="sans-serif" fill="#53645a">Draft planning map · metres · north is up · coordinates provisional · not a terrain render</text>
+<rect x="190" y="130" width="768" height="1056" fill="#e8efdc" stroke="#657a65" stroke-width="2"/><rect x="190" y="130" width="768" height="1056" fill="url(#minor)"/><rect x="190" y="130" width="768" height="1056" fill="url(#grid)"/>
+<text x="214" y="1210" text-anchor="middle" font-size="11" fill="#64736a">-300</text>
+<text x="334" y="1210" text-anchor="middle" font-size="11" fill="#64736a">-200</text>
+<text x="454" y="1210" text-anchor="middle" font-size="11" fill="#64736a">-100</text>
+<text x="574" y="1210" text-anchor="middle" font-size="11" fill="#64736a">0</text>
+<text x="694" y="1210" text-anchor="middle" font-size="11" fill="#64736a">100</text>
+<text x="814" y="1210" text-anchor="middle" font-size="11" fill="#64736a">200</text>
+<text x="934" y="1210" text-anchor="middle" font-size="11" fill="#64736a">300</text>
+<text x="176" y="1190" text-anchor="end" font-size="11" fill="#64736a">-400</text>
+<text x="176" y="1070" text-anchor="end" font-size="11" fill="#64736a">-300</text>
+<text x="176" y="950" text-anchor="end" font-size="11" fill="#64736a">-200</text>
+<text x="176" y="830" text-anchor="end" font-size="11" fill="#64736a">-100</text>
+<text x="176" y="710" text-anchor="end" font-size="11" fill="#64736a">0</text>
+<text x="176" y="590" text-anchor="end" font-size="11" fill="#64736a">100</text>
+<text x="176" y="470" text-anchor="end" font-size="11" fill="#64736a">200</text>
+<text x="176" y="350" text-anchor="end" font-size="11" fill="#64736a">300</text>
+<text x="176" y="230" text-anchor="end" font-size="11" fill="#64736a">400</text>
+<text x="574" y="108" text-anchor="middle" font-size="12" fill="#64736a">N ↑</text>
+<rect x="232" y="160" width="288" height="360" rx="18" fill="#c5d8b2" fill-opacity=".40" stroke="#83927e" stroke-dasharray="7 6" stroke-width="1.5"/><text x="240" y="179" font-family="sans-serif" font-size="13" font-weight="600" fill="#526451">Forest Edge / Emerald Rise</text>
+<rect x="328" y="484" width="168" height="132" rx="18" fill="#d8d0b6" fill-opacity=".40" stroke="#83927e" stroke-dasharray="7 6" stroke-width="1.5"/><text x="336" y="503" font-family="sans-serif" font-size="13" font-weight="600" fill="#526451">Cassidy's Lane</text>
+<rect x="472" y="604" width="216" height="192" rx="18" fill="#e8d7aa" fill-opacity=".40" stroke="#83927e" stroke-dasharray="7 6" stroke-width="1.5"/><text x="480" y="623" font-family="sans-serif" font-size="13" font-weight="600" fill="#526451">Village Square</text>
+<rect x="640" y="532" width="216" height="324" rx="18" fill="#c5dfd7" fill-opacity=".40" stroke="#83927e" stroke-dasharray="7 6" stroke-width="1.5"/><text x="648" y="551" font-family="sans-serif" font-size="13" font-weight="600" fill="#526451">River &amp; Gardens</text>
+<rect x="232" y="796" width="252" height="228" rx="18" fill="#d9e6bc" fill-opacity=".40" stroke="#83927e" stroke-dasharray="7 6" stroke-width="1.5"/><text x="240" y="815" font-family="sans-serif" font-size="13" font-weight="600" fill="#526451">Home Meadow</text>
+<rect x="772" y="784" width="180" height="192" rx="18" fill="#d5d9e4" fill-opacity=".40" stroke="#83927e" stroke-dasharray="7 6" stroke-width="1.5"/><text x="780" y="803" font-family="sans-serif" font-size="13" font-weight="600" fill="#526451">Station Quarter</text>
+<rect x="490" y="988" width="510" height="264" rx="18" fill="#e6e8c8" fill-opacity=".40" stroke="#83927e" stroke-dasharray="7 6" stroke-width="1.5"/><text x="498" y="1007" font-family="sans-serif" font-size="13" font-weight="600" fill="#526451">Open Valley / Reserve</text>
+<path d="M 520 160 C 564 168, 608 176, 652 184 C 628 210, 604 236, 580 262 C 592 284, 604 306, 616 328 C 628 360, 640 392, 652 424 C 661.1999999999999 460, 670.4 496, 679.5999999999999 532 C 686.4 568, 693.1999999999999 604, 700 640 C 710.8 680, 721.6 720, 732.4 760 C 745.6 804, 758.8 848, 772 892 C 788 932, 804 972, 820 1012 C 832 1052, 844 1092, 856 1132" fill="none" stroke="#8fc9cf" stroke-width="25" stroke-linecap="round" opacity=".85"/><path d="M 520 160 C 564 168, 608 176, 652 184 C 628 210, 604 236, 580 262 C 592 284, 604 306, 616 328 C 628 360, 640 392, 652 424 C 661.1999999999999 460, 670.4 496, 679.5999999999999 532 C 686.4 568, 693.1999999999999 604, 700 640 C 710.8 680, 721.6 720, 732.4 760 C 745.6 804, 758.8 848, 772 892 C 788 932, 804 972, 820 1012 C 832 1052, 844 1092, 856 1132" fill="none" stroke="#4d9da9" stroke-width="12" stroke-linecap="round"/><text x="808" y="610" font-size="13" fill="#286d79" font-family="sans-serif">Main river (schematic spline)</text>
+<polyline points="328,904 412,832 490,760 574,706 652,676 700,640 748,700 796,784 772,892 820,916 868,880" fill="none" stroke="#b17b43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="520,640 460,580 364,442 310,346 280,244 400,286" fill="none" stroke="#8a7551" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<polyline points="574,706 520,640 460,580" fill="none" stroke="#b17b43" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<polyline points="652,676 700,640 748,700 796,784 772,892" fill="none" stroke="#b17b43" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<rect x="687" y="632" width="26" height="16" rx="3" fill="#795a3b" stroke="#fff" stroke-width="2"/><text x="718" y="630" font-size="12" font-family="sans-serif" fill="#523c28">Village Bridge</text>
+<rect x="759" y="884" width="26" height="16" rx="3" fill="#795a3b" stroke="#fff" stroke-width="2"/><text x="790" y="882" font-size="12" font-family="sans-serif" fill="#523c28">Garden Footbridge</text>
+<polygon points="525.2970562748477,658.8235498012183 510.0235498012183,674.0970562748477 521.9029437251522,685.9764501987817 537.1764501987816,670.7029437251523" fill="#b85e45" fill-opacity=".72" stroke="#493e35" stroke-width="1.5"/><circle cx="523.5999999999999" cy="672.4" r="3.5" fill="#272d28"/>
+<line x1="529.96" y1="678.76" x2="531.664" y2="680.464" stroke="#6b3b31" stroke-width="2" stroke-dasharray="3 2"/><circle cx="529.96" cy="678.76" r="4" fill="#fff" stroke="#6b3b31" stroke-width="2"/>
+<text x="531.5999999999999" y="664.4" font-size="11" font-family="sans-serif" font-weight="700" fill="#26362e">EV-B01 Bakery</text>
+<polygon points="629.3705627484771,650.0970562748477 610.7029437251522,631.4294372515228 595.4294372515228,646.7029437251523 614.0970562748478,665.3705627484771" fill="#b85e45" fill-opacity=".72" stroke="#493e35" stroke-width="1.5"/><circle cx="612.4" cy="648.4" r="3.5" fill="#272d28"/>
+<line x1="604.336" y1="656.464" x2="602.644" y2="658.156" stroke="#6b3b31" stroke-width="2" stroke-dasharray="3 2"/><circle cx="604.336" cy="656.464" r="4" fill="#fff" stroke="#6b3b31" stroke-width="2"/>
+<text x="620.4" y="640.4" font-size="11" font-family="sans-serif" font-weight="700" fill="#26362e">EV-B02 Cafe</text>
+<polygon points="650.8,743.1999999999999 650.8,712 629.2,712 629.2,743.1999999999999" fill="#7d8b75" fill-opacity=".72" stroke="#493e35" stroke-width="1.5"/><circle cx="640" cy="727.6" r="3.5" fill="#272d28"/>
+<line x1="628.5999999999999" y1="727.6" x2="626.2" y2="727.6" stroke="#6b3b31" stroke-width="2" stroke-dasharray="3 2"/><circle cx="628.5999999999999" cy="727.6" r="4" fill="#fff" stroke="#6b3b31" stroke-width="2"/>
+<text x="648" y="719.6" font-size="11" font-family="sans-serif" font-weight="700" fill="#26362e">EV-B03 Market Hall</text>
+<polygon points="511.42943725152287,770.3029437251522 530.0970562748478,788.9705627484772 545.3705627484771,773.6970562748477 526.7029437251522,755.0294372515228" fill="#b85e45" fill-opacity=".72" stroke="#493e35" stroke-width="1.5"/><circle cx="528.4" cy="772" r="3.5" fill="#272d28"/>
+<line x1="536.4639999999999" y1="763.9359999999999" x2="538.156" y2="762.244" stroke="#6b3b31" stroke-width="2" stroke-dasharray="3 2"/><circle cx="536.4639999999999" cy="763.9359999999999" r="4" fill="#fff" stroke="#6b3b31" stroke-width="2"/>
+<text x="536.4" y="764" font-size="11" font-family="sans-serif" font-weight="700" fill="#26362e">EV-B04 Community Library</text>
+<polygon points="595.96,716.8 595.96,714.4 595.24,714.4 595.24,716.8" fill="#7d8b75" fill-opacity=".72" stroke="#493e35" stroke-width="1.5"/><circle cx="595.5999999999999" cy="715.6" r="3.5" fill="#272d28"/>
+<text x="603.5999999999999" y="707.6" font-size="11" font-family="sans-serif" font-weight="700" fill="#26362e">EV-B05 Noticeboard</text>
+<polygon points="401.6970562748477,501.3323809766751 381.33238097667515,521.6970562748477 398.30294372515226,538.6676190233248 418.66761902332485,518.3029437251523" fill="#b85e45" fill-opacity=".72" stroke="#493e35" stroke-width="1.5"/><circle cx="400" cy="520" r="3.5" fill="#272d28"/>
+<line x1="408.904" y1="528.904" x2="410.608" y2="530.608" stroke="#6b3b31" stroke-width="2" stroke-dasharray="3 2"/><circle cx="408.904" cy="528.904" r="4" fill="#fff" stroke="#6b3b31" stroke-width="2"/>
+<text x="382" y="502" font-size="11" font-family="sans-serif" font-weight="700" fill="#26362e">EV-B06 Cassidy's House</text>
+<polygon points="317.2,892 317.2,916 338.79999999999995,916 338.79999999999995,892" fill="#b85e45" fill-opacity=".72" stroke="#493e35" stroke-width="1.5"/><circle cx="328" cy="904" r="3.5" fill="#272d28"/>
+<line x1="339.4" y1="904" x2="341.79999999999995" y2="904" stroke="#6b3b31" stroke-width="2" stroke-dasharray="3 2"/><circle cx="339.4" cy="904" r="4" fill="#fff" stroke="#6b3b31" stroke-width="2"/>
+<text x="316" y="924" font-size="11" font-family="sans-serif" font-weight="700" fill="#26362e">EV-B07 Learner Starter Home</text>
+<polygon points="881.1999999999999,900.4 881.1999999999999,859.6 854.8,859.6 854.8,900.4" fill="#b85e45" fill-opacity=".72" stroke="#493e35" stroke-width="1.5"/><circle cx="868" cy="880" r="3.5" fill="#272d28"/>
+<line x1="854.1999999999999" y1="880" x2="851.8" y2="880" stroke="#6b3b31" stroke-width="2" stroke-dasharray="3 2"/><circle cx="854.1999999999999" cy="880" r="4" fill="#fff" stroke="#6b3b31" stroke-width="2"/>
+<text x="880" y="862" font-size="11" font-family="sans-serif" font-weight="700" fill="#26362e">EV-B08 Station Building</text>
+<polygon points="802,707.1999999999999 802,692.8 790,692.8 790,707.1999999999999" fill="#7d8b75" fill-opacity=".72" stroke="#493e35" stroke-width="1.5"/><circle cx="796" cy="700" r="3.5" fill="#272d28"/>
+<text x="804" y="692" font-size="11" font-family="sans-serif" font-weight="700" fill="#26362e">EV-B09 Garden Pavilion</text>
+<polygon points="280.84852813742384,236.3632467631852 272.3632467631853,244.84852813742384 279.15147186257616,251.63675323681477 287.6367532368147,243.15147186257613" fill="#7d8b75" fill-opacity=".72" stroke="#493e35" stroke-width="1.5"/><circle cx="280" cy="244" r="3.5" fill="#272d28"/>
+<text x="288" y="236" font-size="11" font-family="sans-serif" font-weight="700" fill="#26362e">EV-B10 Forest Lookout Shelter</text>
+<circle cx="328" cy="904" r="3.5" fill="#fff" stroke="#986b3d" stroke-width="1.5"/>
+<circle cx="412" cy="832" r="3.5" fill="#fff" stroke="#986b3d" stroke-width="1.5"/>
+<circle cx="490" cy="760" r="3.5" fill="#fff" stroke="#986b3d" stroke-width="1.5"/>
+<circle cx="574" cy="706" r="3.5" fill="#fff" stroke="#986b3d" stroke-width="1.5"/>
+<circle cx="652" cy="676" r="3.5" fill="#fff" stroke="#986b3d" stroke-width="1.5"/>
+<circle cx="700" cy="640" r="3.5" fill="#fff" stroke="#986b3d" stroke-width="1.5"/>
+<circle cx="748" cy="700" r="3.5" fill="#fff" stroke="#986b3d" stroke-width="1.5"/>
+<circle cx="796" cy="784" r="3.5" fill="#fff" stroke="#986b3d" stroke-width="1.5"/>
+<circle cx="772" cy="892" r="3.5" fill="#fff" stroke="#986b3d" stroke-width="1.5"/>
+<circle cx="820" cy="916" r="3.5" fill="#fff" stroke="#986b3d" stroke-width="1.5"/>
+<circle cx="868" cy="880" r="3.5" fill="#fff" stroke="#986b3d" stroke-width="1.5"/>
+<circle cx="520" cy="640" r="3.5" fill="#fff" stroke="#986b3d" stroke-width="1.5"/>
+<circle cx="460" cy="580" r="3.5" fill="#fff" stroke="#986b3d" stroke-width="1.5"/>
+<circle cx="364" cy="442" r="3.5" fill="#fff" stroke="#986b3d" stroke-width="1.5"/>
+<circle cx="310" cy="346" r="3.5" fill="#fff" stroke="#986b3d" stroke-width="1.5"/>
+<circle cx="280" cy="244" r="3.5" fill="#fff" stroke="#986b3d" stroke-width="1.5"/>
+<circle cx="400" cy="286" r="3.5" fill="#fff" stroke="#986b3d" stroke-width="1.5"/>
+<circle cx="574" cy="706" r="7" fill="#f4c65c" stroke="#765d27" stroke-width="2"/><text x="584" y="694" font-size="13" font-family="sans-serif" font-weight="700" fill="#473b20">Village Square (0,0)</text>
+<g font-family="sans-serif" font-size="13" fill="#35483b"><rect x="990" y="155" width="285" height="390" rx="14" fill="#fffdf5" stroke="#c9d1c2"/><text x="1015" y="190" font-size="18" font-weight="700">MAP KEY</text><line x1="1015" y1="220" x2="1070" y2="220" stroke="#4d9da9" stroke-width="10"/><text x="1085" y="225">River centreline</text><line x1="1015" y1="255" x2="1070" y2="255" stroke="#b17b43" stroke-width="7"/><text x="1085" y="260">Primary walking route</text><line x1="1015" y1="290" x2="1070" y2="290" stroke="#8a7551" stroke-width="4" stroke-dasharray="10 7"/><text x="1085" y="295">Secondary route</text><rect x="1015" y="315" width="28" height="18" fill="#b85e45"/><text x="1085" y="330">Enclosed building</text><rect x="1015" y="350" width="28" height="18" fill="#7d8b75"/><text x="1085" y="365">Open / exterior structure</text><circle cx="1029" cy="395" r="5" fill="#fff" stroke="#6b3b31" stroke-width="2"/><text x="1085" y="400">Door / approach marker</text><rect x="1015" y="420" width="28" height="18" fill="#d8d0b6" stroke="#83927e" stroke-dasharray="5 3"/><text x="1085" y="435">District envelope</text><text x="1015" y="480" font-size="12">Grid: 50 m major squares</text><text x="1015" y="502" font-size="12">Building pivots: black dots</text><text x="1015" y="524" font-size="12">Bridge bars cross channel</text></g>
+<text x="55" y="1340" font-family="sans-serif" font-size="14" font-weight="700" fill="#293b30">IMPORTANT DESIGN NOTES</text><text x="55" y="1368" font-family="sans-serif" font-size="12" fill="#4e5e53">1. This is a coordinate overlay, not a surveyed terrain or bank-edge map.</text><text x="55" y="1390" font-family="sans-serif" font-size="12" fill="#4e5e53">2. District rectangles are planning envelopes; actual boundaries follow terrain, paths and ecology.</text><text x="55" y="1412" font-family="sans-serif" font-size="12" fill="#4e5e53">3. River curve is schematic interpolation through control anchors; channel width and bridge spans remain unvalidated.</text><text x="55" y="1434" font-family="sans-serif" font-size="12" fill="#4e5e53">4. Dashed entrance spurs are local door approaches only; final access paths and accessible gradients require greybox testing.</text></svg>
