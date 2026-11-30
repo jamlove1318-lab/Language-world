@@ -158,3 +158,48 @@ Do not silently overwrite earlier planning data. Record superseded values and ra
 This brief strengthens the accepted emotional and visual direction. It does not individually approve any new landmark, exact geography, architecture, object, coordinate, asset, cinematic or production budget. The generated concept image remains a mood reference, not a coordinate-accurate scene.
 
 **No Unity project, application code, production assets or prototype is authorized by this document.** The next work is visual composition and geography redesign, followed by controlled spatial reconciliation and product-owner review.
+
+
+## 13. Non-negotiable 360-degree world continuity
+
+Emerald Valley is a continuous, physically explorable 360-degree world presented in landscape orientation. It is not a fixed portrait scene, a one-way side-scrolling backdrop, a single forward-facing panorama or a collection of disconnected screens disguised as a map.
+
+### Learner freedom and spatial continuity
+
+- The learner can move forward, backward and laterally, turn around, change direction, follow branching paths, circle buildings and return along the same route.
+- The learner can look around the complete surrounding environment. Camera orbit/look controls are distinct from character movement; rotating the camera must not rotate, rearrange or redefine the geography.
+- Buildings and landmarks must be designed as complete forms, with believable backs, sides, roofs, foundations and surroundings—not just attractive front-facing façades.
+- Paths must connect as a coherent navigable network. Junctions, loops, crossings and return routes should make sense when approached from either direction.
+- The landscape must remain visually composed from multiple headings and elevations. Do not rely on a single hero camera angle to hide unfinished terrain, empty backsides or disconnected scenery.
+- The first cinematic panorama is an introduction to the world. When control is handed to the learner, they can turn away from the initial view and explore the environment behind and around the arrival point.
+- Returning to a location should preserve meaningful world state and allow the learner to approach it from a different direction.
+
+### Landscape orientation and camera behaviour
+
+Landscape is the default orientation for free-roam world exploration, outdoor navigation and physical building exploration. The camera should support a comfortable third-person follow view with user-controlled orbit, appropriate indoor framing, camera collision/occlusion handling and accessible sensitivity/control alternatives. Cinematic camera moves may temporarily guide attention, but they must not redefine the world as a fixed view. Structured portrait learning remains a separate presentation mode; it does not turn the explorable world into a portrait-only environment.
+
+### 360-degree composition review
+
+The art and level-design review must inspect the world from a full set of headings and practical viewpoints, not just the opening panorama. Review:
+- the arrival view and a complete turn from the arrival point;
+- every side and rear elevation of major buildings;
+- the square and village streets when approached from all connected routes;
+- both riverbanks, bridge approaches and the views across and along the river;
+- the station from its approach, platform, rear and departure routes;
+- paths behind landmarks, around gardens and through forest clearings;
+- sightlines and navigation at different elevations, indoors and outdoors.
+
+A location is not considered compositionally complete until its surrounding space works in all directions and its paths connect meaningfully.
+
+### Acceptance tests
+
+1. Spawn at the arrival point and rotate the camera through a full 360 degrees without losing orientation or encountering unfinished presentation.
+2. Move in every available direction and turn the character independently of camera orbit.
+3. Walk around a complete building and inspect front, sides and rear.
+4. Follow a route, take a branch, turn back and return without artificial dead ends unless the dead end is an intentional authored destination.
+5. Cross the river using connected crossings and explore both banks.
+6. Enter and leave a building while preserving indoor/outdoor continuity and correct facing.
+7. Pause, resume and re-enter the world with location, facing, camera and durable world state restored appropriately.
+8. Repeat the exploration on supported Android devices with acceptable control response, camera stability and performance.
+
+This 360-degree continuity is a product-level requirement for Emerald Valley and future explorable language-world locations. It must inform composition, terrain, architecture, route design, camera, streaming and testing from the beginning.
