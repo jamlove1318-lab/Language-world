@@ -116,3 +116,7 @@ All language worlds combine carefully researched real places with original ficti
 
 The follow-on [Emerald Valley Overhead Blockout](docs/EMERALD_VALLEY_OVERHEAD_BLOCKOUT.md) turns that proposal into a relative overhead arrangement, river/terrain concept, route hierarchy, district adjacencies, landmark tests and greybox validation sequence. It remains a review draft, not an approved map.
 
+
+## World navigation, orientation and coordinates
+
+The [Emerald Valley Coordinate Layout and Dual-Orientation Experience](docs/EMERALD_VALLEY_COORDINATE_AND_ORIENTATION_PLAN.md) proposes landscape for 360-degree physical world exploration and portrait for focused learning, with deliberate transitions that preserve the learner's world location and state. It also introduces a provisional metric coordinate system and placement anchors for districts, buildings, candidate home plots, river, bridges and paths. All coordinates remain draft greybox values pending terrain, traversal, accessibility and Android testing.
