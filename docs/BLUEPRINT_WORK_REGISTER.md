@@ -443,3 +443,14 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [ ] Review the redesigned composition with the product owner and graphics designer; validate a representative visual slice on Android before production commitment.
 
 **Direction change:** The overhead map is a coordination artifact, not a beauty benchmark. Previous no-overlap and spatial checks apply only to the old provisional geometry. No Unity project, application code, production asset or prototype is authorized.
+
+
+## 360-degree landscape continuity checkpoint
+
+- [x] Record continuous 360-degree free-roam exploration as a foundational Emerald Valley requirement.
+- [x] Clarify that landscape is the default for world exploration; portrait is reserved for focused structured learning.
+- [x] Specify independent camera orbit and character movement, all-direction navigation, complete building forms, connected return routes and multi-heading composition review.
+- [ ] Include full-turn, all-direction, building-circumnavigation, route-return, riverbank and indoor/outdoor continuity tests in the revised landscape composition and Android prototype plan.
+- [ ] Review every major vista and landmark from multiple headings/elevations; do not approve a location from its hero angle alone.
+
+The opening panorama is an introduction, not a limit on the playable world. The 360-degree requirement applies to future explorable language-world locations as well.
