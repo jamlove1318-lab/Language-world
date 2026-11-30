@@ -856,3 +856,9 @@ This is a draft topology only. Exact dimensions, coordinates, river bends, terra
 A companion [Emerald Valley Overhead Blockout](EMERALD_VALLEY_OVERHEAD_BLOCKOUT.md) provides a conceptual overhead relationship diagram, provisional spatial proportions, river and terrain blockout logic, path hierarchy, plot/building zones and character-led traversal tests. It remains a relative layout proposal; no final coordinates, scale or production terrain are approved.
 
 
+
+## Dual-orientation experience and Emerald Valley coordinate plan
+
+The [Emerald Valley Coordinate Layout and Dual-Orientation Experience](EMERALD_VALLEY_COORDINATE_AND_ORIENTATION_PLAN.md) draft records the proposed presentation split: landscape for continuous physical world exploration and portrait for focused structured learning, with in-world learning retained in landscape where context matters. Orientation changes are presentation transitions; world position, camera state, activity state and durable progress must survive the handoff.
+
+The same document establishes a provisional world-space coordinate convention (X east/west, Y elevation, Z north/south; Village Square centre as origin; one Unity world unit equals one metre for the greybox) and initial anchor coordinates for districts, landmarks, public buildings, Cassidy's Lane, candidate learner plots, river control points, bridges and traversal paths. These values are explicitly proposed greybox anchors, not approved final placements. Terrain shaping, route/accessibility review, Android traversal tests and product-owner approval remain required.
