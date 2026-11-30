@@ -905,3 +905,9 @@ See [Emerald Valley Visual Direction](EMERALD_VALLEY_VISUAL_DIRECTION.md) for th
 The coordinate, terrain, building-placement and route registers have been cross-checked. The earlier terrain topology used river and bridge candidates that conflict with the later coordinate plan. The later coordinate plan and route manifest are now the provisional working baseline; the terrain topology includes an explicit addendum marking its older river/bridge anchors as superseded.
 
 See [Emerald Valley Spatial Reconciliation QA](EMERALD_VALLEY_SPATIAL_RECONCILIATION_QA.md) for the conflict record, entrance-to-path spur requirements, bridge checks, unresolved loops and pre-greybox exit criteria. This is design reconciliation only. All spatial coordinates remain provisional, and implementation remains unauthorized.
+
+
+## Coordinate-based overhead spatial map
+A scalable SVG overhead map has been generated from the current proposed district, building-placement and route registers. It shows district envelopes, rotated building footprint estimates, pivots, entrance/approach markers, the schematic river spline, proposed bridge centres, walking-route lines and a coordinate grid. See [Emerald Valley Overhead Spatial Map](EMERALD_VALLEY_OVERHEAD_SPATIAL_MAP.md) and [SVG map](EMERALD_VALLEY_OVERHEAD_SPATIAL_MAP.svg).
+
+The map is a review and coordination aid, not a terrain render or proof of physical connectivity. It intentionally preserves unresolved route gaps and provisional geometry. Changes must be made in the source coordinate/placement/route registers and then reflected in a regenerated map. Unity implementation remains unauthorized.
