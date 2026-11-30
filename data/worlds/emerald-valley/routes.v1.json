@@ -1,0 +1,355 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentStatus": "proposed_route_greybox_data",
+  "worldId": "emerald_valley",
+  "coordinateSystem": {
+    "units": "metres",
+    "xAxis": "east_positive",
+    "yAxis": "elevation",
+    "zAxis": "north_positive",
+    "origin": "Village Square centre (0,0,0)"
+  },
+  "rules": [
+    "All centre-lines and widths are provisional planning geometry, not a finished road spline or validated navigation mesh.",
+    "A route must be traversable in both directions unless explicitly authored as a one-way cinematic/transport sequence with a fair return path.",
+    "Essential destinations require an accessible route alternative; exact gradient and width standards remain to be selected and tested.",
+    "River crossings are valid only after bridge deck, both bank approaches, railings, collision and navigation connectivity are tested together.",
+    "Do not infer a closed loop where a return connection is still marked proposed_or_unverified.",
+    "Route coordinates must be reconciled with terrain, building footprints, entrance clearances and camera sightlines."
+  ],
+  "nodes": [
+    {
+      "id": "EV-P01",
+      "position": {
+        "x": -205,
+        "y": -3,
+        "z": -165
+      },
+      "label": "Learner home approach",
+      "status": "proposed"
+    },
+    {
+      "id": "EV-P02",
+      "position": {
+        "x": -135,
+        "y": -2,
+        "z": -105
+      },
+      "label": "Meadow north-east path",
+      "status": "proposed"
+    },
+    {
+      "id": "EV-P03",
+      "position": {
+        "x": -70,
+        "y": -1,
+        "z": -45
+      },
+      "label": "South-west village entry",
+      "status": "proposed"
+    },
+    {
+      "id": "EV-P04",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "label": "Village Square",
+      "status": "proposed"
+    },
+    {
+      "id": "EV-P05",
+      "position": {
+        "x": 65,
+        "y": -2,
+        "z": 25
+      },
+      "label": "East village path",
+      "status": "proposed"
+    },
+    {
+      "id": "EV-P06",
+      "position": {
+        "x": 105,
+        "y": -2,
+        "z": 55
+      },
+      "label": "Village Bridge",
+      "status": "proposed"
+    },
+    {
+      "id": "EV-P07",
+      "position": {
+        "x": 145,
+        "y": -5,
+        "z": 5
+      },
+      "label": "River Gardens north path",
+      "status": "proposed"
+    },
+    {
+      "id": "EV-P08",
+      "position": {
+        "x": 185,
+        "y": -6,
+        "z": -65
+      },
+      "label": "Garden route",
+      "status": "proposed"
+    },
+    {
+      "id": "EV-P09",
+      "position": {
+        "x": 165,
+        "y": -8,
+        "z": -155
+      },
+      "label": "Garden Footbridge",
+      "status": "proposed"
+    },
+    {
+      "id": "EV-P10",
+      "position": {
+        "x": 205,
+        "y": -5,
+        "z": -175
+      },
+      "label": "Station approach path",
+      "status": "proposed"
+    },
+    {
+      "id": "EV-P11",
+      "position": {
+        "x": 245,
+        "y": -4,
+        "z": -145
+      },
+      "label": "Station forecourt",
+      "status": "proposed"
+    },
+    {
+      "id": "EV-W01",
+      "position": {
+        "x": -45,
+        "y": 0,
+        "z": 55
+      },
+      "label": "Square north-west approach",
+      "status": "proposed"
+    },
+    {
+      "id": "EV-W02",
+      "position": {
+        "x": -95,
+        "y": 1,
+        "z": 105
+      },
+      "label": "Cassidy Lane junction",
+      "status": "proposed"
+    },
+    {
+      "id": "EV-W03",
+      "position": {
+        "x": -175,
+        "y": 8,
+        "z": 220
+      },
+      "label": "Forest Edge trailhead",
+      "status": "proposed"
+    },
+    {
+      "id": "EV-W04",
+      "position": {
+        "x": -220,
+        "y": 25,
+        "z": 300
+      },
+      "label": "Lower woodland bend",
+      "status": "proposed"
+    },
+    {
+      "id": "EV-W05",
+      "position": {
+        "x": -245,
+        "y": 48,
+        "z": 385
+      },
+      "label": "Emerald Rise lookout",
+      "status": "proposed"
+    },
+    {
+      "id": "EV-W06",
+      "position": {
+        "x": -145,
+        "y": 38,
+        "z": 350
+      },
+      "label": "Alternate ridge return route",
+      "status": "proposed"
+    }
+  ],
+  "paths": [
+    {
+      "id": "EV-RT-01",
+      "name": "Home Meadow to Station",
+      "purpose": "Primary accessible community/transport route",
+      "nodeIds": [
+        "EV-P01",
+        "EV-P02",
+        "EV-P03",
+        "EV-P04",
+        "EV-P05",
+        "EV-P06",
+        "EV-P07",
+        "EV-P08",
+        "EV-P09",
+        "EV-P10",
+        "EV-P11"
+      ],
+      "surface": "mixed_compacted_path_and_paved_square",
+      "targetClearWidthM": 4,
+      "minimumPinchPointsM": "TBD_accessibility_review",
+      "slopePolicy": "avoid_essential_stairs; accessible_alternative_required; numeric_limits_TBD",
+      "crossings": [
+        "EV-X01",
+        "EV-X02"
+      ],
+      "connections": [
+        "EV-B07",
+        "EV-B01",
+        "EV-B02",
+        "EV-B03",
+        "EV-B04",
+        "EV-B08"
+      ],
+      "status": "proposed_continuous_route"
+    },
+    {
+      "id": "EV-RT-02",
+      "name": "Village to Forest and Emerald Rise",
+      "purpose": "Quiet woodland exploration route",
+      "nodeIds": [
+        "EV-W01",
+        "EV-W02",
+        "EV-W03",
+        "EV-W04",
+        "EV-W05",
+        "EV-W06"
+      ],
+      "surface": "compacted_earth_and_stone",
+      "targetClearWidthM": 2.5,
+      "slopePolicy": "provide_lower_gradient_return_or_alternate_route; steep_sections_not_essential",
+      "crossings": [],
+      "connections": [
+        "EV-B06"
+      ],
+      "status": "proposed_route_with_return_connection_to_be_verified",
+      "returnConnection": "EV-W06 must reconnect to EV-W02 or another validated valley path; current point sequence does not prove loop closure."
+    },
+    {
+      "id": "EV-RT-03",
+      "name": "Village Square to Cassidy's Lane",
+      "purpose": "Residential and character-home connection",
+      "nodeIds": [
+        "EV-P04",
+        "EV-W01",
+        "EV-W02"
+      ],
+      "surface": "paved_lane_transition_to_compacted_path",
+      "targetClearWidthM": 3,
+      "slopePolicy": "accessible_route_required",
+      "crossings": [],
+      "connections": [
+        "EV-B06"
+      ],
+      "status": "proposed"
+    },
+    {
+      "id": "EV-RT-04",
+      "name": "Village Bridge to River Gardens",
+      "purpose": "Waterside exploration and garden access",
+      "nodeIds": [
+        "EV-P05",
+        "EV-P06",
+        "EV-P07",
+        "EV-P08",
+        "EV-P09"
+      ],
+      "surface": "paved_path_and_bridge_deck",
+      "targetClearWidthM": 3,
+      "slopePolicy": "bridge ramps and bank approaches must be accessible; no abrupt steps",
+      "crossings": [
+        "EV-X01",
+        "EV-X02"
+      ],
+      "connections": [
+        "EV-B09"
+      ],
+      "status": "proposed_waterside_route"
+    },
+    {
+      "id": "EV-RT-05",
+      "name": "Waterside Return Connection",
+      "purpose": "Complete the waterside loop without retracing the same bank",
+      "nodeIds": [],
+      "surface": "TBD",
+      "targetClearWidthM": 2.5,
+      "slopePolicy": "accessible_alternative_required",
+      "crossings": [],
+      "connections": [
+        "EV-P04"
+      ],
+      "status": "unresolved_route_gap",
+      "notes": "Do not mark the waterside route as a closed loop until the terrain greybox identifies a safe, connected return path to Village Square."
+    }
+  ],
+  "crossings": [
+    {
+      "id": "EV-X01",
+      "name": "Village Bridge",
+      "position": {
+        "x": 105,
+        "y": -2,
+        "z": 55
+      },
+      "riverLink": "EV-R07",
+      "connects": [
+        "EV-P05",
+        "EV-P06",
+        "EV-P07"
+      ],
+      "requirements": [
+        "deck_height_matches_both_banks",
+        "approach_ramps",
+        "solid_railings_where_needed",
+        "walkable_collision",
+        "camera_clearance",
+        "bidirectional_navigation"
+      ]
+    },
+    {
+      "id": "EV-X02",
+      "name": "Garden Footbridge",
+      "position": {
+        "x": 165,
+        "y": -8,
+        "z": -155
+      },
+      "riverLink": "EV-R09",
+      "connects": [
+        "EV-P08",
+        "EV-P09",
+        "EV-P10"
+      ],
+      "requirements": [
+        "deck_height_matches_both_banks",
+        "approach_ramps",
+        "solid_railings_where_needed",
+        "walkable_collision",
+        "camera_clearance",
+        "bidirectional_navigation"
+      ]
+    }
+  ]
+}
