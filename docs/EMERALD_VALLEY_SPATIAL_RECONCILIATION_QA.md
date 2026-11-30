@@ -100,3 +100,19 @@ Spatial planning is ready for the first Unity greybox only when:
 - Coordinate, terrain, placement and route registers agree on stable IDs and locations.
 
 **Implementation status:** Not authorized by this document. This is pre-greybox design reconciliation only.
+
+
+## 8. Preliminary plan-view footprint check
+
+A geometric check was run against the ten registered building rectangles using their current pivot, width, depth and yaw values.
+
+**Result:** no pairwise overlap was detected among the ten rotated rectangular building footprints in the current placement manifest.
+
+This is a narrow 2D plan-view result only. It does **not** prove:
+- that buildings sit on suitable terrain or share compatible ground elevations;
+- that the approach paths, door swings, outdoor seating, station platforms or train envelope are clear;
+- that the river floodplain or protected landscape is respected;
+- that the building footprint dimensions match the eventual art assets;
+- that the route graph or entrance spurs are physically connected.
+
+The SVG map now makes these footprints and their pivots visible together with the current route and river proposals. Treat the no-overlap result as an early warning check, not a placement approval.
