@@ -365,3 +365,12 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [ ] Create a terrain-only greybox and test downhill flow, floodplain separation, two-way traversal, accessible routes, camera collision and physical Android performance.
 - [ ] Reconcile terrain results with district/building footprints and publish revised coordinate anchors only after review.
 - [ ] Keep production terrain and implementation blocked pending product-owner approval and the Android proof gate.
+
+
+## Emerald Valley visual direction checkpoint
+
+- [x] Draft `EMERALD_VALLEY_VISUAL_DIRECTION.md` to define first-impression goals, visual identity, composition, landmark hierarchy, environmental storytelling, architecture, lighting, camera, reveal sequence and Android validation.
+- [ ] Review and approve art direction, architecture language, palette, vegetation, lighting and camera identity with the product owner and graphics designer.
+- [ ] Reconcile the visual composition with reviewed terrain topology and coordinate placements.
+- [ ] Produce an actual Unity greybox screenshot and validate the visual target on representative Android hardware.
+- [ ] Keep generated images as mood references only; do not treat them as production assets or exact coordinate maps.
