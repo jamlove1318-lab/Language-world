@@ -1,0 +1,218 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "proposed_greybox_build_manifest",
+  "worldId": "emerald_valley",
+  "engineDirection": {
+    "engine": "Unity 6 Personal",
+    "renderPipeline": "URP",
+    "platformPriority": [
+      "Android"
+    ],
+    "productionLock": "pending_physical_device_proof"
+  },
+  "sourceData": [
+    "data/worlds/emerald-valley/placements.v1.json",
+    "data/worlds/emerald-valley/routes.v1.json"
+  ],
+  "scenes": [
+    {
+      "id": "EV-SC-BOOT",
+      "name": "Bootstrap",
+      "kind": "persistent_app",
+      "required": true,
+      "systems": [
+        "app_state",
+        "orientation_coordinator",
+        "save_restore",
+        "content_registry"
+      ]
+    },
+    {
+      "id": "EV-SC-WORLD",
+      "name": "Emerald Valley World",
+      "kind": "world_scene_or_additive_root",
+      "required": true,
+      "systems": [
+        "terrain",
+        "river",
+        "lighting",
+        "navigation",
+        "districts",
+        "buildings",
+        "actors",
+        "interactables",
+        "audio"
+      ]
+    },
+    {
+      "id": "EV-SC-LEARN",
+      "name": "Portrait Learning Host",
+      "kind": "activity_scene_or_overlay",
+      "required": true,
+      "systems": [
+        "lesson_host",
+        "reading_audio",
+        "activity_ui",
+        "orientation_handoff"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "id": "EV-G0",
+      "name": "Project and device baseline",
+      "dependsOn": [],
+      "deliverables": [
+        "clean_urp_project",
+        "version_control_conventions",
+        "android_orientation_smoke_test"
+      ],
+      "exitGate": "Build launches on agreed Android test devices; orientation handoff verified."
+    },
+    {
+      "id": "EV-G1",
+      "name": "Terrain and hydrology",
+      "dependsOn": [
+        "EV-G0"
+      ],
+      "deliverables": [
+        "valley_terrain_blockout",
+        "central_terrace",
+        "river_channel_and_banks",
+        "district_envelopes"
+      ],
+      "exitGate": "Coherent walkable terrain and downhill river greybox; district pads outside flood channel."
+    },
+    {
+      "id": "EV-G2",
+      "name": "Route skeleton",
+      "dependsOn": [
+        "EV-G1"
+      ],
+      "deliverables": [
+        "primary_route_EV-RT-01",
+        "village_bridge_EV-X01",
+        "route_collision_and_navigation"
+      ],
+      "exitGate": "Primary route and bridge traversable both directions."
+    },
+    {
+      "id": "EV-G3",
+      "name": "Building shells",
+      "dependsOn": [
+        "EV-G2"
+      ],
+      "deliverables": [
+        "selected_building_footprints",
+        "solid_exteriors",
+        "real_doorway_openings"
+      ],
+      "exitGate": "Exterior walkaround and collision tests pass."
+    },
+    {
+      "id": "EV-G4",
+      "name": "First complete interior",
+      "dependsOn": [
+        "EV-G3"
+      ],
+      "deliverables": [
+        "bakery_or_library_interior",
+        "stateful_door",
+        "connected_room_navigation",
+        "interactable_object"
+      ],
+      "exitGate": "Exterior-interior-exterior route passes without clipping or state loss."
+    },
+    {
+      "id": "EV-G5",
+      "name": "Player and camera",
+      "dependsOn": [
+        "EV-G4"
+      ],
+      "deliverables": [
+        "third_person_controller",
+        "orbit_camera",
+        "camera_collision",
+        "accessibility_controls"
+      ],
+      "exitGate": "Comfortable traversal and camera behaviour on target Android devices."
+    },
+    {
+      "id": "EV-G6",
+      "name": "Dual-orientation handoff",
+      "dependsOn": [
+        "EV-G5"
+      ],
+      "deliverables": [
+        "landscape_world_mode",
+        "portrait_learning_mode",
+        "state_preserving_round_trip"
+      ],
+      "exitGate": "Landscape-portrait-landscape round trip preserves exact world state."
+    },
+    {
+      "id": "EV-G7",
+      "name": "Atmosphere and selective polish",
+      "dependsOn": [
+        "EV-G6"
+      ],
+      "deliverables": [
+        "cohesive_materials",
+        "landmark_readability",
+        "limited_ambient_life",
+        "soundscape_stub"
+      ],
+      "exitGate": "Small polished slice reads clearly and feels coherent."
+    },
+    {
+      "id": "EV-G8",
+      "name": "Android proof",
+      "dependsOn": [
+        "EV-G7"
+      ],
+      "deliverables": [
+        "device_profile_report",
+        "thermal_memory_frame_time_results",
+        "stability_and_recovery_report"
+      ],
+      "exitGate": "Approved device-specific budgets met with recorded evidence."
+    }
+  ],
+  "firstPlayableSlice": {
+    "spawnNode": "EV-P04",
+    "routeId": "EV-RT-01",
+    "testBuildingCandidates": [
+      "EV-B01",
+      "EV-B04"
+    ],
+    "bridgeCandidate": "EV-X01",
+    "interiorMinimumRooms": 2,
+    "portraitReturnMustRestore": [
+      "world_position",
+      "facing",
+      "camera_state",
+      "nearby_interaction_state",
+      "pending_world_events"
+    ]
+  },
+  "deferred": [
+    "full_valley_final_art",
+    "all_building_interiors",
+    "all_residents_and_wildlife",
+    "full_world_simulation",
+    "french_world",
+    "inter_world_travel",
+    "multiplayer",
+    "final_voice_and_cinematics"
+  ],
+  "approval": {
+    "implementationAuthorized": false,
+    "requiredBeforeBuild": [
+      "master_blueprint_review",
+      "world_geometry_review",
+      "android_device_matrix",
+      "accessibility_control_decisions",
+      "first_interior_selection"
+    ]
+  }
+}
