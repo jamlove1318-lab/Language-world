@@ -899,3 +899,9 @@ This dataset is a greybox planning aid, not a production map. All footprints, en
 The product owner has accepted the overall visual feeling of the Emerald Valley concept image as the initial art-direction baseline: warm, colourful, premium stylized storybook presentation; a lively village; a winding river and gardens; surrounding forest and mountain scenery; and a strong sense of discovery. This approval is intentionally at the level of overall look and feeling, not every object or decorative feature in the image.
 
 See [Emerald Valley Visual Direction](EMERALD_VALLEY_VISUAL_DIRECTION.md) for the accepted baseline, constraints and controlled expansion principle. The concept image does not override coordinate, terrain, placement or route data. Waterfalls, balloons, windmills, exact architecture and other image-specific details remain unapproved until separately reconciled. The first build should establish a coherent polished village slice, then expand in stages. This visual approval does not approve the full Master Blueprint or authorize implementation.
+
+
+## Emerald Valley spatial reconciliation and pre-greybox QA
+The coordinate, terrain, building-placement and route registers have been cross-checked. The earlier terrain topology used river and bridge candidates that conflict with the later coordinate plan. The later coordinate plan and route manifest are now the provisional working baseline; the terrain topology includes an explicit addendum marking its older river/bridge anchors as superseded.
+
+See [Emerald Valley Spatial Reconciliation QA](EMERALD_VALLEY_SPATIAL_RECONCILIATION_QA.md) for the conflict record, entrance-to-path spur requirements, bridge checks, unresolved loops and pre-greybox exit criteria. This is design reconciliation only. All spatial coordinates remain provisional, and implementation remains unauthorized.
