@@ -911,3 +911,7 @@ See [Emerald Valley Spatial Reconciliation QA](EMERALD_VALLEY_SPATIAL_RECONCILIA
 A scalable SVG overhead map has been generated from the current proposed district, building-placement and route registers. It shows district envelopes, rotated building footprint estimates, pivots, entrance/approach markers, the schematic river spline, proposed bridge centres, walking-route lines and a coordinate grid. See [Emerald Valley Overhead Spatial Map](EMERALD_VALLEY_OVERHEAD_SPATIAL_MAP.md) and [SVG map](EMERALD_VALLEY_OVERHEAD_SPATIAL_MAP.svg).
 
 The map is a review and coordination aid, not a terrain render or proof of physical connectivity. It intentionally preserves unresolved route gaps and provisional geometry. Changes must be made in the source coordinate/placement/route registers and then reflected in a regenerated map. Unity implementation remains unauthorized.
+
+
+### Preliminary footprint geometry check
+The ten current rotated rectangular building footprints were checked pairwise in plan view; no pairwise overlap was detected. This does not validate terrain fit, route clearance, door swings, outdoor seating, platforms, floodplain separation or final art dimensions. See Section 8 of [Spatial Reconciliation QA](EMERALD_VALLEY_SPATIAL_RECONCILIATION_QA.md).
