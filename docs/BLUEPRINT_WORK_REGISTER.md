@@ -400,3 +400,11 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [ ] Review the construction specification and approve the pre-implementation gate.
 - [ ] Select the first Android test device(s), accessibility control alternatives and first complete interior.
 - [ ] Only after approval, create the clean Unity 6 + URP project and implement Stage 0 onward.
+
+
+### Emerald Valley visual direction
+- [x] Product owner accepted the overall visual look and emotional direction of the generated concept as the initial baseline.
+- [x] Record controlled expansion: polish the first village slice, then expand districts, interiors, atmosphere and world detail gradually.
+- [x] Preserve the distinction between approved overall direction and unapproved image-specific details (e.g. waterfalls, balloons, windmills, exact architecture and geography).
+- [ ] Reconcile the accepted visual direction with a coordinate-accurate Unity greybox and artist handoff.
+- [ ] Validate the visual target on representative Android devices.
