@@ -880,3 +880,9 @@ The first district/building anchor points have been expanded into a provisional 
 - `../data/worlds/emerald-valley/placements.v1.json` contains stable placement IDs and structured transforms/entrances/path connections for the first ten landmarks and buildings.
 
 This dataset is a greybox planning aid, not a production map. All footprints, entrances, elevations and orientations require terrain/path conflict review and physical-device testing. A location marked fully explorable must have a complete solid exterior, a real stateful doorway, connected walkable interior and safe return path. Open market/shelter structures are explicitly not enclosed buildings.
+
+
+## Traversal and route network
+- [Emerald Valley Path Network and Traversal Register](EMERALD_VALLEY_PATH_NETWORK_AND_TRAVERSAL.md) defines the initial route families, node geometry, crossing requirements and accessibility/navigation acceptance.
+- `../data/worlds/emerald-valley/routes.v1.json` stores the provisional route nodes, path IDs and bridge connections.
+- The waterside return connection remains unresolved and must not be represented as a completed loop until validated in the terrain greybox.
