@@ -1,0 +1,768 @@
+{
+  "schemaVersion": "1.0.0",
+  "documentStatus": "proposed_greybox_authoring_data",
+  "worldId": "emerald_valley",
+  "coordinateSystem": {
+    "units": "metres",
+    "xAxis": "east_positive",
+    "yAxis": "elevation",
+    "zAxis": "north_positive",
+    "yawConvention": "0deg_faces_north_positive_z;90deg_faces_east_positive_x",
+    "origin": "Village Square centre (0,0,0)",
+    "positions": "local world-space; provisional"
+  },
+  "sourceDocuments": [
+    "docs/EMERALD_VALLEY_COORDINATE_AND_ORIENTATION_PLAN.md",
+    "docs/EMERALD_VALLEY_TERRAIN_AND_RIVER_TOPOLOGY.md"
+  ],
+  "rules": [
+    "All positions, dimensions, elevations and rotations are provisional greybox estimates, not surveyed or approved production placements.",
+    "Entrance coordinates are derived from each building pivot, yaw and local front offset; validate against the actual footprint and terrain mesh.",
+    "A location marked fully_explorable requires complete solid exterior geometry, a real doorway, walkable interior, room connectivity and a safe exit.",
+    "Open structures are walk-through spaces and must not be presented as enclosed enterable buildings.",
+    "Distant 2D and semi-distant 2.5D scenery must never advertise a fake accessible entrance.",
+    "Every asset must be replaceable without changing stable semantic IDs or domain state ownership."
+  ],
+  "placements": [
+    {
+      "id": "EV-B01",
+      "name": "Bakery",
+      "category": "community_building",
+      "worldId": "emerald_valley",
+      "districtId": "EV-D01",
+      "status": "proposed",
+      "transform": {
+        "position": {
+          "x": -42,
+          "y": 0,
+          "z": 28
+        },
+        "rotationEulerDeg": {
+          "x": 0,
+          "y": 135,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "pivot": "footprint_center_at_ground_contact"
+      },
+      "footprint": {
+        "shape": "rotated_rectangle",
+        "localWidthM": 18,
+        "localDepthM": 14,
+        "dimensionsStatus": "greybox_estimate"
+      },
+      "entrance": {
+        "id": "EV-DR-B01",
+        "position": {
+          "x": -36.7,
+          "y": 0,
+          "z": 22.7
+        },
+        "facingYawDeg": 135,
+        "approachPoint": {
+          "x": -35.28,
+          "y": 0,
+          "z": 21.28
+        },
+        "clearApproachWidthM": 3,
+        "threshold": "flush_or_accessible_ramped",
+        "doorStateModel": [
+          "closed",
+          "opening",
+          "open",
+          "closing",
+          "locked"
+        ],
+        "doorAnimationRequired": true
+      },
+      "access": {
+        "tier": "fully_explorable",
+        "interiorPlan": "bakery_shop_and_back_prep_room",
+        "accessibleRouteRequired": true
+      },
+      "physicality": {
+        "structureCollision": "solid_walls_roof_and_floor",
+        "doorwayCollision": "state_dependent_opening",
+        "interiorNavigation": "authored_walkable_volume",
+        "cameraPolicy": "camera_collision_and_room_aware_framing",
+        "collisionProfile": "building_full"
+      },
+      "presentation": {
+        "renderTier": "near_3d",
+        "assetManifestId": "TBD_REPLACEABLE_ASSET_MANIFEST",
+        "lightingProfile": "district_day_night_profile"
+      },
+      "connections": {
+        "pathIds": [
+          "EV-P03",
+          "EV-P04"
+        ],
+        "interactionIds": []
+      },
+      "notes": "Public shop; back room only if gameplay/content needs it."
+    },
+    {
+      "id": "EV-B02",
+      "name": "Cafe",
+      "category": "community_building",
+      "worldId": "emerald_valley",
+      "districtId": "EV-D01",
+      "status": "proposed",
+      "transform": {
+        "position": {
+          "x": 32,
+          "y": 0,
+          "z": 48
+        },
+        "rotationEulerDeg": {
+          "x": 0,
+          "y": 225,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "pivot": "footprint_center_at_ground_contact"
+      },
+      "footprint": {
+        "shape": "rotated_rectangle",
+        "localWidthM": 22,
+        "localDepthM": 18,
+        "dimensionsStatus": "greybox_estimate"
+      },
+      "entrance": {
+        "id": "EV-DR-B02",
+        "position": {
+          "x": 25.28,
+          "y": 0,
+          "z": 41.28
+        },
+        "facingYawDeg": 225,
+        "approachPoint": {
+          "x": 23.87,
+          "y": 0,
+          "z": 39.87
+        },
+        "clearApproachWidthM": 3,
+        "threshold": "flush_or_accessible_ramped",
+        "doorStateModel": [
+          "closed",
+          "opening",
+          "open",
+          "closing",
+          "locked"
+        ],
+        "doorAnimationRequired": true
+      },
+      "access": {
+        "tier": "fully_explorable",
+        "interiorPlan": "cafe_main_room_and_service_counter",
+        "accessibleRouteRequired": true
+      },
+      "physicality": {
+        "structureCollision": "solid_walls_roof_and_floor",
+        "doorwayCollision": "state_dependent_opening",
+        "interiorNavigation": "authored_walkable_volume",
+        "cameraPolicy": "camera_collision_and_room_aware_framing",
+        "collisionProfile": "building_full"
+      },
+      "presentation": {
+        "renderTier": "near_3d",
+        "assetManifestId": "TBD_REPLACEABLE_ASSET_MANIFEST",
+        "lightingProfile": "district_day_night_profile"
+      },
+      "connections": {
+        "pathIds": [
+          "EV-P04",
+          "EV-P05"
+        ],
+        "interactionIds": []
+      },
+      "notes": "Outdoor seating stays outside the clear pedestrian route."
+    },
+    {
+      "id": "EV-B03",
+      "name": "Market Hall",
+      "category": "community_building",
+      "worldId": "emerald_valley",
+      "districtId": "EV-D01",
+      "status": "proposed",
+      "transform": {
+        "position": {
+          "x": 55,
+          "y": -1,
+          "z": -18
+        },
+        "rotationEulerDeg": {
+          "x": 0,
+          "y": 270,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "pivot": "footprint_center_at_ground_contact"
+      },
+      "footprint": {
+        "shape": "rotated_rectangle",
+        "localWidthM": 26,
+        "localDepthM": 18,
+        "dimensionsStatus": "greybox_estimate"
+      },
+      "entrance": {
+        "id": "EV-DR-B03",
+        "position": {
+          "x": 45.5,
+          "y": -1,
+          "z": -18
+        },
+        "facingYawDeg": 270,
+        "approachPoint": {
+          "x": 43.5,
+          "y": -1,
+          "z": -18
+        },
+        "clearApproachWidthM": 3,
+        "threshold": "flush_or_accessible_ramped",
+        "doorStateModel": [
+          "closed",
+          "opening",
+          "open",
+          "closing",
+          "locked"
+        ],
+        "doorAnimationRequired": true
+      },
+      "access": {
+        "tier": "open_walk_through",
+        "interiorPlan": "covered_open_market_no_enclosed_interior",
+        "accessibleRouteRequired": true
+      },
+      "physicality": {
+        "structureCollision": "solid_walls_roof_and_floor",
+        "doorwayCollision": "state_dependent_opening",
+        "interiorNavigation": "authored_walkable_volume",
+        "cameraPolicy": "camera_collision_and_room_aware_framing",
+        "collisionProfile": "building_full"
+      },
+      "presentation": {
+        "renderTier": "near_3d",
+        "assetManifestId": "TBD_REPLACEABLE_ASSET_MANIFEST",
+        "lightingProfile": "district_day_night_profile"
+      },
+      "connections": {
+        "pathIds": [
+          "EV-P04",
+          "EV-P05"
+        ],
+        "interactionIds": []
+      },
+      "notes": "Open-sided stalls; do not imply a locked enclosed building."
+    },
+    {
+      "id": "EV-B04",
+      "name": "Community Library",
+      "category": "community_building",
+      "worldId": "emerald_valley",
+      "districtId": "EV-D01",
+      "status": "proposed",
+      "transform": {
+        "position": {
+          "x": -38,
+          "y": -1,
+          "z": -55
+        },
+        "rotationEulerDeg": {
+          "x": 0,
+          "y": 45,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "pivot": "footprint_center_at_ground_contact"
+      },
+      "footprint": {
+        "shape": "rotated_rectangle",
+        "localWidthM": 22,
+        "localDepthM": 18,
+        "dimensionsStatus": "greybox_estimate"
+      },
+      "entrance": {
+        "id": "EV-DR-B04",
+        "position": {
+          "x": -31.28,
+          "y": -1,
+          "z": -48.28
+        },
+        "facingYawDeg": 45,
+        "approachPoint": {
+          "x": -29.87,
+          "y": -1,
+          "z": -46.87
+        },
+        "clearApproachWidthM": 3,
+        "threshold": "flush_or_accessible_ramped",
+        "doorStateModel": [
+          "closed",
+          "opening",
+          "open",
+          "closing",
+          "locked"
+        ],
+        "doorAnimationRequired": true
+      },
+      "access": {
+        "tier": "fully_explorable",
+        "interiorPlan": "entry_reading_room_stacks_and_quiet_room",
+        "accessibleRouteRequired": true
+      },
+      "physicality": {
+        "structureCollision": "solid_walls_roof_and_floor",
+        "doorwayCollision": "state_dependent_opening",
+        "interiorNavigation": "authored_walkable_volume",
+        "cameraPolicy": "camera_collision_and_room_aware_framing",
+        "collisionProfile": "building_full"
+      },
+      "presentation": {
+        "renderTier": "near_3d",
+        "assetManifestId": "TBD_REPLACEABLE_ASSET_MANIFEST",
+        "lightingProfile": "district_day_night_profile"
+      },
+      "connections": {
+        "pathIds": [
+          "EV-P03",
+          "EV-P04"
+        ],
+        "interactionIds": []
+      },
+      "notes": "Quiet civic anchor; include accessible ground-floor route."
+    },
+    {
+      "id": "EV-B05",
+      "name": "Noticeboard",
+      "category": "interactive_landmark",
+      "worldId": "emerald_valley",
+      "districtId": "EV-D01",
+      "status": "proposed",
+      "transform": {
+        "position": {
+          "x": 18,
+          "y": 0,
+          "z": -8
+        },
+        "rotationEulerDeg": {
+          "x": 0,
+          "y": 270,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "pivot": "footprint_center_at_ground_contact"
+      },
+      "footprint": {
+        "shape": "rotated_rectangle",
+        "localWidthM": 2,
+        "localDepthM": 0.6,
+        "dimensionsStatus": "greybox_estimate"
+      },
+      "entrance": null,
+      "access": {
+        "tier": "exterior_interaction_only",
+        "interiorPlan": null,
+        "accessibleRouteRequired": true
+      },
+      "physicality": {
+        "structureCollision": "solid_walls_roof_and_floor",
+        "doorwayCollision": "state_dependent_opening",
+        "interiorNavigation": "authored_walkable_volume",
+        "cameraPolicy": "camera_collision_and_room_aware_framing",
+        "collisionProfile": "static_prop"
+      },
+      "presentation": {
+        "renderTier": "near_3d",
+        "assetManifestId": "TBD_REPLACEABLE_ASSET_MANIFEST",
+        "lightingProfile": "district_day_night_profile"
+      },
+      "connections": {
+        "pathIds": [
+          "EV-P04",
+          "EV-P05"
+        ],
+        "interactionIds": []
+      },
+      "notes": "Small footprint; interaction reach must not block plaza circulation."
+    },
+    {
+      "id": "EV-B06",
+      "name": "Cassidy's House",
+      "category": "character_home",
+      "worldId": "emerald_valley",
+      "districtId": "EV-D02",
+      "status": "proposed",
+      "transform": {
+        "position": {
+          "x": -145,
+          "y": 1,
+          "z": 155
+        },
+        "rotationEulerDeg": {
+          "x": 0,
+          "y": 135,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "pivot": "footprint_center_at_ground_contact"
+      },
+      "footprint": {
+        "shape": "rotated_rectangle",
+        "localWidthM": 24,
+        "localDepthM": 20,
+        "dimensionsStatus": "greybox_estimate"
+      },
+      "entrance": {
+        "id": "EV-DR-B06",
+        "position": {
+          "x": -137.58,
+          "y": 1,
+          "z": 147.58
+        },
+        "facingYawDeg": 135,
+        "approachPoint": {
+          "x": -136.16,
+          "y": 1,
+          "z": 146.16
+        },
+        "clearApproachWidthM": 3,
+        "threshold": "flush_or_accessible_ramped",
+        "doorStateModel": [
+          "closed",
+          "opening",
+          "open",
+          "closing",
+          "locked"
+        ],
+        "doorAnimationRequired": true
+      },
+      "access": {
+        "tier": "fully_explorable",
+        "interiorPlan": "entry_hall_living_room_kitchen_library_bedroom_and_garden_thresholds",
+        "accessibleRouteRequired": true
+      },
+      "physicality": {
+        "structureCollision": "solid_walls_roof_and_floor",
+        "doorwayCollision": "state_dependent_opening",
+        "interiorNavigation": "authored_walkable_volume",
+        "cameraPolicy": "camera_collision_and_room_aware_framing",
+        "collisionProfile": "building_full"
+      },
+      "presentation": {
+        "renderTier": "near_3d",
+        "assetManifestId": "TBD_REPLACEABLE_ASSET_MANIFEST",
+        "lightingProfile": "district_day_night_profile"
+      },
+      "connections": {
+        "pathIds": [
+          "EV-W02",
+          "EV-C02"
+        ],
+        "interactionIds": []
+      },
+      "notes": "Fixed character-owned property; never purchasable or transferable."
+    },
+    {
+      "id": "EV-B07",
+      "name": "Learner Starter Home",
+      "category": "personal_home",
+      "worldId": "emerald_valley",
+      "districtId": "EV-D05",
+      "status": "proposed",
+      "transform": {
+        "position": {
+          "x": -205,
+          "y": -3,
+          "z": -165
+        },
+        "rotationEulerDeg": {
+          "x": 0,
+          "y": 90,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "pivot": "footprint_center_at_ground_contact"
+      },
+      "footprint": {
+        "shape": "rotated_rectangle",
+        "localWidthM": 20,
+        "localDepthM": 18,
+        "dimensionsStatus": "greybox_estimate"
+      },
+      "entrance": {
+        "id": "EV-DR-B07",
+        "position": {
+          "x": -195.5,
+          "y": -3,
+          "z": -165
+        },
+        "facingYawDeg": 90,
+        "approachPoint": {
+          "x": -193.5,
+          "y": -3,
+          "z": -165
+        },
+        "clearApproachWidthM": 3,
+        "threshold": "flush_or_accessible_ramped",
+        "doorStateModel": [
+          "closed",
+          "opening",
+          "open",
+          "closing",
+          "locked"
+        ],
+        "doorAnimationRequired": true
+      },
+      "access": {
+        "tier": "fully_explorable",
+        "interiorPlan": "entry_main_room_kitchen_sleeping_or_rest_area_and_bounded_personalization_zones",
+        "accessibleRouteRequired": true
+      },
+      "physicality": {
+        "structureCollision": "solid_walls_roof_and_floor",
+        "doorwayCollision": "state_dependent_opening",
+        "interiorNavigation": "authored_walkable_volume",
+        "cameraPolicy": "camera_collision_and_room_aware_framing",
+        "collisionProfile": "building_full"
+      },
+      "presentation": {
+        "renderTier": "near_3d",
+        "assetManifestId": "TBD_REPLACEABLE_ASSET_MANIFEST",
+        "lightingProfile": "district_day_night_profile"
+      },
+      "connections": {
+        "pathIds": [
+          "EV-P01"
+        ],
+        "interactionIds": []
+      },
+      "notes": "Learner-owned space; placement boundaries and accessibility clearances apply."
+    },
+    {
+      "id": "EV-B08",
+      "name": "Station Building",
+      "category": "transport_hub",
+      "worldId": "emerald_valley",
+      "districtId": "EV-D07",
+      "status": "proposed",
+      "transform": {
+        "position": {
+          "x": 245,
+          "y": -4,
+          "z": -145
+        },
+        "rotationEulerDeg": {
+          "x": 0,
+          "y": 270,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "pivot": "footprint_center_at_ground_contact"
+      },
+      "footprint": {
+        "shape": "rotated_rectangle",
+        "localWidthM": 34,
+        "localDepthM": 22,
+        "dimensionsStatus": "greybox_estimate"
+      },
+      "entrance": {
+        "id": "EV-DR-B08",
+        "position": {
+          "x": 233.5,
+          "y": -4,
+          "z": -145
+        },
+        "facingYawDeg": 270,
+        "approachPoint": {
+          "x": 231.5,
+          "y": -4,
+          "z": -145
+        },
+        "clearApproachWidthM": 3,
+        "threshold": "flush_or_accessible_ramped",
+        "doorStateModel": [
+          "closed",
+          "opening",
+          "open",
+          "closing",
+          "locked"
+        ],
+        "doorAnimationRequired": true
+      },
+      "access": {
+        "tier": "fully_explorable",
+        "interiorPlan": "ticket_concourse_waiting_area_accessible_platform_connection",
+        "accessibleRouteRequired": true
+      },
+      "physicality": {
+        "structureCollision": "solid_walls_roof_and_floor",
+        "doorwayCollision": "state_dependent_opening",
+        "interiorNavigation": "authored_walkable_volume",
+        "cameraPolicy": "camera_collision_and_room_aware_framing",
+        "collisionProfile": "building_full"
+      },
+      "presentation": {
+        "renderTier": "near_3d",
+        "assetManifestId": "TBD_REPLACEABLE_ASSET_MANIFEST",
+        "lightingProfile": "district_day_night_profile"
+      },
+      "connections": {
+        "pathIds": [
+          "EV-P10",
+          "EV-P11"
+        ],
+        "interactionIds": []
+      },
+      "notes": "Platform and train clearance authored separately; travel state persists across departure."
+    },
+    {
+      "id": "EV-B09",
+      "name": "Garden Pavilion",
+      "category": "open_shelter",
+      "worldId": "emerald_valley",
+      "districtId": "EV-D06",
+      "status": "proposed",
+      "transform": {
+        "position": {
+          "x": 185,
+          "y": -5,
+          "z": 5
+        },
+        "rotationEulerDeg": {
+          "x": 0,
+          "y": 270,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "pivot": "footprint_center_at_ground_contact"
+      },
+      "footprint": {
+        "shape": "rotated_rectangle",
+        "localWidthM": 12,
+        "localDepthM": 10,
+        "dimensionsStatus": "greybox_estimate"
+      },
+      "entrance": null,
+      "access": {
+        "tier": "open_walk_through",
+        "interiorPlan": "open_shelter_no_enclosed_interior",
+        "accessibleRouteRequired": true
+      },
+      "physicality": {
+        "structureCollision": "solid_walls_roof_and_floor",
+        "doorwayCollision": "state_dependent_opening",
+        "interiorNavigation": "authored_walkable_volume",
+        "cameraPolicy": "camera_collision_and_room_aware_framing",
+        "collisionProfile": "building_full"
+      },
+      "presentation": {
+        "renderTier": "near_3d",
+        "assetManifestId": "TBD_REPLACEABLE_ASSET_MANIFEST",
+        "lightingProfile": "district_day_night_profile"
+      },
+      "connections": {
+        "pathIds": [
+          "EV-P07",
+          "EV-P08"
+        ],
+        "interactionIds": []
+      },
+      "notes": "Only retain if it fits the river-garden route and flood-safe terrace."
+    },
+    {
+      "id": "EV-B10",
+      "name": "Forest Lookout Shelter",
+      "category": "open_shelter",
+      "worldId": "emerald_valley",
+      "districtId": "EV-D04",
+      "status": "proposed",
+      "transform": {
+        "position": {
+          "x": -245,
+          "y": 48,
+          "z": 385
+        },
+        "rotationEulerDeg": {
+          "x": 0,
+          "y": 135,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "pivot": "footprint_center_at_ground_contact"
+      },
+      "footprint": {
+        "shape": "rotated_rectangle",
+        "localWidthM": 10,
+        "localDepthM": 8,
+        "dimensionsStatus": "greybox_estimate"
+      },
+      "entrance": null,
+      "access": {
+        "tier": "open_walk_through",
+        "interiorPlan": "open_shelter_no_enclosed_interior",
+        "accessibleRouteRequired": true
+      },
+      "physicality": {
+        "structureCollision": "solid_walls_roof_and_floor",
+        "doorwayCollision": "state_dependent_opening",
+        "interiorNavigation": "authored_walkable_volume",
+        "cameraPolicy": "camera_collision_and_room_aware_framing",
+        "collisionProfile": "building_full"
+      },
+      "presentation": {
+        "renderTier": "near_3d",
+        "assetManifestId": "TBD_REPLACEABLE_ASSET_MANIFEST",
+        "lightingProfile": "district_day_night_profile"
+      },
+      "connections": {
+        "pathIds": [
+          "EV-W04",
+          "EV-W05"
+        ],
+        "interactionIds": []
+      },
+      "notes": "Optional; omit if ridge terrain/sightlines do not justify a structure."
+    }
+  ]
+}
