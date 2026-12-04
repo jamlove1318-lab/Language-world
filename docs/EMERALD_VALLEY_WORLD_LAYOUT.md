@@ -251,3 +251,57 @@ This staging is a planning proposal. It must be reconciled with release budget, 
 - Exact resident population, schedules and social groupings.
 
 No visual production, asset creation, engine experiment or implementation is authorized by this proposal. It is a reviewable spatial blueprint.
+
+
+## 15. Whole-village requirement — complete settlement, not a destination cluster
+
+The product-owner clarification is explicit: **Emerald Valley is the whole village. It must not be reduced to a handful of featured locations or a small hub surrounded by empty space.** The café, library, market, station and harbour are landmarks within a broader settlement. They are not the village itself.
+
+The map must communicate a coherent, inhabited place at village scale. It needs connective tissue between named destinations: residential streets, lanes, footpaths, courtyards, gardens, small greens, front doors, shopfronts, workspaces, service buildings, ordinary meeting points, edges of settlement and transitions into countryside. The learner should be able to wander through these spaces and discover small moments without every space being a formal activity or lesson.
+
+### 15.1 Village structure and neighbourhoods
+
+Treat the following as planning zones, not isolated menu destinations. Boundaries should blend naturally and some uses may mix within the same street.
+
+- **Village centre:** central square/green, café, shops, market street, small services, noticeboards, public seating and civic gathering points.
+- **Residential neighbourhoods:** multiple streets or lanes with varied homes, front gardens, shared courtyards, small parks, footpaths, neighbourly spaces and learner-owned plots integrated into the settlement. Avoid making every home a learner purchase; residents need their own believable homes.
+- **Community and civic quarter:** library, community hall, local administration/service points, gathering rooms and other facilities appropriate to the village's size and culture.
+- **Work and commerce areas:** shops, bakery, workshop, studios, small businesses, storage/delivery areas and places where residents have believable jobs and routines.
+- **Culture and recreation:** museum or local heritage space, performance venue, play/sports areas, creative spaces, public art and event grounds where justified.
+- **Nature woven through the village:** gardens, planted streets, stream edges, bridges, ponds or other water features if geographically justified, woodland paths, small fields and green corridors.
+- **Village edge and countryside:** farms/orchards or other locally suitable land use, trails, overlooks, woodland, open land and routes that make the settlement feel situated in a larger landscape.
+- **Transport and arrival edges:** station, road/bus connections and harbour/docks where geography supports them, integrated into the village rather than floating as isolated travel menus.
+
+Exact buildings and land use must be authored to fit Emerald Valley's final climate, terrain, culture, economy and story. The list is a completeness framework, not an instruction to add every possible facility.
+
+### 15.2 Everyday village fabric
+
+A complete village needs ordinary spaces that are not all labelled attractions. Examples include residential frontages, doorways, porches, balconies, fences, alleys and small courtyards; benches, crossings, street lamps, signs and appropriate street furniture; gardens, planting beds, trees, hedges, paths, stairs, ramps and retaining walls; back-of-house spaces for shops and public buildings; informal meeting places, quiet corners, viewpoints, shortcuts and places to sit or observe daily life.
+
+Not every door needs a fully simulated interior. Use a deliberate mix of explorable interiors, meaningful exterior interactions, visible lived-in spaces and authored background façades. Clearly communicate which spaces can be entered. Avoid false doors that appear interactive but have no meaningful response.
+
+### 15.3 Residents distributed across the whole village
+
+Resident homes, work, errands, recreation and social routines must be distributed across neighbourhoods and village zones. The café should not be the only place where the population appears alive. Residents may leave home, commute, work, shop, visit friends, walk, tend gardens, attend events and return home according to authored routines and bounded simulation.
+
+Living conversations should emerge at appropriate locations across the village: a shop counter, a street corner, a workshop, a garden, the library, a bus stop, the square or the harbour. The social system should understand spatial plausibility and resident schedules. It must not teleport everyone to a few hotspots just to make them visible.
+
+### 15.4 Completeness and progressive detail
+
+The whole village should be geographically present and coherent as a settlement, even if some regions have lower interaction density or are expanded in later content releases. Distinguish world completeness (coherent districts, streets, neighbourhoods, routes, terrain, landmarks and believable edges), interaction depth (selected buildings and activities receive richer simulation first), and content expansion (future updates add residents, interiors, stories, businesses and events without making the initial map feel like a disconnected demo hub).
+
+Do not present a tiny cluster of five or six buildings as the complete Emerald Valley. Do not fill the map with meaningless empty terrain merely to claim scale. Every visible area should have a deliberate purpose, visual identity, route logic, environmental detail or a clear future-expansion treatment. The first release should represent the whole village at a coherent baseline level, while selected locations can have deeper interaction systems.
+
+### 15.5 Village-scale acceptance checks
+
+- The learner can recognize Emerald Valley as a complete village, not a menu of isolated destinations.
+- There are multiple connected residential streets/lanes and homes belonging to residents as well as designated learner plots.
+- Public, commercial, civic, cultural, recreational, natural and transport spaces are integrated into a coherent geography.
+- Everyday details and small discoveries make routes between major places worthwhile.
+- Residents are distributed across homes, workplaces and public places with plausible routines.
+- The map supports meaningful two-axis exploration and accessible wayfinding.
+- Low-interaction areas still look intentional and geographically complete.
+- The village can expand without breaking its established streets, routes, resident addresses or spatial continuity.
+- Performance budgets use streaming, level-of-detail and activation strategies rather than shrinking the village to a few screens.
+
+This whole-village requirement supersedes any interpretation of the earlier foundational slice as a small set of locations constituting all of Emerald Valley. Release staging may prioritize interaction depth, but must preserve the complete village identity and geography.
