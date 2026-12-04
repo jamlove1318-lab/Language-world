@@ -251,3 +251,30 @@ Review should include narrative consistency, cultural and linguistic accuracy, a
 - Performance budgets and device tiers.
 
 These decisions remain open for product-owner review. This document does not authorize implementation or asset production.
+
+
+## 17. Candidate neighbourhood framework
+
+The first community map should test whether these provisional identities create a believable, connected village:
+
+- **Old Village / Centre Lanes:** mixed homes, small businesses, public square and everyday services; dense social encounters and walkable streets.
+- **Brookside:** residential streets and footpaths near the stream, with bridges, green space and water-edge routines.
+- **Garden and Orchard Lanes:** lower-density homes, gardens and cultivated edges if supported by the setting; seasonal and outdoor community life.
+- **Highland Edge:** homes or small clusters near rising terrain and woodland routes, connected to services and not isolated as a scenic backdrop.
+- **Station/Harbour Quarter:** transport and work-related homes, services and streets with appropriate transitions from busy infrastructure to residential quiet.
+
+These are working identities, not approved final names, boundaries or a fixed neighbourhood count. The world designer should map terrain, water, street hierarchy, services and pedestrian routes first, then place households and workplaces. Neighbourhoods should have local identity and useful reasons to visit; the centre must not monopolize all activity. Cassidy's home is a distinct residence within a believable context, not a neighbourhood built only around her. Learner plots must not displace resident housing.
+
+## 18. Community coverage review
+
+Before approving the resident roster, check coverage rather than chasing a target headcount:
+- Each neighbourhood has resident households and everyday activity appropriate to its density.
+- Each essential service has a plausible operator or team and a realistic schedule.
+- Workplaces connect to homes and routes without making every resident's day identical.
+- Social circles overlap across neighbourhoods; no group is isolated without a story reason.
+- Residents have non-work time, private space and believable absences.
+- The cast includes varied interests, roles, communication styles and household forms without tokenism or stereotypes.
+- The learner can encounter familiar residents in different contexts without implausible duplication or constant availability.
+- Ambient population density supports the visual scale but does not imply every background figure has a fully authored AI life.
+
+This review is a content and world-design gate, not a numeric census requirement.
