@@ -291,3 +291,8 @@ The product-owner requirement is now explicit: Emerald Valley is the complete vi
 ## 15. Resident community reconciliation
 
 The new [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md) defines the social structure required to make the whole-village geography inhabited: layered population, neighbourhoods, households, resident homes, identity contracts, social graph, work/services, routines, resident autonomy, community events and tiered simulation. It grounds the Living Conversation System in authored people and relationships rather than an AI-generated generic cast. Final headcount, resident roster, neighbourhood count and routine granularity remain open.
+
+
+## 16. Neighbourhood identity and population coverage
+
+The layout now proposes provisional neighbourhood identities—Old Village/Centre Lanes, Brookside, Garden and Orchard Lanes, Highland Edge, and Station/Harbour Quarter—and a community coverage review. These remain proposals, not final canon. The next content-design step is to settle terrain, water, street hierarchy and service locations before naming residents and fixing household/social links. This prevents arbitrary headcounts and disconnected NPC placement.
