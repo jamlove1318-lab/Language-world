@@ -285,3 +285,16 @@ Specification: [Emerald Valley — Residents, Neighbourhoods and Community Bible
 - [ ] Validate density, routine plausibility and simulation cost on target Android tiers.
 
 Working proposals: sections 17–18 of [Emerald Valley — Spatial World Layout Plan](EMERALD_VALLEY_WORLD_LAYOUT.md) and [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md).
+
+## Village visual identity checkpoint
+
+- [x] Record the user's direction: rich village atmosphere, neither ordinary/generic nor luxury bungalow-style.
+- [x] Define human-scale architectural variety, coherent building families, layered streets, courtyards, public-space detail and lived-in environmental storytelling.
+- [x] Define resident visual individuality through face, hair, silhouette, clothing, accessories, posture, gait, expression, gestures and occupation-linked actions.
+- [x] Define wardrobe/cultural review, animation coverage, interior coherence, camera-distance strategy and mobile performance gates.
+- [x] Link the visual identity requirements to village layout, resident community, world objects and Master Blueprint.
+- [ ] Review and approve final climate, architecture/cultural influences, visual style, palette, building families and resident design direction.
+- [ ] Create independently sourced visual reference boards and representative design sheets only after the user authorizes visual production.
+- [ ] Validate visual richness and performance on target Android devices.
+
+Specification: [Emerald Valley — Village Visual Identity and Art Direction](EMERALD_VALLEY_VILLAGE_VISUAL_IDENTITY.md).
