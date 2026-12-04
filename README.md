@@ -67,6 +67,8 @@ The new build preserves the valuable product ideas from the original repository 
 
 - [Emerald Valley — Residents, Neighbourhoods and Community Bible](docs/EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md) — provisional neighbourhood identities, population tiers, households, resident relationships and village life.
 
+- [Emerald Valley — Village Visual Identity and Art Direction](docs/EMERALD_VALLEY_VILLAGE_VISUAL_IDENTITY.md) — rich village architecture, human-scale homes, layered streets, distinctive residents, clothing, animation, interiors and mobile visual-quality standards.
+
 ## Project documentation
 
 - [Master Blueprint](docs/MASTER_BLUEPRINT.md) — central product specification (working draft; not approved for implementation).
