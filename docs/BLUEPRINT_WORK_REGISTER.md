@@ -274,3 +274,14 @@ Specification: [Emerald Valley — Spatial World Layout Plan](EMERALD_VALLEY_WOR
 - [ ] Validate population density, activity schedules and performance budgets on target Android devices.
 
 Specification: [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md).
+
+
+## Neighbourhood identity checkpoint
+
+- [x] Propose provisional neighbourhood identities to make village geography and resident distribution concrete.
+- [x] Define community coverage checks for households, services, work routes, social circles and everyday activity.
+- [ ] Review and approve terrain, water, neighbourhood boundaries, street hierarchy and service locations.
+- [ ] Author the named resident roster and household/social network after the geography is reviewed.
+- [ ] Validate density, routine plausibility and simulation cost on target Android tiers.
+
+Working proposals: sections 17–18 of [Emerald Valley — Spatial World Layout Plan](EMERALD_VALLEY_WORLD_LAYOUT.md) and [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md).
