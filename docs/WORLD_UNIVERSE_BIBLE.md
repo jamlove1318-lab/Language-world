@@ -294,3 +294,8 @@ Emerald Valley remains home, not the curriculum destination. The language-learni
 ## 18. Emerald Valley as a complete village
 
 Emerald Valley is a complete settlement, not a cluster of lesson destinations. Its world bible must describe neighbourhoods, residential streets and resident-owned homes, public and civic spaces, commerce and workplaces, cultural/recreational spaces, everyday street details, connected green/nature corridors, countryside edges and transport. Featured locations are landmarks within this larger village. Residents and their social lives are distributed across the settlement. The whole geography should be present and coherent at baseline; interaction depth and future content may be staged without presenting a tiny hub as the entire village. See [Emerald Valley — Spatial World Layout Plan](EMERALD_VALLEY_WORLD_LAYOUT.md), section 15.
+
+
+## 19. Emerald Valley residents and community life
+
+The whole-village world bible now requires a coherent resident community: multiple neighbourhoods, households, homes, work and service roles, relationships, social circles, daily routines, community events and resident autonomy. The population is layered into core recurring, supporting recurring, occasional visitor and ambient tiers; the final headcount remains open until housing, services, activity density, authoring capacity and performance are understood. Resident biographies and relationships are authored canon, not invented by AI. See [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md).
