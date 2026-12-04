@@ -233,3 +233,8 @@ Before release, demonstrate that:
 - Exact quality thresholds and release evaluation dataset.
 
 These decisions must be resolved in the blueprint and technical evidence phase. This specification does not authorize implementation.
+
+
+## 16. Resident community as the source of conversation
+
+The Living Conversation System must be grounded in the authored community bible, not generate an arbitrary cast. Resident-to-resident dialogue draws on stable resident identities, households, home/work locations, relationship links, schedules, current events and explicitly scoped knowledge. Social circles overlap naturally; residents have lives and boundaries beyond the learner. The conversation director must not treat a relationship link as permission to disclose private information. AI cannot invent family links, addresses, biography or shared history. See [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md).
