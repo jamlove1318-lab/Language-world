@@ -1,0 +1,269 @@
+# Emerald Valley — Village Visual Identity and Art Direction
+
+**Status:** Working art-direction specification for product-owner review  
+**Scope:** Architecture, streets, public places, homes, residents, clothing, props, animation, lighting and environmental storytelling  
+**Authority:** This document defines the desired visual quality and design principles. It does not lock final art style, cultural references, exact architecture, palette, engine, asset format or production method.
+
+## 1. The intended feeling: rich village life
+
+Emerald Valley should feel like a beautifully authored, welcoming, memorable village with a strong sense of place. It must not look like:
+- A luxury bungalow colony with oversized detached villas, gated compounds and manicured emptiness.
+- A generic suburban housing estate with repetitive box houses and broad empty roads.
+- A poor or neglected settlement whose visual identity depends on dirt, decay or visual clutter.
+- A theme-park street made of unrelated attractions with no believable everyday fabric.
+- A sparse mobile-game hub containing a few oversized buildings and large empty gaps.
+
+The target is **rich village character**: architectural charm, varied human-scale buildings, craft, layered streets, inviting public spaces, abundant small details, visible work and social life, nature integrated into settlement, and a coherent local identity.
+
+“Rich” means rich in visual storytelling, material quality, spatial composition, cultural specificity, lived-in detail and experience—not simply expensive materials, giant houses or wealth.
+
+## 2. Architectural language
+
+### 2.1 Human scale and village grain
+- Prefer a varied mix of compact homes, attached and semi-attached buildings, small detached homes, upper-floor residences above shops where appropriate, workshops, courtyards and shared community buildings.
+- Keep building heights and street widths varied but coherent. A few larger civic or landmark structures may anchor the skyline; ordinary homes should remain human-scale.
+- Use irregular but intentional plot shapes, gentle bends, lane widenings, small squares, pocket greens, steps, walls, gates and changes in level.
+- Avoid a uniform grid of identical plots and identical setbacks.
+- Avoid making every house a standalone mansion with a driveway, perimeter wall and lawn.
+- Let homes cluster naturally along lanes and around shared spaces; preserve private thresholds and clear public routes.
+
+### 2.2 Characterful forms
+Potential architectural vocabulary, subject to Emerald Valley's final climate and world identity:
+- Pitched, gabled, hipped or varied rooflines; roof tiles, shingles or other locally coherent coverings.
+- Deep eaves, chimneys, dormers, skylights, roof vents and visible rainwater details where climate supports them.
+- Timber framing, stone bases, plaster/render, brick, painted wood, patterned tile, metalwork and carefully mixed materials.
+- Bay windows, shutters, window boxes, balconies, verandas, covered porches, arcades and small terraces.
+- Arched or framed doorways, carved lintels, distinctive handles, house numbers, lamps and signs.
+- Courtyard walls, low fences, hedges, gates, trellises, climbing plants and small front gardens.
+- Roof additions and extensions that show a building's history without making it look neglected.
+
+These are a vocabulary, not a checklist to apply to every building. The final visual language must be geographically and culturally coherent rather than a random mixture of European, Indian, Japanese and fantasy motifs.
+
+### 2.3 Distinct building families
+Create visual families with shared construction logic but meaningful variation:
+- Everyday homes: compact, warm, individual and lived-in.
+- Larger family homes: more rooms or a courtyard, not automatically luxurious.
+- Worker and craft homes: practical details tied to occupation.
+- Shop-homes: public ground floor with private upper floor where appropriate.
+- Workshops and studios: visible tools, work surfaces, storage and delivery access.
+- Community buildings: welcoming civic presence without monumental scale.
+- Landmark buildings: a few memorable silhouettes, carefully reserved for places that deserve them.
+- Background buildings: lower interaction cost but still varied, detailed and integrated.
+
+Every building family needs controlled variation in footprint, roof, façade, age, materials, planting and props. Repetition should be broken by authored variants, not random noise.
+
+## 3. Street and public-space richness
+
+The village should be enjoyable to walk through even when the learner has no destination.
+
+### 3.1 Street hierarchy
+Design a legible network of:
+- A small number of recognizable main streets connecting districts.
+- Neighbourhood streets with homes, shops and everyday activity.
+- Narrow lanes and pedestrian shortcuts.
+- Courtyard passages and small shared greens.
+- Riverside, garden and countryside paths.
+- Steps, ramps, bridges and accessible alternate routes where terrain changes.
+
+Main streets should not become oversized highways. Neighbourhood lanes should feel sheltered and walkable, with clear pedestrian priority and believable service access.
+
+### 3.2 Street-level detail
+Use layered, useful details such as:
+- Benches, lamps, signs, noticeboards, bins, bike stands and water points.
+- Drainage channels, paving patterns, curb transitions, steps, ramps and retaining walls.
+- Pots, window boxes, climbing plants, vines, hanging baskets, trees and seasonal planting.
+- Shop awnings, chalkboards, display windows, baskets, crates, delivery carts and outdoor seating.
+- Door mats, curtains, warm windows, laundry lines where culturally appropriate, small tools and personal objects.
+- Bridges, railings, stone edges, docks, moorings and waterside equipment.
+- Small play areas, public art, fountains or water features only where they fit the place.
+
+Details must be authored in clusters with a reason and a location—not scattered as random decoration. Keep paths, entrances, signs and interaction points readable.
+
+### 3.3 Public-space composition
+Each square, street, courtyard and park needs:
+- A clear spatial purpose and memorable visual anchor.
+- Places to pause, sit, meet, observe and move through.
+- A mix of open and sheltered areas.
+- Day/night and weather variants.
+- Ambient activity that communicates use.
+- Accessible routes and readable navigation.
+- Small discoveries that reward curiosity without forcing a quest.
+
+## 4. Materials, colour and atmosphere
+
+- Establish a restrained core palette with controlled local accents; avoid every building using a different saturated colour.
+- Use material roughness, edge wear, weathering, age and maintenance consistently.
+- Keep surfaces tactile and visually legible on mobile screens.
+- Let warm interior light, window glow, lanterns and street lighting create evening identity.
+- Use plants, water, mist, clouds, shadows and seasonal change to enrich the scene without hiding navigation.
+- Define weather response for roofs, paths, puddles, foliage, fabrics, water and resident clothing.
+- Avoid excessive bloom, oversharpening, noisy textures and detail that collapses at mobile viewing distance.
+- Art direction must specify readable silhouettes and value contrast at overview, street and close-up camera distances.
+
+## 5. Homes: personal, not palatial
+
+Homes should tell us something about their occupants without relying on luxury.
+
+A home can feel special through:
+- A distinctive entrance, roofline, window arrangement or garden.
+- A carefully chosen colour/material combination.
+- Occupation-related objects and practical storage.
+- Family or personal objects, plants, books, tools, hobbies and signs of use.
+- Small spatial differences: a porch, tiny courtyard, attic window, balcony, shared wall or corner garden.
+- Warmth, care and coherent upkeep.
+
+Do not expose private resident interiors by default. Define which interiors are explorable, which have meaningful exterior interactions and which are background façades. Household privacy and resident consent rules remain authoritative.
+
+Learner-owned houses must belong to the same village architectural language. Personalization should allow expression without turning the settlement into a disconnected luxury showcase.
+
+Cassidy's home remains a separate canon-governed personal residence. This document does not redesign Cassidy, her home canon or her approved personal objects.
+
+## 6. People: authored individuals, not generic NPCs
+
+The village population should look like a community of recognizable individuals. Visual identity must be designed alongside biography, role, neighbourhood, relationships and routine.
+
+### 6.1 Character differentiation
+Each recurring resident should have an authored visual identity across:
+- Face shape and facial proportions.
+- Hair style, texture, colour and grooming.
+- Body proportions, height range and silhouette.
+- Skin/material rendering appropriate to the chosen stylized art direction, without caricature or stereotype.
+- Age presentation where appropriate to the product's audience and character canon.
+- Clothing silhouette, layers, fabric, colour grouping and condition.
+- Footwear, bags, tools, jewellery, glasses, hats and occupation-related accessories.
+- Posture, gait, resting stance, gestures, facial expression and conversational manner.
+- Voice identity and speech presentation if voice is included.
+
+Avoid differentiation by superficial colour swaps alone. A resident should be recognizable in silhouette and movement, not only by a name label.
+
+### 6.2 Clothing and local identity
+- Clothing should fit climate, occupation, daily activity, culture and individual taste.
+- Use believable combinations of everyday wear, workwear, weather layers, festive clothing and personal accessories.
+- Create a coherent village wardrobe system with shared garment families and resident-specific combinations.
+- Do not dress every resident in a costume or make every outfit ornate.
+- Cultural details require research and review; avoid stereotypes, sacred-symbol misuse and random cultural mixing.
+- Provide outfit variants for weather, work, events and story moments where those changes matter.
+- Ensure silhouettes, colours and accessories remain readable at mobile scale.
+
+### 6.3 Expressions and social presence
+Residents need a purposeful range of:
+- Listening, thinking, speaking, smiling, concern, surprise, amusement and neutral resting expressions.
+- Eye focus and gaze targets appropriate to conversation and activity.
+- Gestures that support meaning: greeting, pointing, offering, demonstrating, explaining, working and reacting.
+- Idle behaviours tied to context: reading, arranging goods, sweeping, gardening, carrying items, preparing food, repairing, waiting or socializing.
+- Natural transitions between actions, including interruption and return to activity.
+
+Avoid exaggerated constant movement, robotic looping, synchronized crowds and universal cheerful reactions. Expressions should respect personality, mood, context and boundaries.
+
+### 6.4 Population visual tiers
+- Core recurring cast: strongest visual distinction, close-up facial quality, broad expressive and action coverage.
+- Supporting recurring residents: clear individual identity and enough animation to sustain recurring encounters.
+- Occasional visitors: coherent identity and limited but believable actions.
+- Ambient population: varied silhouettes, outfits, group behaviours and navigation without pretending each background figure has a full bespoke simulation.
+
+Visual fidelity tiers must not imply that background people are disposable clones. Use authored variation and sensible reuse of compatible base rigs without making everyone look identical.
+
+## 7. Animation as part of the village's identity
+
+Animation should make the village feel inhabited:
+- Residents walk with purposeful destinations, pause, turn, greet, work, carry, sit, browse and interact with objects.
+- Shopkeepers serve, arrange displays and receive deliveries.
+- Neighbours garden, repair, read, chat and move between home and work.
+- Doors, shutters, awnings, signs, carts, boats and public objects respond to use and weather.
+- Trees, flowers, grass, water, flags, smoke, clouds and lighting respond to environmental conditions.
+- Construction and public upgrades visibly progress through understandable stages.
+- Seasonal decorations and events appear and are removed coherently.
+- Stories, games, puzzles, travel and learning experiences have their own expressive animation language.
+
+Use semantic actions and replaceable animation sets. Every motion needs a purpose, a start/end state and an interruption/recovery rule. Support reduced motion, lower-performance tiers and non-motion cues.
+
+## 8. Interior design and spatial storytelling
+
+Interiors should feel like the inside of the exterior building—not unrelated scene boxes.
+
+- Maintain consistent scale, construction, windows, doors, stairs and material language.
+- Use layered lighting and readable navigation.
+- Show functional zones: service counter, workbench, kitchen, reading corner, storage, seating or private rooms as appropriate.
+- Place props according to use and resident habits.
+- Use clutter selectively to tell a story; preserve interaction space and accessibility.
+- Support door opening, room transitions, camera framing and return navigation.
+- Use close-up detail only where the learner can meaningfully approach or interact.
+
+Not every building requires a full interior. Prioritize high-value locations and use credible windows, sound, silhouettes, exterior activity or brief interactions for others.
+
+## 9. Camera distance and asset strategy
+
+The same place must read well at multiple distances:
+- Valley overview: strong district identity, roofscape, tree masses, water, landmarks and route legibility.
+- Neighbourhood view: recognizable houses, street hierarchy, gardens, people clusters and public details.
+- Location view: clear entrances, interactions, faces, props and activity.
+- Interior/close view: facial expression, hands, object use, material details and spatial storytelling.
+
+Use appropriate 2D, 2.5D and 3D representations. Distant spaces can use optimized layered presentation; close, walkable spaces need coherent geometry, collision and interaction. Avoid a visual jump that makes the same building appear to change identity between map and location views.
+
+## 10. Asset families and replaceability
+
+Author assets by semantic role and visual family rather than one-off filenames:
+- Building shells, roofs, doors, windows, balconies, stairs, fences and modular façade details.
+- Street surfaces, curbs, walls, lamps, signs, benches and public props.
+- Vegetation by species, size, season and placement role.
+- Resident base rigs, body/face variants, hair, garments, accessories, expressions and semantic actions.
+- Furniture, tools, shop goods, transport props and interior sets.
+- Lighting, weather, ambient effects and sound-linked visual events.
+
+Every asset requires a stable semantic ID, version, scale/origin contract, compatibility metadata, LOD/fallback, collision/interaction metadata where relevant, licensing/provenance and validation. Gameplay and narrative must not depend on artist filenames or renderer-specific nodes.
+
+## 11. Visual quality without mobile overload
+
+Richness must be achieved through composition and selective detail, not brute-force geometry.
+- Establish Android device tiers and budgets before production.
+- Use LOD, instancing, batching, occlusion, texture atlases and streaming where supported by the selected engine.
+- Bound active resident counts and animation complexity by proximity and importance.
+- Preserve visual identity when distant residents or buildings use simplified representations.
+- Prioritize frame pacing, heat, memory, battery, loading and touch responsiveness.
+- Provide graceful fallbacks for low-end devices without removing core village identity.
+- Measure representative dense streets, crowds, weather, interiors and transitions—not only an empty scene.
+
+## 12. Art direction and content review gates
+
+Before production, approve:
+1. A concise Emerald Valley visual identity statement and reference board.
+2. Architecture/material vocabulary tied to final geography and culture.
+3. Street cross-sections and representative public-space layouts.
+4. A small set of building families and variation rules.
+5. Resident character-design sheets and wardrobe rules.
+6. Expression, gesture, locomotion and interaction coverage.
+7. Day/night, weather and seasonal lighting studies.
+8. Overview, neighbourhood, location and interior camera tests.
+9. Placeholder-to-final replacement demonstration.
+10. Android performance evidence and accessibility review.
+
+No reference board, generated art, final asset production, engine prototype or implementation is authorized by this working specification. Visual references and any later production assets must be independently sourced or created, with provenance recorded.
+
+## 13. Open decisions
+
+- Final stylized rendering approach and visual reference direction.
+- Emerald Valley's climate, geography and cultural/architectural influences.
+- Exact building families, density, heights and material palette.
+- How many residents receive close-up bespoke models in the first release.
+- Wardrobe and rig strategy.
+- Camera projection and view-distance transitions.
+- Target Android device tiers and measurable visual/performance budgets.
+- Which interiors are explorable in the first release.
+- The user's final approval of visual direction.
+
+## 14. Acceptance checks
+
+- The village reads as a cohesive, rich village—not a bungalow colony, generic suburb, theme park or sparse hub.
+- Ordinary homes are human-scale, varied and characterful; landmarks are distinctive without making every building monumental.
+- Streets, courtyards, public spaces and transitions are interesting even without an active quest.
+- Recurring residents are recognizable by multiple authored visual traits and movement, not just recoloured templates.
+- Clothing fits character, climate, work and local culture.
+- Resident animation supports purposeful daily life without constant idle loops.
+- Buildings and interiors share coherent spatial/material logic.
+- The village remains legible and visually appealing at overview and close range.
+- Visual richness survives target Android performance constraints and reduced-motion/accessibility settings.
+- No legacy GoPAL-AI assets or production pipeline are reused.
+
+---
+This is a working design specification. It does not approve implementation or asset production.
