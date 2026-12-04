@@ -278,3 +278,11 @@ Before approving the resident roster, check coverage rather than chasing a targe
 - Ambient population density supports the visual scale but does not imply every background figure has a fully authored AI life.
 
 This review is a content and world-design gate, not a numeric census requirement.
+
+## 19. Resident visual identity and individuality
+
+A resident's appearance is part of their authored identity, not a generic model assignment. Each recurring character needs a recognizable combination of face, hair, silhouette, proportions, wardrobe, accessories, posture, gait, expression, gestures and occupation-linked actions. Clothing must fit the resident's personality, work, climate and cultural setting. Avoid differentiation through colour swaps alone, caricature and stereotyped costume.
+
+Define visual fidelity tiers for core recurring residents, supporting residents, visitors and ambient population. Reuse compatible rigs and garment families where appropriate, but preserve authored variation and individual recognition. Expression, gaze, locomotion and gesture coverage should support the resident's social behaviour and boundaries.
+
+The village's overall visual direction is governed by [Emerald Valley — Village Visual Identity and Art Direction](EMERALD_VALLEY_VILLAGE_VISUAL_IDENTITY.md). Resident design remains linked to canon, household, occupation, schedule and privacy contracts.
