@@ -259,3 +259,18 @@ This checkpoint is not a claim that every GoPAL-AI source line was inspected or 
 - [ ] Review final village scale, neighbourhood count, population, building inventory, terrain and detailed geography.
 
 Specification: [Emerald Valley — Spatial World Layout Plan](EMERALD_VALLEY_WORLD_LAYOUT.md), section 15.
+
+
+## Resident community checkpoint
+
+- [x] Define population tiers without inventing an unsupported final headcount.
+- [x] Define neighbourhood, household and resident-home requirements.
+- [x] Define stable resident identity contracts and authored canon boundaries.
+- [x] Define social relationships, privacy/knowledge scope and social circles.
+- [x] Define work, services, daily/weekly routines and community events.
+- [x] Define resident autonomy and non-manipulative learner boundaries.
+- [x] Define tiered simulation for mobile performance and off-screen continuity.
+- [ ] Author the actual resident roster, neighbourhood identities, household map and social network.
+- [ ] Validate population density, activity schedules and performance budgets on target Android devices.
+
+Specification: [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md).
