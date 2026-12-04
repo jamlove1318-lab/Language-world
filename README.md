@@ -64,6 +64,9 @@ The new build preserves the valuable product ideas from the original repository 
 
 - [Emerald Valley — Residents, Neighbourhoods and Community Bible](docs/EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md) — population tiers, neighbourhoods, households, resident identities, relationships, routines, community events and simulation.
 
+
+- [Emerald Valley — Residents, Neighbourhoods and Community Bible](docs/EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md) — provisional neighbourhood identities, population tiers, households, resident relationships and village life.
+
 ## Project documentation
 
 - [Master Blueprint](docs/MASTER_BLUEPRINT.md) — central product specification (working draft; not approved for implementation).
