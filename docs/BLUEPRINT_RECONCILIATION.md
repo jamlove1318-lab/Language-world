@@ -286,3 +286,8 @@ The fixed learning-path requirement has now also been added to `LEARNING_DESIGN.
 ## 14. Whole-village clarification
 
 The product-owner requirement is now explicit: Emerald Valley is the complete village, not a small cluster of featured destinations. The spatial plan adds residential neighbourhoods and resident homes, civic/community spaces, commerce and workplaces, culture/recreation, ordinary street fabric, green corridors, countryside edges and transport. It distinguishes baseline geographic completeness from the deeper interaction density of selected locations and later content additions. Resident routines and conversations must be distributed across the village. The earlier "foundational valley slice" must not be interpreted as the entire village; see section 15 of [Emerald Valley — Spatial World Layout Plan](EMERALD_VALLEY_WORLD_LAYOUT.md).
+
+
+## 15. Resident community reconciliation
+
+The new [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md) defines the social structure required to make the whole-village geography inhabited: layered population, neighbourhoods, households, resident homes, identity contracts, social graph, work/services, routines, resident autonomy, community events and tiered simulation. It grounds the Living Conversation System in authored people and relationships rather than an AI-generated generic cast. Final headcount, resident roster, neighbourhood count and routine granularity remain open.
