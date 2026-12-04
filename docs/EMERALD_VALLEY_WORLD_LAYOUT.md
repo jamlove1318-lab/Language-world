@@ -334,3 +334,15 @@ These are planning identities, not a requirement for five isolated zones or equa
 - Make the village legible through landmarks, sightlines, signs and map support without turning it into a rigid guided route.
 - Reserve future expansion edges while ensuring the initial whole-village map has coherent boundaries and believable countryside transitions.
 - Keep resident housing, public buildings, learner property and Cassidy's residence distinct in the spatial and ownership data.
+
+## 19. Rich village visual identity
+
+Emerald Valley must read as a richly authored village, not a luxury bungalow colony, generic suburb, theme park or sparse destination hub. Richness comes from human-scale architectural variety, craftsmanship, layered streets, courtyards, gardens, lived-in public spaces, resident activity, material quality and environmental storytelling—not oversized villas or expensive finishes.
+
+Homes should be varied and characterful: compact attached/semi-attached homes, modest detached homes, shop-homes, courtyard homes, worker/craft homes and a small number of larger family homes. Use coherent rooflines, balconies, porches, shutters, window boxes, awnings, signs, fences, gates, planting, small courtyards and locally appropriate materials. Avoid identical house rows, giant private lawns and repeated gated compounds.
+
+Street richness includes main streets, neighbourhood lanes, pedestrian shortcuts, courtyards, pocket greens, river/garden paths, bridges, steps and accessible routes. Include useful street furniture, lamps, paving, drainage, benches, shop displays, delivery activity, trees and small social spaces. Details must have a reason and preserve route readability.
+
+The people must be visually authored individuals, not generic NPCs: recognizable faces and silhouettes, varied hair, proportions, clothing, accessories, posture, gait, expressions, gestures and occupation-linked actions. Wardrobes must fit character, climate, culture and work; avoid stereotype and superficial recolour-only differentiation. Core recurring residents receive stronger facial and animation coverage; supporting and ambient populations use appropriate fidelity tiers while retaining authored variation.
+
+See [Village Visual Identity and Art Direction](EMERALD_VALLEY_VILLAGE_VISUAL_IDENTITY.md) for the full architecture, resident appearance, animation, interior, asset and Android-quality requirements.
