@@ -305,3 +305,8 @@ Do not present a tiny cluster of five or six buildings as the complete Emerald V
 - Performance budgets use streaming, level-of-detail and activation strategies rather than shrinking the village to a few screens.
 
 This whole-village requirement supersedes any interpretation of the earlier foundational slice as a small set of locations constituting all of Emerald Valley. Release staging may prioritize interaction depth, but must preserve the complete village identity and geography.
+
+
+## 16. Resident population and community structure
+
+The village's streets and buildings must be populated by a believable community. Resident homes, households, workplaces, social circles, daily routines and community events are distributed across multiple neighbourhoods. The population uses authored tiers—core recurring residents, supporting recurring residents, occasional visitors and ambient population—so character quality and simulation cost can be balanced without arbitrary headcount promises. The learner's own plots are additional to resident housing, and Cassidy's home remains separate. See [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md) for resident identity contracts, social graph, routine design, work/service structure, autonomy, event life and simulation tiers.
