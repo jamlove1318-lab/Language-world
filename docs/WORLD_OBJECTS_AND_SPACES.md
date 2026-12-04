@@ -378,3 +378,11 @@ Cassidy's house is not a learner purchase, upgrade reward, or relationship-score
 ## 19. Whole-village object and space coverage
 
 The world-object catalogue must cover more than named attractions. It includes residential façades and homes, streets, paths, courtyards, gardens, public furniture, service and work spaces, shopfronts, community facilities, recreation, nature corridors and village-edge/countryside objects. Not every building requires an explorable interior, but enterability and interaction affordances must be truthful. Resident homes are distinct from learner-owned plots; the village must visibly contain homes for its population. The complete village geography is present at baseline while interaction depth can be prioritized. See [Emerald Valley — Spatial World Layout Plan](EMERALD_VALLEY_WORLD_LAYOUT.md), section 15.
+
+## 18. Village architecture and visual richness
+
+Building and space authoring must follow a coherent village-scale art direction. The target is a rich, lived-in village—not a luxury bungalow colony, generic suburb, sparse mobile hub or theme park. Use human-scale homes, attached and semi-attached forms, varied rooflines, balconies, porches, shutters, shop-homes, workshops, courtyards, shared greens, planted lanes and distinctive but restrained civic landmarks.
+
+Street props and architectural detail must support use and storytelling: signs, lamps, benches, paving, drainage, awnings, displays, delivery areas, gates, plants, railings, steps and accessible routes. Homes should feel personal through practical objects and care, not palatial scale. Public and private spaces must remain legible and coherent across map, exterior and interior views.
+
+See [Village Visual Identity and Art Direction](EMERALD_VALLEY_VILLAGE_VISUAL_IDENTITY.md) for full architectural vocabulary, resident appearance, animation coverage, asset families, camera-distance strategy and mobile performance gates.
