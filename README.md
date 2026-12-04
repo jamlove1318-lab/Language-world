@@ -61,6 +61,9 @@ The new build preserves the valuable product ideas from the original repository 
 \n- [Living Conversations and Resident Social Life](docs/LIVING_CONVERSATIONS_AND_RESIDENT_SOCIAL_LIFE.md) — AI-grounded resident-to-resident and learner conversations, continuity, learning, safety and privacy.\n\n\n- [Emerald Valley — Spatial World Layout Plan](docs/EMERALD_VALLEY_WORLD_LAYOUT.md) — working district map, connections, residential plots, Cassidy's home, nature, transport and release staging.\n\n
 - [Emerald Valley — Spatial World Layout Plan](docs/EMERALD_VALLEY_WORLD_LAYOUT.md) — includes the whole-village requirement: neighbourhoods, resident homes, streets, everyday spaces, workplaces, nature and countryside, not only featured destinations.
 
+
+- [Emerald Valley — Residents, Neighbourhoods and Community Bible](docs/EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md) — population tiers, neighbourhoods, households, resident identities, relationships, routines, community events and simulation.
+
 ## Project documentation
 
 - [Master Blueprint](docs/MASTER_BLUEPRINT.md) — central product specification (working draft; not approved for implementation).
