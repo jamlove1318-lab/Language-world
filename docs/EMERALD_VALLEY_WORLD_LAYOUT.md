@@ -310,3 +310,27 @@ This whole-village requirement supersedes any interpretation of the earlier foun
 ## 16. Resident population and community structure
 
 The village's streets and buildings must be populated by a believable community. Resident homes, households, workplaces, social circles, daily routines and community events are distributed across multiple neighbourhoods. The population uses authored tiers—core recurring residents, supporting recurring residents, occasional visitors and ambient population—so character quality and simulation cost can be balanced without arbitrary headcount promises. The learner's own plots are additional to resident housing, and Cassidy's home remains separate. See [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md) for resident identity contracts, social graph, routine design, work/service structure, autonomy, event life and simulation tiers.
+
+
+## 17. Candidate neighbourhood identities
+
+To move beyond generic districts, the village can be authored around several neighbourhood identities. These names and placements are provisional; the final geography must be drawn as one connected settlement with varied architecture, terrain and social life.
+
+- **Old Village / Centre Lanes:** older, closely connected streets around the square, with mixed homes, small shops, the café, everyday services and familiar meeting points. This is the social heart, not the whole village.
+- **Brookside:** homes and footpaths near the stream, bridges and green corridor. The area should feel calm and connected to the centre, with appropriate flood/terrain logic and water-edge safety.
+- **Garden and Orchard Lanes:** lower-density residential edges blending into gardens, cultivated land or orchards if supported by the world bible. It can support gardening, seasonal change and outdoor community activity.
+- **Highland Edge:** homes or small clusters near rising terrain and forest paths, with distinct views and access routes. Avoid isolating residents from services or making this a disconnected scenic set.
+- **Station/Harbour Quarter:** working and residential streets near transport infrastructure, with appropriate noise transitions, services, workers' homes and visitor accommodation if the geography supports it.
+
+These are planning identities, not a requirement for five isolated zones or equal population. Some may merge; new ones may emerge after terrain and population planning. Cassidy's home should remain a distinct authored residence within a believable residential context, not a gated neighbourhood themed only around her. Learner-owned plots should be distributed deliberately and not displace resident housing.
+
+## 18. Whole-village planning safeguards
+
+- Design terrain, water, street hierarchy and neighbourhood adjacency before filling the map with buildings.
+- Ensure every neighbourhood has more than one plausible route to the village's shared services where geography allows.
+- Use a hierarchy of main streets, local streets, pedestrian lanes, trails and service access; do not make every path equally wide or visually prominent.
+- Provide quiet areas and lively areas with gradual sound/activity transitions.
+- Avoid placing all useful activities in the central square; each neighbourhood should have reasons to visit and recognizable local identity.
+- Make the village legible through landmarks, sightlines, signs and map support without turning it into a rigid guided route.
+- Reserve future expansion edges while ensuring the initial whole-village map has coherent boundaries and believable countryside transitions.
+- Keep resident housing, public buildings, learner property and Cassidy's residence distinct in the spatial and ownership data.
