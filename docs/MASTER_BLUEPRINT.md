@@ -741,3 +741,8 @@ Emerald Valley must be represented as a whole, coherent village—not a handful 
 ## 54. Emerald Valley residents and community structure
 
 The complete village is inhabited by an authored community rather than a collection of isolated NPCs. The new Residents and Community Bible defines layered population tiers, neighbourhoods and households, resident identity contracts, social graph and knowledge boundaries, work/services, daily and weekly routines, resident-to-resident social life, autonomy, community events, learning opportunities, AI grounding and tiered simulation. Population size, neighbourhood count and cast remain open until housing capacity, service needs, content authoring and Android performance are evaluated. See [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md).
+
+
+## 55. Candidate neighbourhood framework and community coverage
+
+The Emerald Valley plan now proposes provisional identities for Old Village/Centre Lanes, Brookside, Garden and Orchard Lanes, Highland Edge, and the Station/Harbour Quarter. These are working concepts, not locked names or a final neighbourhood count. They are intended to test the whole-village geography, household distribution, services, routes, sound/activity transitions and resident social network. The resident roster should be authored only after terrain, water, street hierarchy and service placement are mapped. Review population coverage by neighbourhood and role rather than inventing a headcount. See sections 17–18 of [Emerald Valley — Spatial World Layout Plan](EMERALD_VALLEY_WORLD_LAYOUT.md) and [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md).
