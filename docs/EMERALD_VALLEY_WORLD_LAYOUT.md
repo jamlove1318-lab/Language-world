@@ -346,3 +346,11 @@ Street richness includes main streets, neighbourhood lanes, pedestrian shortcuts
 The people must be visually authored individuals, not generic NPCs: recognizable faces and silhouettes, varied hair, proportions, clothing, accessories, posture, gait, expressions, gestures and occupation-linked actions. Wardrobes must fit character, climate, culture and work; avoid stereotype and superficial recolour-only differentiation. Core recurring residents receive stronger facial and animation coverage; supporting and ambient populations use appropriate fidelity tiers while retaining authored variation.
 
 See [Village Visual Identity and Art Direction](EMERALD_VALLEY_VILLAGE_VISUAL_IDENTITY.md) for the full architecture, resident appearance, animation, interior, asset and Android-quality requirements.
+
+## 20. Street, access and transport network
+
+The village must be authored as a connected street-and-path network rather than isolated destination scenes. A hierarchy of village main streets, neighbourhood streets, narrow lanes, pedestrian passages, nature trails and service access provides different rhythms and uses. The central square is an orientation node, not a mandatory chokepoint; residential streets should offer multiple plausible connections where terrain allows. Brookside paths, bridges, garden/orchard routes, highland trailheads, station approaches and harbour links must follow believable terrain and land-use logic.
+
+Walking is the primary way to inhabit the village. Vehicle and delivery access should complement pedestrian-first public spaces rather than dominate them. Routes need crossings, accessible alternatives, clear landmarks, resident home/work links, service access and safe water/terrain boundaries. Journeys between locations are part of the experience and can contain small discoveries and everyday resident activity without forcing constant interaction.
+
+See [Emerald Valley — Street, Access and Transport Network Plan](EMERALD_VALLEY_STREET_AND_TRANSPORT_NETWORK.md) for the candidate network topology, route hierarchy, nodes, accessibility, vehicle coexistence, resident movement and spatial authoring contracts. Exact geometry and coordinates remain open.
