@@ -298,3 +298,16 @@ Working proposals: sections 17–18 of [Emerald Valley — Spatial World Layout 
 - [ ] Validate visual richness and performance on target Android devices.
 
 Specification: [Emerald Valley — Village Visual Identity and Art Direction](EMERALD_VALLEY_VILLAGE_VISUAL_IDENTITY.md).
+
+## Village street and transport network checkpoint
+
+- [x] Define a hierarchy of main streets, neighbourhood streets, pedestrian lanes/passages, nature trails and service access.
+- [x] Propose connected route relationships between the centre, residential areas, Brookside, gardens/highlands, culture quarter, station and harbour.
+- [x] Define pedestrian priority, vehicle/service coexistence, crossings, accessibility, wayfinding and resident movement constraints.
+- [x] Treat journeys and ordinary street fabric as part of the lived village experience.
+- [x] Link the network plan to the spatial layout and Master Blueprint.
+- [ ] Review terrain, water flow, elevation, neighbourhood boundaries and actual route topology.
+- [ ] Approve street names, surfaces, widths, slopes, vehicle access and first-release route scope.
+- [ ] Validate spatial legibility, accessibility and resident pathing on target Android devices.
+
+Specification: [Emerald Valley — Street, Access and Transport Network Plan](EMERALD_VALLEY_STREET_AND_TRANSPORT_NETWORK.md).
