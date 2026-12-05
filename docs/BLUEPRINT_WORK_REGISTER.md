@@ -311,3 +311,19 @@ Specification: [Emerald Valley — Village Visual Identity and Art Direction](EM
 - [ ] Validate spatial legibility, accessibility and resident pathing on target Android devices.
 
 Specification: [Emerald Valley — Street, Access and Transport Network Plan](EMERALD_VALLEY_STREET_AND_TRANSPORT_NETWORK.md).
+
+
+## Emerald Valley building and place catalogue checkpoint
+
+- [x] Define whole-village place families beyond a small set of landmarks: homes, commerce, workplaces, civic/community, culture/recreation, nature, transport/logistics and discoveries.
+- [x] Define truthful access-depth tiers from full landmark experiences to lived-in background fabric.
+- [x] Establish candidate neighbourhood-to-place coverage and the requirement for everyday street fabric in every area.
+- [x] Define a canonical place-authoring contract covering purpose, residents, routines, access/privacy, services, learning/story opportunities, sound, animation, accessibility, assets and performance.
+- [x] Separate shared/public upgrades, learner-owned property and Cassidy's private home.
+- [x] Define repeated-visit, atmosphere, production-priority and content-review principles.
+- [ ] Review the candidate place families against final terrain, neighbourhood boundaries and cultural direction.
+- [ ] Allocate named residents, households, occupations, services and routines to specific places.
+- [ ] Select first-release anchor places and decide which receive full or focused interiors.
+- [ ] Review place coverage against release scope, Android budgets and accessibility requirements.
+
+Specification: [Emerald Valley — Building and Place Catalogue](EMERALD_VALLEY_BUILDING_AND_PLACE_CATALOGUE.md).
