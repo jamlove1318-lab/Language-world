@@ -93,3 +93,6 @@ The new build preserves the valuable product ideas from the original repository 
 
 
 The product direction also includes a fixed but varied learning progression (character meetings, stories, audio, quizzes, puzzles, games, and renewed resident interactions), a two-axis scrollable Emerald Valley map, learner-buildable plots and houses/items, Cassidy's own home, and animated experiences throughout. See the Product Scope, Experience Catalogue, World Objects and Spaces, UX, Cassidy, and World Universe specifications for details.
+
+
+- [Emerald Valley — Building and Place Catalogue](docs/EMERALD_VALLEY_BUILDING_AND_PLACE_CATALOGUE.md) — whole-village homes, commerce, workplaces, civic and cultural places, nature, transport, access tiers, resident/service coverage, upgrades and authoring contracts.
