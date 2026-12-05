@@ -354,3 +354,10 @@ The village must be authored as a connected street-and-path network rather than 
 Walking is the primary way to inhabit the village. Vehicle and delivery access should complement pedestrian-first public spaces rather than dominate them. Routes need crossings, accessible alternatives, clear landmarks, resident home/work links, service access and safe water/terrain boundaries. Journeys between locations are part of the experience and can contain small discoveries and everyday resident activity without forcing constant interaction.
 
 See [Emerald Valley — Street, Access and Transport Network Plan](EMERALD_VALLEY_STREET_AND_TRANSPORT_NETWORK.md) for the candidate network topology, route hierarchy, nodes, accessibility, vehicle coexistence, resident movement and spatial authoring contracts. Exact geometry and coordinates remain open.
+
+
+## 21. Building and place catalogue
+
+The whole-village layout must be populated as a coherent settlement, not a small collection of landmark buildings. Homes and everyday street fabric sit alongside commerce, workplaces, civic/community services, culture/recreation, nature, transport/logistics and a small number of justified discoveries. Each place needs a purpose, neighbourhood relationship, resident/service coverage, access tier, activity rhythm and appropriate visual/audio/animation depth.
+
+See [Emerald Valley — Building and Place Catalogue](EMERALD_VALLEY_BUILDING_AND_PLACE_CATALOGUE.md) for the candidate place families, access tiers, neighbourhood coverage, place-record contract, upgrade/ownership boundaries and review criteria. The catalogue is provisional; it does not lock building counts, exact locations, costs, interiors or production scope.
