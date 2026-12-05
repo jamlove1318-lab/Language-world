@@ -69,6 +69,8 @@ The new build preserves the valuable product ideas from the original repository 
 
 - [Emerald Valley — Village Visual Identity and Art Direction](docs/EMERALD_VALLEY_VILLAGE_VISUAL_IDENTITY.md) — rich village architecture, human-scale homes, layered streets, distinctive residents, clothing, animation, interiors and mobile visual-quality standards.
 
+- [Emerald Valley — Street, Access and Transport Network Plan](docs/EMERALD_VALLEY_STREET_AND_TRANSPORT_NETWORK.md) — connected streets, neighbourhood routes, pedestrian priority, accessibility, wayfinding and resident movement.
+
 ## Project documentation
 
 - [Master Blueprint](docs/MASTER_BLUEPRINT.md) — central product specification (working draft; not approved for implementation).
