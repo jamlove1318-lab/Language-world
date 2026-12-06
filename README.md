@@ -96,3 +96,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Building and Place Catalogue](docs/EMERALD_VALLEY_BUILDING_AND_PLACE_CATALOGUE.md) — whole-village homes, commerce, workplaces, civic and cultural places, nature, transport, access tiers, resident/service coverage, upgrades and authoring contracts.
+
+
+- [Emerald Valley — Resident-to-Place Coverage and Everyday Life Plan](docs/EMERALD_VALLEY_RESIDENT_TO_PLACE_COVERAGE_PLAN.md) — households, resident population tiers, occupations, service coverage, social relationships, daily routines, movement, AI knowledge boundaries and whole-village community life.
