@@ -286,3 +286,8 @@ A resident's appearance is part of their authored identity, not a generic model 
 Define visual fidelity tiers for core recurring residents, supporting residents, visitors and ambient population. Reuse compatible rigs and garment families where appropriate, but preserve authored variation and individual recognition. Expression, gaze, locomotion and gesture coverage should support the resident's social behaviour and boundaries.
 
 The village's overall visual direction is governed by [Emerald Valley — Village Visual Identity and Art Direction](EMERALD_VALLEY_VILLAGE_VISUAL_IDENTITY.md). Resident design remains linked to canon, household, occupation, schedule and privacy contracts.
+
+
+## 20. Resident-to-place coverage and everyday life
+
+The community bible defines resident identity, relationships, autonomy and simulation principles. The operational coverage of households, home/work/social place relationships, service staffing, neighbourhood presence, routine bands, movement and bounded off-screen life is specified in [Emerald Valley — Resident-to-Place Coverage and Everyday Life Plan](EMERALD_VALLEY_RESIDENT_TO_PLACE_COVERAGE_PLAN.md). That plan is a framework only: it does not finalize the cast, population, household histories or schedules.
