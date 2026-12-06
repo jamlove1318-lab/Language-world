@@ -390,3 +390,10 @@ Emerald Valley's place catalogue is ready for the next design gate when:
 ---
 
 This is a working blueprint specification. It does not authorize engine selection, implementation, prototypes, coordinate locking, image generation, asset creation or production. Those gates remain subject to the user's explicit approval of the complete blueprint.
+
+
+## 15. Resident coverage and everyday life
+
+Place selection must be validated against the community's household, occupation, service, routine and movement coverage. A place is not fully designed merely because it has an exterior, interior or interaction. Review who legitimately lives, works, visits or gathers there, how the place connects to other neighbourhoods, what happens across daily/weekly rhythms and what information remains private.
+
+See [Emerald Valley — Resident-to-Place Coverage and Everyday Life Plan](EMERALD_VALLEY_RESIDENT_TO_PLACE_COVERAGE_PLAN.md) for population tiers, neighbourhood coverage, resident-place relationship types, service/workforce coverage, social graph, schedules, route feasibility, AI knowledge boundaries and review worksheets. Named residents and assignments remain open until character development and approval.
