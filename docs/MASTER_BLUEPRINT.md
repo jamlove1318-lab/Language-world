@@ -767,3 +767,12 @@ Routes are part of the experience: everyday resident movement, small discoveries
 Emerald Valley's completeness depends on the whole settlement: homes and street fabric, daily commerce, crafts/workplaces, civic/community places, culture/recreation, nature/open-air spaces, transport/logistics and carefully justified hidden or historic places. Each authored place needs a purpose, neighbourhood relationship, access tier, residents and routines, experience opportunities, privacy/accessibility boundaries, atmosphere and replaceable asset contracts. Use a deliberate mix of full interiors, focused interiors, exterior-active places and lived-in background façades; do not promise that every building is enterable or reduce the village to a handful of landmarks.
 
 Keep shared/public upgrades, learner-owned property and Cassidy's private home as distinct systems. Essential learning and services cannot depend on property ownership. Repeated visits should vary through grounded schedules, residents, weather, events and story context without endless dialogue loops or fabricated canon. See [Emerald Valley — Building and Place Catalogue](EMERALD_VALLEY_BUILDING_AND_PLACE_CATALOGUE.md). The catalogue remains provisional and does not authorize implementation or asset production.
+
+
+## 59. Emerald Valley resident-to-place coverage and everyday life
+
+Emerald Valley's residents must inhabit the whole village through coherent homes, households, workplaces, service roles, public and social places, routines and plausible routes. Recurring social life must be distributed across neighbourhoods rather than concentrated in the café or central square. Use population fidelity tiers and bounded near/nearby/distant/off-screen simulation; do not require continuous simulation of every resident.
+
+Resident-place relationships must distinguish home, work, regular, social, service, route, story-linked, temporary and restricted access. Household and social links carry explicit knowledge/privacy boundaries. AI dialogue cannot invent canon, relationships, private facts or durable memories. Daily and weekly activity should vary naturally while respecting autonomy, absence without penalty and accessible routes.
+
+See [Emerald Valley — Resident-to-Place Coverage and Everyday Life Plan](EMERALD_VALLEY_RESIDENT_TO_PLACE_COVERAGE_PLAN.md). This is a framework, not an approved named cast, population count or final schedule.
