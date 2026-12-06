@@ -327,3 +327,22 @@ Specification: [Emerald Valley — Street, Access and Transport Network Plan](EM
 - [ ] Review place coverage against release scope, Android budgets and accessibility requirements.
 
 Specification: [Emerald Valley — Building and Place Catalogue](EMERALD_VALLEY_BUILDING_AND_PLACE_CATALOGUE.md).
+
+
+## Emerald Valley resident-to-place coverage checkpoint
+
+- [x] Define population tiers for core recurring residents, supporting residents, occasional visitors and ambient population.
+- [x] Define household/home coverage principles without inventing the final cast or family histories.
+- [x] Establish candidate social and activity coverage for every provisional neighbourhood.
+- [x] Define resident-to-place relationship types for home, work, regular, social, service, route, story, temporary and restricted contexts.
+- [x] Define service/workforce coverage questions and avoid implausible staffing.
+- [x] Define social graph knowledge/privacy boundaries and resident autonomy.
+- [x] Define flexible daily, weekly and seasonal routine patterns.
+- [x] Define plausible resident movement, route feasibility and interruption recovery.
+- [x] Define resident-to-resident life, AI dialogue grounding and durable memory boundaries.
+- [x] Define bounded near/nearby/distant/off-screen simulation and visual fidelity tiers.
+- [ ] Approve named residents, household structures, occupations and character designs.
+- [ ] Assign approved residents and routines to specific place IDs and route networks.
+- [ ] Review service staffing, event calendar, schedule conflicts and target-device budgets.
+
+Specification: [Emerald Valley — Resident-to-Place Coverage and Everyday Life Plan](EMERALD_VALLEY_RESIDENT_TO_PLACE_COVERAGE_PLAN.md).
