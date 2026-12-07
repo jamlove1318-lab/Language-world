@@ -776,3 +776,14 @@ Emerald Valley's residents must inhabit the whole village through coherent homes
 Resident-place relationships must distinguish home, work, regular, social, service, route, story-linked, temporary and restricted access. Household and social links carry explicit knowledge/privacy boundaries. AI dialogue cannot invent canon, relationships, private facts or durable memories. Daily and weekly activity should vary naturally while respecting autonomy, absence without penalty and accessible routes.
 
 See [Emerald Valley — Resident-to-Place Coverage and Everyday Life Plan](EMERALD_VALLEY_RESIDENT_TO_PLACE_COVERAGE_PLAN.md). This is a framework, not an approved named cast, population count or final schedule.
+
+
+## 60. Language-first purpose with freedom to inhabit the world
+
+Language-world is fundamentally a language-learning universe. Its worlds, residents, places, services, stories, games, creative activities and travel should give learners meaningful reasons to encounter and use language. The learner must nevertheless be free to explore, play, socialize, create, build, travel, observe or relax without every action becoming a compulsory lesson or assessment.
+
+Maintain two complementary layers: an intentionally sequenced, visible and resumable core curriculum; and a genuinely open world of optional focused practice, embedded language use, ambient exposure and non-learning leisure. The curriculum gives direction but does not own every moment. Optional activity never silently reorders or replaces core progression. Only experiences with explicit learning objectives and valid evidence may claim assessed mastery.
+
+Every service/place must have a believable world purpose even when no lesson is active. A completed lesson does not exhaust a place or resident. Residents are not compulsory tutors, and ordinary conversation is not automatically a quiz. Essential learning access is never gated by points, property ownership, optional attendance or village-management chores. Learners may decline, pause, leave and return without penalty.
+
+See [Emerald Valley — Services, Occupations and Daily Activity Matrix](EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md), alongside the Learning Design, Experience Catalogue and Product Scope specifications.
