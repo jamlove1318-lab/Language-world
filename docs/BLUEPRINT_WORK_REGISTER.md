@@ -28,6 +28,7 @@
 | [World Simulation Specification](WORLD_SIMULATION_SPEC.md) | Canonical time, climate/weather, residents, ecology, plants, events, offline and performance | Working draft v0.1; clock model and world profiles remain open |
 | [World Objects and Spaces](WORLD_OBJECTS_AND_SPACES.md) | Spatial hierarchy, buildings/interiors, objects, interactions, navigation, inventory and personal spaces | Working draft v0.1; launch scope and technical contracts remain open |
 | [Emerald Valley Natural World and Ecology](EMERALD_VALLEY_NATURAL_WORLD_AND_ECOLOGY.md) | Emerald Valley terrain, watershed, habitats, plants, wildlife, climate dependencies, environmental discoveries and mobile ecology | Working draft; geography, climate and species canon remain open |
+| [Emerald Valley Complete Geographic Masterplan](EMERALD_VALLEY_COMPLETE_GEOGRAPHIC_MASTERPLAN.md) | Integrated valley landform, neighbourhood adjacency, water/transport corridors, settlement grain, resident distribution and mapping workflow | Working proposal; geography, harbour water-body, scale and coordinates remain open |
 | [Travel Experience Specification](TRAVEL_EXPERIENCE_SPEC.md) | Route graph, transport, journey state, cinematic staging, arrival and recovery | Working draft v0.1; first route remains to be authored |
 | [Audio, Voice, and Soundscape](AUDIO_VOICE_AND_SOUNDSCAPE_SPEC.md) | World sound identity, cue/mix contracts, character voice, learning audio, captions and accessibility | Working draft v0.1; engine, voice scope and production plan remain open |
 | [Narrative and Story Continuity](NARRATIVE_AND_STORY_CONTINUITY_SPEC.md) | Story canon, mysteries, clues, choices, resident autonomy, quests, journal and re-entry | Working draft v0.1; initial story portfolio and canon remain open |
@@ -397,3 +398,19 @@ Specification: [Language Learning Across the Universe — Integrated Learning Wo
 - [ ] Approve the natural-world canon before visual reference production or implementation.
 
 Specification: [Emerald Valley — Natural World, Landscape and Ecology Bible](EMERALD_VALLEY_NATURAL_WORLD_AND_ECOLOGY.md).
+
+
+## Emerald Valley geographic masterplan checkpoint
+
+- [x] Reconcile the spatial layout, street network, ecology, resident coverage and place catalogue into one geographic proposal.
+- [x] Define provisional valley-wide landform and settlement relationships without pretending exact geography is decided.
+- [x] Define neighbourhood roles, adjacency, route relationships and whole-village settlement grain.
+- [x] Integrate resident/service distribution, natural corridors, transport and mobile map orientation.
+- [x] Identify the navigable-water requirement created by the ship harbour; a narrow stream alone is not sufficient.
+- [ ] Approve geographic/climatic inspiration and broad valley character.
+- [ ] Resolve watershed and harbour water-body type.
+- [ ] Approve neighbourhood boundaries, density, transport corridors and map scale.
+- [ ] Create relative coordinate map only after the above dependencies are settled.
+- [ ] Review and approve the complete geographic masterplan before visual map production or implementation.
+
+Specification: [Emerald Valley — Complete Geographic and Neighbourhood Masterplan](EMERALD_VALLEY_COMPLETE_GEOGRAPHIC_MASTERPLAN.md).
