@@ -210,3 +210,8 @@ The fixed path governs structured learning progression. It does not make Emerald
 The product's main objective remains language learning, but the learner is free to inhabit the world rather than being forced to turn every action into a lesson. Preserve the distinction between the structured core curriculum, optional focused practice, embedded language use, ambient exposure and non-learning leisure. A bakery, workshop, garden, café or harbour must have a believable world purpose even when no lesson is active. It may offer authentic language opportunities without turning every visit or conversation into a quiz.
 
 The learner can explore, socialize, play, create, travel, observe or relax and return to the core learning path when they choose. Only experiences with explicit learning objectives and valid evidence may claim assessed progress. A completed core scenario does not exhaust a place or resident. See [Emerald Valley — Services, Occupations and Daily Activity Matrix](EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md).
+
+
+## 18. Universe-wide learning relationship
+
+Experience families must be connected to a coherent language curriculum without turning every world activity into a lesson. The [Language Learning Across the Universe — Integrated Learning World Plan](LANGUAGE_LEARNING_ACROSS_THE_UNIVERSE.md) defines the shared learning relationship categories, world roles, modality coverage, transfer, learner support, evidence boundaries and experience authoring contract. Use it alongside this catalogue when assigning learning value to stories, games, resident interactions, culture, creativity and travel.
