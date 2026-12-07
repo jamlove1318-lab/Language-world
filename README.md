@@ -102,3 +102,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Services, Occupations and Daily Activity Matrix](docs/EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md) — language-first design for village services, occupations and everyday activities while preserving free exploration, play, creativity and learner choice.
+
+
+- [Emerald Valley — Services, Occupations and Daily Activity Matrix](docs/EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md) — language-first design for village services, occupations and everyday activities while preserving free exploration, play, creativity and learner choice.
