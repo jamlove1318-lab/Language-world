@@ -71,6 +71,7 @@ The new build preserves the valuable product ideas from the original repository 
 
 - [Emerald Valley — Street, Access and Transport Network Plan](docs/EMERALD_VALLEY_STREET_AND_TRANSPORT_NETWORK.md) — connected streets, neighbourhood routes, pedestrian priority, accessibility, wayfinding and resident movement.
 - [Emerald Valley — Natural World, Landscape and Ecology Bible](docs/EMERALD_VALLEY_NATURAL_WORLD_AND_ECOLOGY.md) — terrain, watershed, habitats, vegetation, wildlife, seasons, environmental discoveries and mobile ecology requirements.
+- [Emerald Valley — Complete Geographic and Neighbourhood Masterplan](docs/EMERALD_VALLEY_COMPLETE_GEOGRAPHIC_MASTERPLAN.md) — integrated valley geography, neighbourhood adjacency, waterways, transport corridors, settlement grain, resident distribution and mapping workflow.
 
 ## Project documentation
 
