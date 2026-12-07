@@ -361,3 +361,9 @@ See [Emerald Valley — Street, Access and Transport Network Plan](EMERALD_VALLE
 The whole-village layout must be populated as a coherent settlement, not a small collection of landmark buildings. Homes and everyday street fabric sit alongside commerce, workplaces, civic/community services, culture/recreation, nature, transport/logistics and a small number of justified discoveries. Each place needs a purpose, neighbourhood relationship, resident/service coverage, access tier, activity rhythm and appropriate visual/audio/animation depth.
 
 See [Emerald Valley — Building and Place Catalogue](EMERALD_VALLEY_BUILDING_AND_PLACE_CATALOGUE.md) for the candidate place families, access tiers, neighbourhood coverage, place-record contract, upgrade/ownership boundaries and review criteria. The catalogue is provisional; it does not lock building counts, exact locations, costs, interiors or production scope.
+
+## 22. Natural landscape and ecology
+
+The complete village must sit within a coherent natural landscape. Terrain, water flow, habitats, vegetation, wildlife, weather, seasons and environmental discoveries shape neighbourhood placement, street routes, resident routines and the atmosphere between destinations. Nature is woven through streets, courtyards, stream edges, gardens, woodland, highland paths and settlement boundaries; it is not merely a scenic border or a compulsory task list.
+
+See [Emerald Valley — Natural World, Landscape and Ecology Bible](EMERALD_VALLEY_NATURAL_WORLD_AND_ECOLOGY.md) for the landscape hierarchy, watershed requirements, habitat network, plant and wildlife authoring, seasonal profile, environmental storytelling, accessibility, ecological review and Android simulation tiers. Climate, exact terrain, species and map geometry remain open decisions.
