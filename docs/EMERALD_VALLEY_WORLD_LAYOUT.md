@@ -367,3 +367,8 @@ See [Emerald Valley — Building and Place Catalogue](EMERALD_VALLEY_BUILDING_AN
 The complete village must sit within a coherent natural landscape. Terrain, water flow, habitats, vegetation, wildlife, weather, seasons and environmental discoveries shape neighbourhood placement, street routes, resident routines and the atmosphere between destinations. Nature is woven through streets, courtyards, stream edges, gardens, woodland, highland paths and settlement boundaries; it is not merely a scenic border or a compulsory task list.
 
 See [Emerald Valley — Natural World, Landscape and Ecology Bible](EMERALD_VALLEY_NATURAL_WORLD_AND_ECOLOGY.md) for the landscape hierarchy, watershed requirements, habitat network, plant and wildlife authoring, seasonal profile, environmental storytelling, accessibility, ecological review and Android simulation tiers. Climate, exact terrain, species and map geometry remain open decisions.
+
+
+## 23. Complete geographic and neighbourhood masterplan
+
+The connected spatial proposal is consolidated in [Emerald Valley — Complete Geographic and Neighbourhood Masterplan](EMERALD_VALLEY_COMPLETE_GEOGRAPHIC_MASTERPLAN.md). It reconciles the valley landform hypothesis, neighbourhood roles and adjacency, street/path network, transport corridors, resident and service distribution, settlement density, nature integration and mobile map requirements. It also records the navigable-water dependency for the ship harbour. The masterplan is provisional; geographic inspiration, watershed, harbour water-body type, neighbourhood boundaries, scale and coordinates remain open.
