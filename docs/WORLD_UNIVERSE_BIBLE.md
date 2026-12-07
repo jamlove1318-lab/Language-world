@@ -299,3 +299,8 @@ Emerald Valley is a complete settlement, not a cluster of lesson destinations. I
 ## 19. Emerald Valley residents and community life
 
 The whole-village world bible now requires a coherent resident community: multiple neighbourhoods, households, homes, work and service roles, relationships, social circles, daily routines, community events and resident autonomy. The population is layered into core recurring, supporting recurring, occasional visitor and ambient tiers; the final headcount remains open until housing, services, activity density, authoring capacity and performance are understood. Resident biographies and relationships are authored canon, not invented by AI. See [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md).
+
+
+## 20. Learning identity across worlds
+
+Each language world needs a distinct cultural, geographic and social identity and a coherent learning journey. Emerald Valley remains the learner's home world and bridge, not the sole curriculum. Shared curriculum objectives may appear through different world experiences while retaining stable learning IDs and evidence records. The integrated relationship between worlds, curriculum, free exploration, stories, residents, games, culture, creativity, travel and language transfer is defined in [Language Learning Across the Universe — Integrated Learning World Plan](LANGUAGE_LEARNING_ACROSS_THE_UNIVERSE.md).
