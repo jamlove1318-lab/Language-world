@@ -374,3 +374,15 @@ The curriculum path is fixed; the learner's whole world is not. Learners may pau
 - Learners can pause, resume, review, and receive accommodations without losing their place.
 - Mistakes and retries do not create shame or punitive progression loss.
 \n\n## 19. Conversation as an optional learning surface\n\nAI-supported resident conversation can reinforce language through comprehension, vocabulary, pragmatics, turn-taking, follow-up questions, opinions, contextual retrieval and optional correction. It does not replace the fixed authored curriculum, reorder required activities or award mastery merely because a learner completes a casual conversation. The learner controls whether to observe, participate, request help or enter focused practice. Correction is proportionate and can be explicitly requested. See [Living Conversations and Resident Social Life](LIVING_CONVERSATIONS_AND_RESIDENT_SOCIAL_LIFE.md).\n
+
+## 14. Language learning and freedom in the living world
+
+Language-world's primary purpose is language learning through meaningful participation in a living universe. World freedom is not a competing feature or a distraction from that purpose: it gives learners reasons to encounter, understand and use language in varied, memorable contexts.
+
+The learner must be free to explore, play, create, travel, socialize, observe or relax without every action becoming a compulsory lesson or assessment. At the same time, the deliberately sequenced core curriculum must remain visible, coherent and easy to resume. The curriculum provides direction; it does not own every moment in the world.
+
+Use the learning relationship categories defined in the Experience Catalogue: core learning, optional focused learning, embedded language use, ambient exposure and non-learning leisure. Only experiences with explicit objectives and valid evidence may claim assessed learning progress. Ambient exposure and leisure are worthwhile but must not be misrepresented as mastery evidence.
+
+A location or resident may support a core scenario and still remain available for ordinary free-world use after that scenario. Optional interactions may create natural practice, but must not silently reorder or replace the curriculum. Learners can request support, decline it, pause, leave and return without penalty. Essential learning access is never gated by property ownership, decorative upgrades, points or optional event attendance.
+
+See [Emerald Valley — Services, Occupations and Daily Activity Matrix](EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md) for the language-first service/activity design rule and examples.
