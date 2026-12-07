@@ -329,3 +329,16 @@ Every animated experience needs interruption-safe state, deterministic or recove
 The candidate first-release slice should demonstrate at least one short varied learning sequence, a two-axis scrollable home map, a small number of meaningful empty/buildable plots, a first personal purchase/placement or equivalent ownership experience, Cassidy's distinct home with a small set of enterable rooms, and representative animation across the core experience. These are proposed proof points; exact quantities and release inclusion remain subject to scope and performance review.
 
 Open decisions include the learning path's exact cadence and assessment model; the mobile orientation strategy; map scale and camera model; plot ownership and limits; points/currency and item pricing; whether houses are fully enterable/customizable; and which Cassidy rooms are accessible in the first release.
+
+
+## 12. Language learning is the purpose; world freedom is the way to inhabit it
+
+The product is fundamentally a language-learning universe. Emerald Valley, its residents, services, stories, games, creative systems, travel and other worlds must support that purpose by creating meaningful reasons to encounter and use language.
+
+This does not mean every action is a lesson. Learners must be free to explore, play, socialize, build, create, travel, observe or relax without compulsory prompts, tests or progress farming. The core curriculum remains intentionally sequenced and easy to resume; free-world activities remain genuinely optional and worthwhile. Neither layer should erase the other.
+
+Every experience must state whether it is core learning, optional focused learning, embedded language use, ambient exposure or non-learning leisure. Only valid, explicitly designed learning experiences may claim assessed mastery. Leisure and exploration remain valuable without being converted into fake progress metrics.
+
+A place must have a believable world purpose beyond hosting a lesson. A service can offer authentic language use while still allowing browsing, observation or social participation without assessment. Completing a lesson must not exhaust the location or resident. Essential curriculum access cannot depend on points, property ownership, optional attendance or village-management chores.
+
+See [Emerald Valley — Services, Occupations and Daily Activity Matrix](EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md).
