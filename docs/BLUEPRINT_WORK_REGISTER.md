@@ -363,3 +363,20 @@ Specification: [Emerald Valley — Resident-to-Place Coverage and Everyday Life 
 - [ ] Review balance of curriculum visibility, free exploration and optional activities with learners.
 
 Specification: [Emerald Valley — Services, Occupations and Daily Activity Matrix](EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md).
+
+
+## Integrated language learning across the universe checkpoint
+
+- [x] Define language learning as the primary purpose of the complete universe.
+- [x] Establish the complementary core curriculum and free-world experience layers.
+- [x] Distinguish core learning, optional focused practice, embedded language use, ambient exposure and non-learning leisure.
+- [x] Define the home-world role of Emerald Valley and distinct learning-world requirements.
+- [x] Connect stories, residents, games, culture, creativity, travel and home-world activities to language learning without making every activity compulsory.
+- [x] Define balanced skill coverage, valid evidence, transfer and learner-controlled scaffolding.
+- [x] Establish AI, privacy, authenticity and non-coercive progression boundaries.
+- [ ] Define proficiency framework, language varieties and first curriculum scope.
+- [ ] Author and review the first complete language-world curriculum map.
+- [ ] Select first-release experiences and verify learning-to-free-world transfer.
+- [ ] Validate learner agency, accessibility and learning outcomes with representative users.
+
+Specification: [Language Learning Across the Universe — Integrated Learning World Plan](LANGUAGE_LEARNING_ACROSS_THE_UNIVERSE.md).
