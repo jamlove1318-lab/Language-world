@@ -105,3 +105,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Services, Occupations and Daily Activity Matrix](docs/EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md) — language-first design for village services, occupations and everyday activities while preserving free exploration, play, creativity and learner choice.
+
+
+- [Language Learning Across the Universe — Integrated Learning World Plan](docs/LANGUAGE_LEARNING_ACROSS_THE_UNIVERSE.md) — the product-wide relationship between structured language learning, free exploration, dedicated language worlds, stories, residents, games, culture, creativity, travel, evidence and learner agency.
