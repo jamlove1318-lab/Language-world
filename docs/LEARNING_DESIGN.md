@@ -386,3 +386,8 @@ Use the learning relationship categories defined in the Experience Catalogue: co
 A location or resident may support a core scenario and still remain available for ordinary free-world use after that scenario. Optional interactions may create natural practice, but must not silently reorder or replace the curriculum. Learners can request support, decline it, pause, leave and return without penalty. Essential learning access is never gated by property ownership, decorative upgrades, points or optional event attendance.
 
 See [Emerald Valley — Services, Occupations and Daily Activity Matrix](EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md) for the language-first service/activity design rule and examples.
+
+
+## 19. Learning across the universe
+
+The detailed cross-world relationship between core curriculum, free exploration, world identities, stories, residents, games, culture, creativity, travel, skill coverage, transfer, evidence and learner agency is specified in [Language Learning Across the Universe — Integrated Learning World Plan](LANGUAGE_LEARNING_ACROSS_THE_UNIVERSE.md). This document complements the learning model here; it does not replace the authoritative learning objectives, evidence rules or open curriculum decisions.
