@@ -203,3 +203,10 @@ The product owner wants a fixed, intentionally ordered learning path, but with a
 This is a sequencing principle, not a rigid seven-step template. Curriculum design determines the actual order, prerequisites, review spacing, difficulty, and outcomes. Character interactions recur so learners apply language after encountering it in stories, listening, games, and puzzles. Review should use contextual variation rather than simply repeat the same exercise.
 
 The fixed path governs structured learning progression. It does not make Emerald Valley itself a course, and it does not remove the learner's freedom to explore home, talk casually with Cassidy/residents, enjoy stories, build, create, or choose optional activities. The learning path should make the next recommended step clear while allowing appropriate review, retry, accommodations, and breaks.
+
+
+## 17. Language-first freedom across everyday village life
+
+The product's main objective remains language learning, but the learner is free to inhabit the world rather than being forced to turn every action into a lesson. Preserve the distinction between the structured core curriculum, optional focused practice, embedded language use, ambient exposure and non-learning leisure. A bakery, workshop, garden, café or harbour must have a believable world purpose even when no lesson is active. It may offer authentic language opportunities without turning every visit or conversation into a quiz.
+
+The learner can explore, socialize, play, create, travel, observe or relax and return to the core learning path when they choose. Only experiences with explicit learning objectives and valid evidence may claim assessed progress. A completed core scenario does not exhaust a place or resident. See [Emerald Valley — Services, Occupations and Daily Activity Matrix](EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md).
