@@ -787,3 +787,14 @@ Maintain two complementary layers: an intentionally sequenced, visible and resum
 Every service/place must have a believable world purpose even when no lesson is active. A completed lesson does not exhaust a place or resident. Residents are not compulsory tutors, and ordinary conversation is not automatically a quiz. Essential learning access is never gated by points, property ownership, optional attendance or village-management chores. Learners may decline, pause, leave and return without penalty.
 
 See [Emerald Valley — Services, Occupations and Daily Activity Matrix](EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md), alongside the Learning Design, Experience Catalogue and Product Scope specifications.
+
+
+## 61. Integrated language learning across the universe
+
+Language-world is fundamentally a language-learning universe. Its structured core curriculum and the learner's freedom to inhabit the world are complementary promises. Learners need a visible, coherent and resumable learning journey, while remaining free to explore, socialize, play, create, travel, observe or relax without every action becoming compulsory study.
+
+Every experience must distinguish core learning, optional focused practice, embedded language use, ambient exposure and non-learning leisure. Only explicit learning objectives with valid evidence may claim assessed mastery. The same approved learning objectives may be presented through stories, residents, services, games, culture, creative activities and travel while preserving stable content/evidence records. Each language world needs its own identity and coherent learning journey; Emerald Valley is the home world and bridge, not the entire course.
+
+The integrated architecture also defines balanced skill coverage, transfer to unfamiliar contexts, adjustable support/immersion, content authenticity, AI/evidence boundaries, privacy, learner agency and success measures that prioritize actual learning and meaningful autonomy over engagement metrics.
+
+See [Language Learning Across the Universe — Integrated Learning World Plan](LANGUAGE_LEARNING_ACROSS_THE_UNIVERSE.md), together with Learning Design, Experience Catalogue and World Universe Bible.
