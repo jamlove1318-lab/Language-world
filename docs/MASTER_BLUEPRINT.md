@@ -798,3 +798,8 @@ Every experience must distinguish core learning, optional focused practice, embe
 The integrated architecture also defines balanced skill coverage, transfer to unfamiliar contexts, adjustable support/immersion, content authenticity, AI/evidence boundaries, privacy, learner agency and success measures that prioritize actual learning and meaningful autonomy over engagement metrics.
 
 See [Language Learning Across the Universe — Integrated Learning World Plan](LANGUAGE_LEARNING_ACROSS_THE_UNIVERSE.md), together with Learning Design, Experience Catalogue and World Universe Bible.
+
+
+## 62. Emerald Valley natural world and ecology
+
+Emerald Valley's complete village is embedded in a coherent landscape rather than placed on empty terrain. Its landform, watershed, stream and water edges, habitats, plants, wildlife, weather, seasons and environmental sound shape neighbourhood identity, routes, resident activity, discoveries and the transitions between built and natural spaces. Nature is an intrinsic part of everyday life and can also support optional exploration, creativity, stories and contextual language experiences. Quiet observation and leisure remain valid without prompts or assessment. The [Emerald Valley — Natural World, Landscape and Ecology Bible](EMERALD_VALLEY_NATURAL_WORLD_AND_ECOLOGY.md) defines the landscape hierarchy, watershed, habitat network, plant and wildlife contracts, climate dependencies, environmental storytelling, ecological review and mobile simulation tiers. Geographic inspiration, climate, species, exact terrain and map geometry remain open; no final natural-world canon or production is approved.
