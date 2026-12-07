@@ -27,6 +27,7 @@
 | [Learning Design](LEARNING_DESIGN.md) | Capability/evidence model, adaptive support, evaluation, speech honesty, privacy and accessibility | Working draft v0.1; language scope and validation remain open |
 | [World Simulation Specification](WORLD_SIMULATION_SPEC.md) | Canonical time, climate/weather, residents, ecology, plants, events, offline and performance | Working draft v0.1; clock model and world profiles remain open |
 | [World Objects and Spaces](WORLD_OBJECTS_AND_SPACES.md) | Spatial hierarchy, buildings/interiors, objects, interactions, navigation, inventory and personal spaces | Working draft v0.1; launch scope and technical contracts remain open |
+| [Emerald Valley Natural World and Ecology](EMERALD_VALLEY_NATURAL_WORLD_AND_ECOLOGY.md) | Emerald Valley terrain, watershed, habitats, plants, wildlife, climate dependencies, environmental discoveries and mobile ecology | Working draft; geography, climate and species canon remain open |
 | [Travel Experience Specification](TRAVEL_EXPERIENCE_SPEC.md) | Route graph, transport, journey state, cinematic staging, arrival and recovery | Working draft v0.1; first route remains to be authored |
 | [Audio, Voice, and Soundscape](AUDIO_VOICE_AND_SOUNDSCAPE_SPEC.md) | World sound identity, cue/mix contracts, character voice, learning audio, captions and accessibility | Working draft v0.1; engine, voice scope and production plan remain open |
 | [Narrative and Story Continuity](NARRATIVE_AND_STORY_CONTINUITY_SPEC.md) | Story canon, mysteries, clues, choices, resident autonomy, quests, journal and re-entry | Working draft v0.1; initial story portfolio and canon remain open |
@@ -380,3 +381,19 @@ Specification: [Emerald Valley — Services, Occupations and Daily Activity Matr
 - [ ] Validate learner agency, accessibility and learning outcomes with representative users.
 
 Specification: [Language Learning Across the Universe — Integrated Learning World Plan](LANGUAGE_LEARNING_ACROSS_THE_UNIVERSE.md).
+
+
+## Emerald Valley natural world and ecology checkpoint
+
+- [x] Establish that Emerald Valley's village is embedded in a coherent natural landscape rather than placed on empty terrain.
+- [x] Define the landscape hierarchy from valley-wide geography to neighbourhood, local and close-up scales.
+- [x] Define watershed, terrain, habitat, vegetation and wildlife authoring requirements without prematurely selecting incompatible species or biomes.
+- [x] Connect natural spaces to neighbourhoods, streets, resident activity, discovery, sound, weather and optional language experiences.
+- [x] Preserve quiet observation and non-learning leisure; nature is not a compulsory task or reward farm.
+- [x] Define ecological review, accessibility, bounded simulation, LOD and Android performance requirements.
+- [ ] Choose the coherent geographic/climatic inspiration and seasonal model for Emerald Valley.
+- [ ] Review terrain, watershed, habitat distribution, plant palette and wildlife roster as one connected environmental direction.
+- [ ] Integrate the approved landscape with neighbourhood boundaries, street topology, resident households and named places.
+- [ ] Approve the natural-world canon before visual reference production or implementation.
+
+Specification: [Emerald Valley — Natural World, Landscape and Ecology Bible](EMERALD_VALLEY_NATURAL_WORLD_AND_ECOLOGY.md).
