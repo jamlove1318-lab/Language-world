@@ -70,6 +70,7 @@ The new build preserves the valuable product ideas from the original repository 
 - [Emerald Valley — Village Visual Identity and Art Direction](docs/EMERALD_VALLEY_VILLAGE_VISUAL_IDENTITY.md) — rich village architecture, human-scale homes, layered streets, distinctive residents, clothing, animation, interiors and mobile visual-quality standards.
 
 - [Emerald Valley — Street, Access and Transport Network Plan](docs/EMERALD_VALLEY_STREET_AND_TRANSPORT_NETWORK.md) — connected streets, neighbourhood routes, pedestrian priority, accessibility, wayfinding and resident movement.
+- [Emerald Valley — Natural World, Landscape and Ecology Bible](docs/EMERALD_VALLEY_NATURAL_WORLD_AND_ECOLOGY.md) — terrain, watershed, habitats, vegetation, wildlife, seasons, environmental discoveries and mobile ecology requirements.
 
 ## Project documentation
 
