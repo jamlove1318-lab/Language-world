@@ -482,3 +482,12 @@ The resident-to-place plan is ready for the next design gate when:
 ---
 
 This is a working blueprint specification. It does not finalize resident names, character designs, household histories, population numbers, schedules, engine implementation, prototypes or asset production. Those remain open until the complete blueprint is reviewed and explicitly approved.
+
+
+## 19. Language learning through free participation
+
+Residents and community life exist inside a language-learning universe. Their conversations, occupations, relationships and routines should create authentic contexts for understanding and using language, but residents must not become compulsory tutors or every encounter a test.
+
+Use distinct experience modes: core curriculum scenarios, optional focused practice, embedded language use, ambient exposure and non-learning leisure. A resident may participate in a structured learning scenario and still have ordinary conversations or activities outside it. Only explicitly authored learning experiences with valid evidence may claim assessed progress.
+
+The learner remains free to observe, decline, leave, explore, play, create, travel or relax. Resident availability and optional events cannot be used to pressure attendance. The core curriculum remains visible and resumable without controlling every activity. See [Emerald Valley — Services, Occupations and Daily Activity Matrix](EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md).
