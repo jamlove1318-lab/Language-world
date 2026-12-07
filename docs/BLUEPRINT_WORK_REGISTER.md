@@ -346,3 +346,20 @@ Specification: [Emerald Valley — Building and Place Catalogue](EMERALD_VALLEY_
 - [ ] Review service staffing, event calendar, schedule conflicts and target-device budgets.
 
 Specification: [Emerald Valley — Resident-to-Place Coverage and Everyday Life Plan](EMERALD_VALLEY_RESIDENT_TO_PLACE_COVERAGE_PLAN.md).
+
+
+## Language-first village services and daily activity checkpoint
+
+- [x] Make language learning the explicit primary purpose of the universe and free-world participation its experiential setting.
+- [x] Distinguish core curriculum, optional focused learning, embedded language use, ambient exposure and non-learning leisure.
+- [x] Require every place/activity to have an independent world purpose, even when it also supports language learning.
+- [x] Define candidate service families and authentic language opportunities across food, retail, craft, growing, civic life, culture, recreation, transport and nature.
+- [x] Define daily activity rhythms without compulsory attendance or synchronized resident schedules.
+- [x] Protect learner freedom to explore, socialize, play, create, travel, observe and relax.
+- [x] Keep assessed learning claims tied to explicit objectives and valid evidence.
+- [ ] Decide first-release services and their access/interior tiers.
+- [ ] Map approved residents, staffing, supply routes and operating patterns to selected services.
+- [ ] Select core curriculum scenarios that use these places without exhausting their free-world value.
+- [ ] Review balance of curriculum visibility, free exploration and optional activities with learners.
+
+Specification: [Emerald Valley — Services, Occupations and Daily Activity Matrix](EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md).
