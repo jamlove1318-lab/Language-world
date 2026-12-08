@@ -499,3 +499,7 @@ The [Emerald Valley — Neighbourhood Composition and Everyday Life Plan](EMERAL
 ## 21. Resident roster and household integration
 
 The [Emerald Valley — Resident Roster and Household Masterplan](EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md) integrates resident-to-place coverage with household identity, role portfolio, neighbourhood distribution, social graph, daily life and authoring approval. Use both documents together: this plan defines the place/route coverage model, while the roster masterplan defines how approved people and households are assigned to it.
+
+## Learner-selectable presence slots and integrated geography
+
+The [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) establishes the integrated place-family coverage and the fixed/selectable/contextual assignment model. Distinguish operational staff and story-critical fixed roles from optional social-presence slots the learner can customize. A selected resident keeps their canonical role, knowledge, home, relationships and schedule. Include the riverwalk, estuary public edge and coastal beach among candidate social-presence contexts, subject to each resident's authored interests and schedule.
