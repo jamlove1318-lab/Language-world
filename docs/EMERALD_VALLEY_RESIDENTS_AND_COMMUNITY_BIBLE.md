@@ -299,3 +299,7 @@ The [Emerald Valley — Complete Residential and Housing Masterplan](EMERALD_VAL
 ## 22. Resident roster and household masterplan
 
 The [Emerald Valley — Resident Roster and Household Masterplan](EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md) turns the community principles in this bible into a connected roster and household planning workflow. This bible remains the broad identity and community reference; the masterplan provides tiered population design, candidate role coverage, household records, neighbourhood distribution, relationship/knowledge permissions, schedule feasibility and roster approval gates. No final characters or household links are silently assigned.
+
+## 23. Learner personalization of the core cast
+
+The separate [Emerald Valley Character Design and Personality Bible](EMERALD_VALLEY_CHARACTER_DESIGN_AND_PERSONALITY_BIBLE.md) defines learner-customizable display names and compatible place assignments for eligible core residents. These are per-learner presentation/placement preferences, not changes to canonical resident identity or shared village history. Stable resident IDs, authored/default names, households, relationships, knowledge boundaries, occupations and schedules remain authoritative. Only explicitly marked place slots can be customized; fixed and story-critical characters remain in their authored roles. Cassidy remains governed by her separate character bible and is not part of the freely renameable or assignable pool under the current rule.
