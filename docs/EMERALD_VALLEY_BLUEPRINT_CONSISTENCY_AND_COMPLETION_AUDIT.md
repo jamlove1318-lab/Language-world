@@ -259,3 +259,14 @@ The register deliberately does not invent residents, household members, canonica
 **Readiness interpretation:** 50/50 places have first-pass assignment obligations; zero named resident or household assignments are approved by this register. The cast and household system is not complete. The next decisions are first-release service staffing models, core resident identities, household/home assignments, and route/schedule feasibility against the new access-class register. Exact travel times remain unavailable until geometry and movement assumptions are validated.
 
 This is an assignment-readiness milestone, not a resident-cast completion or implementation approval.
+
+
+## 21. Proposed core cast and household coverage
+
+The [Proposed Core Cast and Household Coverage](EMERALD_VALLEY_PROPOSED_CORE_CAST_AND_HOUSEHOLD_COVERAGE.md) converts the role families into a concrete review proposal: a ten-person core pool (excluding Cassidy), supporting-role bundles for services and operations, and a nine-household neighbourhood distribution plus one intentionally unassigned reserve.
+
+The proposal deliberately separates residents whose main identity is not a service job from operators and specialists. It avoids staffing every place with a named core character, distinguishes public-facing roles from restricted harbour/transport work, and keeps learner-owned plots outside household assignment. The candidate social graph is a set of authoring prompts, not canon relationships. No names, biographies, ages, cultural identities, exact homes, voices or family relationships have been invented.
+
+**Readiness interpretation:** this is a cast-composition proposal, not an approved resident roster. The proposed count of ten is an editorial starting point and must be reviewed against character quality, service coverage, production capacity and Android performance. The next gate is user approval/revision of the pool and household distribution, followed by canonical identity dossiers and route/schedule validation. Cassidy remains governed by her existing Character Bible and canonical design.
+
+No implementation, character asset production or final canonization is authorized by this proposal.
