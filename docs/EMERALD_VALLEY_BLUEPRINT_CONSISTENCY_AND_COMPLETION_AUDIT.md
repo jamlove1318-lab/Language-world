@@ -163,3 +163,12 @@ No implementation gate is passed merely because these documents exist.
 The [Emerald Valley Canonical Place Register and Place-Authoring Ledger](EMERALD_VALLEY_CANONICAL_PLACE_REGISTER.md) now indexes all 50 PLA anchors and records the 16 GEO landscape anchors as linked environmental obligations. It defines mandatory place-record fields, completion gates, route/resident/learning/upgrade reconciliation worksheets, and candidate split/merge questions.
 
 **This is an inventory milestone, not place completion.** The 50 atlas anchors remain candidate clusters until each is resolved into approved canonical place records or documented parent/child clusters. Final footprints, names, access/depth, resident assignments, operations, learning, upgrades, production briefs and release tiers remain outstanding where not yet authored and approved.
+
+
+## 12. First detailed place-dossier milestone
+
+A first detailed dossier batch is now authored in [Emerald Valley — Canonical Place Dossiers, Volume 1](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_1.md). It covers seven anchors: PLA-001 Village Green / Community Square, PLA-002 Café, PLA-003 Market Court / Market Street, PLA-027 Library, PLA-035 Station Forecourt, PLA-036 Railway Station and PLA-046 Main Public Beach.
+
+The dossiers specify proposed spatial composition, movement and access boundaries, operating states, learner interactions, the five learning/leisure relationships, resident-assignment constraints, upgrades, audio/animation, accessibility, Android considerations and acceptance checks. The canonical register now marks these seven as **Dossier drafted — Volume 1**; the other 43 anchors retain their prior states.
+
+**Readiness interpretation:** seven detailed drafts exist; zero of these places are certified fully complete by this milestone. Resident identities and schedules, exact geometry, final climate/coastline decisions, curriculum IDs, economy values, production assets, technical tests and product-owner approval remain open as applicable. The next authoring pass should continue with residential/neighbourhood fabric and focused everyday services, then reconcile garden/culture, river/recreation and harbour/coastal operations.
