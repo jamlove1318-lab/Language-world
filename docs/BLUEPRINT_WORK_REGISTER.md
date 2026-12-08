@@ -580,3 +580,15 @@ Integrated baseline: [Emerald Valley — Complete World Integration and Spatial 
 - [ ] Refine building footprints, terrain/elevation geometry, path curves and detailed local maps during approved production planning.
 
 Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md).
+
+
+## Emerald Valley consistency and completion audit checkpoint
+
+- [x] Compare the integrated world baseline, coordinate atlas, living calendar, place catalogue, housing, resident roster, resident-place coverage, place activity and service/activity matrix.
+- [x] Identify and correct stale statements that reopened the adopted coastal-valley/neighbourhood baseline or core-resident customization rules.
+- [x] Separate established working decisions from provisional content, product-owner approvals and technical validation.
+- [x] Record the remaining domain-by-domain work and recommended authoring order.
+- [ ] Build and reconcile canonical place, resident/household, resident-place, learning-experience, upgrade, environment and production/QA registers.
+- [ ] Complete product-owner review and explicit blueprint approval before implementation or asset production.
+
+**Audit:** [Emerald Valley Blueprint Consistency and Completion Audit](EMERALD_VALLEY_BLUEPRINT_CONSISTENCY_AND_COMPLETION_AUDIT.md). This audit confirms documentation consistency at the reviewed scope; it is not a full automated broken-link scan or implementation-readiness certification.
