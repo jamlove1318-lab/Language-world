@@ -227,7 +227,7 @@ Candidate types, subject to world geography and story canon:
 
 ## 5. Neighbourhood-to-place coverage
 
-The current neighbourhood names are provisional. This matrix describes the role each area should play; it does not lock final boundaries or exact building counts.
+The five neighbourhood identities and their macro spatial relationships are the adopted working baseline. This matrix describes their place-family roles; detailed boundaries, exact building counts and individual building footprints remain provisional.
 
 | Candidate area | Everyday fabric | Strong place families | Spatial character |
 |---|---|---|---|
