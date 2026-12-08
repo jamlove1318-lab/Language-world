@@ -110,3 +110,5 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Language Learning Across the Universe — Integrated Learning World Plan](docs/LANGUAGE_LEARNING_ACROSS_THE_UNIVERSE.md) — the product-wide relationship between structured language learning, free exploration, dedicated language worlds, stories, residents, games, culture, creativity, travel, evidence and learner agency.
+
+- [Emerald Valley — Complete Residential and Housing Masterplan](docs/EMERALD_VALLEY_RESIDENTIAL_AND_HOUSING_MASTERPLAN.md) — residential neighbourhood structure, housing typologies, household coverage, gardens and shared courts, home privacy, Cassidy's separate home, learner-owned plots, placement safeguards and Android visual/simulation tiers.
