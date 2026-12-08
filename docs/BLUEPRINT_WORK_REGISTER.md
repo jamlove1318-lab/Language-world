@@ -1,7 +1,7 @@
 # Language-world Blueprint Work Register
 
 **Status:** Active design phase — no implementation authorized  
-**Last updated:** 26 November 2026  
+**Last updated:** 8 December 2026  
 **Purpose:** Track blueprint research, decisions, documents, dependencies, and approval gates so the project does not drift into premature development.
 
 ## Project boundary
