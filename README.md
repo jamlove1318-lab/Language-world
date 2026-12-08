@@ -137,3 +137,8 @@ The product direction also includes a fixed but varied learning progression (cha
 - [Emerald Valley — Complete World Integration and Spatial Masterplan](docs/EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) — the integrated home-world baseline: geography, normalized district anchors, neighbourhoods, routes, whole-village places, resident placement, coast, progression, learning, time/weather, exploration and Android quality.
 
 - [Emerald Valley — Relative Coordinate Atlas and Route Network](docs/EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md) — normalized place anchors, neighbourhood/landmark coordinates, route corridors, waterways, elevation bands, accessibility and map-authoring rules.
+
+
+## Emerald Valley place-by-place authoring
+
+- [Emerald Valley — Canonical Place Dossiers, Volume 1](docs/EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_1.md) — detailed working design contracts for the village square, café, market, library, station forecourt, railway station and public beach; draft status and open dependencies are explicit.
