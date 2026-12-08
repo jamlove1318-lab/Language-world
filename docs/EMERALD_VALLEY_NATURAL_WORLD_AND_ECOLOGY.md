@@ -378,3 +378,7 @@ The sea/beach experience may support:
 Coastal ecology must be distinct from the freshwater stream/river system. Do not place freshwater species in saltwater habitats or assume a beach can be added to any climate without review. Shore access, currents, cliffs, tides, weather and water-edge safety require age-appropriate boundaries and accessible alternatives. Leisure at the coast is valid without assessment; essential learning must never depend on visiting the beach.
 
 The sea/beach's exact location, scale, climate, access route, species and first-release interaction depth remain open. Reconcile this coastal extension with the Complete Geographic Masterplan, Street and Transport Network, Building and Place Catalogue and harbour waterway logic before finalizing coordinates.
+
+## Dedicated coastal-region specification
+
+Use the [Emerald Valley Coastal Region and Beach Masterplan](EMERALD_VALLEY_COASTAL_REGION_AND_BEACH_MASTERPLAN.md) to coordinate coastal habitat, shoreline type, saltwater/freshwater boundaries, tides and waves where relevant, wildlife, safe access, coastal ambience and Android performance. Do not select species or habitats until the geographic and climatic direction is approved.
