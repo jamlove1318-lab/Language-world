@@ -857,8 +857,11 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Validate RTE-18–20 junctions, geometry, accessibility, school safeguarding, hospital emergency access and mall loading separation.
 - [ ] Research and approve school structure/calendar/safeguarding, hospital scope/clinical governance and mall tenant/operations model.
 - [ ] Assign approved supporting-role coverage and schedules without overloading core residents.
-- [ ] Complete supplemental 53-PLA/16-GEO/20-RTE crosswalk and full consistency audit.
+- [x] Create the expanded 53-PLA/16-GEO/20-RTE first-pass integration crosswalk; full validation and final consistency audit remain open.
 - [ ] Review architecture/cultural direction, interiors, interaction depth, Android budgets and release tiers.
 - [ ] Obtain product-owner approval before implementation.
 
 **Specification:** [Canonical Place Dossiers, Volume 7](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_7.md). The three institutions are scoped additions to Emerald Valley, not a change of project or a new world.
+
+
+**Expanded integration crosswalk:** [53 Place / 16 Landscape / 20 Route Integration Reconciliation](EMERALD_VALLEY_53_PLACE_16_LANDSCAPE_20_ROUTE_INTEGRATION_RECONCILIATION.md). The 53 place IDs and 20 proposed route IDs are now in one traceability document; this does not certify geometry, staffing, safety or production readiness.
