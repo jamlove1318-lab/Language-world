@@ -218,3 +218,12 @@ The volume establishes explicit public/restricted boundaries, passenger/cargo se
 **Readiness interpretation:** 12 additional anchors now have detailed working drafts. Across Volumes 1–5, **46 of 50 atlas anchors have detailed dossier drafts; four remain without a detailed dossier or an approved merge/reclassification decision** (PLA-047 through PLA-050). Draft status does not certify hydrology, maritime or transport engineering, safety, final timetables, resident assignments, capacities, species, route grades, operations or production readiness.
 
 The next bounded authoring batch is the four remaining coastal anchors PLA-047–PLA-050, followed by a complete 50-anchor and 16-landscape integration reconciliation.
+
+
+## 17. Sixth detailed place-dossier milestone — final coastal anchors
+
+[Canonical Place Dossiers, Volume 6](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_6.md) completes first-pass detailed working-dossier coverage for the final four anchors: PLA-047 Quiet shoreline, PLA-048 Coastal nature area, PLA-049 Headland viewpoint and PLA-050 Coastal rest/shelter point. Their functions are explicitly distinguished from PLA-045 Beach arrival/orientation and PLA-046 Main Public Beach.
+
+Across Volumes 1–6, **all 50 of 50 PLA atlas anchors now have a detailed working dossier**. This is catalogue coverage only. It does not mean the 50 places are approved, fully resolved, technically validated, production-ready or selected for release. The dossiers retain open dependencies for geography, ecology, routes, residents, schedules, learning, upgrades, accessibility, safety, architecture, Android performance and product scope.
+
+**Next gate:** perform a cross-document integration reconciliation of all 50 PLA anchors and 16 GEO macro landscape anchors. Verify that every place has coherent geography, route access, resident/operational ownership, schedule, activity and learning/leisure classification, upgrade governance, environmental constraints, accessibility and release disposition. Record conflicts and decisions rather than silently assuming them resolved.
