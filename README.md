@@ -165,3 +165,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Resident, Place and Household Assignment Register](docs/EMERALD_VALLEY_RESIDENT_PLACE_AND_HOUSEHOLD_ASSIGNMENT_REGISTER.md) — 50-place assignment-readiness matrix separating households, fixed jobs, specialist access, social presence, visitors and ambient life without inventing the resident cast.
+
+
+- [Emerald Valley — Proposed Core Cast and Household Coverage](docs/EMERALD_VALLEY_PROPOSED_CORE_CAST_AND_HOUSEHOLD_COVERAGE.md) — a reviewable ten-person core-cast proposal, supporting-service portfolio and provisional neighbourhood household distribution; not final canon.
