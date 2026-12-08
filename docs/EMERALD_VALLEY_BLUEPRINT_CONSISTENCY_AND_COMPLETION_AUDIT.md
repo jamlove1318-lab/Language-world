@@ -335,3 +335,20 @@ The [Public Realm Ambient Life and Cross-Place Activity Blueprint](EMERALD_VALLE
 It reinforces one authoritative state per named resident, route/access-class enforcement, cargo/passenger/public separation, generic-actor limits, privacy, accessibility and quiet-state legitimacy. It complements rather than replaces place-specific activity and service-operation documents.
 
 **Readiness interpretation:** the cross-place flow families and public-realm scene grammar are drafted. No candidate route flow is certified, no exact schedule/staffing/crowd count is approved, and no production scene is authorized. Endpoint/route reconciliation, environmental/safety validation, supporting-population coverage and Android profiling remain open. This is not Emerald Valley completion or implementation approval.
+
+
+## 29. School, hospital and mall — supplemental scope integration
+
+Three additional candidate institutions have been added without changing the original 50-place baseline:
+
+- **PLA-051 Community School** at provisional relative anchor (610,355): a real community school with classroom/campus operations, public/community activity and strict student/staff privacy and safeguarding.
+- **PLA-052 General Hospital** at provisional relative anchor (390,555): a community general hospital with a service scope requiring subject-matter review, public reception/outpatient access, controlled clinical zones and a dedicated ambulance approach.
+- **PLA-053 Mall** at provisional relative anchor (610,535): an indoor shopping destination with a tenant mix, atrium, food court, public amenities and separate loading/back-of-house circulation.
+
+Three conceptual corridors are added: RTE-18 school access, RTE-19 hospital public and ambulance access, and RTE-20 mall public and service access. The canonical register, coordinate atlas, resident assignment register, place activity/services specifications, public-realm flows and route register have corresponding supplemental entries.
+
+**Expanded planning count:** 53 candidate PLA anchors, 16 GEO macro-landscape anchors and 20 proposed RTE corridors. The original 50/16/17 crosswalk remains a baseline and has not been silently relabelled as validation of the expanded catalogue.
+
+**Readiness interpretation:** all three additions have first-pass place dossiers and design-level integration obligations. No school calendar/safeguarding model, hospital clinical scope, mall tenant model, supporting staff roster, exact site footprint, route geometry, emergency access, accessibility, environmental suitability, architecture or Android performance is approved. The three institutions do not gate core learning and do not replace or diminish the existing Emerald Valley work.
+
+**Next mandatory action:** produce a supplemental 53-PLA/16-GEO/20-RTE crosswalk, validate the three sites and routes against all existing place/landscape dependencies, then continue the outstanding original Emerald Valley completion work. This is an additive milestone, not completion or implementation approval.
