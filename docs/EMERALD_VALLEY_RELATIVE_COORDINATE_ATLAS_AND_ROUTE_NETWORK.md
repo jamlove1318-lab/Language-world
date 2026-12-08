@@ -187,3 +187,28 @@ A coordinate change must include a reason, impacted IDs, route checks, resident 
 - The coordinate system remains stable through asset and engine changes.
 
 **This atlas establishes relative planning anchors for the Emerald Valley blueprint. It is not a survey, final terrain mesh, building footprint plan or implementation authorization.**
+
+
+## 10. Supplemental civic, health and retail anchors — PLA-051–053
+
+The original 50 place anchors remain unchanged. Three additional candidate anchors extend the working atlas to 53 places:
+
+| Place ID | Candidate place | X | Y | Neighbourhood relationship | Access intent |
+|---|---|---:|---:|---|---|
+| PLA-051 | Emerald Valley Community School | 610 | 355 | Civic/learning transition toward Garden and Culture Quarter | Public forecourt; controlled school interior and staff/student zones |
+| PLA-052 | Emerald Valley General Hospital | 390 | 555 | Central-west civic/service edge, connected to village and station/road network | Public reception/outpatient; controlled clinical zones; dedicated ambulance access |
+| PLA-053 | Emerald Valley Mall | 610 | 535 | Central/eastern mixed-use transition between village heart and culture quarter | Public mall; restricted tenant back-of-house/loading/service |
+
+These are relative planning anchors, not surveyed sites, final footprints or building coordinates. The placements must be checked against terrain, drainage/flood exposure, noise, access, sightlines, residential privacy and the detailed 0–1000 map. Do not shift existing PLA anchors merely to make room; reconcile any conflict through an explicit change-impact review.
+
+### 10.1 Supplemental route corridors
+
+| Route ID | Corridor | Candidate waypoint sequence (X,Y) | Character |
+|---|---|---|---|
+| RTE-18 | Village heart ↔ Community School | (500,500) → (555,445) → (610,355) | Public pedestrian route with safe school forecourt and controlled pickup/drop-off |
+| RTE-19 | Village heart / station-road network ↔ General Hospital | (500,500) → (450,530) → (390,555) | Public access plus separately controlled ambulance/service approach |
+| RTE-20 | Village heart ↔ Emerald Valley Mall | (500,500) → (555,515) → (610,535) | Public pedestrian/transit frontage plus separate loading/service access |
+
+The waypoint sequences are conceptual only. RTE-19 requires an emergency vehicle envelope and turning access; RTE-18 requires safeguarding and safe arrival/departure design; RTE-20 requires separation of public circulation from loading and waste operations. None is engineered, surveyed or certified.
+
+The expanded atlas now contains **53 candidate PLA anchors and 20 proposed route corridors** (the original 50/17 plus these three/three). The original 16 GEO macro-landscape anchors remain unchanged. All new links require route-segment, access-class, terrain, accessibility, resident, calendar and environmental reconciliation.
