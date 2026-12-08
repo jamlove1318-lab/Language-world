@@ -532,3 +532,7 @@ Emerald Valley's blueprint is considered structurally complete when:
 10. No production or implementation is implied before explicit blueprint approval.
 
 **This document is the integrated world-level baseline for completing Emerald Valley. Dedicated specifications remain in force for their domains. The document does not authorize implementation or production.**
+
+## 22. Relative coordinate atlas
+
+Detailed normalized anchors and route corridors are listed in the [Emerald Valley — Relative Coordinate Atlas and Route Network](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md). Use that atlas for consistent district/place references and the 0–1000 map plane. The coordinate atlas supplements this integrated world plan; it does not replace the geographic, place, street, ecology or resident domain specifications.
