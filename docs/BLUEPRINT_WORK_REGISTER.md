@@ -482,3 +482,22 @@ Specification: [Emerald Valley — Complete Place and Landmark Masterplan](EMERA
 - [ ] Review and approve activity content before production or implementation.
 
 Specification: [Emerald Valley — Place Activity and Interaction Blueprint](EMERALD_VALLEY_PLACE_ACTIVITY_AND_INTERACTION_BLUEPRINT.md).
+
+## Emerald Valley resident roster and household checkpoint
+
+- [x] Define tiered population architecture: core recurring residents, supporting recurring residents, occasional visitors and ambient population.
+- [x] Establish roster sizing by service, household, story, schedule, visual and performance coverage rather than arbitrary headcount.
+- [x] Define candidate role families across community life, commerce, craft, ecology, transport and ordinary household life.
+- [x] Define varied household structures, explicit home assignment states and household identity records.
+- [x] Establish candidate resident and household coverage across all five neighbourhoods.
+- [x] Preserve Cassidy's canonical identity and separate personal home.
+- [x] Define resident dossiers, social graph, knowledge/privacy boundaries, route feasibility and independent daily life.
+- [ ] Approve Emerald Valley's cultural and community direction.
+- [ ] Approve resident role coverage and final population size.
+- [ ] Author and review named core and supporting resident dossiers.
+- [ ] Approve household records and home assignments.
+- [ ] Validate resident schedules, place coverage and simultaneous scene feasibility.
+- [ ] Approve social graph, language profiles and story/curriculum participation.
+- [ ] Approve visual/audio/animation briefs before production.
+
+Specification: [Emerald Valley — Resident Roster and Household Masterplan](EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md).
