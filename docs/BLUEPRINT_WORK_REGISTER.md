@@ -449,3 +449,21 @@ Specification: [Emerald Valley — Complete Residential and Housing Masterplan](
 - [ ] Review and approve the integrated neighbourhood composition before visual map production or implementation.
 
 Specification: [Emerald Valley — Neighbourhood Composition and Everyday Life Plan](EMERALD_VALLEY_NEIGHBOURHOOD_COMPOSITION_AND_LIFE_PLAN.md).
+
+## Emerald Valley complete place and landmark masterplan checkpoint
+
+- [x] Define the distinction between anchor places, neighbourhood places, public spaces, residential places, nature places, transport places, discoveries and street fabric.
+- [x] Establish candidate village-wide anchors with purpose, resident life, learner possibilities, learning relationship and depth expectations.
+- [x] Define candidate place roles across all five neighbourhoods without forcing duplicate services into every area.
+- [x] Include public-space landmarks, nature destinations and special/discovery places as part of the authored village.
+- [x] Specify access/interior-depth tiers, repeated-visit value, resident/service coverage and learning/leisure boundaries.
+- [x] Preserve separate upgrade/ownership domains for shared places, learner property and Cassidy's home.
+- [x] Add atmosphere, animation, accessibility, Android performance and place-authoring QA requirements.
+- [ ] Approve geographic/climatic inspiration, watershed and architectural/cultural language.
+- [ ] Approve the final anchor portfolio, service distribution and place combinations.
+- [ ] Assign named residents, households, owners, workers and service routines to approved places.
+- [ ] Decide first-release place inclusion, interior depth and special-place canon.
+- [ ] Reconcile place distribution with final street topology, ecology and relative coordinate map.
+- [ ] Review and approve the complete place portfolio before visual production or implementation.
+
+Specification: [Emerald Valley — Complete Place and Landmark Masterplan](EMERALD_VALLEY_COMPLETE_PLACE_AND_LANDMARK_MASTERPLAN.md).
