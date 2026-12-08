@@ -234,3 +234,12 @@ This blueprint must be reconciled with the canonical place register, 53-place cr
 Still open: exact object catalogue per place, collision tolerances, seat/companion anchors, asset licensing, animation coverage, numerical device budgets, final engine and production tooling, accessibility testing and owner approval.
 
 **Conclusion:** this establishes the object/environment interaction contract and scenic leisure rules. It does not authorize implementation or declare Emerald Valley complete.
+
+
+## 15. Scenic route integration
+
+The scenic object and seating system is linked to:
+- **RTE-21:** public highland trail approach to PLA-054 Highridge Valley Overlook.
+- **RTE-22:** public coastal upland approach to PLA-055 Ocean Crown Overlook.
+
+These are provisional routes. Seat anchors, camera framing and companion positions must be validated against the final route geometry, gradients, edge protection, habitat and accessible alternatives. Neither route may cross private land, restricted harbour operations or unsafe cliff edges.
