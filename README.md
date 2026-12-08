@@ -185,3 +185,8 @@ The product direction also includes a fixed but varied learning progression (cha
 - [Emerald Valley — Canonical Place Dossiers, Volume 7](docs/EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_7.md) — three supplemental place dossiers for the Community School (PLA-051), General Hospital (PLA-052) and Mall (PLA-053), with operating, access, privacy/safeguarding, activity and validation requirements.
 
 - [Emerald Valley — Public Realm Ambient Life and Cross-Place Activity Blueprint](docs/EMERALD_VALLEY_PUBLIC_REALM_AMBIENT_LIFE_AND_CROSS_PLACE_ACTIVITY_BLUEPRINT.md) — public-realm activity grammar, cross-place flows, crowd-density/fallback rules and environmental modulation; proposal only.
+
+
+- [Emerald Valley — Interactive Objects and Physical Environment Blueprint](docs/EMERALD_VALLEY_INTERACTIVE_OBJECTS_AND_PHYSICAL_ENVIRONMENT_BLUEPRINT.md) — object taxonomy, interaction tiers, collision, environment, asset replacement, scenic seating/camera anchors, accessibility and Android performance.
+- [Emerald Valley — Canonical Place Dossiers, Volume 8](docs/EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_8.md) — Highridge Valley Overlook (PLA-054) and Ocean Crown Overlook (PLA-055), both non-learning scenic destinations.
+- [Emerald Valley — 55 Place / 16 Landscape / 22 Route Integration Reconciliation](docs/EMERALD_VALLEY_55_PLACE_16_LANDSCAPE_22_ROUTE_INTEGRATION_RECONCILIATION.md) — expanded place/landscape/route traceability including both new viewpoints.
