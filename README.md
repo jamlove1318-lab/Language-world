@@ -34,7 +34,7 @@ GoPAL-AI is a **read-only idea reference**. Transfer product ideas, experience p
 
 ## Project status
 
-The project is in foundation and source-audit stage. No engine has been selected yet. The first implementation milestone is a measured Android vertical slice, not a large speculative scaffold.
+The project is in blueprint consolidation and product-definition stage. Emerald Valley now has integrated world geography, normalized planning anchors, a complete candidate place portfolio, resident/community systems, coastal region, learner personalization rules and cross-domain specifications. The blueprint still requires final content/quality review and explicit product-owner approval before implementation. No engine has been selected; the eventual first implementation milestone should be a measured Android vertical slice, not a large speculative scaffold.
 
 See [Foundation](docs/FOUNDATION.md), [Architecture Decisions](docs/ARCHITECTURE_DECISIONS.md), [Source Audit](docs/SOURCE_AUDIT.md), and [Roadmap](docs/ROADMAP.md).
 
