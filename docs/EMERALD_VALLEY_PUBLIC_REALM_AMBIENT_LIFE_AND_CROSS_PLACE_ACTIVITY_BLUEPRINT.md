@@ -272,3 +272,18 @@ Every production candidate must be registered with:
 - [Natural World and Ecology](EMERALD_VALLEY_NATURAL_WORLD_AND_ECOLOGY.md)
 - [World Simulation Specification](../WORLD_SIMULATION_SPEC.md)
 - [Audio, Voice and Soundscape](../AUDIO_VOICE_AND_SOUNDSCAPE_SPEC.md)
+
+
+## 18. Supplemental flows for school, hospital and mall
+
+Three new candidate place anchors extend the public-realm network. The following flows are additions to the existing fourteen and require route/access validation before activation.
+
+| Flow ID | Candidate flow | Place relationship | Public visibility | Constraint |
+|---|---|---|---|---|
+| EV-FLOW-15 | School arrival/departure | Public street/transport ↔ PLA-051 | Designated school forecourt only | Safeguarding, supervised arrival and no student-identifying detail |
+| EV-FLOW-16 | Hospital public/ambulance access | Village/station road network ↔ PLA-052 | Public reception approach; ambulance movement only when authored | Separate emergency vehicle and pedestrian routes; no random emergencies |
+| EV-FLOW-17 | Mall visitor movement | Village heart/transport ↔ PLA-053 | Public entrance, atrium and tenant zones | Capacity, accessible routes and no crowd obstruction |
+| EV-FLOW-18 | Mall tenant servicing | Approved service approach ↔ PLA-053 loading | Restricted/back-of-house | Never cross public atrium or school/hospital pedestrian frontage |
+| EV-FLOW-19 | School community event | PLA-051 ↔ approved public event route | Only approved public event footprint | No access to student-only or staff areas; optional and recoverable |
+
+These flows do not establish exact school hours, patient movement, ambulance frequency, mall deliveries, staffing or crowd counts. Each is activated only by authoritative place/service state and validated route permissions.
