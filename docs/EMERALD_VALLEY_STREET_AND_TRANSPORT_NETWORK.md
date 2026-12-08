@@ -260,3 +260,7 @@ This is a working spatial-network proposal. It does not authorize coordinate loc
 Add a connected route from Emerald Valley's settlement network to the sea-and-beach area beyond the village. The route should feel like a gradual transition through the surrounding landscape, not a disconnected map portal. Candidate modes may include walking paths and an authored road/transport connection where distance and geography justify it; do not prescribe a vehicle or journey duration before map scale and terrain are approved.
 
 The coastal route must reconcile with the harbour approach, station/transport quarter, countryside paths, accessible alternatives and resident movement schedules. The beach remains reachable without passing through restricted harbour operations. Exact alignment, distance, mode, landmarks, slopes, crossings and coordinates remain open pending the complete geographic review.
+
+## Dedicated village-to-coast route specification
+
+The [Emerald Valley Coastal Region and Beach Masterplan](EMERALD_VALLEY_COASTAL_REGION_AND_BEACH_MASTERPLAN.md) defines the coastal arrival/transition and route requirements. Reconcile its route with the village street network, countryside paths, station and harbour approaches, accessibility alternatives and restricted operational areas. Exact distance, transport mode and coordinates remain open.
