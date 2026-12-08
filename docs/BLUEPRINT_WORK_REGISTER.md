@@ -605,3 +605,15 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Populate each approved place record with validated resident, activity, schedule, learning, upgrade, environment and production links.
 
 **Register:** [Emerald Valley Canonical Place Register and Place-Authoring Ledger](EMERALD_VALLEY_CANONICAL_PLACE_REGISTER.md). The register indexes all anchors but does not mark them fully authored.
+
+
+## Emerald Valley canonical place dossiers — Volume 1
+
+- [x] Author detailed place dossiers for PLA-001 Village Green / Community Square, PLA-002 Café, PLA-003 Market Court / Market Street, PLA-027 Library, PLA-035 Station Forecourt, PLA-036 Railway Station and PLA-046 Main Public Beach.
+- [x] Cover spatial composition, access boundaries, movement, operating states, resident-life dependencies, learner interactions, five learning/leisure relationships, audio/animation, upgrades, accessibility, Android constraints and acceptance checks for this first batch.
+- [x] Keep unresolved resident assignments, exact schedules, geography/climate decisions, production briefs and technical validation explicitly open.
+- [x] Update the canonical place register to distinguish seven drafted dossiers from the remaining 43 undetailed anchors.
+- [ ] Resolve dossier dependencies and obtain product-owner review/approval for these seven places.
+- [ ] Author detailed dossiers for all remaining anchors or document approved parent/child cluster resolutions; do not equate an index entry with a completed place.
+
+**Specification:** [Emerald Valley — Canonical Place Dossiers, Volume 1](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_1.md). This is a drafting milestone only; no implementation or asset production is authorized.
