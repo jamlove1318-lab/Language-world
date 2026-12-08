@@ -287,3 +287,18 @@ Three new candidate place anchors extend the public-realm network. The following
 | EV-FLOW-19 | School community event | PLA-051 ↔ approved public event route | Only approved public event footprint | No access to student-only or staff areas; optional and recoverable |
 
 These flows do not establish exact school hours, patient movement, ambulance frequency, mall deliveries, staffing or crowd counts. Each is activated only by authoritative place/service state and validated route permissions.
+
+
+## 19. Scenic stillness and view-sharing flows
+
+Scenic viewpoints are not crowd attractions. Their baseline state is quiet, with low and optional ambient presence. They should feel alive through wind, vegetation, distant sound and changing light without requiring residents or crowds.
+
+| Flow ID | Activity | Place | Rules |
+|---|---|---|---|
+| EV-FLOW-20 | Quiet solo visit | PLA-054 / PLA-055 | Walk, sit, look, listen and leave; no task or prompt |
+| EV-FLOW-21 | Learner invitation to Cassidy | PLA-054 / PLA-055 | Cassidy decides by independent schedule, boundaries and route; occasional spontaneous visit only if authored |
+| EV-FLOW-22 | Learner invitation to eligible resident | PLA-054 / PLA-055 | Resident may accept, decline or be unavailable; no penalty or guilt |
+| EV-FLOW-23 | Independent resident visit | PLA-054 / PLA-055 | Resident visits for authored personal reasons; no forced conversation or lesson |
+| EV-FLOW-24 | Weather/route closure | PLA-054 / PLA-055 | Safe return route preserved; offer another scenic destination without pressure |
+
+No scenic flow creates a learning objective, assessment, reward, attendance record, chore or progression gate. No fake crowd population is required; solitude is a valid authored state.
