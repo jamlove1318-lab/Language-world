@@ -376,3 +376,10 @@ Proposed corridors RTE-21 and RTE-22 connect the new viewpoints to the public tr
 **Non-learning guarantee:** PLA-054 and PLA-055 are complete leisure experiences. No lessons, quizzes, vocabulary objectives, assessment, rewards, chores, collections, attendance or progression gates. Learners can sit, look, listen and leave. Cassidy or any eligible resident may be invited, but each character retains schedule, autonomy, boundaries and the right to decline without penalty. Companions use valid routes; no teleporting or duplicate presence.
 
 **Readiness:** first-pass documentation is saved and verified. Terrain, route grades, sightlines, edge safety, weather, ecological impact, accessible alternatives, seat/camera anchors, object-level inventories and Android performance remain validation work. Emerald Valley is not complete or approved for implementation.
+
+
+## 32. All-place physical object coverage matrix
+
+The [Object and Physical Environment Coverage Matrix](EMERALD_VALLEY_OBJECT_AND_PHYSICAL_ENVIRONMENT_COVERAGE_MATRIX.md) now contains **55 place-specific rows**, one for every current candidate PLA anchor. Each row records candidate physical object families, interaction focus, environmental state response and access/safety boundaries. The matrix links to the shared interaction tiers and object contracts.
+
+**Readiness interpretation:** place coverage is now mapped 55/55 at a first-pass level. This does not mean individual object inventories, semantic asset keys, transforms, collision proxies, interaction state machines, asset licensing, animation/audio, LOD or QA are complete. These require detailed dossier reconciliation and Android validation.
