@@ -491,3 +491,7 @@ Residents and community life exist inside a language-learning universe. Their co
 Use distinct experience modes: core curriculum scenarios, optional focused practice, embedded language use, ambient exposure and non-learning leisure. A resident may participate in a structured learning scenario and still have ordinary conversations or activities outside it. Only explicitly authored learning experiences with valid evidence may claim assessed progress.
 
 The learner remains free to observe, decline, leave, explore, play, create, travel or relax. Resident availability and optional events cannot be used to pressure attendance. The core curriculum remains visible and resumable without controlling every activity. See [Emerald Valley — Services, Occupations and Daily Activity Matrix](EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md).
+
+## 20. Integrated neighbourhood composition
+
+The [Emerald Valley — Neighbourhood Composition and Everyday Life Plan](EMERALD_VALLEY_NEIGHBOURHOOD_COMPOSITION_AND_LIFE_PLAN.md) connects resident/home/work/social coverage with each neighbourhood's spatial role, services, routes, natural setting and everyday activity. Use it to review whether residents are plausibly distributed across the whole village and whether social life extends beyond a single venue. It does not assign named residents or finalize households.
