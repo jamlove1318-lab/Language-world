@@ -113,11 +113,46 @@ The original 50 place IDs and 17 route IDs remain unchanged. The three new insti
 | RTE-14 | Village/station ↔ coast | PLA-037/044/045/046/050; GEO-12/14/15 | Coastal access, grades, weather, route information and service access open |
 | RTE-15 | Beach shoreline walk | PLA-045/046/047/050; GEO-15 | Shore/tide variation, accessible alternative and safe access open |
 | RTE-16 | Beach ↔ headland | PLA-047/048/049; GEO-15/16 | Cliff/edge safety, habitat protection, grade and closure alternative open |
-| RTE-17 | Public quay ↔ coast (optional) | PLA-039/043/044/045/050; GEO-13/12/14 | Public corridor must bypass PLA-041/042 restricted cargo/support zones || RTE-18 | Village heart ↔ Community School | PLA-001/027/051; GEO-08/09 | School forecourt, safeguarding, safe pickup/drop-off, step-free route and crossings open |
+| RTE-17 | Public quay ↔ coast (optional) | PLA-039/043/044/045/050; GEO-13/12/14 | Public corridor must bypass PLA-041/042 restricted cargo/support zones |
+| RTE-18 | Village heart ↔ Community School | PLA-001/027/051; GEO-08/09 | School forecourt, safeguarding, safe pickup/drop-off, step-free route and crossings open |
 | RTE-19 | Village/station-road network ↔ General Hospital | PLA-001/035/037/052; GEO-08/11/12 | Public drop-off and ambulance route separation, turning/clearance, flood/drainage and accessible approach open |
 | RTE-20 | Village heart ↔ Emerald Valley Mall | PLA-001/003/005/053; GEO-08/09 | Pedestrian capacity, accessible entry, transit link and separate loading/waste access open |
 
 
+
+## 5. Shared cross-domain reconciliation gates
+
+### 5.1 Geography, terrain and water
+- Place all 53 candidate anchors on one coherent terrain surface; normalized coordinates are not metres.
+- Confirm school, hospital and mall footprints do not displace existing buildings, learner plots, Cassidy's enclave, floodplain setbacks or protected habitat.
+- Validate hospital drainage/flood exposure and emergency approach; validate school campus grading and safe access; validate mall frontage, pedestrian capacity and servicing.
+- Reconcile all three routes to existing corridors with explicit junctions, surfaces, gradients, crossings and accessible alternatives.
+
+### 5.2 Routes, access and movement
+- Validate RTE-18 school public approach and controlled threshold.
+- Validate RTE-19 public access separately from emergency/ambulance access, including turning and pedestrian separation.
+- Validate RTE-20 visitor/transit access separately from loading, waste and staff movement.
+- Preserve passenger/cargo separation, residential privacy and all existing restricted/habitat boundaries.
+- Do not mark any route accessible, safe or emergency-ready without evidence.
+
+### 5.3 Residents, staffing and operations
+- Assign school, hospital and mall roles through a supporting-role portfolio; do not fill positions by silently reallocating core residents.
+- Validate staffing coverage, breaks, schedules, resident travel and one-authoritative-location rules.
+- Author school term/holiday states, hospital service model and mall tenant/management states on the canonical world clock.
+- Define maintenance ownership, closure states, service fallback and return-after-absence behavior.
+
+### 5.4 Learning, privacy and progression
+- School, hospital and mall interactions remain optional world contexts, not core-curriculum prerequisites.
+- Ambient exposure and leisure do not count as mastery evidence.
+- Protect student identities and safeguarding, patient confidentiality and clinical boundaries, and commercial truth for mall prices/stock/hours.
+- No medical advice/diagnosis, random emergency spectacle, real-money ambiguity, manipulative scarcity, chores or attendance penalties.
+
+### 5.5 Architecture, accessibility and production
+- Approve cultural/architectural identity and scale for all three institutions.
+- Validate step-free circulation, entrances, toilets, lifts/ramps, quiet/sensory alternatives and emergency egress.
+- Define interior depth, camera/occlusion, collision, animation/audio and asset replacement contracts.
+- Profile Android performance and set distance/LOD budgets before selecting production depth.
+- Assign release tier and product-owner sign-off only after the above evidence is reviewed.
 
 ## 6. New institution-specific integration gates
 
