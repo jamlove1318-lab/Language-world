@@ -153,3 +153,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Canonical Place Dossiers, Volume 5](docs/EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_5.md) — riverwalk, transport, harbour and coastal transition working dossiers, with public/restricted boundaries and safety dependencies.
+
+
+- [Emerald Valley — Canonical Place Dossiers, Volume 6](docs/EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_6.md) — final coastal working dossiers; completes first-pass dossier coverage for all 50 canonical place anchors.
