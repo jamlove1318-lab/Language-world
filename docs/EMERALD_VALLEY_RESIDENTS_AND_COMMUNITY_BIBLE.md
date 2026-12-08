@@ -295,3 +295,7 @@ The community bible defines resident identity, relationships, autonomy and simul
 ## 21. Residential and household place framework
 
 The [Emerald Valley — Complete Residential and Housing Masterplan](EMERALD_VALLEY_RESIDENTIAL_AND_HOUSING_MASTERPLAN.md) defines the residential typologies, household-to-home records, neighbourhood housing distribution, public/semi-private/private thresholds, shared courts and gardens, home access tiers, resident privacy, and the distinction between resident homes, Cassidy's personal home and learner-owned property. It does not finalize named households, family relationships, home assignments or resident counts; those require authored character and community approval.
+
+## 22. Resident roster and household masterplan
+
+The [Emerald Valley — Resident Roster and Household Masterplan](EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md) turns the community principles in this bible into a connected roster and household planning workflow. This bible remains the broad identity and community reference; the masterplan provides tiered population design, candidate role coverage, household records, neighbourhood distribution, relationship/knowledge permissions, schedule feasibility and roster approval gates. No final characters or household links are silently assigned.
