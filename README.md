@@ -116,3 +116,5 @@ The product direction also includes a fixed but varied learning progression (cha
 - [Emerald Valley — Neighbourhood Composition and Everyday Life Plan](docs/EMERALD_VALLEY_NEIGHBOURHOOD_COMPOSITION_AND_LIFE_PLAN.md) — integrates residential fabric, places and services, residents, routes, natural systems, daily activity, learning freedom and atmosphere across the five candidate neighbourhoods.
 
 - [Emerald Valley — Complete Place and Landmark Masterplan](docs/EMERALD_VALLEY_COMPLETE_PLACE_AND_LANDMARK_MASTERPLAN.md) — neighbourhood-aware candidate portfolio for anchor places, local services, public spaces, nature destinations, transport gateways, special discoveries, resident use, access tiers and repeat visits.
+
+- [Emerald Valley — Place Activity and Interaction Blueprint](docs/EMERALD_VALLEY_PLACE_ACTIVITY_AND_INTERACTION_BLUEPRINT.md) — defines operational, social, learner, language, leisure and repeat-visit activity at candidate places throughout the village.
