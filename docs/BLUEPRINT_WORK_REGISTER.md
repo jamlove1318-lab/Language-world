@@ -433,3 +433,19 @@ Specification: [Emerald Valley — Complete Geographic and Neighbourhood Masterp
 - [ ] Review and approve the complete residential masterplan before visual reference production or implementation.
 
 Specification: [Emerald Valley — Complete Residential and Housing Masterplan](EMERALD_VALLEY_RESIDENTIAL_AND_HOUSING_MASTERPLAN.md).
+
+## Emerald Valley neighbourhood composition checkpoint
+
+- [x] Integrate the five candidate neighbourhood identities into one composition framework.
+- [x] Define neighbourhood-by-neighbourhood relationships between housing, places/services, residents, everyday activity, routes, nature and atmosphere.
+- [x] Preserve the distinction between core curriculum, optional practice, embedded language, ambient exposure and non-learning leisure.
+- [x] Define cross-neighbourhood journey relationships and review requirements without inventing distances or coordinates.
+- [x] Add an integrated review worksheet and acceptance criteria.
+- [ ] Approve geographic/climatic inspiration, watershed and architectural/cultural language.
+- [ ] Approve neighbourhood boundaries, density, service distribution and street topology.
+- [ ] Author named household, resident, place and daily activity assignments.
+- [ ] Resolve Cassidy's home placement and learner plot distribution.
+- [ ] Reconcile the complete village into a relative coordinate map after dependencies are approved.
+- [ ] Review and approve the integrated neighbourhood composition before visual map production or implementation.
+
+Specification: [Emerald Valley — Neighbourhood Composition and Everyday Life Plan](EMERALD_VALLEY_NEIGHBOURHOOD_COMPOSITION_AND_LIFE_PLAN.md).
