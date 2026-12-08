@@ -781,3 +781,7 @@ This is a candidate activity and interaction blueprint, not final canon. It does
 ## 19. Resident roster and household dependencies
 
 The [Emerald Valley — Resident Roster and Household Masterplan](EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md) defines how approved residents, households, occupations, relationships and routines are assigned to the candidate places described here. Activity authoring must not invent named residents, family links, staff assignments or permanent schedules to fill a place.
+
+## Integrated world and coastal place coverage
+
+The [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) is the world-level reference for the complete place portfolio, district anchors, route network, estuary/harbour and beach. This activity blueprint defines what places do; the integrated plan defines how those places fit together spatially. Add coast/beach activities as optional leisure and contextual language opportunities, never as prerequisites for essential curriculum.
