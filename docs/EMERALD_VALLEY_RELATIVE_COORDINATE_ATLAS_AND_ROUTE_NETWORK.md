@@ -212,3 +212,26 @@ These are relative planning anchors, not surveyed sites, final footprints or bui
 The waypoint sequences are conceptual only. RTE-19 requires an emergency vehicle envelope and turning access; RTE-18 requires safeguarding and safe arrival/departure design; RTE-20 requires separation of public circulation from loading and waste operations. None is engineered, surveyed or certified.
 
 The expanded atlas now contains **53 candidate PLA anchors and 20 proposed route corridors** (the original 50/17 plus these three/three). The original 16 GEO macro-landscape anchors remain unchanged. All new links require route-segment, access-class, terrain, accessibility, resident, calendar and environmental reconciliation.
+
+
+## 11. Supplemental scenic relaxation anchors — PLA-054–055
+
+The 53-place baseline is preserved. Two dedicated non-learning scenic destinations extend the working atlas to **55 candidate PLA anchors**:
+
+| Place ID | Candidate place | X | Y | Neighbourhood / landscape relationship | Access intent |
+|---|---|---:|---:|---|---|
+| PLA-054 | Highridge Valley Overlook | 500 | 105 | Northern highland ridge (GEO-01), inward-facing panorama across the valley | Public scenic rest destination; trail difficulty and safe return route must be validated |
+| PLA-055 | Ocean Crown Overlook | 900 | 735 | Elevated eastern coastal shoulder near GEO-16; ocean-facing and separate from PLA-049 | Public scenic rest destination; safe coastal upland route, weather and edge controls |
+
+These are provisional relative anchors, not surveyed terrain or final footprints. PLA-054 is an inward-looking valley panorama; PLA-055 is an outward-looking sea-horizon destination. PLA-055 must not duplicate PLA-049 Headland Viewpoint: PLA-049 remains a trail-facing viewpoint/route landmark, while PLA-055 receives its own seating, rest experience and ocean-facing camera anchors.
+
+### 11.1 Supplemental scenic route corridors
+
+| Route ID | Corridor | Candidate waypoint sequence (X,Y) | Character |
+|---|---|---|---|
+| RTE-21 | Highland Edge trail network ↔ Highridge Valley Overlook | (390,245) → (430,190) → (500,105) | Scenic uphill trail; grade-labelled, with a validated safe return and lower/accessible alternative if feasible |
+| RTE-22 | Coastal approach/headland trail network ↔ Ocean Crown Overlook | (690,785) → (790,760) → (900,735) | Ocean-facing upland approach; never through harbour cargo or unsafe cliff-edge shortcuts |
+
+The new viewpoints have no lessons, quizzes, language objectives, assessment, rewards, chores or progression requirements. Learners may sit, look, listen and leave. Cassidy or any eligible resident may be invited; invitations are optional and governed by each character's autonomy, schedule and route availability.
+
+**Expanded working atlas:** 55 candidate PLA anchors, 16 GEO macro-landscape anchors and 22 proposed RTE corridors. The original 50/16/17 baseline and the school/hospital/mall additions remain intact.
