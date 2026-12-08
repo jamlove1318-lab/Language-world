@@ -162,3 +162,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Route Segment and Access-Class Register](docs/EMERALD_VALLEY_ROUTE_SEGMENT_AND_ACCESS_CLASS_REGISTER.md) — first-pass segmentation and public/private/staff/restricted/passenger/habitat movement rules for all 17 route corridors, with explicit unresolved geometry and access issues.
+
+
+- [Emerald Valley — Resident, Place and Household Assignment Register](docs/EMERALD_VALLEY_RESIDENT_PLACE_AND_HOUSEHOLD_ASSIGNMENT_REGISTER.md) — 50-place assignment-readiness matrix separating households, fixed jobs, specialist access, social presence, visitors and ambient life without inventing the resident cast.
