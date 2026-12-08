@@ -560,6 +560,16 @@ Specification: [Emerald Valley — Coastal Region and Beach Masterplan](EMERALD_
 
 Integrated baseline: [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md).
 
+## Emerald Valley living calendar and place operations checkpoint
+
+- [x] Inspect existing daily-activity and place-interaction schedules to avoid duplicating their broad day-phase guidance.
+- [x] Define a coordinated day-phase, weekly, seasonal and authored-event calendar model.
+- [x] Establish place operating profiles, resident schedule constraints, event lifecycle, coast/harbour operations, re-entry and offline continuity rules.
+- [x] Preserve curriculum independence, optional participation, privacy, accessibility and Android-oriented simulation tiers.
+- [ ] Resolve exact clock behavior, calendar convention, opening hours, resident schedules, climate probabilities and first-release event scope through the appropriate approval/research gates.
+
+**Specification:** [Emerald Valley Living Calendar and Place Operations Masterplan](EMERALD_VALLEY_LIVING_CALENDAR_AND_PLACE_OPERATIONS_MASTERPLAN.md). This is an operational framework; it does not finalize exact hours, named resident schedules or climate canon.
+
 ## Emerald Valley relative coordinate atlas checkpoint
 
 - [x] Establish a normalized 0–1000 planning coordinate convention.
