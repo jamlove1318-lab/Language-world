@@ -541,3 +541,22 @@ Detailed normalized anchors and route corridors are listed in the [Emerald Valle
 ## Living calendar and place operations
 
 The day/week/season/event operating model, place-state profiles, resident schedule constraints, coastal operations, and re-entry/offline continuity rules are specified in the [Emerald Valley Living Calendar and Place Operations Masterplan](EMERALD_VALLEY_LIVING_CALENDAR_AND_PLACE_OPERATIONS_MASTERPLAN.md). Exact clock values, named schedules and climate probabilities remain open pending their relevant approval and research gates.
+
+
+## 23. Supplemental civic, healthcare and retail institutions
+
+The whole-village plan now includes three additional candidate anchors, extending the original 50-place baseline to 53:
+
+- **PLA-051 Emerald Valley Community School:** a genuine community school with classrooms, assembly/multipurpose space, supervised outdoor activity, reception, staff/student boundaries and safeguarding. It is not a mandatory location for the app's core language curriculum.
+- **PLA-052 Emerald Valley General Hospital:** a community general hospital with a reviewed service scope, public reception/outpatient functions, controlled clinical areas and a dedicated emergency/ambulance approach. It is not a clinic reskin or a medical minigame.
+- **PLA-053 Emerald Valley Mall:** a proportionate indoor shopping destination with an atrium, curated tenant mix, food court, public amenities and separate loading/back-of-house circulation. It complements rather than replaces the market and general shop.
+
+The additions are integrated into the existing village geography and neighbourhood framework. Their candidate anchors are (610,355), (390,555) and (610,535), respectively, in the normalized 0–1000 planning plane. These are provisional planning coordinates, not surveyed footprints.
+
+Three conceptual route corridors are added: RTE-18 to the school, RTE-19 to the hospital (including a distinct emergency vehicle approach), and RTE-20 to the mall (with separate loading access). They are not validated paths or engineered roads.
+
+These institutions add real operational and social systems: school staff and safeguarding, healthcare roles and patient privacy, mall management/tenants and retail operations. Existing core residents are not silently reassigned to fill these jobs. Their calendars, access boundaries, staffing, environment, architecture, learning contexts and Android performance must be reconciled with the existing masterplan.
+
+The school, hospital and mall are not curriculum gates, reward farms or required learner chores. They enrich the world and provide optional, authentic language contexts. Essential learning remains available independently of attendance, health status, property, shopping or spending.
+
+**Catalogue update:** 53 candidate PLA anchors, 16 GEO macro-landscape anchors and 20 proposed route corridors. The original 50-place/17-route baseline remains traceable; the three new places and routes require a supplemental integration review. This addition does not complete Emerald Valley or authorize implementation.
