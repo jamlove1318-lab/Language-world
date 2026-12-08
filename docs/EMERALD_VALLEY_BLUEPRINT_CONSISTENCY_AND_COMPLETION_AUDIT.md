@@ -248,3 +248,14 @@ The register preserves the atlas waypoint order and does not claim surveyed geom
 **Readiness interpretation:** 17/17 route corridors now have first-pass segment/access proposals. This is an authoring and risk-identification milestone only. No route is certified for grade, surface, accessibility, hydrology, habitat impact, safety, vehicle operation, collision, lighting, Android navigation or final geometry. Resident schedule feasibility remains open until named households, workplaces and route travel estimates are authored.
 
 **Next reconciliation order:** resolve route-node and junction ambiguities against the place register and geographic masterplan; validate environmental and accessibility constraints; then build resident/home/workplace/schedule assignments against the resulting permitted route graph. No implementation or asset-production authorization is inferred.
+
+
+## 20. Resident, place and household assignment readiness
+
+The [Resident, Place and Household Assignment Register](EMERALD_VALLEY_RESIDENT_PLACE_AND_HOUSEHOLD_ASSIGNMENT_REGISTER.md) now records an explicit assignment obligation for each of the 50 PLA anchors. It distinguishes HOME, FIXED-WORK, SPECIALIST, REGULAR, SOCIAL, STORY, OPTIONAL-SOCIAL-SLOT, VISITOR, AMBIENT and NONE relationships, and marks which places plausibly need an operator/team, a household decision, a restricted specialist role or no named recurring attendant.
+
+The register deliberately does not invent residents, household members, canonical names, jobs or schedules. It preserves Cassidy's separate private domain and learner-owned plots, distinguishes shop-home public and private functions, and keeps learner-selected social-presence slots separate from fixed work, specialist access, household membership and story continuity.
+
+**Readiness interpretation:** 50/50 places have first-pass assignment obligations; zero named resident or household assignments are approved by this register. The cast and household system is not complete. The next decisions are first-release service staffing models, core resident identities, household/home assignments, and route/schedule feasibility against the new access-class register. Exact travel times remain unavailable until geometry and movement assumptions are validated.
+
+This is an assignment-readiness milestone, not a resident-cast completion or implementation approval.
