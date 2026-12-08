@@ -382,3 +382,7 @@ The sea/beach's exact location, scale, climate, access route, species and first-
 ## Dedicated coastal-region specification
 
 Use the [Emerald Valley Coastal Region and Beach Masterplan](EMERALD_VALLEY_COASTAL_REGION_AND_BEACH_MASTERPLAN.md) to coordinate coastal habitat, shoreline type, saltwater/freshwater boundaries, tides and waves where relevant, wildlife, safe access, coastal ambience and Android performance. Do not select species or habitats until the geographic and climatic direction is approved.
+
+## Adopted working climate and water baseline
+
+Use the [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) as the current working environmental baseline: a green, temperate maritime/coastal valley with four readable seasonal phases; northern highlands/woodland; freshwater stream and river; a lower estuary; and a sheltered marine bay with a distinct coastal beach. This replaces an entirely unspecified climate/water direction for planning. Exact climate values, species, vegetation palette, tidal range, seasonal timing and ecological interactions still require authored environmental review; do not invent precise real-world measurements.
