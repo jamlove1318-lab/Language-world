@@ -297,3 +297,14 @@ The design retains the adopted temperate maritime/coastal valley and four readab
 A follow-up place-ID check was completed against the canonical place register and the event integration specification was corrected accordingly. The specification now distinguishes PLA-032 Riverwalk Main Landing, PLA-033 Riverwalk Bridge and PLA-043 Estuary Public Viewpoint; it uses PLA-039 Harbour Public Quay for general public waterfront observation and reserves PLA-040 Passenger Terminal for controlled passenger scenes. PLA-041/042 remain restricted, PLA-035/036 remain distinct passenger places, and Cassidy's enclave and learner plots are excluded from public event routing.
 
 **Readiness interpretation:** the named event anchors now match the canonical place identities at the register level. This does not validate final footprints, route geometry, access implementation, capacity, safety or event production. Those remain separate evidence gates.
+
+
+## 25. Core resident identity and character concept dossiers
+
+The [Core Resident Identity and Character Concept Dossiers](EMERALD_VALLEY_CORE_RESIDENT_IDENTITY_AND_CHARACTER_CONCEPT_DOSSIERS.md) advances the ten proposed core-resident IDs beyond occupational labels. Each concept now has an identity engine, defining tension, independent interest direction, social energy and distinctive community contribution, followed by an individual proposal for observable behaviour, conversation rhythm, performance vocabulary, personal boundaries, optional language value and possible story direction.
+
+The concepts intentionally do not invent canonical names, ages, cultural identities, household relationships, exact biographies, language varieties or voice casting. Candidate connections remain prompts, not relationship facts. The document also defines relationship-edge provenance and privacy requirements, absence-safe character growth, and the boundary between natural language exposure and evidence-bearing learning activities. Cassidy remains separate and canon-authoritative.
+
+**Readiness interpretation:** ten differentiated concept dossiers are drafted; zero resident identities are canonized or approved for production. The proposed cast itself still requires product-owner review. Cultural/architectural direction, names, biographies, household assignments, relationship edges, language profiles, route/schedule feasibility, visual/voice/animation specifications and Android feasibility remain open.
+
+This is a character-concept authoring milestone, not final cast approval, asset authorization or Emerald Valley completion.
