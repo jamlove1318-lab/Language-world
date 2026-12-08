@@ -542,3 +542,20 @@ Specifications: [Natural World and Ecology Bible](EMERALD_VALLEY_NATURAL_WORLD_A
 - [ ] Review and approve the coastal region before visual production or implementation.
 
 Specification: [Emerald Valley — Coastal Region and Beach Masterplan](EMERALD_VALLEY_COASTAL_REGION_AND_BEACH_MASTERPLAN.md).
+
+## Emerald Valley complete world integration checkpoint
+
+- [x] Consolidate the village, five neighbourhoods, countryside, freshwater, estuary/harbour, sea and beach into one world-level baseline.
+- [x] Establish a coherent working geographic/climatic direction: temperate coastal valley with a freshwater-to-estuary-to-sea system.
+- [x] Add normalized 0–1000 planning coordinates and relative district anchors.
+- [x] Define complete route hierarchy and village-to-coast connections.
+- [x] Integrate whole-village place coverage, resident distribution, home/household logic and fixed/selectable/contextual place presence.
+- [x] Integrate learner-customized core resident names and reversible place assignments.
+- [x] Reconcile time/weather/seasons, optional upgrades, learning/leisure boundaries, navigation, first arrival and Android performance.
+- [ ] Reconcile detailed place footprints, elevation, route geometry, household assignments and resident schedules against the normalized map.
+- [ ] Complete authored resident dossiers, place operations and content schedules.
+- [ ] Review coastal habitat/safety detail and final visual direction.
+- [ ] Conduct full cross-document contradiction and link audit.
+- [ ] Present the complete Emerald Valley blueprint for product-owner approval before any implementation or production.
+
+Integrated baseline: [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md).
