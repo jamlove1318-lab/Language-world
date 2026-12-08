@@ -359,3 +359,20 @@ Three conceptual corridors are added: RTE-18 school access, RTE-19 hospital publ
 The [53 Place / 16 Landscape / 20 Route Integration Reconciliation](EMERALD_VALLEY_53_PLACE_16_LANDSCAPE_20_ROUTE_INTEGRATION_RECONCILIATION.md) now consolidates the original 50 PLA / 16 GEO / 17 RTE baseline with PLA-051 Community School, PLA-052 General Hospital, PLA-053 Mall and RTE-18–RTE-20. It includes a 53-row PLA-to-GEO-to-route crosswalk, the inherited 16-landscape context and 20 route-corridor checks.
 
 **Readiness interpretation:** traceability is now expanded to 53/53 place IDs and 20/20 proposed route IDs. This is not route or site validation. School safeguarding/calendar, hospital clinical scope/emergency access/privacy, mall tenant/loading operations, exact geometry, accessibility, ecology, resident staffing, schedules and Android performance remain open. Emerald Valley remains the sole active world priority and is not complete or approved for implementation.
+
+
+## 31. Interactive objects, physical environment and scenic leisure expansion
+
+The [Interactive Objects and Physical Environment Blueprint](EMERALD_VALLEY_INTERACTIVE_OBJECTS_AND_PHYSICAL_ENVIRONMENT_BLUEPRINT.md) now defines object families, interaction tiers, collision/movement rules, environmental state, scenic seating/camera anchors, asset replacement, accessibility, safety and Android LOD expectations.
+
+Two supplemental candidate places have been added:
+- **PLA-054 Highridge Valley Overlook** at provisional (500,105), an inward-facing elevated panorama over the valley.
+- **PLA-055 Ocean Crown Overlook** at provisional (900,735), an outward-facing ocean panorama distinct from PLA-049, the beach and harbour.
+
+Proposed corridors RTE-21 and RTE-22 connect the new viewpoints to the public trail network. The [Volume 8 place dossiers](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_8.md), canonical register, coordinate atlas, route register, coastal masterplan, place activity and public-realm activity specifications include corresponding additions.
+
+**Expanded first-pass traceability:** 55 candidate PLA anchors, 16 GEO anchors and 22 proposed RTE corridors. The [55/16/22 Integration Reconciliation](EMERALD_VALLEY_55_PLACE_16_LANDSCAPE_22_ROUTE_INTEGRATION_RECONCILIATION.md) contains 55 place rows and 22 route rows.
+
+**Non-learning guarantee:** PLA-054 and PLA-055 are complete leisure experiences. No lessons, quizzes, vocabulary objectives, assessment, rewards, chores, collections, attendance or progression gates. Learners can sit, look, listen and leave. Cassidy or any eligible resident may be invited, but each character retains schedule, autonomy, boundaries and the right to decline without penalty. Companions use valid routes; no teleporting or duplicate presence.
+
+**Readiness:** first-pass documentation is saved and verified. Terrain, route grades, sightlines, edge safety, weather, ecological impact, accessible alternatives, seat/camera anchors, object-level inventories and Android performance remain validation work. Emerald Valley is not complete or approved for implementation.
