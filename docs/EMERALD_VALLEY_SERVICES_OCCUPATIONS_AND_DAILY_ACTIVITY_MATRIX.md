@@ -392,3 +392,7 @@ The village service/activity plan is ready for review when:
 ---
 
 This is a candidate blueprint framework, not a finalized service roster, resident cast, curriculum, economy or release commitment. It does not authorize implementation, engine experiments, prototypes or asset production.
+
+## 15. Place activity and interaction blueprint
+
+The [Emerald Valley — Place Activity and Interaction Blueprint](EMERALD_VALLEY_PLACE_ACTIVITY_AND_INTERACTION_BLUEPRINT.md) expands the service/activity matrix into place-specific operating and interaction models. It defines service states, work and social activity, learner participation, language opportunities, leisure, repeat visits, staffing feasibility, state authority and QA. The matrix remains the service-family and daily-life source; this blueprint details candidate place behaviour without locking final staff, schedules or release scope.
