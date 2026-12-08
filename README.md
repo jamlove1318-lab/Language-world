@@ -129,3 +129,5 @@ The product direction also includes a fixed but varied learning progression (cha
 - [Emerald Valley — Coastal Region and Beach Masterplan](docs/EMERALD_VALLEY_COASTAL_REGION_AND_BEACH_MASTERPLAN.md) — the sea-and-beach destination beyond the village, its geographic relationship to the harbour, routes, ecology, activities, safety and open decisions.
 
 - [Emerald Valley — Complete World Integration and Spatial Masterplan](docs/EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) — the integrated home-world baseline: geography, normalized district anchors, neighbourhoods, routes, whole-village places, resident placement, coast, progression, learning, time/weather, exploration and Android quality.
+
+- [Emerald Valley — Relative Coordinate Atlas and Route Network](docs/EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md) — normalized place anchors, neighbourhood/landmark coordinates, route corridors, waterways, elevation bands, accessibility and map-authoring rules.
