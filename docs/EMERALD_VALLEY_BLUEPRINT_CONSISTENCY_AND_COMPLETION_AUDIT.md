@@ -326,3 +326,12 @@ The [Household Life and Residential Identity Blueprint](EMERALD_VALLEY_HOUSEHOLD
 The specification defines household-record requirements, neighbourhood-specific residential character, public/shared/private thresholds, selective interior access, ordinary home-life activity families, bounded off-screen continuity, privacy/AI knowledge limits, learner-plot separation and route/access/Android validation obligations.
 
 **Readiness interpretation:** nine residential identity directions and one reserve are drafted; zero household occupancies or family relationships are approved. Exact home anchors, household forms, additional occupants, cultural/architectural direction, interiors, footprints, safety/accessibility and production budgets remain open. This is a residential-life design milestone, not final household canon or Emerald Valley completion.
+
+
+## 28. Public-realm ambient life and cross-place activity
+
+The [Public Realm Ambient Life and Cross-Place Activity Blueprint](EMERALD_VALLEY_PUBLIC_REALM_AMBIENT_LIFE_AND_CROSS_PLACE_ACTIVITY_BLUEPRINT.md) defines the connective activity layer between individual places: civic/mixed-use/residential/cultural/green/transport/waterfront/highland public-realm zones; a route-bound flow record; fourteen candidate cross-place flows; scene grammar; qualitative density bands; crowd composition and fallback; and day-phase/environmental modulation.
+
+It reinforces one authoritative state per named resident, route/access-class enforcement, cargo/passenger/public separation, generic-actor limits, privacy, accessibility and quiet-state legitimacy. It complements rather than replaces place-specific activity and service-operation documents.
+
+**Readiness interpretation:** the cross-place flow families and public-realm scene grammar are drafted. No candidate route flow is certified, no exact schedule/staffing/crowd count is approved, and no production scene is authorized. Endpoint/route reconciliation, environmental/safety validation, supporting-population coverage and Android profiling remain open. This is not Emerald Valley completion or implementation approval.
