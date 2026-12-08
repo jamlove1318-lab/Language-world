@@ -617,3 +617,16 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Author detailed dossiers for all remaining anchors or document approved parent/child cluster resolutions; do not equate an index entry with a completed place.
 
 **Specification:** [Emerald Valley — Canonical Place Dossiers, Volume 1](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_1.md). This is a drafting milestone only; no implementation or asset production is authorized.
+
+
+## Emerald Valley canonical place dossiers — Volume 2
+
+- [x] Author detailed working dossiers for PLA-007 through PLA-022: residential courtyard; Brookside bridge, local green, shop-home and stream path; Highland Edge homes, trailhead and lookout; Cassidy's protected home and garden/approach; west residential lane clusters; shared residential green; and three learner plot-pocket candidates.
+- [x] Define residential public/semi-private/private access, household and resident assignment dependencies, interior-depth honesty, everyday activity, learning/leisure boundaries, route continuity, accessibility, privacy, upgrades and Android constraints.
+- [x] Preserve Cassidy's existing character/home canon and prohibit learner-owned modification or unrestricted entry by default.
+- [x] Keep learner plot pockets optional and unresolved as to final count, allocation, unlocks and economy.
+- [x] Update the canonical register for 16 drafted Volume 2 dossiers.
+- [ ] Reconcile all home/household assignments, route geometry, architecture, ecology and plot economy before completion/approval.
+- [ ] Continue with PLA-004, PLA-005 and PLA-006, then the Garden and Culture Quarter and remaining landscape/transport anchors.
+
+**Specification:** [Emerald Valley — Canonical Place Dossiers, Volume 2](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_2.md). Drafting milestone only; no implementation or asset production is authorized.
