@@ -854,12 +854,14 @@ The [Emerald Valley — Relative Coordinate Atlas and Route Network](EMERALD_VAL
 
 Three additional candidate institutions have been added to Emerald Valley without changing the project's priority or starting another world: PLA-051 Community School, PLA-052 General Hospital and PLA-053 Mall. Their dedicated [Canonical Place Dossiers, Volume 7](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_7.md) define their identity, spatial composition, operating states, people/role obligations, activities, learning boundaries, privacy/safeguarding, access and acceptance checks.
 
-The [Canonical Place Register](EMERALD_VALLEY_CANONICAL_PLACE_REGISTER.md), [Relative Coordinate Atlas and Route Network](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md), [Resident/Place/Household Assignment Register](EMERALD_VALLEY_RESIDENT_PLACE_AND_HOUSEHOLD_ASSIGNMENT_REGISTER.md), [Route Segment and Access-Class Register](EMERALD_VALLEY_ROUTE_SEGMENT_AND_ACCESS_CLASS_REGISTER.md) and integration/activity specifications include matching supplemental entries. The working planning catalogue is now 53 candidate PLA anchors, 16 GEO macro-landscape anchors and 20 proposed RTE corridors.
+The [Canonical Place Register](EMERALD_VALLEY_CANONICAL_PLACE_REGISTER.md), [Relative Coordinate Atlas and Route Network](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md), [Resident/Place/Household Assignment Register](EMERALD_VALLEY_RESIDENT_PLACE_AND_HOUSEHOLD_ASSIGNMENT_REGISTER.md), [Route Segment and Access-Class Register](EMERALD_VALLEY_ROUTE_SEGMENT_AND_ACCESS_CLASS_REGISTER.md) and integration/activity specifications include matching supplemental entries. At that milestone, the working catalogue was 53 candidate PLA anchors, 16 GEO macro-landscape anchors and 20 proposed RTE corridors. This count is superseded by the scenic additions recorded in section 76: 55/16/22.
 
 These are additive scope decisions. The original 50-place baseline, five neighbourhoods, coastal geography, Cassidy's separate home, learner plots, core cast proposals, learning architecture and outstanding Emerald Valley completion gates remain intact. The new institutions do not gate essential learning and are not implementation-approved.
 
 
-## 75. Emerald Valley expanded 53-place integration crosswalk
+## 75. Historical 53-place integration crosswalk (superseded)
+
+The 53/16/20 crosswalk was the first expansion for the school, hospital and mall. It remains available as a historical milestone; the current authoritative integration baseline is the 55/16/22 crosswalk in section 76 and the linked reconciliation document.
 
 The [53 Place / 16 Landscape / 20 Route Integration Reconciliation](EMERALD_VALLEY_53_PLACE_16_LANDSCAPE_20_ROUTE_INTEGRATION_RECONCILIATION.md) consolidates the original 50-place baseline with the Community School (PLA-051), General Hospital (PLA-052) and Mall (PLA-053), and adds RTE-18–RTE-20. It provides the expanded first-pass place/landscape/route traceability needed to continue the Emerald Valley completion audit. It is not engineering, safeguarding, clinical, accessibility or production approval.
 
