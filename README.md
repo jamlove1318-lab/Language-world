@@ -127,3 +127,5 @@ The product direction also includes a fixed but varied learning progression (cha
 - Emerald Valley's surrounding geography also includes a proposed sea-and-beach area beyond the village. See the geographic, natural-world, place and transport specifications; its exact coastline, climate and route remain open.
 
 - [Emerald Valley — Coastal Region and Beach Masterplan](docs/EMERALD_VALLEY_COASTAL_REGION_AND_BEACH_MASTERPLAN.md) — the sea-and-beach destination beyond the village, its geographic relationship to the harbour, routes, ecology, activities, safety and open decisions.
+
+- [Emerald Valley — Complete World Integration and Spatial Masterplan](docs/EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) — the integrated home-world baseline: geography, normalized district anchors, neighbourhoods, routes, whole-village places, resident placement, coast, progression, learning, time/weather, exploration and Android quality.
