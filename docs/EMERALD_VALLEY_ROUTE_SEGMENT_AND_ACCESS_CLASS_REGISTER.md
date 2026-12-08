@@ -1,0 +1,316 @@
+# Emerald Valley — Route Segment and Access-Class Register
+
+**Status:** First-pass access and movement reconciliation; proposed design controls, not surveyed or technically validated routes  
+**Scope:** Convert the 17 relative-atlas route corridors into reviewable movement segments, access classes, user groups, operational boundaries and validation obligations.  
+**Authority:** The Relative Coordinate Atlas remains the source for provisional corridor waypoints. Place dossiers remain the source for local place access. This register reconciles their intended relationship; it does not silently move anchors or certify geometry.  
+**No implementation authorization:** This is a blueprint document only.
+
+## 1. Why this register is required
+
+The atlas identifies 17 route corridors, but a corridor label such as “mixed lane”, “public waterfront promenade” or “passenger route” is not sufficient to determine who may traverse each segment. The same continuous-looking path can change access class at a neighbourhood edge, station threshold, harbour gate, habitat boundary or private-home approach.
+
+This register makes those transitions explicit. It prevents:
+- Public pedestrian shortcuts through cargo, workshop, service-yard or other controlled operational spaces.
+- Private residential and Cassidy-domain paths being treated as public through-routes.
+- Passenger routes being merged with freight circulation.
+- A route being described as accessible merely because it exists on the map.
+- Residents being assigned routines that require unauthorized access or impossible travel.
+- Learner-owned plots becoming mandatory circulation or curriculum gates.
+
+## 2. Access-class vocabulary
+
+| Code | Class | Meaning and default rule |
+|---|---|---|
+| PUB-WALK | Public pedestrian | Open public walking route, subject to local hours, weather, closures and safety notices. |
+| PUB-ROLL | Public accessible movement | Public route intended to support step-free/rollable movement where terrain and engineering can validate it. Do not apply by assumption. |
+| PUB-VEH | Public vehicle corridor | Public road or shared vehicle route; pedestrian separation and crossing design required. |
+| PASSENGER | Passenger circulation | Public-facing station, terminal or boarding circulation; service state and ticket/boarding rules are authored separately. |
+| RES-LOCAL | Residential local access | Neighbourhood access for residents and invited visitors; not a guaranteed public shortcut through private frontage. |
+| PRIVATE | Private household / personal domain | Owner/resident-controlled space. Entry only by explicit invitation or authored story permission. |
+| STAFF | Staff-only | Authorized service personnel and approved maintenance access; not general learner circulation. |
+| RESTRICTED | Controlled operations | Cargo, transport yards, workshops, plant, loading and safety-controlled operations. No public traversal. |
+| HABITAT | Sensitive habitat | Conservation-sensitive area; access only on explicitly designated and validated paths, potentially limited or closed. |
+| TRAIL | Managed outdoor trail | Waymarked outdoor route with difficulty, conditions, weather and safe-return information. Not assumed universally accessible. |
+| WATER-EDGE | Water-adjacent public access | Public path/viewing access with barriers, setbacks or edge treatments determined by safety review; never implies entry into water. |
+
+A segment can have a primary class plus a conditional overlay (for example, PUB-WALK with a HABITAT edge restriction). A path's visual continuity must never override its access class.
+
+## 3. Global movement rules
+
+1. Every route segment must have a stable segment ID, start/end anchors, access class, permitted user groups, prohibited movement, operating condition, accessibility evidence, closure behavior and owner.
+2. Route class is not inferred from a nearby place's class. A public quay does not make adjacent working docks public.
+3. Resident access and learner access are separate permissions. A resident may have STAFF or RESTRICTED access due to an authored job; the learner does not inherit it.
+4. Core residents may traverse only routes consistent with their role, schedule and permission. No character may teleport across a controlled boundary to satisfy a scene.
+5. Cassidy's home enclave remains PRIVATE / story-controlled. Its approach does not become a public shortcut.
+6. Learner plot pockets are optional destinations. Their internal paths must not be required to reach public services or curriculum.
+7. Accessible alternatives must be designed as actual connected routes, not merely described as “available”. Grade, surface, width, turning, rest, crossings and weather performance require validation.
+8. Route closure must preserve a clear safe state and a recoverable alternative where possible. A closure must never strand the learner or make core learning missable.
+9. Vehicle, rail and vessel movement requires distinct operational rules. A road, rail track, berth or ship channel is not a pedestrian path.
+10. Coordinates are relative planning values on a 0–1000 map plane, not surveyed distances, grades, widths or engineering measurements.
+
+## 4. Route-by-route segment register
+
+Segment labels below are stable proposed IDs derived from the existing RTE corridor IDs. Their endpoints follow the atlas waypoint order. Where a waypoint lacks a named place anchor, it remains a provisional route node requiring terrain and place-register reconciliation.
+
+### RTE-01 — Village heart to Brookside
+
+| Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
+|---|---|---|---|
+| RTE-01-S1 | (500,500) → (420,485) | PUB-WALK / PUB-ROLL candidate | Main village-to-west/northwest pedestrian link; verify frontage, crossings and step-free continuity. |
+| RTE-01-S2 | (420,485) → (350,470) | RES-LOCAL with PUB-WALK connection | Transition through mixed residential/shop-home fabric; no passage through private interiors or courtyards unless explicitly public. |
+| RTE-01-S3 | (350,470) → (285,420) | PUB-WALK / WATER-EDGE candidate | Brookside approach and bridge landing; verify stream-edge setback, flood response and bridge access. |
+
+**Required checks:** Distinguish PLA-008 bridge/landing from the route leading to it; do not turn the stream corridor into a navigable water route. Any PUB-ROLL designation awaits slope/surface/bridge review.
+
+### RTE-02 — Brookside to upper watershed
+
+| Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
+|---|---|---|---|
+| RTE-02-S1 | (285,420) → (300,340) | TRAIL / PUB-WALK | Lower uphill stream path; protect water edge and provide clear route condition information. |
+| RTE-02-S2 | (300,340) → (350,250) | TRAIL | Increasingly rural/woodland route; grade and weather difficulty must be explicit. |
+| RTE-02-S3 | (350,250) → (410,170) | TRAIL / HABITAT overlay candidate | Watershed transition; sensitive habitat access requires ecological review and designated path boundaries. |
+
+**Required checks:** The atlas mentions an accessible lower alternative, but no separately anchored route currently defines it. Do not claim that alternative exists until it is mapped, connected and validated. Upper watershed access may be limited by weather or conservation rules.
+
+### RTE-03 — Village heart to Highland Edge
+
+| Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
+|---|---|---|---|
+| RTE-03-S1 | (500,500) → (445,420) | PUB-WALK / PUB-ROLL candidate | Main village-to-edge connector; verify crossings and gradient. |
+| RTE-03-S2 | (445,420) → (390,350) | RES-LOCAL / PUB-WALK | Residential transition; preserve home privacy and avoid cutting through private gardens. |
+| RTE-03-S3 | (390,350) → (335,300) | PUB-WALK / TRAIL | Highland Edge approach; grade, drainage and weather exposure require review. |
+
+**Required checks:** Keep residential streets distinct from private driveways and home interiors. This is a village connector, not a shortcut through Cassidy's enclave.
+
+### RTE-04 — Highland Edge to highlands
+
+| Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
+|---|---|---|---|
+| RTE-04-S1 | (335,300) → (390,245) | TRAIL | Edge-to-foothill path; difficulty and return route information required. |
+| RTE-04-S2 | (390,245) → (450,170) | TRAIL / HABITAT overlay candidate | Woodland/highland transition; route may be seasonally restricted. |
+| RTE-04-S3 | (450,170) → (500,55) | TRAIL / HABITAT overlay candidate | Upper highland route; no universal access promise; weather and ecology govern availability. |
+
+**Required checks:** Do not imply a summit, ranger facility or destination building unless separately registered. A highland trail closure must not block any required learning.
+
+### RTE-05 — Village heart to gardens
+
+| Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
+|---|---|---|---|
+| RTE-05-S1 | (500,500) → (585,445) | PUB-WALK / PUB-ROLL candidate | Public cultural/eastern street connection; pedestrian priority. |
+| RTE-05-S2 | (585,445) → (660,390) | PUB-WALK / RES-LOCAL | Transition through garden-lane residential fabric; no private yard cut-through. |
+| RTE-05-S3 | (660,390) → (730,315) | PUB-WALK | Public approach to orchard/growing destinations; work areas remain separately controlled. |
+
+**Required checks:** Public visitor access to PLA-024/025 must be separated from staff cultivation, storage and service areas. Orchard access must respect seasonal work and ecological constraints.
+
+### RTE-06 — Gardens to sanctuary
+
+| Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
+|---|---|---|---|
+| RTE-06-S1 | (730,315) → (760,270) | PUB-WALK / TRAIL | Quiet garden approach; preserve calm use and avoid service traffic. |
+| RTE-06-S2 | (760,270) → (760,225) | HABITAT / PUB-WALK on designated path only | Sanctuary entry is limited to explicitly marked visitor paths; sensitive habitat is not free-roam terrain. |
+
+**Required checks:** PLA-026 public access, quiet zones, habitat buffers, seasonal closures and maintenance access must be separately authored. No off-path exploration promise.
+
+### RTE-07 — Village heart to culture quarter
+
+| Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
+|---|---|---|---|
+| RTE-07-S1 | (500,500) → (585,500) | PUB-WALK / PUB-ROLL candidate | Main pedestrian cultural street; legible wayfinding and safe crossings. |
+| RTE-07-S2 | (585,500) → (665,480) | PUB-WALK | Public street serving cultural destinations; event crowd management may alter capacity. |
+| RTE-07-S3 | (665,480) → (715,430) | PUB-WALK | Public approach to library/museum area; quiet frontage and accessible entrance obligations. |
+
+**Required checks:** Venue interiors and backstage/workshop areas are not implied public by street access. Event queues must not block ordinary route access.
+
+### RTE-08 — Village heart to west homes
+
+| Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
+|---|---|---|---|
+| RTE-08-S1 | (500,500) → (405,535) | PUB-WALK / PUB-ROLL candidate | Public connector into west residential lanes. |
+| RTE-08-S2 | (405,535) → (300,575) | RES-LOCAL / PUB-WALK | Neighbourhood streets; respect household privacy and low-speed local movement. |
+| RTE-08-S3 | (300,575) → (180,585) | RES-LOCAL | Local access to residential green and homes; no automatic right to enter private courtyards. |
+
+**Required checks:** Learner plot pockets PLA-020/021/022 must be reached by optional branches from legitimate public/local streets. Plot access is not a required route or curriculum dependency.
+
+### RTE-09 — Village heart to riverwalk
+
+| Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
+|---|---|---|---|
+| RTE-09-S1 | (500,500) → (565,550) | PUB-WALK / PUB-ROLL candidate | Public descent toward lower village; verify gradient and drainage. |
+| RTE-09-S2 | (565,550) → (620,595) | PUB-WALK / WATER-EDGE candidate | River approach; maintain safe setbacks and clear crossings. |
+| RTE-09-S3 | (620,595) → (640,625) | PUB-WALK / WATER-EDGE | Riverwalk landing access; no unprotected direct water entry. |
+
+**Required checks:** Riverwalk is public recreation, not a vehicle route or an implied water-transport boarding point. Flood/high-water state must be authored.
+
+### RTE-10 — Riverwalk to lower estuary
+
+| Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
+|---|---|---|---|
+| RTE-10-S1 | (640,625) → (610,700) | PUB-WALK / TRAIL | Riverside-to-countryside transition; water-edge controls and flood closure logic. |
+| RTE-10-S2 | (610,700) → (520,755) | TRAIL / PUB-WALK | Lower estuary approach; confirm terrain, public access and ecological buffers. |
+| RTE-10-S3 | (520,755) → (430,790) | PUB-WALK / WATER-EDGE | Public connection toward estuary viewpoint; keep clear of working harbour operations. |
+
+**Required checks:** Route must not be interpreted as a route through cargo areas. Hydrology, tidal influence, erosion, floodplain and safe high-water bypass remain unresolved.
+
+### RTE-11 — Village/station approach
+
+| Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
+|---|---|---|---|
+| RTE-11-S1 | (500,500) → (500,600) | PUB-WALK / PUB-ROLL candidate | Main public route south from village centre. |
+| RTE-11-S2 | (500,600) → (500,690) | PUB-WALK with PUB-VEH crossings as needed | Mixed transport approach; pedestrian continuity and crossing priority must be explicit. |
+| RTE-11-S3 | (500,690) → (490,745) | PUB-WALK / PASSENGER approach | Station forecourt approach; keep vehicle drop-off and pedestrian arrival distinct. |
+
+**Required checks:** The atlas calls this the main arrival/departure route but does not yet define road geometry. Do not assume the whole corridor is vehicle-accessible.
+
+### RTE-12 — Station to harbour passenger link
+
+| Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
+|---|---|---|---|
+| RTE-12-S1 | (490,785) → (430,820) | PUB-WALK / PASSENGER | Public passenger route from station quarter toward harbour. |
+| RTE-12-S2 | (430,820) → (385,845) | PASSENGER / PUB-WALK | Public waterfront approach; signage and passenger wayfinding required. |
+| RTE-12-S3 | (385,845) → (335,865) | PASSENGER | Arrival at PLA-040 passenger terminal; boarding access is controlled by authored service state. |
+
+**Required checks:** The route must remain physically and visually separate from PLA-041 working docks and PLA-042 harbour workshop/stores. Passenger access must not pass through loading areas.
+
+### RTE-13 — Harbour public quay to lower estuary viewpoint
+
+| Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
+|---|---|---|---|
+| RTE-13-S1 | (335,865) → (385,825) | PASSENGER / PUB-WALK | Public-facing connection back toward quay; do not cross terminal-controlled boarding gates without permission. |
+| RTE-13-S2 | (385,825) → (465,785) | PUB-WALK / WATER-EDGE | Public waterfront promenade to viewpoint; safe edge treatment and clear public boundary. |
+
+**Required checks:** RTE-13 begins at the passenger terminal anchor in the atlas, while its description says harbour public quay to viewpoint. Reconcile the start node with PLA-039 and PLA-040 before geometry lock. This is a recorded atlas ambiguity, not a silently corrected route.
+
+### RTE-14 — Village/station to coast
+
+| Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
+|---|---|---|---|
+| RTE-14-S1 | (590,755) → (650,790) | PUB-WALK / PUB-ROLL candidate | Public road/footpath departure from station/road interchange area; exact start connection requires confirmation. |
+| RTE-14-S2 | (650,790) → (690,785) | PUB-WALK / TRAIL | Countryside transition; keep farm/service access distinct if later introduced. |
+| RTE-14-S3 | (690,785) → (735,825) | TRAIL / PUB-WALK | Coastal approach; wayfinding, weather and safe-return information. |
+| RTE-14-S4 | (735,825) → (770,845) | PUB-WALK | Beach arrival approach; public access ends at designated arrival and managed beach entrances. |
+
+**Required checks:** Current first waypoint is near PLA-037 but the route name says village/station; confirm connection to RTE-11 and avoid an unregistered junction. No private coastal property crossing is implied.
+
+### RTE-15 — Beach shoreline walk
+
+| Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
+|---|---|---|---|
+| RTE-15-S1 | (770,845) → (825,900) | PUB-WALK / WATER-EDGE | Designated route from beach arrival to main beach; route must not cross unstable or unsafe shoreline. |
+| RTE-15-S2 | (825,900) → (920,900) | PUB-WALK with HABITAT overlay | Shoreline connection toward quiet shoreline; tide, erosion, weather and habitat conditions may close or redirect access. |
+
+**Required checks:** Do not promise continuous beach walking at every tide or weather state. The route must preserve separation between main public beach activity and sensitive coastal habitat.
+
+### RTE-16 — Beach to headland
+
+| Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
+|---|---|---|---|
+| RTE-16-S1 | (920,900) → (945,840) | TRAIL / HABITAT overlay candidate | Coastal trail from quiet-shoreline area; use designated path only. |
+| RTE-16-S2 | (945,840) → (950,755) | TRAIL | Headland ascent; difficulty, exposure, wind/weather and return route must be communicated. |
+
+**Required checks:** This corridor appears to begin at PLA-047 rather than the main beach. If a direct main-beach-to-headland connection is desired, it requires an explicit route branch and safety review, not an assumed shortcut.
+
+### RTE-17 — Harbour public quay to coast (optional)
+
+| Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
+|---|---|---|---|
+| RTE-17-S1 | (385,825) → (500,850) | PUB-WALK / WATER-EDGE | Public coastal link from the quay area; confirm it begins outside terminal/cargo security. |
+| RTE-17-S2 | (500,850) → (620,850) | PUB-WALK / TRAIL | Public shoreline/countryside corridor; confirm land ownership, habitat and erosion constraints. |
+| RTE-17-S3 | (620,850) → (735,825) | PUB-WALK / TRAIL | Connect to coastal approach; maintain separation from service roads and restricted docks. |
+
+**Required checks:** RTE-17 is optional and must never be the only route to the beach or a required learning destination. It must not cross PLA-041 or PLA-042, even if a visually direct line would be shorter.
+
+## 5. Critical access boundaries that must survive every map revision
+
+### 5.1 Harbour and transport
+- PLA-039 Harbour Public Quay: public-facing space, subject to local operational boundaries.
+- PLA-040 Passenger Terminal: passenger circulation only in authorized areas; boarding is a distinct controlled state.
+- PLA-041 Working Docks / Cargo Zone: RESTRICTED; no learner public traversal.
+- PLA-042 Harbour Workshop / Stores: STAFF / RESTRICTED; no public shortcut or casual interior access.
+- PLA-038 Transport Service Yard: STAFF / RESTRICTED; not a public transit plaza.
+- PLA-036 Railway Station: public passenger areas separated from staff/track/service areas.
+- Passenger and cargo movement must never share an uncontrolled corridor.
+
+### 5.2 Homes and personal domains
+- PLA-015 Cassidy's Home Enclave and PLA-016 Cassidy's Garden/Approach: PRIVATE / story-controlled. No public through-route.
+- Ordinary resident homes: PRIVATE interiors; exterior streets may be PUB-WALK or RES-LOCAL as authored.
+- Shop-home buildings: public commercial frontage does not authorize entry to the residential portion.
+- Learner plots PLA-020/021/022: optional PRIVATE learner property, not a public shortcut or required learning gate.
+
+### 5.3 Nature and water
+- PLA-026 Garden Sanctuary and PLA-048 Coastal Nature Area: designated access only; HABITAT overlays require ecological review.
+- PLA-047 Quiet Shoreline: public access only on safe designated routes; sensitive habitat may constrain use.
+- Streams, river, estuary, harbour and sea are not traversable footpaths. Water entry and vessel routes require separate systems.
+- High water, storm, erosion, wildfire or other environmental closures must use authored states and safe alternatives; specific hazards require world-profile review.
+
+## 6. Resident movement and assignment implications
+
+Before any core resident receives a home/work/social schedule, the assignment must include:
+- Home anchor and privacy class.
+- Work anchor and staff/public access permissions.
+- Each recurring social destination and its access class.
+- Route segment sequence between routine destinations.
+- Plausible travel duration based on later validated geometry and movement speed.
+- Schedule windows with travel buffers, rest and personal time.
+- Fallback destination or valid unavailable state for route closure.
+- Explicit confirmation that no route crosses a restricted or private boundary without permission.
+
+Optional learner-selected social-presence slots are not job assignments. They may only be offered when both the resident's authored routine and the place's access class permit the visit. They cannot move a specialist into an incompatible workplace, create simultaneous presence, or override rest/privacy.
+
+## 7. Route validation checklist
+
+For each segment, reviewers must eventually verify:
+- [ ] Exact start/end node and continuity with adjoining segments.
+- [ ] Physical terrain, slope, width, surface, drainage and collision.
+- [ ] Public/private/staff/restricted access and visible boundary treatment.
+- [ ] Accessible route or honest limitation and alternative, where feasible.
+- [ ] Pedestrian/vehicle/passenger/freight conflict separation.
+- [ ] Water-edge, tide, flood, erosion, weather and habitat constraints as applicable.
+- [ ] Day/night lighting, wayfinding, rest points and safe return.
+- [ ] Place entrances, operating states, closures and fallback behavior.
+- [ ] Resident route feasibility and schedule buffers.
+- [ ] Android camera, navigation, streaming and performance.
+- [ ] Required learning access remains available independently of optional routes.
+- [ ] Map, dossier, route, resident and operations documents updated together after changes.
+
+## 8. Reconciliation findings and open issues
+
+The first pass identifies the following concrete issues to resolve before route geometry can be locked:
+
+1. **RTE-13 origin ambiguity:** coordinates begin at PLA-040 passenger terminal, while the route title says public quay. Decide whether it begins at PLA-039 or PLA-040 and document terminal-gate treatment.
+2. **RTE-14 missing junction definition:** first waypoint (590,755) is near the station/road interchange area, but no explicit connection to RTE-11 is defined.
+3. **RTE-16 destination continuity:** route begins at PLA-047 quiet shoreline, not PLA-046 main beach. A direct main-beach branch is not currently represented.
+4. **RTE-02 accessible alternative:** the atlas mentions one but does not define its waypoints, length, access or connection.
+5. **RTE-17 public boundary:** the optional coastal link must be confirmed outside terminal, cargo and workshop security boundaries.
+6. **RTE-11 road status:** the corridor's vehicle permissions and crossing locations are not defined; do not label it a public road end-to-end.
+7. **PUB-ROLL claims:** candidate accessible routes are not validated; grade, surface, widths, crossings and turning space remain unknown.
+8. **GEO / hydrology dependencies:** water-edge route setbacks, flood bypasses, tidal shoreline changes and habitat buffers require environmental review.
+
+These are not reasons to abandon the current layout. They are explicit design questions so the layout can be improved without hiding uncertainty.
+
+## 9. Acceptance criteria for the next route gate
+
+The route/access layer can advance to geometry review when:
+- All 17 RTE corridors have stable segment identities and proposed access classes.
+- Every public-to-private or public-to-restricted transition is explicit.
+- Passenger and cargo routes are separated.
+- Cassidy's enclave and learner plots remain protected.
+- Accessible-route claims are evidence-based.
+- The eight issues in Section 8 are resolved or explicitly deferred with safe, coherent alternatives.
+- Resident assignment feasibility can be checked against route permissions.
+- The atlas, place register, dossiers and this register agree on route IDs and boundaries.
+
+**Current conclusion:** the 17 corridors now have a first-pass access-class design. None is certified as surveyed, engineered, accessible, safe under all conditions or ready for implementation. Route geometry and owner approval remain open.
+
+## 10. Related documents
+
+- [Relative Coordinate Atlas and Route Network](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md)
+- [Complete Geographic Masterplan](EMERALD_VALLEY_COMPLETE_GEOGRAPHIC_MASTERPLAN.md)
+- [50 Place / 16 Landscape Integration Reconciliation Register](EMERALD_VALLEY_50_PLACE_16_LANDSCAPE_INTEGRATION_RECONCILIATION.md)
+- [Canonical Place Register](EMERALD_VALLEY_CANONICAL_PLACE_REGISTER.md)
+- [Resident-to-Place Coverage Plan](EMERALD_VALLEY_RESIDENT_TO_PLACE_COVERAGE_PLAN.md)
+- [Resident Roster and Household Masterplan](EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md)
+- [Living Calendar and Place Operations Masterplan](EMERALD_VALLEY_LIVING_CALENDAR_AND_PLACE_OPERATIONS_MASTERPLAN.md)
+- [Street and Transport Network](EMERALD_VALLEY_STREET_AND_TRANSPORT_NETWORK.md)
+- [Natural World and Ecology](EMERALD_VALLEY_NATURAL_WORLD_AND_ECOLOGY.md)
+- [Canonical Place Dossiers, Volume 5](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_5.md)
+- [Canonical Place Dossiers, Volume 6](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_6.md)
