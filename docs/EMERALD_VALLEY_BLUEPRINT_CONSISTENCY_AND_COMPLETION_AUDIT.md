@@ -207,3 +207,14 @@ The dossiers distinguish residential fabric, shared productive landscape, hortic
 **Readiness interpretation:** eight additional anchors now have detailed working drafts. Across Volumes 1–4, **34 of 50 atlas anchors have detailed dossier drafts; 16 remain without a detailed dossier or an approved merge/reclassification decision**. PLA-027 is counted once in Volume 1. Draft status does not certify final footprints, species, schedules, named residents, building co-location, event rights/capacity, safety, economy, production quality or owner approval.
 
 The next pass should inspect PLA-032 through PLA-050, excluding the already-drafted PLA-035, PLA-036 and PLA-046, then choose a coherent remaining group by geography and operational dependency.
+
+
+## 16. Fifth detailed place-dossier milestone — Riverwalk, transport, harbour and coastal transition
+
+[Canonical Place Dossiers, Volume 5](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_5.md) adds working dossiers for 12 anchors: PLA-032 Riverwalk main landing, PLA-033 Riverwalk bridge, PLA-034 Riverside outdoor activity lawn, PLA-037 Bus/road interchange, PLA-038 Transport service yard, PLA-039 Harbour public quay, PLA-040 Passenger terminal / ship boarding, PLA-041 Working docks / cargo zone, PLA-042 Harbour workshop / stores, PLA-043 Estuary public viewpoint, PLA-044 Coastal approach trailhead and PLA-045 Beach arrival / orientation point. The existing station forecourt, railway station and main public beach dossiers (PLA-035, PLA-036 and PLA-046) remain in Volume 1 and were not duplicated.
+
+The volume establishes explicit public/restricted boundaries, passenger/cargo separation, truthful transport-service states, safe water-edge principles, estuary/ecology review dependencies, coastal route and beach information governance, learning/leisure distinctions, accessibility and Android presentation constraints.
+
+**Readiness interpretation:** 12 additional anchors now have detailed working drafts. Across Volumes 1–5, **46 of 50 atlas anchors have detailed dossier drafts; four remain without a detailed dossier or an approved merge/reclassification decision** (PLA-047 through PLA-050). Draft status does not certify hydrology, maritime or transport engineering, safety, final timetables, resident assignments, capacities, species, route grades, operations or production readiness.
+
+The next bounded authoring batch is the four remaining coastal anchors PLA-047–PLA-050, followed by a complete 50-anchor and 16-landscape integration reconciliation.
