@@ -270,3 +270,14 @@ The proposal deliberately separates residents whose main identity is not a servi
 **Readiness interpretation:** this is a cast-composition proposal, not an approved resident roster. The proposed count of ten is an editorial starting point and must be reviewed against character quality, service coverage, production capacity and Android performance. The next gate is user approval/revision of the pool and household distribution, followed by canonical identity dossiers and route/schedule validation. Cassidy remains governed by her existing Character Bible and canonical design.
 
 No implementation, character asset production or final canonization is authorized by this proposal.
+
+
+## 22. Resident daily routines and presence windows
+
+The [Resident Daily Routines and Presence Windows](EMERALD_VALLEY_RESIDENT_DAILY_ROUTINES_AND_PRESENCE_WINDOWS.md) now gives each of the ten proposed core residents a distinct phase-based routine pattern, maps candidate service coverage models, and defines weekly cadence patterns, route/access feasibility requirements, optional social-presence constraints and bounded off-screen continuity.
+
+The document intentionally uses broad phases rather than exact clock times. It does not invent a world-time ratio, day length, travel duration, opening hour, household arrangement or final resident canon. It separates a passenger-facing transport connection from restricted rail/harbour operations and requires service states to remain truthful when a usual operator is absent.
+
+**Readiness interpretation:** ten proposed residents have phase-pattern drafts; zero final individual schedules are approved. The unresolved dependencies include cast/home approval, world-time and calendar decisions, first-release service scope, supporting shift coverage, route geometry/travel bands, story reservations, seasonal/environmental validation, offline time behavior and Android simulation budgets.
+
+This is a schedule-design milestone, not a completed simulation specification or implementation approval.
