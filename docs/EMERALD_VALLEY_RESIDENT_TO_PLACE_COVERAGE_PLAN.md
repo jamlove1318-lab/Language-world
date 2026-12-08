@@ -495,3 +495,7 @@ The learner remains free to observe, decline, leave, explore, play, create, trav
 ## 20. Integrated neighbourhood composition
 
 The [Emerald Valley — Neighbourhood Composition and Everyday Life Plan](EMERALD_VALLEY_NEIGHBOURHOOD_COMPOSITION_AND_LIFE_PLAN.md) connects resident/home/work/social coverage with each neighbourhood's spatial role, services, routes, natural setting and everyday activity. Use it to review whether residents are plausibly distributed across the whole village and whether social life extends beyond a single venue. It does not assign named residents or finalize households.
+
+## 21. Resident roster and household integration
+
+The [Emerald Valley — Resident Roster and Household Masterplan](EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md) integrates resident-to-place coverage with household identity, role portfolio, neighbourhood distribution, social graph, daily life and authoring approval. Use both documents together: this plan defines the place/route coverage model, while the roster masterplan defines how approved people and households are assigned to it.
