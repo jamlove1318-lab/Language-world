@@ -26,9 +26,9 @@ The following 50 anchors are imported from the current coordinate atlas. Place f
 
 | Stable anchor ID | Current atlas label | Relative anchor | District / area | Atlas access target | Place family | Required experience coverage | Depth target | Register state |
 |---|---|---:|---|---|---|---|---|---|
-| PLA-001 | Village Green / Community Square | (500, 500) | Old Village / Centre Lanes | A | Public civic open space | Community gathering, orientation, authored events, informal play/rest | A | Anchor candidate |
-| PLA-002 | Café | (455, 470) | Old Village / Centre Lanes | A | Food and social venue | Ordering, menu/food vocabulary, social conversation, repeat visits | A | Anchor candidate |
-| PLA-003 | Market Court / Market Street | (565, 460) | Old Village / Centre Lanes | B | Commerce / market | Shopping, quantities, choices, vendor interactions, market-day variation | B | Neighbourhood candidate |
+| PLA-001 | Village Green / Community Square | (500, 500) | Old Village / Centre Lanes | A | Public civic open space | Community gathering, orientation, authored events, informal play/rest | A | Dossier drafted — Volume 1 |
+| PLA-002 | Café | (455, 470) | Old Village / Centre Lanes | A | Food and social venue | Ordering, menu/food vocabulary, social conversation, repeat visits | A | Dossier drafted — Volume 1 |
+| PLA-003 | Market Court / Market Street | (565, 460) | Old Village / Centre Lanes | B | Commerce / market | Shopping, quantities, choices, vendor interactions, market-day variation | B | Dossier drafted — Volume 1 |
 | PLA-004 | Bakery / food counter | (445, 535) | Old Village / Centre Lanes | B/C | Food maker / retail counter | Bread/food choices, requests, routines, takeaway | B/C | Focused candidate |
 | PLA-005 | General shop | (555, 545) | Old Village / Centre Lanes | B/C | Everyday retail | Errands, object/quantity vocabulary, practical exchanges | B/C | Focused candidate |
 | PLA-006 | Community room / notice point | (610, 515) | Old Village / Centre Lanes | B | Civic / community information | Notices, local announcements, signposting, community coordination | B | Focused candidate |
@@ -52,7 +52,7 @@ The following 50 anchors are imported from the current coordinate atlas. Place f
 | PLA-024 | Community orchard | (730, 315) | Garden and Orchard Lanes | B/C | Productive landscape / community orchard | Seasonal growing, harvesting observation and community care | B/C | Open-air candidate |
 | PLA-025 | Nursery / greenhouse cluster | (805, 295) | Garden and Orchard Lanes | B | Growing / horticulture service | Plant care, nursery activity, greenhouse operations | B | Focused candidate |
 | PLA-026 | Garden sanctuary | (760, 225) | Garden and Orchard Lanes | B/A | Garden / quiet retreat | Quiet exploration, seasonal garden change and optional experiences | B/A | Anchor/open-air candidate |
-| PLA-027 | Library | (715, 430) | Learning and Culture Quarter | A | Learning / civic knowledge venue | Library use, reading/listening, guided learning and quiet study | A | Anchor candidate |
+| PLA-027 | Library | (715, 430) | Learning and Culture Quarter | A | Learning / civic knowledge venue | Library use, reading/listening, guided learning and quiet study | A | Dossier drafted — Volume 1 |
 | PLA-028 | Museum / local archive | (805, 425) | Learning and Culture Quarter | B | Culture / local history venue | Local archive, exhibits, storytelling and cultural discovery | B | Focused candidate |
 | PLA-029 | Theatre / community performance venue | (790, 520) | Learning and Culture Quarter | A/B | Culture / performance venue | Rehearsal, performance, audience participation and events | A/B | Anchor candidate |
 | PLA-030 | Art/music/creative studio | (700, 535) | Learning and Culture Quarter | B | Creative workspace | Art/music making, creative projects and expression | B | Focused candidate |
@@ -60,8 +60,8 @@ The following 50 anchors are imported from the current coordinate atlas. Place f
 | PLA-032 | Riverwalk main landing | (640, 625) | Riverwalk / Riverside | A/B | Riverside public destination | River access, rest, observation and outdoor activities | A/B | Anchor/open-air candidate |
 | PLA-033 | Riverwalk bridge | (565, 680) | Riverwalk / Riverside | C | Transport / water crossing | River crossing, route continuity and water observation | C | Route-critical candidate |
 | PLA-034 | Riverside outdoor activity lawn | (710, 690) | Riverwalk / Riverside | B/C | Recreation / public open space | Outdoor games, gatherings, rest and optional group activities | B/C | Open-air candidate |
-| PLA-035 | Station forecourt | (490, 745) | Station and Travel Quarter | A | Passenger arrival / departure public space | Wayfinding, meeting, waiting and station access | A | Anchor candidate |
-| PLA-036 | Railway station | (490, 785) | Station and Travel Quarter | A | Rail transport gateway | Train journeys, departure/arrival and travel transitions | A | Anchor candidate |
+| PLA-035 | Station forecourt | (490, 745) | Station and Travel Quarter | A | Passenger arrival / departure public space | Wayfinding, meeting, waiting and station access | A | Dossier drafted — Volume 1 |
+| PLA-036 | Railway station | (490, 785) | Station and Travel Quarter | A | Rail transport gateway | Train journeys, departure/arrival and travel transitions | A | Dossier drafted — Volume 1 |
 | PLA-037 | Bus/road interchange | (590, 755) | Station and Travel Quarter | B | Public transport interchange | Bus/road connections, local travel and wayfinding | B | Focused candidate |
 | PLA-038 | Transport service yard | (555, 820) | Station and Travel Quarter | C/Restricted | Transport operations / service | Vehicle support and staff operations; restricted access | C/Restricted | Operational candidate |
 | PLA-039 | Harbour public quay | (385, 825) | Station and Harbour Quarter | B | Public waterfront | Harbour observation, passenger-side waterfront and public promenade | B | Focused candidate |
@@ -71,7 +71,7 @@ The following 50 anchors are imported from the current coordinate atlas. Place f
 | PLA-043 | Estuary public viewpoint | (465, 785) | Lower Estuary | B | Public landscape viewpoint | Estuary observation, waterway interpretation and rest | B | Focused candidate |
 | PLA-044 | Coastal approach trailhead | (690, 785) | Coastal countryside | C | Coastal route gateway | Wayfinding and transition from countryside to coast | C | Route-critical candidate |
 | PLA-045 | Beach arrival / orientation point | (770, 845) | Coastal region | B | Coastal arrival / orientation | Beach arrival, safety orientation and route choice | B | Focused candidate |
-| PLA-046 | Main public beach | (825, 900) | Coastal region | A | Public natural recreation destination | Beach access, shoreline leisure, safe play and nature observation | A | Anchor candidate |
+| PLA-046 | Main public beach | (825, 900) | Coastal region | A | Public natural recreation destination | Beach access, shoreline leisure, safe play and nature observation | A | Dossier drafted — Volume 1 |
 | PLA-047 | Quiet shoreline | (920, 900) | Coastal region | B/C | Natural shoreline | Quiet coastal observation and low-intensity recreation | B/C | Open-air candidate |
 | PLA-048 | Coastal nature area | (900, 835) | Coastal region | B/C | Coastal habitat / nature area | Habitat observation and protected ecology | B/C | Open-air candidate |
 | PLA-049 | Headland viewpoint | (950, 755) | Coastal region | B | Landscape viewpoint | Headland views, coastal route and safe lookout | B | Open-air candidate |
@@ -99,6 +99,12 @@ The 16 GEO anchors remain governed by the atlas and Natural World and Ecology sp
 | GEO-14 | Coastal transition | Countryside-to-coast ecology and route transition |
 | GEO-15 | Sheltered public bay | Sea horizon, shoreline and beach setting |
 | GEO-16 | Eastern coastal headland | Coastal landmark, viewpoint and trail safety |
+
+### 2.2 Detailed dossier coverage
+
+Seven anchors now have detailed working dossiers in [Canonical Place Dossiers, Volume 1](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_1.md): PLA-001 Village Green/Community Square, PLA-002 Café, PLA-003 Market Court/Market Street, PLA-027 Library, PLA-035 Station Forecourt, PLA-036 Railway Station and PLA-046 Main Public Beach.
+
+**Status meaning:** “Dossier drafted” means a detailed design contract exists. It does not mean the place passed the completion gate, has approved resident assignments, final geometry, production assets, technical validation or product-owner approval. All open dependencies remain visible in the dossier. The other 43 anchors retain their prior states.
 
 ## 3. Canonical place record — mandatory fields
 
