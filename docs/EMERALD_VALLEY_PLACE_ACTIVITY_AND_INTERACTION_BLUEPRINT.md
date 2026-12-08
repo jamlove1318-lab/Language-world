@@ -818,3 +818,16 @@ The following place-specific activity systems extend the original activity portf
 - **Learning boundary:** no real-money ambiguity, manipulative scarcity or spending-gated essential learning.
 
 All three require bounded activity variation, quiet states, accessible circulation, privacy/safety review, Android performance tiers and place-specific acceptance testing.
+
+
+## 23. Dedicated scenic relaxation places — PLA-054–055
+
+Two new destinations are reserved for non-learning leisure:
+- **PLA-054 Highridge Valley Overlook:** elevated inward-facing view across the village, river corridor, gardens/orchards and distant highlands.
+- **PLA-055 Ocean Crown Overlook:** elevated outward-facing ocean horizon on the eastern coastal shoulder, distinct from the beach, harbour and PLA-049 trail viewpoint.
+
+At either place the learner may walk to a safe seat, sit, look around, listen to the environment, invite a companion or leave. No lesson, quiz, vocabulary objective, assessment, reward, collection, chore or progression requirement is authored here.
+
+The learner may invite Cassidy or any eligible resident. Invitation is voluntary: the character may accept, decline, be unavailable or suggest another time based on authored schedule, personality, current activity, boundaries, story commitments and route availability. No guilt, penalty, relationship loss or repeated nagging follows refusal. Companions travel through valid routes and use compatible seat anchors; no teleporting or duplicate presence. Cassidy may occasionally visit independently when consistent with her own life. The experience must be complete when the learner is alone.
+
+See [Canonical Place Dossiers, Volume 8](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_8.md) and [Interactive Objects and Physical Environment Blueprint](EMERALD_VALLEY_INTERACTIVE_OBJECTS_AND_PHYSICAL_ENVIRONMENT_BLUEPRINT.md).
