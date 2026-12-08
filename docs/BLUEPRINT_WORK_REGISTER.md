@@ -656,3 +656,18 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Continue with remaining anchors PLA-032 through PLA-050, excluding already-drafted PLA-035, PLA-036 and PLA-046; select the next batch by geography and operational dependency.
 
 **Specification:** [Emerald Valley — Canonical Place Dossiers, Volume 4](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_4.md). Documentation milestone only; no implementation or asset production is authorized.
+
+
+## Emerald Valley canonical place dossiers — Volume 5
+
+- [x] Author detailed working dossiers for PLA-032 Riverwalk main landing, PLA-033 Riverwalk bridge and PLA-034 Riverside outdoor activity lawn.
+- [x] Author detailed working dossiers for PLA-037 Bus/road interchange and PLA-038 Transport service yard.
+- [x] Author detailed working dossiers for PLA-039 Harbour public quay, PLA-040 Passenger terminal / ship boarding, PLA-041 Working docks / cargo zone and PLA-042 Harbour workshop / stores.
+- [x] Author detailed working dossiers for PLA-043 Estuary public viewpoint, PLA-044 Coastal approach trailhead and PLA-045 Beach arrival / orientation point.
+- [x] Preserve existing Volume 1 dossiers for PLA-035 Station forecourt, PLA-036 Railway station and PLA-046 Main Public Beach; avoid duplicate records.
+- [x] Define public/restricted access, passenger/cargo separation, route and service truthfulness, water/coastal safety dependencies, learning/leisure, accessibility and Android constraints.
+- [x] Update the canonical register and completion audit; do not imply engineering or safety approval.
+- [ ] Reconcile all 12 dossiers with resident/household assignments, route geometry, transport schedules, hydrology, ecology, calendar, learning, upgrades and release scope.
+- [ ] Draft the final four coastal anchors PLA-047–PLA-050, then perform full 50-anchor/16-landscape integration reconciliation.
+
+**Specification:** [Emerald Valley — Canonical Place Dossiers, Volume 5](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_5.md). Documentation milestone only; no implementation or asset production is authorized.
