@@ -420,3 +420,7 @@ The integrated neighbourhood plan is ready for the next design gate when:
 ---
 
 This is an integrated planning proposal, not final canon. It does not approve coordinates, named resident assignments, climate, architecture, engine selection, implementation, prototypes, image generation, asset creation or production. Those remain subject to complete blueprint review and explicit user approval.
+
+## 23. Complete place and landmark portfolio
+
+The [Emerald Valley — Complete Place and Landmark Masterplan](EMERALD_VALLEY_COMPLETE_PLACE_AND_LANDMARK_MASTERPLAN.md) supplies the candidate place portfolio for the neighbourhood composition defined here. It details village-wide anchors and neighbourhood-specific roles for services, public spaces, nature destinations, transport gateways and special discoveries, including their resident relationships, access tiers and repeat-visit value. Candidate places and exact distribution remain provisional.
