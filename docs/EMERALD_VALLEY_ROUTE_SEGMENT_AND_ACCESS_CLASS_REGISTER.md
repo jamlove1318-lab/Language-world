@@ -314,3 +314,26 @@ The route/access layer can advance to geometry review when:
 - [Natural World and Ecology](EMERALD_VALLEY_NATURAL_WORLD_AND_ECOLOGY.md)
 - [Canonical Place Dossiers, Volume 5](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_5.md)
 - [Canonical Place Dossiers, Volume 6](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_6.md)
+
+
+## 11. Supplemental route proposals — RTE-18–RTE-20
+
+Three new place anchors require three additional route corridors. These are conceptual first-pass proposals only; they are not surveyed or engineered.
+
+| Route | Segment proposal | From → to | Proposed access class | Key controls |
+|---|---|---|---|---|
+| RTE-18 | RTE-18-S01 | Village heart / public street → PLA-051 school forecourt | Public pedestrian; controlled school threshold | Step-free approach, safe crossing, supervised arrival and pickup/drop-off separation |
+| RTE-19 | RTE-19-S01 | Village heart / station-road network → PLA-052 hospital public entrance | Public pedestrian / candidate accessible | Clear wayfinding, drop-off, accessible approach and emergency egress |
+| RTE-19 | RTE-19-S02 | Approved vehicle network → PLA-052 ambulance entrance | Emergency/service vehicle; controlled | Dedicated turning/clearance envelope; no public pedestrian conflict; never used as a shortcut |
+| RTE-20 | RTE-20-S01 | Village heart / public street → PLA-053 mall entrance | Public pedestrian / candidate accessible | Capacity, crossings, accessible circulation and public transport connection |
+| RTE-20 | RTE-20-S02 | Approved service road → PLA-053 loading/service entrance | Staff/service vehicle; restricted at destination | Separate from atrium, public forecourt, school and hospital access |
+
+### 11.1 New route validation dependencies
+- Confirm route origins, destination nodes and junctions to existing RTE corridors.
+- Validate school arrival/departure and safeguarding boundaries.
+- Validate hospital emergency vehicle access, turning, clear width, response approach and pedestrian separation with appropriate specialists.
+- Validate mall loading/waste access separately from visitor routes.
+- Check slopes, surfaces, drainage, flood risk, crossings, accessible alternatives, lighting and Android navigation.
+- Do not claim an accessible or emergency-ready route until geometry and safety review is complete.
+
+**Expanded route proposal:** 20 corridors (the original 17 plus RTE-18–20). The original eight route issues remain open; these additions do not resolve them.
