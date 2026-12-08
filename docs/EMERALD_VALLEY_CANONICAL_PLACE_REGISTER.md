@@ -72,10 +72,10 @@ The following 50 anchors are imported from the current coordinate atlas. Place f
 | PLA-044 | Coastal approach trailhead | (690, 785) | Coastal countryside | C | Coastal route gateway | Wayfinding and transition from countryside to coast | C | Dossier drafted — Volume 5 |
 | PLA-045 | Beach arrival / orientation point | (770, 845) | Coastal region | B | Coastal arrival / orientation | Beach arrival, safety orientation and route choice | B | Dossier drafted — Volume 5 |
 | PLA-046 | Main public beach | (825, 900) | Coastal region | A | Public natural recreation destination | Beach access, shoreline leisure, safe play and nature observation | A | Dossier drafted — Volume 1 |
-| PLA-047 | Quiet shoreline | (920, 900) | Coastal region | B/C | Natural shoreline | Quiet coastal observation and low-intensity recreation | B/C | Open-air candidate |
-| PLA-048 | Coastal nature area | (900, 835) | Coastal region | B/C | Coastal habitat / nature area | Habitat observation and protected ecology | B/C | Open-air candidate |
-| PLA-049 | Headland viewpoint | (950, 755) | Coastal region | B | Landscape viewpoint | Headland views, coastal route and safe lookout | B | Open-air candidate |
-| PLA-050 | Coastal rest/shelter point | (735, 875) | Coastal region | C | Coastal rest / shelter | Rest, weather shelter and route support | C | Open-air candidate |
+| PLA-047 | Quiet shoreline | (920, 900) | Coastal region | B/C | Natural shoreline | Quiet coastal observation and low-intensity recreation | B/C | Dossier drafted — Volume 6 |
+| PLA-048 | Coastal nature area | (900, 835) | Coastal region | B/C | Coastal habitat / nature area | Habitat observation and protected ecology | B/C | Dossier drafted — Volume 6 |
+| PLA-049 | Headland viewpoint | (950, 755) | Coastal region | B | Landscape viewpoint | Headland views, coastal route and safe lookout | B | Dossier drafted — Volume 6 |
+| PLA-050 | Coastal rest/shelter point | (735, 875) | Coastal region | C | Coastal rest / shelter | Rest, weather shelter and route support | C | Dossier drafted — Volume 6 |
 
 ### 2.1 Macro landscape anchors
 
