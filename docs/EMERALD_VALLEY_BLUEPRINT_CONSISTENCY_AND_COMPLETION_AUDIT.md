@@ -156,3 +156,10 @@ No implementation gate is passed merely because these documents exist.
 - [Place Activity and Interaction Blueprint](EMERALD_VALLEY_PLACE_ACTIVITY_AND_INTERACTION_BLUEPRINT.md)
 - [Services, Occupations and Daily Activity Matrix](EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md)
 - [Blueprint Work Register](BLUEPRINT_WORK_REGISTER.md)
+
+
+## 11. Canonical place register milestone
+
+The [Emerald Valley Canonical Place Register and Place-Authoring Ledger](EMERALD_VALLEY_CANONICAL_PLACE_REGISTER.md) now indexes all 50 PLA anchors and records the 16 GEO landscape anchors as linked environmental obligations. It defines mandatory place-record fields, completion gates, route/resident/learning/upgrade reconciliation worksheets, and candidate split/merge questions.
+
+**This is an inventory milestone, not place completion.** The 50 atlas anchors remain candidate clusters until each is resolved into approved canonical place records or documented parent/child clusters. Final footprints, names, access/depth, resident assignments, operations, learning, upgrades, production briefs and release tiers remain outstanding where not yet authored and approved.
