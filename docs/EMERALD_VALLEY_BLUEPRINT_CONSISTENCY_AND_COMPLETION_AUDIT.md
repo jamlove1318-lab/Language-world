@@ -227,3 +227,12 @@ The next bounded authoring batch is the four remaining coastal anchors PLA-047â€
 Across Volumes 1â€“6, **all 50 of 50 PLA atlas anchors now have a detailed working dossier**. This is catalogue coverage only. It does not mean the 50 places are approved, fully resolved, technically validated, production-ready or selected for release. The dossiers retain open dependencies for geography, ecology, routes, residents, schedules, learning, upgrades, accessibility, safety, architecture, Android performance and product scope.
 
 **Next gate:** perform a cross-document integration reconciliation of all 50 PLA anchors and 16 GEO macro landscape anchors. Verify that every place has coherent geography, route access, resident/operational ownership, schedule, activity and learning/leisure classification, upgrade governance, environmental constraints, accessibility and release disposition. Record conflicts and decisions rather than silently assuming them resolved.
+
+
+## 18. First-pass 50-PLA / 16-GEO / 17-RTE integration crosswalk
+
+[50 Place / 16 Landscape Integration Reconciliation Register](EMERALD_VALLEY_50_PLACE_16_LANDSCAPE_INTEGRATION_RECONCILIATION.md) has been created. It cross-references all 50 canonical place IDs with their macro-landscape context, the 17 planned route corridors and the principal integration dependency for each place. It also lists all 16 GEO macro anchors, route-by-route checks, cross-domain gates and 14 tracked contradiction/risk classes.
+
+This is a **traceability baseline**, not proof of resolved geometry or operations. The coordinate relationships are inherited from the relative atlas; they are not verified terrain, route engineering, ecological suitability, accessibility or resident travel evidence. In particular, hydrology, public/restricted route boundaries, resident/household assignments, operating schedules, service truth, ecology, upgrade ownership, learning coverage and Android performance remain open reconciliation work.
+
+**Current status:** 50/50 PLA dossier drafts; 16/16 GEO anchors cross-referenced; 17/17 RTE corridors included in the integration register. Full blueprint completion and implementation approval remain blocked on the evidence and decisions listed in the reconciliation register.
