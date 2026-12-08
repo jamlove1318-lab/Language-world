@@ -391,3 +391,7 @@ See [Emerald Valley — Services, Occupations and Daily Activity Matrix](EMERALD
 ## 19. Learning across the universe
 
 The detailed cross-world relationship between core curriculum, free exploration, world identities, stories, residents, games, culture, creativity, travel, skill coverage, transfer, evidence and learner agency is specified in [Language Learning Across the Universe — Integrated Learning World Plan](LANGUAGE_LEARNING_ACROSS_THE_UNIVERSE.md). This document complements the learning model here; it does not replace the authoritative learning objectives, evidence rules or open curriculum decisions.
+
+## 20. Resident personalization must not alter curriculum truth
+
+Learner-customized core-resident names and compatible place assignments can make Emerald Valley feel personal, but they must not reorder the fixed curriculum, remove required learning characters, change authored learning content or imply that a selected resident has expertise they do not possess. Required scenes retain their canonical participant/role constraints. Optional encounters may reflect the learner's chosen resident placement when compatible. The character rules are specified in the [Emerald Valley Character Design and Personality Bible](EMERALD_VALLEY_CHARACTER_DESIGN_AND_PERSONALITY_BIBLE.md).
