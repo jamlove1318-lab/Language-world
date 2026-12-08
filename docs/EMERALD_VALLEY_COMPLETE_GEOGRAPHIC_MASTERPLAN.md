@@ -340,3 +340,11 @@ The geographic masterplan is ready for owner review when:
 ## 17. Neighbourhood composition and everyday life
 
 The geographic masterplan defines the provisional spatial relationships; the [Emerald Valley — Neighbourhood Composition and Everyday Life Plan](EMERALD_VALLEY_NEIGHBOURHOOD_COMPOSITION_AND_LIFE_PLAN.md) develops what makes each candidate neighbourhood feel inhabited. It integrates housing, places/services, resident distribution, everyday activity, routes, nature, atmosphere and language-learning opportunities while retaining a single connected village. It is a composition framework, not a coordinate map or final content roster.
+
+## Coastal extension — sea and beach beyond the village
+
+The product owner has established that Emerald Valley's surrounding explorable geography must include a sea-and-beach area outside the village. Add this as a coastal landscape destination connected to the settlement by a believable route and terrain transition. It is part of Emerald Valley, not a separate world.
+
+The geographic proposal must reconcile three related but distinct water experiences: the village's freshwater stream/tributary, the wider navigable water body required for the harbour and ship departures, and the coastal sea/beach destination. They may connect hydrologically or geographically only if the selected landform and water system support that relationship; do not assume that a narrow stream directly becomes open sea or that the beach and harbour are the same place.
+
+The coastline type, sea access, harbour relationship, climate, coastal habitats, route, scale and coordinates remain open. Update the valley overview and countryside transitions before approving a final map.
