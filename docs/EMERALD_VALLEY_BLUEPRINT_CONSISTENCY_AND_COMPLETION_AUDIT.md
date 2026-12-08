@@ -290,3 +290,10 @@ The [Weekly, Seasonal Events and Social Network Integration](EMERALD_VALLEY_WEEK
 The design retains the adopted temperate maritime/coastal valley and four readable seasonal phases without inventing species, exact climate values, dates, tide ranges or weather probabilities. Event and social IDs are authoring handles only. Candidate social circles do not establish canonical relationships; each relationship still requires an authored edge with provenance, scope and privacy permissions. Event attendance must obey place operations, resident commitments, route/access rules and recovery behavior.
 
 **Readiness interpretation:** weekly/seasonal/event/social integration is drafted. The calendar convention, first-release event set, ecological values, weather/hydrology safety model, canonical resident relationships, event scripts, capacity/staffing, localization and Android performance remain unresolved. This is not final event canon, ecological approval or Emerald Valley completion approval.
+
+
+## 24. Event-anchor cross-check against the canonical place register
+
+A follow-up place-ID check was completed against the canonical place register and the event integration specification was corrected accordingly. The specification now distinguishes PLA-032 Riverwalk Main Landing, PLA-033 Riverwalk Bridge and PLA-043 Estuary Public Viewpoint; it uses PLA-039 Harbour Public Quay for general public waterfront observation and reserves PLA-040 Passenger Terminal for controlled passenger scenes. PLA-041/042 remain restricted, PLA-035/036 remain distinct passenger places, and Cassidy's enclave and learner plots are excluded from public event routing.
+
+**Readiness interpretation:** the named event anchors now match the canonical place identities at the register level. This does not validate final footprints, route geometry, access implementation, capacity, safety or event production. Those remain separate evidence gates.
