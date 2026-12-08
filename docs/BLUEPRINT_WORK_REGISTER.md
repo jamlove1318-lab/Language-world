@@ -746,3 +746,19 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Validate home/work/social routes, operating hours, shift cover and schedule feasibility.
 
 **Proposal:** [Proposed Core Cast and Household Coverage](EMERALD_VALLEY_PROPOSED_CORE_CAST_AND_HOUSEHOLD_COVERAGE.md). Ten is an editorial proposal, not an approved final resident count. No resident names, biographies or household relationships are canonized by this draft.
+
+
+## Resident daily routines and presence windows
+
+- [x] Draft distinct day-phase routine patterns for all ten proposed core residents without inventing exact clock hours.
+- [x] Map candidate operating models and service coverage for café, bakery, market, retail, culture, growing, workshop, transport and harbour.
+- [x] Separate passenger-facing resident presence from restricted rail/harbour operations.
+- [x] Define weekly rhythm patterns that do not create attendance pressure or missable core learning.
+- [x] Specify schedule invariants, route/access checks, optional social-presence constraints and bounded off-screen continuity.
+- [ ] Approve the core cast, homes and household assignments before canonizing individual schedules.
+- [ ] Decide world-time ratio, day length, calendar convention and weekly cadence.
+- [ ] Approve first-release services, exact opening windows and supporting shift coverage.
+- [ ] Validate home/work/social route chains and travel-time bands against final geometry.
+- [ ] Reconcile authored story reservations, seasonal changes, offline behavior and Android simulation budgets.
+
+**Specification:** [Resident Daily Routines and Presence Windows](EMERALD_VALLEY_RESIDENT_DAILY_ROUTINES_AND_PRESENCE_WINDOWS.md). All ten proposed residents have phase-pattern drafts; no exact clock times or final schedules are approved.
