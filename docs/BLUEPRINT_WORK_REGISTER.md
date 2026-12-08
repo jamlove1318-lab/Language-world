@@ -844,3 +844,21 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Approve first-release public-realm scene portfolio and author production-ready content.
 
 **Specification:** [Public Realm Ambient Life and Cross-Place Activity Blueprint](EMERALD_VALLEY_PUBLIC_REALM_AMBIENT_LIFE_AND_CROSS_PLACE_ACTIVITY_BLUEPRINT.md). Candidate flows are not validated routes, schedules, staff assignments or production commitments.
+
+
+## School, hospital and mall — Emerald Valley scope additions
+
+- [x] Preserve the original 50-place baseline and add three supplemental candidate anchors: PLA-051 Community School, PLA-052 General Hospital and PLA-053 Mall.
+- [x] Draft distinct place dossiers for education, healthcare and indoor regional retail, including spatial composition, operating states, activity, learning boundaries, privacy/safeguarding, access and acceptance checks.
+- [x] Propose relative planning anchors and three supplemental route corridors: RTE-18, RTE-19 and RTE-20.
+- [x] Add resident/service assignment obligations without inventing named staff or reallocating core residents.
+- [x] Extend place activity, services and public-realm flow specifications.
+- [ ] Validate all three sites against terrain, drainage, flood risk, neighbourhood scale, noise, access and sightlines.
+- [ ] Validate RTE-18–20 junctions, geometry, accessibility, school safeguarding, hospital emergency access and mall loading separation.
+- [ ] Research and approve school structure/calendar/safeguarding, hospital scope/clinical governance and mall tenant/operations model.
+- [ ] Assign approved supporting-role coverage and schedules without overloading core residents.
+- [ ] Complete supplemental 53-PLA/16-GEO/20-RTE crosswalk and full consistency audit.
+- [ ] Review architecture/cultural direction, interiors, interaction depth, Android budgets and release tiers.
+- [ ] Obtain product-owner approval before implementation.
+
+**Specification:** [Canonical Place Dossiers, Volume 7](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_7.md). The three institutions are scoped additions to Emerald Valley, not a change of project or a new world.
