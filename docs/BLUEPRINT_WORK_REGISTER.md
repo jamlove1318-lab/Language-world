@@ -630,3 +630,16 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Continue with PLA-004, PLA-005 and PLA-006, then the Garden and Culture Quarter and remaining landscape/transport anchors.
 
 **Specification:** [Emerald Valley — Canonical Place Dossiers, Volume 2](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_2.md). Drafting milestone only; no implementation or asset production is authorized.
+
+
+## Emerald Valley canonical place dossiers — Volume 3
+
+- [x] Author detailed working dossiers for PLA-004 Bakery / food counter, PLA-005 General shop and PLA-006 Community room / notice point.
+- [x] Distinguish the bakery from café/market food service, the general shop from market and mixed-use retail, and the community room from the Village Green, Library and transport information.
+- [x] Define spatial layers, public/staff/restricted access, service states, role dependencies, grounded information rules, learning/leisure relationships, upgrades, accessibility, animation/audio, Android constraints and acceptance checks.
+- [x] Preserve open decisions for named staffing, exact schedules, product/menu catalogues, prices, event calendars, footprints, economy and production validation.
+- [x] Update the canonical place register and completion audit; keep dossier status distinct from approval and production readiness.
+- [ ] Resolve the three dossiers' resident, household, route, operating-calendar, learning, economy, architectural and release dependencies.
+- [ ] Continue with Garden and Culture Quarter anchors PLA-023 through PLA-031, verifying exact labels and cross-document dependencies before drafting.
+
+**Specification:** [Emerald Valley — Canonical Place Dossiers, Volume 3](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_3.md). This is a documentation milestone only; no implementation, engine selection or asset production is authorized.
