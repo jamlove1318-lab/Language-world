@@ -195,7 +195,7 @@ Use the Route Segment and Access-Class Register as the movement permission autho
 
 ## 12. Acceptance criteria
 
-- All 50 places have an explicit assignment obligation or a justified no-named-resident state.
+- All 53 candidate places have an explicit assignment obligation or a justified no-named-resident state.
 - No resident is invented merely to staff a building or fill a household.
 - Every core resident has a stable ID, canonical identity, home/living arrangement, relationships, routine and knowledge boundaries.
 - Every fixed job and specialist responsibility has a plausible operating model and access permission.
@@ -205,7 +205,7 @@ Use the Route Segment and Access-Class Register as the movement permission autho
 - Cassidy and learner-owned plots remain outside the general resident-assignment system.
 - Essential learning and public services do not depend on optional property, social slots or resident availability.
 
-**Current conclusion:** all 50 place anchors now have a first-pass resident/household assignment obligation. Zero named resident or household assignments are approved by this register. This is deliberate: the cast must be designed as a believable community rather than generated to fill a staffing spreadsheet.
+**Current conclusion:** all 53 candidate place anchors (the original 50 plus PLA-051–053) now have a first-pass resident/household assignment obligation. Zero named resident or household assignments are approved by this register. This is deliberate: the cast must be designed as a believable community rather than generated to fill a staffing spreadsheet.
 
 ## 13. Related documents
 
