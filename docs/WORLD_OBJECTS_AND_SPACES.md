@@ -386,3 +386,7 @@ Building and space authoring must follow a coherent village-scale art direction.
 Street props and architectural detail must support use and storytelling: signs, lamps, benches, paving, drainage, awnings, displays, delivery areas, gates, plants, railings, steps and accessible routes. Homes should feel personal through practical objects and care, not palatial scale. Public and private spaces must remain legible and coherent across map, exterior and interior views.
 
 See [Village Visual Identity and Art Direction](EMERALD_VALLEY_VILLAGE_VISUAL_IDENTITY.md) for full architectural vocabulary, resident appearance, animation coverage, asset families, camera-distance strategy and mobile performance gates.
+
+## 20. Emerald Valley complete place portfolio
+
+The [Emerald Valley — Complete Place and Landmark Masterplan](EMERALD_VALLEY_COMPLETE_PLACE_AND_LANDMARK_MASTERPLAN.md) defines candidate anchors, neighbourhood places, public-space landmarks, nature destinations, transport/logistics places and special discoveries. It complements this object/space specification: the masterplan establishes why a place exists and how it fits the village, while this document governs object/space identity, lifecycle, interaction, ownership, upgrades, placement and replaceable presentation. Final counts, coordinates and production scope remain open.
