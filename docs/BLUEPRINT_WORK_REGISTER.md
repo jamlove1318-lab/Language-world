@@ -829,3 +829,18 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Review cultural/architectural direction, Android simulation budgets and asset replacement contracts.
 
 **Specification:** [Household Life and Residential Identity Blueprint](EMERALD_VALLEY_HOUSEHOLD_LIFE_AND_RESIDENTIAL_IDENTITY_BLUEPRINT.md). Nine household directions and one reserve are proposed only; no occupancy, family tie, exact home or interior is canonized.
+
+
+## Public-realm ambient life and cross-place activity
+
+- [x] Define public-realm zone families across civic, mixed-use, residential, culture, garden, transport, river/coast and highland spaces.
+- [x] Define a route-bound cross-place flow record with state, actor, access, capacity, persistence and fallback requirements.
+- [x] Draft fourteen candidate cross-place flow families without inventing exact schedules, suppliers or staff.
+- [x] Define ambient scene grammar, density bands, crowd composition and Android fallback principles.
+- [x] Reconcile day-phase and weather/season modulation with privacy, safety, accessibility and learning boundaries.
+- [ ] Validate every flow endpoint and route segment against the canonical place and route registers.
+- [ ] Approve supporting population/staff coverage, calendar windows and environmental conditions.
+- [ ] Profile crowd and ambient simulation tiers on representative Android devices.
+- [ ] Approve first-release public-realm scene portfolio and author production-ready content.
+
+**Specification:** [Public Realm Ambient Life and Cross-Place Activity Blueprint](EMERALD_VALLEY_PUBLIC_REALM_AMBIENT_LIFE_AND_CROSS_PLACE_ACTIVITY_BLUEPRINT.md). Candidate flows are not validated routes, schedules, staff assignments or production commitments.
