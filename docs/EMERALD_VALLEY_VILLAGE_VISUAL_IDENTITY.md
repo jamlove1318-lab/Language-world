@@ -267,3 +267,7 @@ No reference board, generated art, final asset production, engine prototype or i
 
 ---
 This is a working design specification. It does not approve implementation or asset production.
+
+## 15. Character identity framework and learner-facing name labels
+
+The [Emerald Valley Character Design and Personality Bible](EMERALD_VALLEY_CHARACTER_DESIGN_AND_PERSONALITY_BIBLE.md) expands resident differentiation beyond visual recolouring to include silhouette, face, clothing, posture, movement, personality, voice, interests and social behaviour. The canonical design dossier remains the source for resident appearance; learner-customized names are presentation labels only and must not be baked into permanent character art, model assets or shared world canon. Models and animation must preserve recognizable identity across close, medium, distant and reduced-detail presentation. Cassidy's existing character bible and user-designated design remain authoritative.
