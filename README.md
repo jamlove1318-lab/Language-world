@@ -142,3 +142,5 @@ The product direction also includes a fixed but varied learning progression (cha
 ## Emerald Valley place-by-place authoring
 
 - [Emerald Valley — Canonical Place Dossiers, Volume 1](docs/EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_1.md) — detailed working design contracts for the village square, café, market, library, station forecourt, railway station and public beach; draft status and open dependencies are explicit.
+
+- [Emerald Valley — Canonical Place Dossiers, Volume 2](docs/EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_2.md) — residential lanes, Brookside, Highland Edge, Cassidy's protected home domain and learner plot candidates.
