@@ -529,3 +529,16 @@ Specification: [Emerald Valley — Character Design and Personality Bible](EMERA
 - [ ] Approve the coastal place portfolio and first-release interaction depth.
 
 Specifications: [Natural World and Ecology Bible](EMERALD_VALLEY_NATURAL_WORLD_AND_ECOLOGY.md), [Complete Geographic Masterplan](EMERALD_VALLEY_COMPLETE_GEOGRAPHIC_MASTERPLAN.md), [Building and Place Catalogue](EMERALD_VALLEY_BUILDING_AND_PLACE_CATALOGUE.md), and [Street and Transport Network](EMERALD_VALLEY_STREET_AND_TRANSPORT_NETWORK.md).
+
+## Emerald Valley coastal region and beach masterplan checkpoint
+
+- [x] Establish the sea-and-beach destination beyond the village as part of Emerald Valley.
+- [x] Define the distinction between the natural coast, freshwater village waterways and working harbour.
+- [x] Define candidate coastal place zones, resident life, optional activities, learning boundaries, safety, ecology, accessibility and Android performance requirements.
+- [x] Preserve open choices for coastline type, climate, route, coordinates, habitats and water-entry policy.
+- [ ] Approve the geographic/climatic direction and coastal landform.
+- [ ] Reconcile coast, harbour, watershed and village-to-coast route in the complete map.
+- [ ] Approve coastal habitats, resident use, safety boundaries and first-release place depth.
+- [ ] Review and approve the coastal region before visual production or implementation.
+
+Specification: [Emerald Valley — Coastal Region and Beach Masterplan](EMERALD_VALLEY_COASTAL_REGION_AND_BEACH_MASTERPLAN.md).
