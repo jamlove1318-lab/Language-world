@@ -671,7 +671,7 @@ The [Emerald Valley Character Design and Personality Bible](EMERALD_VALLEY_CHARA
 - Schedules, travel feasibility, privacy, role compatibility and simultaneous-placement constraints remain authoritative.
 - Supporting residents, visitors and ambient people are not automatically renameable or freely assignable.
 
-The final eligible core roster, name-editing scope, selectable slots and defaults remain open until the complete place and resident portfolio is reconciled.
+The product-level customization rule is established: every approved core recurring resident is renameable by the learner, with the display name editable later and resettable to the authored default. All core residents are eligible for general social-presence/optional-companion slots by default, subject to authored character interests, role compatibility, schedule, travel, privacy and continuity constraints. Specialist/operational duties, fixed canon assignments, story-critical roles and mandatory curriculum scenes remain protected. The exact final core roster and each resident's authored profile remain open; this does not reopen the already-set learner-control rule.
 
 ## Integrated geography and resident assignment baseline
 
