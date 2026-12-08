@@ -566,3 +566,7 @@ The complete place portfolio is ready for the next design gate when:
 ---
 
 This is a candidate place and landmark masterplan, not final canon. It does not approve final counts, names, coordinates, architecture, climate, engine selection, implementation, prototypes, image generation, asset creation or production. Those remain subject to complete blueprint review and explicit user approval.
+
+## 21. Place activity and interaction blueprint
+
+The [Emerald Valley — Place Activity and Interaction Blueprint](EMERALD_VALLEY_PLACE_ACTIVITY_AND_INTERACTION_BLUEPRINT.md) develops the candidate portfolio into place-specific operational, social, learner, language and leisure activity. Use it to define how each place functions when no lesson is active, how residents use it independently, how learners may participate or simply observe, and how service states, repeat visits, AI boundaries and accessibility are handled. It does not assign named residents or finalize schedules and release scope.
