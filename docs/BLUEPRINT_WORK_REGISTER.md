@@ -731,3 +731,18 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Define optional social-presence places and slot cardinality only after fixed assignments are stable.
 
 **Specification:** [Resident, Place and Household Assignment Register](EMERALD_VALLEY_RESIDENT_PLACE_AND_HOUSEHOLD_ASSIGNMENT_REGISTER.md). All 50 anchors have explicit assignment obligations; zero named residents or households are approved by this register.
+
+
+## Proposed core cast and household coverage
+
+- [x] Draft a proposed 10-person core resident pool with distinct contribution areas beyond service jobs.
+- [x] Separate Cassidy from the proposed general resident pool and preserve her canonical design/home authority.
+- [x] Draft supporting-role bundles for market, retail, library/archive, nursery, workshop, rail, harbour passenger/cargo and shared-space upkeep.
+- [x] Propose a nine-household neighbourhood distribution plus one deliberately unassigned reserve; no family relationships or exact addresses are invented.
+- [x] Add place-family coverage and schedule/access guardrails; retain route geometry and travel-time validation as open.
+- [ ] Review and approve/revise/reject the proposed core pool and household distribution.
+- [ ] Decide core vs supporting role boundaries and first-release staffed service scope.
+- [ ] Author canonical resident identities, relationships, visual/voice profiles and household records after cast approval.
+- [ ] Validate home/work/social routes, operating hours, shift cover and schedule feasibility.
+
+**Proposal:** [Proposed Core Cast and Household Coverage](EMERALD_VALLEY_PROPOSED_CORE_CAST_AND_HOUSEHOLD_COVERAGE.md). Ten is an editorial proposal, not an approved final resident count. No resident names, biographies or household relationships are canonized by this draft.
