@@ -257,3 +257,7 @@ These are selected-source observations, not a complete audit of all audio, voice
 ---
 
 **Current status:** World sound identity, semantic cue contracts, mix architecture, adaptive soundscape, original music, character voice, language-learning audio integrity, captions/accessibility, interruption handling, delivery, and open decisions documented as a working specification. Runtime technology and launch scope remain open. No implementation is authorized.
+
+## 18. Character voice identity and learner-customized names
+
+Each recurring Emerald Valley resident needs a distinct, reviewed voice/conversation direction consistent with their personality, language profile and cultural context. See the [Emerald Valley Character Design and Personality Bible](EMERALD_VALLEY_CHARACTER_DESIGN_AND_PERSONALITY_BIBLE.md). Learner-customized resident names are display labels; voice playback must not claim reliable pronunciation of arbitrary user-entered names unless that capability is validated. The interface may show the custom name in text/captions while speech uses the authored name, a neutral form of address or omits the name. Captions and text remain complete alternatives.
