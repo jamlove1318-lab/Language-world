@@ -857,7 +857,7 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Validate RTE-18–20 junctions, geometry, accessibility, school safeguarding, hospital emergency access and mall loading separation.
 - [ ] Research and approve school structure/calendar/safeguarding, hospital scope/clinical governance and mall tenant/operations model.
 - [ ] Assign approved supporting-role coverage and schedules without overloading core residents.
-- [x] Create the expanded 53-PLA/16-GEO/20-RTE first-pass integration crosswalk; full validation and final consistency audit remain open.
+- [x] Create the expanded 53-PLA/16-GEO/20-RTE first-pass integration crosswalk; superseded by the expanded 55/16/22 crosswalk, with validation still open.
 - [ ] Review architecture/cultural direction, interiors, interaction depth, Android budgets and release tiers.
 - [ ] Obtain product-owner approval before implementation.
 
@@ -865,3 +865,19 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 
 
 **Expanded integration crosswalk:** [53 Place / 16 Landscape / 20 Route Integration Reconciliation](EMERALD_VALLEY_53_PLACE_16_LANDSCAPE_20_ROUTE_INTEGRATION_RECONCILIATION.md). The 53 place IDs and 20 proposed route IDs are now in one traceability document; this does not certify geometry, staffing, safety or production readiness.
+
+
+## Interactive objects and scenic relaxation milestone
+
+- [x] Create the Interactive Objects and Physical Environment Blueprint: object taxonomy, interaction tiers, collision/movement, environmental states, asset replacement, Android LOD, accessibility and acceptance tests.
+- [x] Add PLA-054 Highridge Valley Overlook and PLA-055 Ocean Crown Overlook as dedicated non-learning leisure destinations.
+- [x] Add proposed RTE-21 and RTE-22 scenic access corridors and update the relative coordinate atlas, canonical place register and route/access register.
+- [x] Define seat/view camera anchors and optional companion invitations for Cassidy and eligible residents, with character autonomy, schedule, route and refusal safeguards.
+- [x] Create the expanded 55-PLA/16-GEO/22-RTE first-pass integration crosswalk.
+- [ ] Validate ridge/headland terrain, sightlines, gradients, edge safety, weather exposure, ecological impact and accessible alternatives.
+- [ ] Author detailed per-place object inventories, seat transforms, collision proxies, interaction anchors and companion positions.
+- [ ] Define audio zones, environmental LOD, collision budgets and representative Android performance targets.
+- [ ] Validate object/interaction contracts against all 55 places and 22 routes.
+- [ ] Obtain product-owner review before implementation.
+
+**Specifications:** [Interactive Objects and Physical Environment Blueprint](EMERALD_VALLEY_INTERACTIVE_OBJECTS_AND_PHYSICAL_ENVIRONMENT_BLUEPRINT.md), [Scenic Viewpoint Dossiers, Volume 8](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_8.md), [55/16/22 Integration Crosswalk](EMERALD_VALLEY_55_PLACE_16_LANDSCAPE_22_ROUTE_INTEGRATION_RECONCILIATION.md).
