@@ -196,3 +196,14 @@ The dossiers include spatial composition, access, operations, staffing dependenc
 **Readiness interpretation:** three additional detailed working drafts now exist. Together with Volumes 1 and 2, **26 of the 50 atlas anchors have detailed dossier drafts; 24 anchors remain without a detailed dossier or an approved merge/reclassification decision**. This is a count of drafted anchor dossiers, not a claim that 26 places are approved, fully complete, selected for release or production-ready. All three remain subject to resident, route, schedule, learning, economy, accessibility, architecture, Android and product-owner review as applicable.
 
 The next bounded authoring batch is the Garden and Culture Quarter candidates PLA-023 through PLA-031, after checking their exact register labels and cross-domain dependencies.
+
+
+## 15. Fourth detailed place-dossier milestone — Garden and Culture Quarter
+
+[Canonical Place Dossiers, Volume 4](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_4.md) adds detailed working dossiers for eight anchors: PLA-023 Garden/orchard lanes, PLA-024 Community orchard, PLA-025 Nursery / greenhouse cluster, PLA-026 Garden sanctuary, PLA-028 Museum / local archive, PLA-029 Theatre / community performance venue, PLA-030 Art/music/creative studio and PLA-031 Makers' workshop / repair place. PLA-027 Library remains covered by Volume 1 and was not duplicated.
+
+The dossiers distinguish residential fabric, shared productive landscape, horticultural service, quiet nature, curated local memory, live performance, open creative practice and practical repair/making. They address spatial/access layers, operations, resident-role dependencies, learning/leisure boundaries, privacy and canon governance, ecological/safety dependencies, upgrades, accessibility, audio/animation and Android detail tiers.
+
+**Readiness interpretation:** eight additional anchors now have detailed working drafts. Across Volumes 1–4, **34 of 50 atlas anchors have detailed dossier drafts; 16 remain without a detailed dossier or an approved merge/reclassification decision**. PLA-027 is counted once in Volume 1. Draft status does not certify final footprints, species, schedules, named residents, building co-location, event rights/capacity, safety, economy, production quality or owner approval.
+
+The next pass should inspect PLA-032 through PLA-050, excluding the already-drafted PLA-035, PLA-036 and PLA-046, then choose a coherent remaining group by geography and operational dependency.
