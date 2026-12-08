@@ -34,7 +34,7 @@ The coast cannot be designed independently of the valley's landform and water sy
 
 These may be connected as one coherent watershed/coastal system if the selected geography supports it. They must not be joined by arbitrary visual shortcuts. A narrow stream cannot suddenly become a ship channel without a credible widening/deepening and landscape explanation.
 
-The coastline type remains open. Candidate forms for later comparison include:
+The working coastline baseline is a sheltered sea bay with a public beach beyond the built village. Fine shoreline geometry, beach substrate, headland shape and habitat configuration remain open for detailed geographic and ecological authoring. Candidate forms for local sections of the bay may include:
 - A sheltered bay with a curved beach and headlands.
 - A coastal inlet or estuary with a distinct freshwater-to-saltwater transition.
 - An open coast with a beach backed by dunes, cliffs or low coastal terrain.
