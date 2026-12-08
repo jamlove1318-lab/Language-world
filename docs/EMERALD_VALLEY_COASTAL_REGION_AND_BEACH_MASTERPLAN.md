@@ -251,3 +251,21 @@ The coastal region is ready for product-owner review when:
 ## Integrated geographic baseline
 
 The [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) adopts a sheltered sea bay on the outer coastal edge of a temperate valley, with the public beach beyond the built village and separate from the working harbour. The freshwater stream descends from the northern highlands through Brookside and the river corridor, widens into the lower estuary/harbour and opens to the sea. Use the integrated normalized district anchors as the current relative placement baseline. Fine coastline geometry, tidal detail, species and safe-access boundaries remain detailed authoring/validation work.
+
+
+## 17. Ocean Crown Overlook — dedicated elevated sea-view destination
+
+A new non-learning leisure place, **PLA-055 Ocean Crown Overlook**, is proposed on the elevated eastern coastal shoulder near GEO-16, reached by proposed RTE-22.
+
+It is deliberately separate from:
+- **PLA-046 Main Public Beach:** sea-level shoreline recreation.
+- **PLA-047 Quiet Shoreline:** quiet shoreline walking and rest.
+- **PLA-039 Harbour Public Quay:** public edge of the working harbour.
+- **PLA-041 Working Docks:** restricted cargo operations.
+- **PLA-049 Headland Viewpoint:** existing coastal trail viewpoint/route landmark.
+
+Ocean Crown is a dedicated high ocean-facing rest destination with seating, wind-aware shelter, safe view framing and a wide sea horizon. The learner may sit, listen to the wind and distant surf, look out to sea and leave. No lesson, quiz, language objective, collection, reward or progression gate belongs here.
+
+The beach and harbour remain distinct in purpose and access. No public beach or viewpoint route may pass through restricted cargo operations. Ocean Crown is not a substitute for the beach and does not become a harbour extension.
+
+The proposed anchor (900,735) and RTE-22 remain provisional. Validate terrain, edge safety, wind exposure, habitat, accessible alternatives, route continuity, viewshed and Android performance before approval.
