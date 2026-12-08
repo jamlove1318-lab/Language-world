@@ -589,3 +589,18 @@ Three additional candidate anchors extend the original 50-place baseline to 53 w
 - **PLA-053 Mall:** a genuine indoor shopping mall with atrium, tenant variety, food court, amenities and separate service/loading circulation. It complements rather than replaces the market and general shop.
 
 Their candidate locations and routes are recorded in the [Relative Coordinate Atlas](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md); detailed spatial/operational dossiers are in [Volume 7](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_7.md). These are additions to the same connected Emerald Valley, not a new district/world or a change in project goal. All three require resident/service, access, environmental, calendar, cultural/architectural, accessibility and Android review. No essential learning is gated behind attendance, illness, shopping or spending.
+
+
+## 23. Dedicated scenic viewpoints — Highridge Valley and Ocean Crown
+
+Two candidate natural leisure destinations extend the same connected Emerald Valley:
+- **PLA-054 Highridge Valley Overlook:** elevated inward-facing panorama over the village, river corridor, gardens/orchards and distant highlands; proposed anchor (500,105), served by RTE-21.
+- **PLA-055 Ocean Crown Overlook:** elevated outward-facing sea panorama from the eastern coastal shoulder; proposed anchor (900,735), served by RTE-22.
+
+These are not buildings-first attractions. Their identity comes from landform, viewshed, safe arrival/return, a few carefully placed seats, natural ambience and optional companion presence. No commercial kiosk, collectible station or compulsory activity is required.
+
+**Keep the experiences distinct:** PLA-046 is the beach at shoreline level; PLA-039 is the public harbour quay; PLA-041 is restricted cargo; PLA-049 remains the existing trail-facing headland viewpoint; PLA-055 is a dedicated ocean-facing rest destination with its own seating and camera anchors.
+
+The learner may simply sit, enjoy the view, listen to wind/water ambience and leave. No lesson, quiz, language objective, assessment, reward, chore or progression requirement belongs here. Learners can invite Cassidy or any eligible resident, but each character retains the right to decline or be unavailable without penalty.
+
+Detailed requirements are in [Canonical Place Dossiers, Volume 8](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_8.md), [Interactive Objects and Physical Environment Blueprint](EMERALD_VALLEY_INTERACTIVE_OBJECTS_AND_PHYSICAL_ENVIRONMENT_BLUEPRINT.md) and the [55/16/22 integration crosswalk](EMERALD_VALLEY_55_PLACE_16_LANDSCAPE_22_ROUTE_INTEGRATION_RECONCILIATION.md).
