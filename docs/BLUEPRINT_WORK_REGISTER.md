@@ -881,3 +881,16 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Obtain product-owner review before implementation.
 
 **Specifications:** [Interactive Objects and Physical Environment Blueprint](EMERALD_VALLEY_INTERACTIVE_OBJECTS_AND_PHYSICAL_ENVIRONMENT_BLUEPRINT.md), [Scenic Viewpoint Dossiers, Volume 8](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_8.md), [55/16/22 Integration Crosswalk](EMERALD_VALLEY_55_PLACE_16_LANDSCAPE_22_ROUTE_INTEGRATION_RECONCILIATION.md).
+
+
+## All-place physical object coverage milestone
+
+- [x] Produce a first-pass physical object/environment coverage matrix for all 55 candidate PLA anchors.
+- [x] Cover object families, interaction focus, environment/state response and access/safety boundary per place.
+- [ ] Reconcile all 55 rows against their canonical place dossiers and route/access rules.
+- [ ] Produce detailed object inventories, stable semantic asset keys, collision proxies and interaction/state contracts for each approved place.
+- [ ] Define scenic seat, camera, companion and accessible rest anchors.
+- [ ] Source and verify licensed/free assets for each object family; preserve replaceable asset slots.
+- [ ] Validate environmental animation, water/weather response, collision and LOD on representative Android devices.
+
+**Specification:** [Object and Physical Environment Coverage Matrix](EMERALD_VALLEY_OBJECT_AND_PHYSICAL_ENVIRONMENT_COVERAGE_MATRIX.md).
