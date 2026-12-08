@@ -354,11 +354,11 @@ Three conceptual corridors are added: RTE-18 school access, RTE-19 hospital publ
 **Next mandatory action:** produce a supplemental 53-PLA/16-GEO/20-RTE crosswalk, validate the three sites and routes against all existing place/landscape dependencies, then continue the outstanding original Emerald Valley completion work. This is an additive milestone, not completion or implementation approval.
 
 
-## 30. Expanded 53-place / 16-landscape / 20-route crosswalk
+## 30. Historical 53-place / 16-landscape / 20-route crosswalk (superseded by section 31)
 
 The [53 Place / 16 Landscape / 20 Route Integration Reconciliation](EMERALD_VALLEY_53_PLACE_16_LANDSCAPE_20_ROUTE_INTEGRATION_RECONCILIATION.md) now consolidates the original 50 PLA / 16 GEO / 17 RTE baseline with PLA-051 Community School, PLA-052 General Hospital, PLA-053 Mall and RTE-18–RTE-20. It includes a 53-row PLA-to-GEO-to-route crosswalk, the inherited 16-landscape context and 20 route-corridor checks.
 
-**Readiness interpretation:** traceability is now expanded to 53/53 place IDs and 20/20 proposed route IDs. This is not route or site validation. School safeguarding/calendar, hospital clinical scope/emergency access/privacy, mall tenant/loading operations, exact geometry, accessibility, ecology, resident staffing, schedules and Android performance remain open. Emerald Valley remains the sole active world priority and is not complete or approved for implementation.
+**Historical readiness interpretation:** at that milestone traceability covered 53/53 place IDs and 20/20 proposed route IDs. The current baseline is 55/16/22 as recorded in section 31. This is not route or site validation. School safeguarding/calendar, hospital clinical scope/emergency access/privacy, mall tenant/loading operations, exact geometry, accessibility, ecology, resident staffing, schedules and Android performance remain open. Emerald Valley remains the sole active world priority and is not complete or approved for implementation.
 
 
 ## 31. Interactive objects, physical environment and scenic leisure expansion
