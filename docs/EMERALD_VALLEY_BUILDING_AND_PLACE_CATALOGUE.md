@@ -432,3 +432,16 @@ The place catalogue is extended by three candidate institutions, while retaining
 The [Canonical Place Dossiers, Volume 7](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_7.md) is the detailed place authority for these additions. The canonical register and coordinate atlas assign provisional IDs and relative anchors. The expanded working catalogue is 53 candidate PLA anchors; exact footprints, co-location, architecture, schedules, staffing, service scope, accessibility, Android depth and first-release selection remain open.
 
 School attendance, hospital use and mall shopping are optional world contexts, never curriculum prerequisites, chores or attendance/reward loops.
+
+
+## 21. Scenic rest destinations — non-learning places
+
+Two natural scenic destinations extend the working catalogue from 53 to **55 candidate places**:
+- **PLA-054 Highridge Valley Overlook:** a hilltop/ridge rest destination with a wide inward-facing view over Emerald Valley.
+- **PLA-055 Ocean Crown Overlook:** a separate elevated ocean-facing rest destination on the coastal shoulder.
+
+Their detailed experience, candidate anchors, routes, seating, companion rules and safety dependencies are specified in [Canonical Place Dossiers, Volume 8](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_8.md). The coordinate atlas assigns provisional anchors and RTE-21/RTE-22.
+
+These are places to enjoy, not places to study. No learning, quizzes, tasks, rewards, collectibles, attendance or progression requirements. The learner may sit alone or invite Cassidy/any eligible resident; companion attendance is voluntary and governed by character autonomy and valid routes.
+
+The beach remains separate from the working harbour. Ocean Crown is neither a beach nor a harbour destination, and it remains distinct from PLA-049 Headland Viewpoint.
