@@ -790,3 +790,31 @@ The [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERA
 ## Living calendar dependency
 
 Use the [Emerald Valley Living Calendar and Place Operations Masterplan](EMERALD_VALLEY_LIVING_CALENDAR_AND_PLACE_OPERATIONS_MASTERPLAN.md) for cross-place time, event, seasonal and operational rules. This blueprint remains the authority for individual place interaction design; exact clock values and resident schedules are intentionally not finalized here.
+
+
+## 22. Supplemental activity systems — school, hospital and mall
+
+The following place-specific activity systems extend the original activity portfolio. They are additions, not replacements for the existing 50-place design.
+
+### 22.1 PLA-051 Community School
+- **World activity:** supervised arrival/departure, classroom-day states, break/recess, teacher preparation, facilities upkeep, approved assemblies, family/community events and quiet/closed periods.
+- **Learner activity:** optional public open-day visit, community exhibition, campus orientation, fictional role-play and language contexts for subjects, schedules, classroom objects and public notices.
+- **Access:** public forecourt and approved event spaces only. Active classrooms, student records, staff rooms, counselling spaces and student-only zones are controlled.
+- **Authority:** school calendar, staffing, age groups, safeguarding and service state must be authored. AI cannot invent pupils, private information, class attendance or school policies.
+- **Learning boundary:** school visits do not replace or gate the app's ordered curriculum.
+
+### 22.2 PLA-052 General Hospital
+- **World activity:** public reception, outpatient arrival windows, clinical staff movement in controlled areas, patient support, cleaning, facilities and ambulance arrival only from authored service state.
+- **Learner activity:** public wayfinding, general health-information displays, optional fictional reception exchanges and language contexts for directions, appointments and public-service notices.
+- **Access:** public reception and approved public service areas; patient, clinical, records, diagnostic, medication and staff areas remain restricted.
+- **Authority:** hospital capability, clinical roles, service hours and emergency model require subject-matter review. AI cannot invent diagnoses, treatment, patient records, clinical instructions or emergencies.
+- **Learning boundary:** no diagnosis, treatment minigames, medical advice claims or health-crisis reward loops.
+
+### 22.3 PLA-053 Mall
+- **World activity:** tenant opening/closing, window dressing, shopping, food-court service, cleaning, deliveries through controlled loading, seasonal displays and quiet/busy atrium states.
+- **Learner activity:** browse, use directory, find amenities, ask directions, compare fictional products, make transparent fictional purchases and enjoy public seating/events.
+- **Access:** public atrium and tenant areas according to their states; loading, plant, staff and security areas remain restricted.
+- **Authority:** tenant directory, opening, prices, stock, promotions and policies must be authored and current. AI cannot invent commercial facts.
+- **Learning boundary:** no real-money ambiguity, manipulative scarcity or spending-gated essential learning.
+
+All three require bounded activity variation, quiet states, accessible circulation, privacy/safety review, Android performance tiers and place-specific acceptance testing.
