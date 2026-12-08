@@ -862,3 +862,14 @@ These are additive scope decisions. The original 50-place baseline, five neighbo
 ## 75. Emerald Valley expanded 53-place integration crosswalk
 
 The [53 Place / 16 Landscape / 20 Route Integration Reconciliation](EMERALD_VALLEY_53_PLACE_16_LANDSCAPE_20_ROUTE_INTEGRATION_RECONCILIATION.md) consolidates the original 50-place baseline with the Community School (PLA-051), General Hospital (PLA-052) and Mall (PLA-053), and adds RTE-18–RTE-20. It provides the expanded first-pass place/landscape/route traceability needed to continue the Emerald Valley completion audit. It is not engineering, safeguarding, clinical, accessibility or production approval.
+
+
+## 76. Emerald Valley interactive objects, physical environment and scenic relaxation
+
+The [Interactive Objects and Physical Environment Blueprint](EMERALD_VALLEY_INTERACTIVE_OBJECTS_AND_PHYSICAL_ENVIRONMENT_BLUEPRINT.md) now defines the physical object taxonomy, interaction tiers, collision and movement contracts, architecture/furniture/portable objects, lighting, vegetation, water/weather, transport props, asset replacement rules, environmental state and Android LOD principles.
+
+Two dedicated scenic leisure destinations extend the working catalogue: **PLA-054 Highridge Valley Overlook** (inward-facing valley panorama) and **PLA-055 Ocean Crown Overlook** (outward-facing ocean panorama). The [Canonical Place Dossiers, Volume 8](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_8.md) and [55 Place / 16 Landscape / 22 Route Integration Reconciliation](EMERALD_VALLEY_55_PLACE_16_LANDSCAPE_22_ROUTE_INTEGRATION_RECONCILIATION.md) define their first-pass place/route integration.
+
+The working planning catalogue is now **55 candidate PLA anchors, 16 GEO macro-landscape anchors and 22 proposed RTE corridors**. The original 50 places, school, hospital, mall, beach and harbour remain intact. The beach, working harbour, existing PLA-049 headland trail viewpoint and new Ocean Crown overlook are distinct.
+
+The two new viewpoints are intentionally non-learning destinations: no lessons, quizzes, language prompts, rewards, chores, collections, attendance or progression gates. Learners can sit, enjoy the view and leave. They may invite Cassidy or any eligible resident; acceptance is voluntary, schedule-aware, route-aware and absence-safe. These are design proposals, not implementation approval.
