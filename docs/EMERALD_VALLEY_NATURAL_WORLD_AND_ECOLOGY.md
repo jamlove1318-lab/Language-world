@@ -360,3 +360,21 @@ The natural-world blueprint is ready for product-owner review when:
 - Open decisions are visible rather than silently treated as canon.
 
 **No coordinates, final species roster, climate canon, visual reference board, assets, engine prototype or implementation are approved by this document.**
+
+## 20. Coastal sea and beach beyond the village
+
+**Product-owner direction:** Emerald Valley must include a sea-and-beach area outside the village. It belongs to the surrounding Emerald Valley landscape and is an explorable destination, not a separate language world.
+
+The coast must be added to the valley-wide landscape and habitat network rather than attached as an isolated decorative scene. The final geography must establish a coherent transition from the inhabited valley to the coastal area, including terrain, route, drainage, shoreline and the relationship between freshwater and saltwater. The exact shoreline type (for example, sheltered bay, open coast, inlet or another researched form), coastal landforms, climate, tidal behaviour, water conditions and habitat species remain open until the geographic direction is approved.
+
+The sea/beach experience may support:
+- Walking, resting, observing the horizon and enjoying the environment without a task.
+- Sand, rock, dune, tide-pool, coastal vegetation or other habitat interactions only where the selected coastline supports them.
+- Safe nature observation and environmental storytelling.
+- Resident visits, social activities and occasional coastal work where their authored lives justify it.
+- Optional games, creative activities, stories and contextual language experiences.
+- A believable connection to the harbour and ship travel without assuming the beach itself is a working dock.
+
+Coastal ecology must be distinct from the freshwater stream/river system. Do not place freshwater species in saltwater habitats or assume a beach can be added to any climate without review. Shore access, currents, cliffs, tides, weather and water-edge safety require age-appropriate boundaries and accessible alternatives. Leisure at the coast is valid without assessment; essential learning must never depend on visiting the beach.
+
+The sea/beach's exact location, scale, climate, access route, species and first-release interaction depth remain open. Reconcile this coastal extension with the Complete Geographic Masterplan, Street and Transport Network, Building and Place Catalogue and harbour waterway logic before finalizing coordinates.
