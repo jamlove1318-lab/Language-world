@@ -777,3 +777,7 @@ This activity blueprint is ready for the next design gate when:
 ---
 
 This is a candidate activity and interaction blueprint, not final canon. It does not approve final residents, schedules, exact place counts, coordinates, architecture, engine selection, implementation, prototypes, image generation, asset creation or production. Those remain subject to complete blueprint review and explicit user approval.
+
+## 19. Resident roster and household dependencies
+
+The [Emerald Valley — Resident Roster and Household Masterplan](EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md) defines how approved residents, households, occupations, relationships and routines are assigned to the candidate places described here. Activity authoring must not invent named residents, family links, staff assignments or permanent schedules to fill a place.
