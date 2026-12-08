@@ -762,3 +762,19 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Reconcile authored story reservations, seasonal changes, offline behavior and Android simulation budgets.
 
 **Specification:** [Resident Daily Routines and Presence Windows](EMERALD_VALLEY_RESIDENT_DAILY_ROUTINES_AND_PRESENCE_WINDOWS.md). All ten proposed residents have phase-pattern drafts; no exact clock times or final schedules are approved.
+
+
+## Weekly, seasonal events and social-network integration
+
+- [x] Reconcile the weekly pattern library with resident phase schedules and place operations.
+- [x] Draft a four-season expression matrix aligned to the adopted temperate maritime/coastal valley baseline without inventing exact climate values or species.
+- [x] Define a candidate event portfolio with stable proposed IDs, place anchors, purposes and recovery/fallback requirements.
+- [x] Define overlapping social-circle design scaffolds while keeping all relationships non-canonical until individually authored.
+- [x] Specify event participation resolution across season/weather, place state, resident commitments, access, route feasibility and learner-selected presence.
+- [x] Separate core curriculum, optional focused practice, embedded language use, ambient exposure and non-learning events.
+- [ ] Approve calendar convention, week length, cadence labels and first-release weekly patterns.
+- [ ] Approve ecological details, seasonal timing, weather and hydrology/safety states.
+- [ ] Author canonical resident relationship edges and complete first-release event records.
+- [ ] Validate event capacity, schedules, routes, supporting staff, localization and Android performance.
+
+**Specification:** [Weekly, Seasonal Events and Social Network Integration](EMERALD_VALLEY_WEEKLY_SEASONAL_EVENTS_AND_SOCIAL_NETWORK_INTEGRATION.md). This is an integration proposal, not final event canon or approval of the proposed cast.
