@@ -384,3 +384,7 @@ The [Emerald Valley — Neighbourhood Composition and Everyday Life Plan](EMERAL
 ## 26. Integrated world baseline and normalized district anchors
 
 Use [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) as the world-level spatial baseline. It establishes a normalized 0–1000 planning plane, district anchor coordinates, the temperate coastal-valley direction, the freshwater-to-estuary-to-sea relationship, the lower estuary harbour and the public beach beyond the village. The earlier conceptual district arrangement remains valid as a relationship diagram; use the integrated anchor table for current relative placement. These are planning coordinates, not engine units or surveyed geometry.
+
+## 27. Detailed relative coordinate atlas
+
+Use the [Emerald Valley — Relative Coordinate Atlas and Route Network](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md) for normalized anchors for major place clusters, connected route corridors, waterways, relative elevation bands and sightline/accessibility checks. The conceptual district table in this document remains an overview; the coordinate atlas is the current detailed relative placement reference.
