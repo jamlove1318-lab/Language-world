@@ -348,3 +348,7 @@ The product owner has established that Emerald Valley's surrounding explorable g
 The geographic proposal must reconcile three related but distinct water experiences: the village's freshwater stream/tributary, the wider navigable water body required for the harbour and ship departures, and the coastal sea/beach destination. They may connect hydrologically or geographically only if the selected landform and water system support that relationship; do not assume that a narrow stream directly becomes open sea or that the beach and harbour are the same place.
 
 The coastline type, sea access, harbour relationship, climate, coastal habitats, route, scale and coordinates remain open. Update the valley overview and countryside transitions before approving a final map.
+
+## Dedicated coastal-region specification
+
+The [Emerald Valley Coastal Region and Beach Masterplan](EMERALD_VALLEY_COASTAL_REGION_AND_BEACH_MASTERPLAN.md) expands the sea-and-beach requirement into a dedicated landscape, route, ecology and experience brief. It must be used when reconciling the valley's freshwater network, navigable harbour water, coastline, coastal access and final relative map. Its candidate coast forms are alternatives only; no coastline type or coordinates are approved.
