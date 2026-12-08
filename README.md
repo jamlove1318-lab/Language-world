@@ -178,3 +178,5 @@ The product direction also includes a fixed but varied learning progression (cha
 - [Emerald Valley — Core Resident Identity and Character Concept Dossiers](docs/EMERALD_VALLEY_CORE_RESIDENT_IDENTITY_AND_CHARACTER_CONCEPT_DOSSIERS.md) — ten differentiated proposed resident identities with motivations, contradictions, interests, conversation/performance direction, boundaries and optional learning contributions; not final canon.
 
 - [Emerald Valley — Proposed Resident Relationship Network and Story Arcs](docs/EMERALD_VALLEY_PROPOSED_RESIDENT_RELATIONSHIP_NETWORK_AND_STORY_ARCS.md) — sparse candidate social graph, overlapping circles, relationship provenance/privacy, optional story arcs and absence-safe participation; not final canon.
+
+- [Emerald Valley — Household Life and Residential Identity Blueprint](docs/EMERALD_VALLEY_HOUSEHOLD_LIFE_AND_RESIDENTIAL_IDENTITY_BLUEPRINT.md) — nine proposed household identity directions plus one reserve, residential routines, privacy/access boundaries and neighbourhood life; not final occupancy canon.
