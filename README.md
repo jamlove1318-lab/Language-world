@@ -114,3 +114,5 @@ The product direction also includes a fixed but varied learning progression (cha
 - [Emerald Valley — Complete Residential and Housing Masterplan](docs/EMERALD_VALLEY_RESIDENTIAL_AND_HOUSING_MASTERPLAN.md) — residential neighbourhood structure, housing typologies, household coverage, gardens and shared courts, home privacy, Cassidy's separate home, learner-owned plots, placement safeguards and Android visual/simulation tiers.
 
 - [Emerald Valley — Neighbourhood Composition and Everyday Life Plan](docs/EMERALD_VALLEY_NEIGHBOURHOOD_COMPOSITION_AND_LIFE_PLAN.md) — integrates residential fabric, places and services, residents, routes, natural systems, daily activity, learning freedom and atmosphere across the five candidate neighbourhoods.
+
+- [Emerald Valley — Complete Place and Landmark Masterplan](docs/EMERALD_VALLEY_COMPLETE_PLACE_AND_LANDMARK_MASTERPLAN.md) — neighbourhood-aware candidate portfolio for anchor places, local services, public spaces, nature destinations, transport gateways, special discoveries, resident use, access tiers and repeat visits.
