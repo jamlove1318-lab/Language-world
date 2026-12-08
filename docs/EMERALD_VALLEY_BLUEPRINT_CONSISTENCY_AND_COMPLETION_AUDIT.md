@@ -1,0 +1,158 @@
+# Emerald Valley — Blueprint Consistency and Completion Audit
+
+**Status:** Active audit; evidence-based reconciliation of the current Emerald Valley design documents  
+**Date:** 8 December 2026  
+**Scope:** World integration, spatial anchors, place portfolio, housing, residents, activities, daily operations and approval readiness  
+**Boundary:** Documentation and design reconciliation only. No engine implementation, prototype, asset production or production approval is granted.
+
+## 1. Executive finding
+
+Emerald Valley now has a coherent **working world baseline**: a temperate coastal valley, five connected neighbourhood identities, a freshwater-to-river-to-estuary-to-harbour-to-sea system, a separate public beach, a normalized relative coordinate atlas, connected route corridors, a whole-village place-family framework, resident customization rules and a living operations calendar.
+
+The blueprint is **not yet complete or approved for implementation**. The remaining work is no longer primarily about inventing another broad world concept. It is about converting candidate portfolios into reconciled authored content, resolving dependencies and obtaining explicit product-owner approval.
+
+This audit distinguishes:
+- **Established working baseline:** a decision already adopted for coordinated design.
+- **Provisional detail:** a lower-level value or content choice that can still change.
+- **Approval required:** a product-owner decision that must not be silently assumed.
+- **Production validation:** evidence that cannot be supplied by prose alone.
+
+## 2. Established working baseline
+
+The following are treated as current design decisions and must not be described as wholly undecided in dependent documents:
+
+1. Emerald Valley is the first home world to complete; other language worlds are out of current scope.
+2. The world is a whole, connected coastal village and surrounding landscape, not a small set of isolated destination buildings.
+3. The working geography links northern highlands and watershed, freshwater stream/river, village riverwalk, lower tidal/brackish estuary, navigable harbour and sheltered sea bay.
+4. A public sea-and-beach destination exists beyond the built village and is distinct from working harbour operations.
+5. Five neighbourhood identities form the working composition: Old Village / Centre Lanes, Brookside, Garden and Orchard Lanes, Highland Edge, and Station and Harbour Quarter.
+6. The normalized 0–1000 coordinate atlas and 17 route corridors are the current relative planning reference. They are not final metres, engine units, surveyed terrain or locked building footprints.
+7. The world includes everyday residential fabric, community/civic life, commerce/workplaces, culture/recreation, transport, nature and village-edge transitions.
+8. All approved core recurring residents are learner-renameable; names are display-name overrides, not changes to canonical identity.
+9. Any core resident may be selected for a compatible general social-presence/optional-companion slot by default. Fixed specialist/operational, story-critical and mandatory curriculum roles remain protected.
+10. Cassidy's identity and personal home remain separately governed; she is not renamed through the core-resident naming setting.
+11. The living calendar governs authored day/week/season/event operations; AI dialogue cannot invent schedules, service states, weather or canon.
+12. Structured curriculum remains distinct from optional focused practice, embedded language use, ambient exposure and leisure. Leisure and ambient exposure do not count as mastery evidence.
+
+## 3. Cross-document drift corrected in this audit pass
+
+The following stale wording was found in dependent specifications and corrected:
+
+| Document | Drift found | Reconciliation |
+|---|---|---|
+| Resident Roster and Household Masterplan | A paragraph still described core naming and selectable presence defaults as undecided | Updated to the established all-core rename rule and all-core eligible social-presence pool, while keeping final roster and individual profiles open |
+| Residential and Housing Masterplan | It called the entire neighbourhood framework provisional and listed the valley's geographic inspiration as an open decision | Updated to recognize the adopted five-neighbourhood/coastal-valley working baseline; detailed boundaries, climate values, density, building footprints and household assignments remain open |
+| Building and Place Catalogue | It called neighbourhood identities provisional without distinguishing macro identity from detailed boundaries | Updated to treat the five identities and macro relationships as adopted working baseline while leaving detailed boundaries and counts provisional |
+
+These edits do not turn candidate houses, resident biographies, exact building counts or production geometry into approved canon.
+
+## 4. Domain-by-domain readiness
+
+| Domain | Current state | Remaining work |
+|---|---|---|
+| World identity and scope | Working baseline established | Final owner review and approval |
+| Macro geography and water logic | Working baseline established | Terrain profile, elevations, shoreline and hydrology validation |
+| Neighbourhood composition | Five-area working baseline established | Detailed boundaries, blocks, transitions and local maps |
+| Relative spatial atlas | 50 place-cluster anchors and 17 route corridors established | Reconcile every final place record; detailed geometry and camera tests |
+| Place portfolio | Broad whole-village coverage established | Decide canonical place inventory, consolidate duplicates, assign depth/release tier |
+| Buildings and architecture | Typology and visual rules documented | Cultural/architectural direction, per-building identity, footprints and art direction |
+| Housing and learner plots | Housing framework documented | Household assignment, plot count/placement, ownership and upgrade progression |
+| Resident community | Population tiers, role families and assignment rules documented | Final core roster, names, biographies, households, relationships, voices and approved profiles |
+| Resident customization | Product rule established | UI behavior, reset/rename edge cases and compatibility validation in UX spec |
+| Daily life and place operations | Calendar and operating framework documented | Authored place profiles, final clock convention, exact schedules and event catalogue |
+| Learning in the world | Learning boundaries and activity framework documented | Complete lesson/activity sequence, objective/evidence mapping and curriculum review |
+| Coast and ecology | Coastal geography and separation documented | Climate/ecology research, species, safety boundaries, beach access and water behavior |
+| Transport and routes | Mode portfolio and route hierarchy documented | Final route geometry, timetables/arrival rules and accessibility review |
+| Upgrades and economy | Upgrade categories and guardrails documented | Points sources/sinks, costs, trees, pacing, anti-grind and progression balance |
+| Visual/audio/animation | Quality direction and coverage requirements documented | Asset bible, animation list, sound catalogue, production tests and replacement workflow |
+| Android performance | Requirements and simulation tiers documented | Device-tier budgets, profiling, memory/thermal/network testing |
+| Privacy, accessibility and safety | Cross-cutting principles documented | End-to-end acceptance tests and policy review |
+
+## 5. Reconciliation rules for the next design pass
+
+1. A dedicated domain document owns its detailed rules; the world integration document summarizes them and must not silently override them.
+2. The coordinate atlas is a relative placement aid. A place's final footprint, entrance, interior layout and terrain must be authored as a separate validated record.
+3. Each canonical place must have one stable place ID. Similar candidate entries must be merged or explicitly differentiated by purpose, service, access and activity.
+4. Each core resident must have one stable resident ID and one canonical identity dossier. Display-name overrides and temporary presence assignments must not create duplicate people.
+5. A resident's home, occupation, specialist responsibility, story role and canonical relationships are separate from learner-selected social-presence slots.
+6. Every resident-to-place assignment must be reachable through a plausible route and schedule; simultaneous presence and impossible travel must be rejected.
+7. A place is not complete because it has a model or a dialogue. It needs a purpose, access rules, people, operating states, activities, interactions, learning/leisure classification, accessibility and QA.
+8. A learning activity must specify objective, input, expected learner action, feedback, evidence and review/retry behavior. Optional world participation must not be misreported as curriculum completion.
+9. Upgrade systems may improve the world but cannot gate essential learning, basic services, core residents or required curriculum.
+10. Weather, seasonal and event variants must be consistent across geography, ecology, place operations, schedules, audio, visuals and accessibility.
+11. Candidate content must carry an explicit status and approval owner. AI-generated dialogue cannot create canon or persistent facts.
+12. Content-depth tiers must be selected intentionally for Android; not every building requires a fully explorable interior or high-fidelity simulation.
+
+## 6. Required authoring registers
+
+The next substantive work should produce and reconcile these registers rather than create more broad concept documents:
+
+- **Canonical place register:** stable ID, name, neighbourhood, atlas anchor, footprint status, access tier, depth tier, owner, service/activity families, residents, schedule and release status.
+- **Resident identity and household register:** stable ID, authored name, role, household/home, biography, personality, language profile, relationships, schedule, voice and rename eligibility.
+- **Resident-place assignment register:** fixed role, optional social-presence slots, interests, schedule windows, route feasibility and privacy constraints.
+- **Learning experience register:** sequence position, objective, modality, place/context, characters, learner actions, evidence, feedback, retries and curriculum dependency.
+- **Upgrade register:** upgrade tree, points source, cost, prerequisite, visible world change, persistence, balance and essential-service protection.
+- **Environment register:** terrain/habitat, climate/season dependencies, species, water/safety boundaries, weather response and performance tier.
+- **Production/QA register:** asset requirement, animation/audio coverage, LOD/fallback, licence/provenance, Android budget and acceptance test.
+
+Each register should link to its domain authority and use stable IDs. Avoid copying mutable facts into multiple documents.
+
+## 7. Approval and validation gates still required
+
+### Product-owner approval
+- Final product promise, target audience and French-learning launch scope.
+- Final first-release place portfolio and experience sequence.
+- Final core resident roster and each character's canon.
+- Cultural/architectural direction and naming of places/neighbourhoods.
+- Calendar convention, progression economy and upgrade balance.
+- Learner-owned plot scope and rules.
+- Final visual direction and production quality targets.
+
+### Research and design review
+- Climate, seasonal duration, plant/wildlife species and ecological relationships.
+- Waterway, estuary, harbour and beach geography/safety.
+- Accessibility of every route and interaction.
+- Character/voice feasibility and dialogue quality.
+- Android device tiers, performance budgets and fallback quality.
+
+### Technical evidence
+- Engine/platform evaluation and Android deployment feasibility.
+- World streaming, memory, thermal, battery and offline behavior.
+- Navigation/collision and camera readability.
+- Persistence, sync, data export/deletion and recovery.
+- Automated content validation and regression tests.
+
+No implementation gate is passed merely because these documents exist.
+
+## 8. Immediate next work order
+
+1. Build the canonical place register from the 50 atlas anchors and place catalogue; resolve duplicates and missing everyday fabric.
+2. Reconcile each place with its access/depth tier, operating profile, residents, routes and learning/leisure role.
+3. Build the core resident and household register; finalize the cast only after role coverage and schedule feasibility are visible.
+4. Build the learner-facing learning experience sequence inside Emerald Valley, linking each required objective to credible evidence.
+5. Reconcile upgrades, points and world changes against the place and learning registers.
+6. Complete the environmental and coastal register with research-backed climate/ecology and safety decisions.
+7. Run a second consistency audit, then prepare the complete blueprint approval package.
+
+## 9. Acceptance criteria for this audit
+
+- Stale statements do not reopen decisions already established as working baseline.
+- Provisional detail is clearly distinguished from an adopted macro decision.
+- No duplicate or contradictory canonical IDs are introduced.
+- Every domain has an identified authority and remaining-work list.
+- Product-owner decisions are not silently made by documentation.
+- Technical claims are not treated as proven without device/test evidence.
+- No implementation or asset-production authorization is inferred.
+
+## 10. Related specifications
+
+- [Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md)
+- [Relative Coordinate Atlas and Route Network](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md)
+- [Living Calendar and Place Operations Masterplan](EMERALD_VALLEY_LIVING_CALENDAR_AND_PLACE_OPERATIONS_MASTERPLAN.md)
+- [Building and Place Catalogue](EMERALD_VALLEY_BUILDING_AND_PLACE_CATALOGUE.md)
+- [Resident Roster and Household Masterplan](EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md)
+- [Residential and Housing Masterplan](EMERALD_VALLEY_RESIDENTIAL_AND_HOUSING_MASTERPLAN.md)
+- [Resident-to-Place Coverage Plan](EMERALD_VALLEY_RESIDENT_TO_PLACE_COVERAGE_PLAN.md)
+- [Place Activity and Interaction Blueprint](EMERALD_VALLEY_PLACE_ACTIVITY_AND_INTERACTION_BLUEPRINT.md)
+- [Services, Occupations and Daily Activity Matrix](EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md)
+- [Blueprint Work Register](BLUEPRINT_WORK_REGISTER.md)
