@@ -214,3 +214,26 @@ The 50-place dossier catalogue can be called **first-pass drafted**. The full Em
 **Integrated blueprint approval: not yet achieved.**
 
 The next work is evidence-based reconciliation, not more uncontrolled place invention. Maintain the distinction between a complete first-pass dossier catalogue and a complete, approved, technically validated world blueprint.
+
+
+## 9. Supplemental integration — three new civic/service anchors
+
+The original crosswalk remains the baseline for the original 50 PLA anchors, 16 GEO anchors and 17 RTE corridors. Three additional candidate places and routes have since been added:
+
+| New place | Candidate coordinate | Neighbourhood relationship | New route | Primary reconciliation dependencies |
+|---|---:|---|---|---|
+| PLA-051 Community School | (610,355) | Civic/learning transition | RTE-18 | School safeguarding, school calendar, public/student/staff access, arrival/drop-off, staffing and educational/cultural review |
+| PLA-052 General Hospital | (390,555) | Central-west civic/service edge | RTE-19 | Hospital service scope, clinical privacy, emergency/ambulance access, flood/noise/environmental siting, staffing and expert review |
+| PLA-053 Mall | (610,535) | Central/eastern mixed-use transition | RTE-20 | Tenant mix, public/back-of-house circulation, loading/waste, pedestrian capacity, retail operations and scale review |
+
+### 9.1 Supplemental route reconciliation
+- RTE-18 connects the village heart to the school forecourt; validate crossings, safe arrival/departure, accessible approaches and school perimeter control.
+- RTE-19 connects the village/station-road network to the hospital; separate public drop-off from emergency/ambulance access and validate vehicle turning/clearance with appropriate specialists.
+- RTE-20 connects the village heart to the mall; separate public pedestrian/transit access from loading, waste and service traffic.
+
+These are conceptual corridor additions, not certified route geometry. Existing route contradictions and the original 17-corridor validation work remain open.
+
+### 9.2 Expanded catalogue status
+The working planning catalogue is now **53 candidate PLA anchors, 16 GEO macro-landscape anchors and 20 proposed RTE corridors**. This is additive: the original 50-place dossier set and 17-route crosswalk remain traceable. The three new places have dedicated first-pass dossiers in Volume 7, but their exact footprints, staffing, operations, access, environmental suitability, accessibility, Android performance and product-owner approval remain open.
+
+Do not reinterpret the original 50/16/17 reconciliation as validation of the new 53/16/20 set. A full supplemental crosswalk and final integrated audit are still required.
