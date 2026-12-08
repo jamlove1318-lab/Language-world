@@ -238,3 +238,7 @@ These decisions must be resolved in the blueprint and technical evidence phase. 
 ## 16. Resident community as the source of conversation
 
 The Living Conversation System must be grounded in the authored community bible, not generate an arbitrary cast. Resident-to-resident dialogue draws on stable resident identities, households, home/work locations, relationship links, schedules, current events and explicitly scoped knowledge. Social circles overlap naturally; residents have lives and boundaries beyond the learner. The conversation director must not treat a relationship link as permission to disclose private information. AI cannot invent family links, addresses, biography or shared history. See [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md).
+
+## 17. Place activity context
+
+The [Emerald Valley — Place Activity and Interaction Blueprint](EMERALD_VALLEY_PLACE_ACTIVITY_AND_INTERACTION_BLUEPRINT.md) defines how conversations fit within the operational and social life of each candidate place. It establishes when residents may be busy, absent, on break or available; what the learner can observe or join; and how service facts, private information, resident knowledge and durable state remain grounded. Conversation generation must respect these place-specific boundaries.
