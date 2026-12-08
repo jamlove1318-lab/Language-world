@@ -380,3 +380,7 @@ The [Emerald Valley — Complete Residential and Housing Masterplan](EMERALD_VAL
 ## 25. Integrated neighbourhood composition and everyday life
 
 The [Emerald Valley — Neighbourhood Composition and Everyday Life Plan](EMERALD_VALLEY_NEIGHBOURHOOD_COMPOSITION_AND_LIFE_PLAN.md) integrates the five candidate neighbourhoods across housing, services, resident presence, daily activities, routes, ecology, atmosphere and contextual language experiences. It describes how the Old Village/Centre Lanes, Brookside, Garden and Orchard Lanes, Highland Edge, and Station and Harbour Quarter can feel distinct while remaining one connected settlement. The plan is provisional and does not lock boundaries, coordinates, content counts or canon.
+
+## 26. Integrated world baseline and normalized district anchors
+
+Use [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) as the world-level spatial baseline. It establishes a normalized 0–1000 planning plane, district anchor coordinates, the temperate coastal-valley direction, the freshwater-to-estuary-to-sea relationship, the lower estuary harbour and the public beach beyond the village. The earlier conceptual district arrangement remains valid as a relationship diagram; use the integrated anchor table for current relative placement. These are planning coordinates, not engine units or surveyed geometry.
