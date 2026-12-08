@@ -376,3 +376,7 @@ The connected spatial proposal is consolidated in [Emerald Valley — Complete G
 ## 24. Residential and housing masterplan
 
 The [Emerald Valley — Complete Residential and Housing Masterplan](EMERALD_VALLEY_RESIDENTIAL_AND_HOUSING_MASTERPLAN.md) develops the residential fabric across the provisional neighbourhoods: housing grain and typologies, household/home records, frontages and public-to-private thresholds, gardens and shared courts, residential route connections, interior access tiers, Cassidy's separate personal home, and learner-owned plots. It preserves a rich, lived-in, human-scale village character and keeps architecture, household assignments, plot counts and coordinates provisional until geography and climate are approved.
+
+## 25. Integrated neighbourhood composition and everyday life
+
+The [Emerald Valley — Neighbourhood Composition and Everyday Life Plan](EMERALD_VALLEY_NEIGHBOURHOOD_COMPOSITION_AND_LIFE_PLAN.md) integrates the five candidate neighbourhoods across housing, services, resident presence, daily activities, routes, ecology, atmosphere and contextual language experiences. It describes how the Old Village/Centre Lanes, Brookside, Garden and Orchard Lanes, Highland Edge, and Station and Harbour Quarter can feel distinct while remaining one connected settlement. The plan is provisional and does not lock boundaries, coordinates, content counts or canon.
