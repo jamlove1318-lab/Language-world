@@ -30,7 +30,7 @@ The plan deliberately defines relationships and design rules before counts, coor
 
 ## 3. Relationship to the whole-village geography
 
-The housing plan follows the provisional neighbourhood framework in the Complete Geographic and Neighbourhood Masterplan. These identities are spatial roles, not final names, boundaries or coordinates.
+The housing plan follows the adopted working five-neighbourhood framework and the relative anchors in the Complete World Integration and Spatial Masterplan and Relative Coordinate Atlas. Neighbourhood identities and macro relationships are the current planning baseline; detailed boundaries, block geometry, building footprints and final coordinates remain provisional.
 
 | Neighbourhood | Residential character to explore | Important relationships |
 |---|---|---|
@@ -326,9 +326,9 @@ A temporary housing model must be replaceable with a final designer-created mode
 
 The following must remain open until reviewed with their dependencies:
 
-- Geographic and climatic inspiration for Emerald Valley.
+- Final climate values, seasonal durations, species and weather probabilities, pending ecology review.
 - Coherent architectural and cultural language.
-- Final neighbourhood boundaries and residential density.
+- Detailed neighbourhood boundaries, block geometry and residential density.
 - Relative block sizes, street widths and housing distribution.
 - Number and mix of housing typologies.
 - Household roster, occupancy and named resident-home assignments.
@@ -339,7 +339,7 @@ The following must remain open until reviewed with their dependencies:
 - Housing material palette, roof forms, planting and seasonal treatments.
 - Vehicle/service access and residential noise relationships.
 - Economy, points, upgrade costs and progression balance.
-- Detailed coordinate mapping and camera scale.
+- Detailed building footprints, terrain/elevation geometry and camera scale; the relative planning anchors are already established.
 
 No coordinate or final count should be invented to make this document appear complete.
 
@@ -362,7 +362,7 @@ The residential masterplan is ready for the next design gate when:
 - Privacy, AI knowledge boundaries and resident autonomy are enforceable.
 - Overview-to-close-up visual identity and Android performance tiers are coherent.
 - Temporary housing assets can be replaced without rewriting world state.
-- Geography, climate, culture, household assignments and coordinates remain explicitly provisional until approved.
+- The adopted coastal-valley geography and relative planning anchors are the current working baseline. Detailed terrain, climate values, culture-specific architectural decisions, household assignments, building footprints and production coordinates remain provisional until their respective reviews.
 
 ## 20. Related specifications
 
