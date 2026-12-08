@@ -409,3 +409,9 @@ Use the [Emerald Valley — Neighbourhood Composition and Everyday Life Plan](EM
 ## 18. Complete place and landmark portfolio
 
 The [Emerald Valley — Complete Place and Landmark Masterplan](EMERALD_VALLEY_COMPLETE_PLACE_AND_LANDMARK_MASTERPLAN.md) develops this catalogue into a neighbourhood-aware candidate portfolio. Use it to evaluate village-wide anchors, local services, public spaces, nature destinations, transport/logistics places and special discoveries; it explains their purpose, resident use, learning/leisure possibilities, access depth and repeat-visit requirements. This catalogue remains the canonical place-record contract; the masterplan does not lock final counts, names, coordinates or release scope.
+
+## 19. Coastal destination: sea and beach beyond the village
+
+Emerald Valley's place portfolio includes a sea-and-beach destination outside the built village, as part of the surrounding explorable landscape. Candidate components may include a public beach approach, shoreline walk, safe observation areas, seating/rest points, coastal nature areas and limited facilities only where geography and the village economy justify them. Do not assume a large resort, boardwalk strip or dense commercial beachfront.
+
+The coast is distinct from the working harbour: the beach is primarily a natural/recreational destination, while docks and passenger operations require safe, separated working and boarding zones. The harbour may connect to a navigable inlet, bay or other approved water body, but the exact relationship between harbour and beach must be geographically coherent. Coastal ecology, climate, access, safety, resident use, service depth and exact place count remain open. See the Natural World and Ecology Bible and Complete Geographic Masterplan.
