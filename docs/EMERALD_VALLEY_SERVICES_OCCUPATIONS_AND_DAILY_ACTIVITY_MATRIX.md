@@ -401,3 +401,20 @@ The [Emerald Valley — Place Activity and Interaction Blueprint](EMERALD_VALLEY
 ## Living calendar dependency
 
 Use the [Emerald Valley Living Calendar and Place Operations Masterplan](EMERALD_VALLEY_LIVING_CALENDAR_AND_PLACE_OPERATIONS_MASTERPLAN.md) for the coordinated day-phase, weekly, seasonal and event model, plus place operating states, resident schedule constraints and re-entry rules. This matrix remains the authority for service/activity families and their world/language value; it does not define final opening hours.
+
+
+## 16. Supplemental service families — education, healthcare and regional retail
+
+Three additional institutions are now part of the Emerald Valley candidate portfolio.
+
+### 16.1 Community school — PLA-051
+A real school service with teaching, administration, student support, facilities and safeguarding roles. It has a school calendar and supervised daily rhythm, plus optional community-facing events. It is not a compulsory learner destination and does not replace the app's curriculum. Student privacy and safeguarding are first-order operating requirements.
+
+### 16.2 General hospital — PLA-052
+A community general hospital with a subject-matter-reviewed service scope, public reception/outpatient access, controlled clinical/inpatient/diagnostic functions and a distinct ambulance/service approach. Healthcare staff are not improvised as recurring characters. Patient privacy is absolute; AI cannot create diagnoses, records, treatment instructions or emergency events. Public wayfinding and general information can create optional language contexts without turning care into gameplay.
+
+### 16.3 Shopping mall — PLA-053
+A proportionate indoor shopping destination with mall management, tenant operations, retail/service mix, food court, public amenities and controlled loading/back-of-house logistics. It complements the open-air market and everyday general shop. Tenant directory, prices, stock, hours and promotions are authoritative authored data, not generative guesses.
+
+### 16.4 Shared design rule
+School attendance, healthcare use, shopping and spending are never chores, attendance gates or prerequisites for core learning. Baseline public-service safety, accessibility, privacy and essential operation cannot be locked behind points or decorative upgrades. Exact service capacity, staffing, calendar, tenant mix and first-release depth remain open for research and approval.
