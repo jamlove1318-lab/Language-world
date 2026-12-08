@@ -168,3 +168,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Proposed Core Cast and Household Coverage](docs/EMERALD_VALLEY_PROPOSED_CORE_CAST_AND_HOUSEHOLD_COVERAGE.md) — a reviewable ten-person core-cast proposal, supporting-service portfolio and provisional neighbourhood household distribution; not final canon.
+
+
+- [Emerald Valley — Resident Daily Routines and Presence Windows](docs/EMERALD_VALLEY_RESIDENT_DAILY_ROUTINES_AND_PRESENCE_WINDOWS.md) — distinct phase-based routines for the proposed core cast, weekly rhythm patterns, service coverage and bounded off-screen continuity; exact clock values remain open.
