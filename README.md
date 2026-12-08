@@ -120,3 +120,8 @@ The product direction also includes a fixed but varied learning progression (cha
 - [Emerald Valley — Place Activity and Interaction Blueprint](docs/EMERALD_VALLEY_PLACE_ACTIVITY_AND_INTERACTION_BLUEPRINT.md) — defines operational, social, learner, language, leisure and repeat-visit activity at candidate places throughout the village.
 
 - [Emerald Valley — Resident Roster and Household Masterplan](docs/EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md) — defines the resident tiers, household model, candidate role coverage, neighbourhood distribution, social graph, independent daily lives and character authoring gates.
+
+## Emerald Valley character and coastal expansion
+
+- [Emerald Valley — Character Design and Personality Bible](docs/EMERALD_VALLEY_CHARACTER_DESIGN_AND_PERSONALITY_BIBLE.md) — resident visual/personality/voice/animation identity, learner-editable core-resident display names, and compatible learner-selected place assignments.
+- Emerald Valley's surrounding geography also includes a proposed sea-and-beach area beyond the village. See the geographic, natural-world, place and transport specifications; its exact coastline, climate and route remain open.
