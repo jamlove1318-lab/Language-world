@@ -700,3 +700,18 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Obtain product-owner review and explicit approval before implementation planning.
 
 **Crosswalk:** [50 Place / 16 Landscape Integration Reconciliation Register](EMERALD_VALLEY_50_PLACE_16_LANDSCAPE_INTEGRATION_RECONCILIATION.md). This is traceability, not technical validation or approval.
+
+
+
+## Emerald Valley route-segment and access-class reconciliation
+
+- [x] Create a segment-level first-pass register for all 17 RTE corridors using the existing atlas waypoint order.
+- [x] Define consistent public pedestrian, accessible-movement candidate, public-vehicle, passenger, residential-local, private, staff-only, restricted, habitat and managed-trail classes.
+- [x] Explicitly protect Cassidy's home enclave, ordinary household interiors, learner-owned plots, transport service yard, working docks and harbour workshop/stores.
+- [x] Separate passenger circulation from cargo/operational movement and identify public-to-controlled boundary obligations.
+- [x] Record concrete route ambiguities and missing evidence, including RTE-13 origin, RTE-14 junction, RTE-16 beach continuity, RTE-02 accessible alternative, RTE-11 road status and RTE-17 security boundary.
+- [ ] Resolve route-node and junction ambiguities against the canonical place register and geographic masterplan.
+- [ ] Validate terrain, grade, surface, drainage, crossings, collision, water-edge, habitat, lighting, accessibility and Android navigation.
+- [ ] Reconcile resident home/work/social schedules against permitted route segments and realistic travel buffers.
+
+**Specification:** [Route Segment and Access-Class Register](EMERALD_VALLEY_ROUTE_SEGMENT_AND_ACCESS_CLASS_REGISTER.md). All 17 corridors have first-pass segment/access proposals; none is surveyed, engineered, safety-certified or approved for implementation.
