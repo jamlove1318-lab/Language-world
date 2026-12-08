@@ -48,15 +48,15 @@ The following 50 anchors are imported from the current coordinate atlas. Place f
 | PLA-020 | Learner plot pocket A | (95, 650) | Integrated residential area | Personal | Learner-owned property pocket | Personal plot/home building and customization | Personal | Dossier drafted — Volume 2 |
 | PLA-021 | Learner plot pocket B | (250, 710) | Integrated residential area | Personal | Learner-owned property pocket | Personal plot/home building and customization | Personal | Dossier drafted — Volume 2 |
 | PLA-022 | Learner plot pocket C | (325, 600) | Integrated residential area | Personal | Learner-owned property pocket | Personal plot/home building and customization | Personal | Dossier drafted — Volume 2 |
-| PLA-023 | Garden/orchard lanes | (680, 365) | Garden and Orchard Lanes | C | Residential / productive landscape fabric | Garden-lane homes, small growing plots and transition paths | C | Street-fabric candidate |
-| PLA-024 | Community orchard | (730, 315) | Garden and Orchard Lanes | B/C | Productive landscape / community orchard | Seasonal growing, harvesting observation and community care | B/C | Open-air candidate |
-| PLA-025 | Nursery / greenhouse cluster | (805, 295) | Garden and Orchard Lanes | B | Growing / horticulture service | Plant care, nursery activity, greenhouse operations | B | Focused candidate |
-| PLA-026 | Garden sanctuary | (760, 225) | Garden and Orchard Lanes | B/A | Garden / quiet retreat | Quiet exploration, seasonal garden change and optional experiences | B/A | Anchor/open-air candidate |
+| PLA-023 | Garden/orchard lanes | (680, 365) | Garden and Orchard Lanes | C | Residential / productive landscape fabric | Garden-lane homes, small growing plots and transition paths | C | Dossier drafted — Volume 4 |
+| PLA-024 | Community orchard | (730, 315) | Garden and Orchard Lanes | B/C | Productive landscape / community orchard | Seasonal growing, harvesting observation and community care | B/C | Dossier drafted — Volume 4 |
+| PLA-025 | Nursery / greenhouse cluster | (805, 295) | Garden and Orchard Lanes | B | Growing / horticulture service | Plant care, nursery activity, greenhouse operations | B | Dossier drafted — Volume 4 |
+| PLA-026 | Garden sanctuary | (760, 225) | Garden and Orchard Lanes | B/A | Garden / quiet retreat | Quiet exploration, seasonal garden change and optional experiences | B/A | Dossier drafted — Volume 4 |
 | PLA-027 | Library | (715, 430) | Learning and Culture Quarter | A | Learning / civic knowledge venue | Library use, reading/listening, guided learning and quiet study | A | Dossier drafted — Volume 1 |
-| PLA-028 | Museum / local archive | (805, 425) | Learning and Culture Quarter | B | Culture / local history venue | Local archive, exhibits, storytelling and cultural discovery | B | Focused candidate |
-| PLA-029 | Theatre / community performance venue | (790, 520) | Learning and Culture Quarter | A/B | Culture / performance venue | Rehearsal, performance, audience participation and events | A/B | Anchor candidate |
-| PLA-030 | Art/music/creative studio | (700, 535) | Learning and Culture Quarter | B | Creative workspace | Art/music making, creative projects and expression | B | Focused candidate |
-| PLA-031 | Makers' workshop / repair place | (755, 575) | Learning and Culture Quarter | B | Craft / repair workplace | Making, repair, tools and practical problem-solving | B | Focused candidate |
+| PLA-028 | Museum / local archive | (805, 425) | Learning and Culture Quarter | B | Culture / local history venue | Local archive, exhibits, storytelling and cultural discovery | B | Dossier drafted — Volume 4 |
+| PLA-029 | Theatre / community performance venue | (790, 520) | Learning and Culture Quarter | A/B | Culture / performance venue | Rehearsal, performance, audience participation and events | A/B | Dossier drafted — Volume 4 |
+| PLA-030 | Art/music/creative studio | (700, 535) | Learning and Culture Quarter | B | Creative workspace | Art/music making, creative projects and expression | B | Dossier drafted — Volume 4 |
+| PLA-031 | Makers' workshop / repair place | (755, 575) | Learning and Culture Quarter | B | Craft / repair workplace | Making, repair, tools and practical problem-solving | B | Dossier drafted — Volume 4 |
 | PLA-032 | Riverwalk main landing | (640, 625) | Riverwalk / Riverside | A/B | Riverside public destination | River access, rest, observation and outdoor activities | A/B | Anchor/open-air candidate |
 | PLA-033 | Riverwalk bridge | (565, 680) | Riverwalk / Riverside | C | Transport / water crossing | River crossing, route continuity and water observation | C | Route-critical candidate |
 | PLA-034 | Riverside outdoor activity lawn | (710, 690) | Riverwalk / Riverside | B/C | Recreation / public open space | Outdoor games, gatherings, rest and optional group activities | B/C | Open-air candidate |
@@ -205,10 +205,10 @@ These are review questions, not assumed errors:
 - Are PLA-008 and PLA-033 distinct crossings serving different waterways/routes?
 - Do PLA-017 and PLA-018 resolve into multiple homes/blocks under parent cluster records rather than two single places?
 - Are PLA-020/021/022 three learner plot pockets with multiple plots each, and how is plot availability distributed?
-- Is PLA-026 a garden destination, sanctuary, or a protected quiet nature area with a limited built footprint?
+- Validate the final footprint and whether PLA-026 is primarily a garden destination or a protected quiet landscape with limited built structures.
 - Does PLA-027 function as a standalone library or part of a broader learning/community building?
-- Are PLA-029 and PLA-030 independent venues or co-located cultural facilities?
-- Is PLA-031 one workshop or a cluster of maker/repair spaces?
+- Resolve whether PLA-029 and PLA-030 are independent venues or co-located facilities while preserving their distinct performance vs. creative-work functions.
+- Resolve the final single-workshop vs. workshop-cluster footprint for PLA-031 against its distinct safe public/staff access model.
 - Are PLA-035 and PLA-036 separate forecourt and station records with clear boundary?
 - Are PLA-039 and PLA-040 separate public quay and controlled passenger terminal spaces?
 - Are PLA-041 and PLA-042 separate restricted operational compounds with a public bypass?
