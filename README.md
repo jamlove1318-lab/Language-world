@@ -125,3 +125,5 @@ The product direction also includes a fixed but varied learning progression (cha
 
 - [Emerald Valley — Character Design and Personality Bible](docs/EMERALD_VALLEY_CHARACTER_DESIGN_AND_PERSONALITY_BIBLE.md) — resident visual/personality/voice/animation identity, learner-editable core-resident display names, and compatible learner-selected place assignments.
 - Emerald Valley's surrounding geography also includes a proposed sea-and-beach area beyond the village. See the geographic, natural-world, place and transport specifications; its exact coastline, climate and route remain open.
+
+- [Emerald Valley — Coastal Region and Beach Masterplan](docs/EMERALD_VALLEY_COASTAL_REGION_AND_BEACH_MASTERPLAN.md) — the sea-and-beach destination beyond the village, its geographic relationship to the harbour, routes, ecology, activities, safety and open decisions.
