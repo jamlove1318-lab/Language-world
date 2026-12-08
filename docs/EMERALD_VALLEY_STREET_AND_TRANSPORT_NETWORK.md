@@ -254,3 +254,9 @@ Review the network at three scales:
 
 ---
 This is a working spatial-network proposal. It does not authorize coordinate locking, engine implementation, prototypes or asset production.
+
+## 14. Route extension from the village to the coast
+
+Add a connected route from Emerald Valley's settlement network to the sea-and-beach area beyond the village. The route should feel like a gradual transition through the surrounding landscape, not a disconnected map portal. Candidate modes may include walking paths and an authored road/transport connection where distance and geography justify it; do not prescribe a vehicle or journey duration before map scale and terrain are approved.
+
+The coastal route must reconcile with the harbour approach, station/transport quarter, countryside paths, accessible alternatives and resident movement schedules. The beach remains reachable without passing through restricted harbour operations. Exact alignment, distance, mode, landmarks, slopes, crossings and coordinates remain open pending the complete geographic review.
