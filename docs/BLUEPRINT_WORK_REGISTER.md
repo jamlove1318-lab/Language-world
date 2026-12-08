@@ -671,3 +671,17 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Draft the final four coastal anchors PLA-047–PLA-050, then perform full 50-anchor/16-landscape integration reconciliation.
 
 **Specification:** [Emerald Valley — Canonical Place Dossiers, Volume 5](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_5.md). Documentation milestone only; no implementation or asset production is authorized.
+
+
+## Emerald Valley canonical place dossiers — Volume 6 and first-pass catalogue coverage
+
+- [x] Author detailed working dossiers for PLA-047 Quiet shoreline, PLA-048 Coastal nature area, PLA-049 Headland viewpoint and PLA-050 Coastal rest/shelter point.
+- [x] Distinguish quiet shoreline, protected coastal habitat, safe headland viewpoint and practical rest/shelter from the main beach and beach arrival point.
+- [x] Define public access, ecological/safety constraints, truthful facility claims, learning/leisure boundaries, accessibility and Android presentation.
+- [x] Update the canonical register and completion audit.
+- [x] Complete first-pass detailed working-dossier coverage for all 50 PLA anchors across Volumes 1–6.
+- [ ] Perform full 50-PLA / 16-GEO integration reconciliation across geography, routes, households/residents, operations, calendar, learning, ecology, upgrades, accessibility, architecture and release scope.
+- [ ] Resolve or explicitly disposition every contradiction, duplicate, missing dependency and open owner decision.
+- [ ] Obtain product-owner review and approval before implementation planning; no implementation or asset production is authorized by dossier coverage alone.
+
+**Specification:** [Emerald Valley — Canonical Place Dossiers, Volume 6](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_6.md). All 50 anchors have first-pass working dossiers, not final approval or production certification.
