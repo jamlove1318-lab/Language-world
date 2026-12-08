@@ -247,3 +247,30 @@ These are not optional administrative documents. They are the evidence that the 
 ---
 
 **Completion status:** 50 spatial anchors have been indexed and first-pass classified. None is declared fully authored by this register alone. Emerald Valley remains the active world until every linked register, approval and validation gate is closed.
+
+
+## 9. Supplemental canonical place entries — PLA-051–053
+
+The original 50-anchor register is preserved. The following three candidate entries extend the working catalogue to 53 PLA anchors. They are not approved final canon, exact footprints or release commitments.
+
+| Stable anchor ID | Current atlas label | Relative anchor | District / area | Atlas access target | Place family | Required experience coverage | Depth target | Register state |
+|---|---|---:|---|---|---|---|---|---|
+| PLA-051 | Emerald Valley Community School | (610, 355) | Civic / Learning transition | Public forecourt; controlled interior | Education / community institution | School life, public events, classroom/campus identity, optional language contexts, safeguarding | A/B | Dossier drafted — Volume 7 |
+| PLA-052 | Emerald Valley General Hospital | (390, 555) | Central-west civic/service edge | Public reception; controlled clinical zones | Healthcare / public service | Wayfinding, outpatient/public service, emergency access, privacy, health-information contexts | A/B | Dossier drafted — Volume 7 |
+| PLA-053 | Emerald Valley Mall | (610, 535) | Central/eastern mixed-use transition | Public mall; restricted back-of-house | Retail / shopping centre | Atrium, tenant mix, shopping, food court, public amenities, wayfinding and service operations | A | Dossier drafted — Volume 7 |
+
+### 9.1 Place identity and duplication controls
+
+- PLA-051 is distinct from PLA-027 Library: a school is an educational institution with classrooms, school-day operations and safeguarding; the library remains a public knowledge/culture venue.
+- PLA-052 is a general hospital, not a relabelled clinic. Service scope must be evidence-reviewed; emergency/ambulance, outpatient, inpatient, diagnostic and restricted clinical functions need explicit operating contracts.
+- PLA-053 is distinct from PLA-003 Market Court/Market Street and PLA-005 General Shop. The mall is an indoor tenant-based retail destination; the market remains local/open-air or stall-based commerce, and the general shop remains everyday convenience retail.
+- Do not delete, merge or demote existing places to accommodate these additions without a documented cross-domain impact review.
+
+### 9.2 Required integration links
+
+- PLA-051 requires school role/staff coverage, safeguarding policy, public/student/staff access classes, school calendar, safe arrival/departure and a route link through RTE-18.
+- PLA-052 requires healthcare staffing and service authority, patient privacy, public/clinical/service access classes, emergency vehicle access, environmental siting review and RTE-19.
+- PLA-053 requires tenant/management/service coverage, authoritative opening/price/stock data, public/back-of-house access classes, loading/waste separation and RTE-20.
+- All three require place-specific learning/leisure classification, accessibility, audio/animation, Android depth/LOD, upgrade boundaries and release disposition.
+
+**Expanded register count:** 53 candidate PLA anchors. The original 50 remain intact; the 16 GEO landscape anchors are unchanged. This supplemental entry does not imply all 53 are approved or production-ready.
