@@ -29,9 +29,9 @@ The following 50 anchors are imported from the current coordinate atlas. Place f
 | PLA-001 | Village Green / Community Square | (500, 500) | Old Village / Centre Lanes | A | Public civic open space | Community gathering, orientation, authored events, informal play/rest | A | Dossier drafted — Volume 1 |
 | PLA-002 | Café | (455, 470) | Old Village / Centre Lanes | A | Food and social venue | Ordering, menu/food vocabulary, social conversation, repeat visits | A | Dossier drafted — Volume 1 |
 | PLA-003 | Market Court / Market Street | (565, 460) | Old Village / Centre Lanes | B | Commerce / market | Shopping, quantities, choices, vendor interactions, market-day variation | B | Dossier drafted — Volume 1 |
-| PLA-004 | Bakery / food counter | (445, 535) | Old Village / Centre Lanes | B/C | Food maker / retail counter | Bread/food choices, requests, routines, takeaway | B/C | Focused candidate |
-| PLA-005 | General shop | (555, 545) | Old Village / Centre Lanes | B/C | Everyday retail | Errands, object/quantity vocabulary, practical exchanges | B/C | Focused candidate |
-| PLA-006 | Community room / notice point | (610, 515) | Old Village / Centre Lanes | B | Civic / community information | Notices, local announcements, signposting, community coordination | B | Focused candidate |
+| PLA-004 | Bakery / food counter | (445, 535) | Old Village / Centre Lanes | B/C | Food maker / retail counter | Bread/food choices, requests, routines, takeaway | B/C | Dossier drafted — Volume 3 |
+| PLA-005 | General shop | (555, 545) | Old Village / Centre Lanes | B/C | Everyday retail | Errands, object/quantity vocabulary, practical exchanges | B/C | Dossier drafted — Volume 3 |
+| PLA-006 | Community room / notice point | (610, 515) | Old Village / Centre Lanes | B | Civic / community information | Notices, local announcements, signposting, community coordination | B | Dossier drafted — Volume 3 |
 | PLA-007 | Old lane courtyard | (420, 420) | Old Village / Centre Lanes | C | Residential shared space | Neighbour encounters, courtyard life, doorstep interactions | C | Dossier drafted — Volume 2 |
 | PLA-008 | Brookside bridge and landing | (285, 420) | Brookside | C | Transport / water crossing | Bridge crossing, stream observation, route connection | C | Dossier drafted — Volume 2 |
 | PLA-009 | Brookside local green | (250, 500) | Brookside | C | Neighbourhood public green | Rest, informal play, neighbour activity | C | Dossier drafted — Volume 2 |
@@ -200,8 +200,8 @@ Each upgrade must identify whether it changes a learner-owned plot, a shared pub
 These are review questions, not assumed errors:
 
 - Does PLA-003 represent one market court, a street of stalls, or multiple independently addressable stalls?
-- Are PLA-004 and PLA-005 distinct businesses or street-frontage examples within a mixed-use block?
-- Is PLA-006 a separate community building or a room/function within a civic/community venue?
+- Validate final footprints and frontage separation for PLA-004 and PLA-005 against the detailed working dossiers; confirm neither is merely a duplicate façade or service function.
+- Confirm whether PLA-006 is a standalone small civic building or a dedicated room within a larger civic facility; retain its distinct civic function either way.
 - Are PLA-008 and PLA-033 distinct crossings serving different waterways/routes?
 - Do PLA-017 and PLA-018 resolve into multiple homes/blocks under parent cluster records rather than two single places?
 - Are PLA-020/021/022 three learner plot pockets with multiple plots each, and how is plot availability distributed?
