@@ -215,3 +215,7 @@ The learner can explore, socialize, play, create, travel, observe or relax and r
 ## 18. Universe-wide learning relationship
 
 Experience families must be connected to a coherent language curriculum without turning every world activity into a lesson. The [Language Learning Across the Universe — Integrated Learning World Plan](LANGUAGE_LEARNING_ACROSS_THE_UNIVERSE.md) defines the shared learning relationship categories, world roles, modality coverage, transfer, learner support, evidence boundaries and experience authoring contract. Use it alongside this catalogue when assigning learning value to stories, games, resident interactions, culture, creativity and travel.
+
+## 19. Emerald Valley place and landmark context
+
+The [Emerald Valley — Complete Place and Landmark Masterplan](EMERALD_VALLEY_COMPLETE_PLACE_AND_LANDMARK_MASTERPLAN.md) defines the candidate places in which Emerald Valley experiences may occur. Use its place purposes, neighbourhood relationships, resident activity, access tiers and repeat-visit expectations when assigning experiences. A place is not a lesson kiosk: preserve core learning, optional focused practice, embedded language use, ambient exposure and non-learning leisure as distinct relationships. Candidate place inclusion and release scope remain open.
