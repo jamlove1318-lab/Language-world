@@ -785,3 +785,8 @@ The [Emerald Valley — Resident Roster and Household Masterplan](EMERALD_VALLEY
 ## Integrated world and coastal place coverage
 
 The [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) and [Relative Coordinate Atlas and Route Network](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md) are the world-level references for the complete place portfolio, district/place anchors, route network, estuary/harbour and beach. This activity blueprint defines what places do; the integrated plan defines how those places fit together spatially. Add coast/beach activities as optional leisure and contextual language opportunities, never as prerequisites for essential curriculum.
+
+
+## Living calendar dependency
+
+Use the [Emerald Valley Living Calendar and Place Operations Masterplan](EMERALD_VALLEY_LIVING_CALENDAR_AND_PLACE_OPERATIONS_MASTERPLAN.md) for cross-place time, event, seasonal and operational rules. This blueprint remains the authority for individual place interaction design; exact clock values and resident schedules are intentionally not finalized here.
