@@ -93,9 +93,9 @@ The following IDs are proposed authoring handles. They are not a promise that ev
 | EV-EVT-03 | Open Reading / Story Session | PLA-027 / indoor all-season | Connect reading, local stories and resident interests | Alternate reading/audio version; no one-time required clue |
 | EV-EVT-04 | Small Stage / Creative Showcase | PLA-029 / indoor or weather-safe outdoor version | Let creative residents and visitors share work | Repeat performance, recording or recap; outdoor version has indoor fallback |
 | EV-EVT-05 | Garden Observation Window | PLA-024/025 / season-dependent | Make plant and landscape change observable | Public observation route; no compulsory gardening or crop ownership |
-| EV-EVT-06 | River and Waterside Walk | PLA-043 and approved riverwalk | Encourage calm exploration and environmental noticing | Accessible alternate route or indoor visual/audio equivalent where route is closed |
+| EV-EVT-06 | River and Waterside Walk | PLA-032 riverwalk main landing, PLA-033 riverwalk bridge and PLA-043 estuary public viewpoint | Encourage calm exploration and environmental noticing | Accessible alternate route or indoor visual/audio equivalent where route is closed |
 | EV-EVT-07 | Passenger Arrival Scene | PLA-036/040 / authored transport service state | Give arrivals and departures a believable social context | Scene may recur with other travelers; transport service status remains authoritative |
-| EV-EVT-08 | Harbour Working View | Public waterfront route near PLA-039/040 | Show the working waterfront without opening restricted zones | Public viewing point remains separate from cargo; cancel/alter only through authored safety state |
+| EV-EVT-08 | Harbour Working View | Public waterfront route near PLA-039 | Show the working waterfront without opening restricted zones | Public quay viewing remains separate from cargo and controlled passenger-terminal circulation; cancel/alter only through authored safety state |
 | EV-EVT-09 | Neighbourhood Shared Activity | PLA-001/034 or suitable public green | Create small, varied social encounters | Multiple authored variants; learner may observe without joining |
 | EV-EVT-10 | Seasonal Valley Moment | Approved public place / season-specific | Celebrate a visible seasonal transition without overbuilding a festival calendar | Journal/scene recap and repeatable non-exclusive version |
 
@@ -117,6 +117,21 @@ Before an event is treated as production-ready, its record must include:
 - Persistence, post-event state and interruption recovery.
 - Off-screen progression rules and re-entry summary.
 - Acceptance tests for quiet, cancelled, late, interrupted and no-resident states.
+
+
+### 5.2 Place-anchor validation against the canonical register
+
+The proposed event anchors were checked against the canonical place register. The following distinctions are mandatory:
+- PLA-032 is the Riverwalk Main Landing; PLA-033 is the Riverwalk Bridge; PLA-043 is the Estuary Public Viewpoint. They are related but not interchangeable. A riverwalk event should name the correct segment/anchor for its activity.
+- PLA-039 is the Harbour Public Quay and is the default public-facing working-waterfront observation anchor.
+- PLA-040 is the Passenger Terminal / Ship Boarding place with controlled passenger circulation. It is used only for an authored passenger arrival/departure scene, not as a general public quay or casual waterfront gathering point.
+- PLA-041 Working Docks / Cargo Zone and PLA-042 Harbour Workshop / Stores are restricted/staff areas. No event or public route may use them as a shortcut, audience area or learner access point.
+- PLA-035 Station Forecourt and PLA-036 Railway Station are distinct public passenger places; track and service-yard areas remain separate.
+- PLA-026 Garden Sanctuary and PLA-048 Coastal Nature Area require designated access and ecological review; event attendance does not grant off-path access.
+- PLA-015/016 Cassidy's home enclave and garden approach remain private/story-controlled. No recurring public event is placed there.
+- PLA-020/021/022 learner plot pockets remain private and optional; no weekly event or essential learning depends on them.
+
+This cross-check corrects an important distinction: the public quay is not the passenger terminal, and the riverwalk landing/bridge are not the estuary viewpoint. Final route segments and event footprints still require geometry and access validation.
 
 ## 6. Resident social network: candidate architecture, not established relationships
 
