@@ -372,3 +372,7 @@ See [Emerald Valley — Natural World, Landscape and Ecology Bible](EMERALD_VALL
 ## 23. Complete geographic and neighbourhood masterplan
 
 The connected spatial proposal is consolidated in [Emerald Valley — Complete Geographic and Neighbourhood Masterplan](EMERALD_VALLEY_COMPLETE_GEOGRAPHIC_MASTERPLAN.md). It reconciles the valley landform hypothesis, neighbourhood roles and adjacency, street/path network, transport corridors, resident and service distribution, settlement density, nature integration and mobile map requirements. It also records the navigable-water dependency for the ship harbour. The masterplan is provisional; geographic inspiration, watershed, harbour water-body type, neighbourhood boundaries, scale and coordinates remain open.
+
+## 24. Residential and housing masterplan
+
+The [Emerald Valley — Complete Residential and Housing Masterplan](EMERALD_VALLEY_RESIDENTIAL_AND_HOUSING_MASTERPLAN.md) develops the residential fabric across the provisional neighbourhoods: housing grain and typologies, household/home records, frontages and public-to-private thresholds, gardens and shared courts, residential route connections, interior access tiers, Cassidy's separate personal home, and learner-owned plots. It preserves a rich, lived-in, human-scale village character and keeps architecture, household assignments, plot counts and coordinates provisional until geography and climate are approved.
