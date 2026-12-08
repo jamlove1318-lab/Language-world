@@ -352,3 +352,7 @@ The coastline type, sea access, harbour relationship, climate, coastal habitats,
 ## Dedicated coastal-region specification
 
 The [Emerald Valley Coastal Region and Beach Masterplan](EMERALD_VALLEY_COASTAL_REGION_AND_BEACH_MASTERPLAN.md) expands the sea-and-beach requirement into a dedicated landscape, route, ecology and experience brief. It must be used when reconciling the valley's freshwater network, navigable harbour water, coastline, coastal access and final relative map. Its candidate coast forms are alternatives only; no coastline type or coordinates are approved.
+
+## Adopted working geographic baseline
+
+The [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) now supplies the working geographic baseline: a temperate coastal valley; northern highlands and watershed; freshwater stream through Brookside and the village river corridor; a widening lower estuary with the working harbour; and a sheltered sea bay with a separate public beach beyond the settlement. It also establishes normalized 0–1000 planning coordinates and district anchors. These decisions supersede earlier open-ended alternatives at the *working blueprint* level. Detailed terrain, elevation, water engineering, path curves, footprints and camera projection remain to be authored and validated; do not treat normalized anchors as engine coordinates.
