@@ -308,3 +308,12 @@ The concepts intentionally do not invent canonical names, ages, cultural identit
 **Readiness interpretation:** ten differentiated concept dossiers are drafted; zero resident identities are canonized or approved for production. The proposed cast itself still requires product-owner review. Cultural/architectural direction, names, biographies, household assignments, relationship edges, language profiles, route/schedule feasibility, visual/voice/animation specifications and Android feasibility remain open.
 
 This is a character-concept authoring milestone, not final cast approval, asset authorization or Emerald Valley completion.
+
+
+## 26. Proposed resident relationship network and story arcs
+
+The [Proposed Resident Relationship Network and Story Arcs](EMERALD_VALLEY_PROPOSED_RESIDENT_RELATIONSHIP_NETWORK_AND_STORY_ARCS.md) introduces a sparse candidate social graph across the ten proposed core residents. It defines ten candidate relationship edges and six overlapping activity circles, while distinguishing work familiarity, acquaintance, collaboration, friendship and household relationships.
+
+The proposal includes relationship-state provenance and privacy requirements, authored conflict/repair principles, small/medium/long story-arc structures, optional learner participation and safeguards against attendance pressure. It does not establish canonical relationships, shared memories, romance, kinship or conflict history. Cassidy's links remain separately authored.
+
+**Readiness interpretation:** the social graph and story-arc framework are proposed, not canon. Candidate edges, household assignments, exact shared histories, schedules, route feasibility, event staffing and dialogue permissions require review and validation. The proposal is not approval of the cast or implementation readiness.
