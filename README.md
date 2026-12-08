@@ -171,3 +171,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Resident Daily Routines and Presence Windows](docs/EMERALD_VALLEY_RESIDENT_DAILY_ROUTINES_AND_PRESENCE_WINDOWS.md) — distinct phase-based routines for the proposed core cast, weekly rhythm patterns, service coverage and bounded off-screen continuity; exact clock values remain open.
+
+
+- [Emerald Valley — Weekly, Seasonal Events and Social Network Integration](docs/EMERALD_VALLEY_WEEKLY_SEASONAL_EVENTS_AND_SOCIAL_NETWORK_INTEGRATION.md) — integrated weekly patterns, four-season expression, candidate recurring events, social-circle scaffolds, attendance resolution and learning-content fairness.
