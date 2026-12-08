@@ -181,3 +181,18 @@ The dossiers specify proposed spatial composition, movement and access boundarie
 The dossiers define residential access gradients, home privacy, route and terrain obligations, resident/household dependencies, everyday activity, learning/leisure classification, shared versus private upgrades, accessibility and Android simulation requirements. Cassidy's canonical character/home design remains authoritative. Learner plots remain optional and do not gate learning or social access.
 
 **Readiness interpretation:** these are detailed drafts, not completed or approved places. No named household assignments, final footprints, architecture/climate decisions, plot allocation/economy, production assets or technical evidence are certified by this milestone. Combined with Volume 1, 23 anchors now have detailed drafts; the other 27 remain at their prior register states.
+
+
+## 14. Third detailed place-dossier milestone — central village services
+
+[Canonical Place Dossiers, Volume 3](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_3.md) now contains working dossiers for three central-village anchors:
+
+- **PLA-004 Bakery / food counter:** specialist food-making and takeaway service, with a distinct preparation/customer boundary, grounded product and allergen-information rules, operational rhythm, language-use opportunities and upgrade/accessibility requirements.
+- **PLA-005 General shop:** bounded everyday retail, with explicit stock-truthfulness rules, separation from the market/bakery/Brookside mixed-use cluster, accessible circulation and non-coercive service design.
+- **PLA-006 Community room / notice point:** civic indoor gathering and public-information function, with notice provenance/expiry/privacy governance, optional and recoverable events, and separation from the Village Green, Library and transport information.
+
+The dossiers include spatial composition, access, operations, staffing dependencies, learner activities, learning/leisure classification, upgrades, animation/audio, Android constraints and acceptance checks. They deliberately do not invent named staff, final menus/catalogues, prices, exact opening hours, event schedules, building footprints or economy values.
+
+**Readiness interpretation:** three additional detailed working drafts now exist. Together with Volumes 1 and 2, **26 of the 50 atlas anchors have detailed dossier drafts; 24 anchors remain without a detailed dossier or an approved merge/reclassification decision**. This is a count of drafted anchor dossiers, not a claim that 26 places are approved, fully complete, selected for release or production-ready. All three remain subject to resident, route, schedule, learning, economy, accessibility, architecture, Android and product-owner review as applicable.
+
+The next bounded authoring batch is the Garden and Culture Quarter candidates PLA-023 through PLA-031, after checking their exact register labels and cross-domain dependencies.
