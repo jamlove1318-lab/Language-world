@@ -824,3 +824,7 @@ The [Emerald Valley — Complete Place and Landmark Masterplan](EMERALD_VALLEY_C
 ## 67. Emerald Valley place activity and interaction blueprint
 
 The [Emerald Valley — Place Activity and Interaction Blueprint](EMERALD_VALLEY_PLACE_ACTIVITY_AND_INTERACTION_BLUEPRINT.md) translates candidate places into operational and social activity systems. It describes learner interactions, resident/work activity, language opportunities, leisure, service states, repeat visits, access boundaries, AI authority, persistence, accessibility and QA across the square, café, market, bakery, library, workshop, repair service, garden/orchard, community spaces, culture venues, station, harbour, streets and nature places. Named residents, schedules, final place inclusion and release scope remain open. Planning only; no implementation or production is authorized.
+
+## 68. Emerald Valley resident roster and household masterplan
+
+The [Emerald Valley — Resident Roster and Household Masterplan](EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md) connects the village's housing, neighbourhoods, services and place activity into a coherent community roster. It defines core/supporting/visitor/ambient population tiers, role coverage, household records, neighbourhood distribution, resident identity dossiers, social graph and knowledge permissions, occupation and schedule feasibility, Cassidy's separate character/home boundary, AI canon authority and production tiers. It deliberately does not invent final names, biographies, population counts, family assignments or schedules.
