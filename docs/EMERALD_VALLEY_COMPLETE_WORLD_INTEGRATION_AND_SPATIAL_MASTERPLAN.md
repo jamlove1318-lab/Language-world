@@ -560,3 +560,18 @@ These institutions add real operational and social systems: school staff and saf
 The school, hospital and mall are not curriculum gates, reward farms or required learner chores. They enrich the world and provide optional, authentic language contexts. Essential learning remains available independently of attendance, health status, property, shopping or spending.
 
 **Catalogue update:** 53 candidate PLA anchors, 16 GEO macro-landscape anchors and 20 proposed route corridors. The original 50-place/17-route baseline remains traceable; the three new places and routes require a supplemental integration review. This addition does not complete Emerald Valley or authorize implementation.
+
+
+## 24. Scenic relaxation destinations and physical environment system
+
+Two dedicated non-learning scenic destinations extend the integrated place plan:
+- **PLA-054 Highridge Valley Overlook** at provisional (500,105), looking inward across the village, river corridor, garden/orchard slopes and distant highlands.
+- **PLA-055 Ocean Crown Overlook** at provisional (900,735), looking outward to the ocean horizon from an elevated eastern coastal shoulder.
+
+Proposed routes RTE-21 and RTE-22 connect them to public highland/coastal trail networks. The two destinations are distinct from PLA-046 Main Public Beach, PLA-039 Harbour Public Quay, PLA-041 Working Docks and PLA-049 Headland Viewpoint. The beach remains a shoreline recreation destination; the harbour remains a working/passenger waterfront; the new overlook is a quiet ocean-facing hilltop destination.
+
+The [Interactive Objects and Physical Environment Blueprint](EMERALD_VALLEY_INTERACTIVE_OBJECTS_AND_PHYSICAL_ENVIRONMENT_BLUEPRINT.md) defines physical object families, interaction tiers, collision, seating, environmental response, asset replacement, accessibility and Android LOD. The [Volume 8 place dossiers](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_8.md) define the two viewpoint experiences.
+
+Both viewpoints are non-learning leisure spaces. The learner can sit, look, listen and leave without prompts, lessons, quizzes, rewards or progression gates. The learner may invite Cassidy or any eligible resident; the character may accept, decline or be unavailable according to their own schedule, personality, boundaries and route feasibility. No penalty follows refusal; no teleporting or duplicate character presence is allowed.
+
+**Updated working catalogue:** 55 candidate PLA anchors, 16 GEO macro-landscape anchors and 22 proposed RTE corridors. Exact terrain, viewsheds, route geometry, safe edges, weather, accessibility, resident schedule compatibility and Android performance remain open. This is additive scope, not completion or implementation approval.
