@@ -873,3 +873,8 @@ Two dedicated scenic leisure destinations extend the working catalogue: **PLA-05
 The working planning catalogue is now **55 candidate PLA anchors, 16 GEO macro-landscape anchors and 22 proposed RTE corridors**. The original 50 places, school, hospital, mall, beach and harbour remain intact. The beach, working harbour, existing PLA-049 headland trail viewpoint and new Ocean Crown overlook are distinct.
 
 The two new viewpoints are intentionally non-learning destinations: no lessons, quizzes, language prompts, rewards, chores, collections, attendance or progression gates. Learners can sit, enjoy the view and leave. They may invite Cassidy or any eligible resident; acceptance is voluntary, schedule-aware, route-aware and absence-safe. These are design proposals, not implementation approval.
+
+
+## 77. All-place physical object coverage
+
+The [Object and Physical Environment Coverage Matrix](EMERALD_VALLEY_OBJECT_AND_PHYSICAL_ENVIRONMENT_COVERAGE_MATRIX.md) now applies the shared interaction/object rules to all **55 candidate PLA anchors**. Each row identifies candidate object families, interaction focus, environmental state response and access/safety boundaries. It is a first-pass coverage matrix; detailed object inventories, exact transforms, collision proxies, asset provenance, animation/audio, LOD and QA remain to be authored and validated.
