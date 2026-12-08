@@ -281,3 +281,12 @@ The document intentionally uses broad phases rather than exact clock times. It d
 **Readiness interpretation:** ten proposed residents have phase-pattern drafts; zero final individual schedules are approved. The unresolved dependencies include cast/home approval, world-time and calendar decisions, first-release service scope, supporting shift coverage, route geometry/travel bands, story reservations, seasonal/environmental validation, offline time behavior and Android simulation budgets.
 
 This is a schedule-design milestone, not a completed simulation specification or implementation approval.
+
+
+## 23. Weekly, seasonal events and social-network integration
+
+The [Weekly, Seasonal Events and Social Network Integration](EMERALD_VALLEY_WEEKLY_SEASONAL_EVENTS_AND_SOCIAL_NETWORK_INTEGRATION.md) reconciles the weekly activity-pattern library, four-season environmental expression, candidate recurring event portfolio, proposed social-circle scaffolds, event attendance resolution and learning-content fairness.
+
+The design retains the adopted temperate maritime/coastal valley and four readable seasonal phases without inventing species, exact climate values, dates, tide ranges or weather probabilities. Event and social IDs are authoring handles only. Candidate social circles do not establish canonical relationships; each relationship still requires an authored edge with provenance, scope and privacy permissions. Event attendance must obey place operations, resident commitments, route/access rules and recovery behavior.
+
+**Readiness interpretation:** weekly/seasonal/event/social integration is drafted. The calendar convention, first-release event set, ecological values, weather/hydrology safety model, canonical resident relationships, event scripts, capacity/staffing, localization and Android performance remain unresolved. This is not final event canon, ecological approval or Emerald Valley completion approval.
