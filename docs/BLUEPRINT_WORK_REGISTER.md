@@ -813,3 +813,19 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Test AI dialogue against relationship knowledge/privacy boundaries and missed-event recovery.
 
 **Specification:** [Proposed Resident Relationship Network and Story Arcs](EMERALD_VALLEY_PROPOSED_RESIDENT_RELATIONSHIP_NETWORK_AND_STORY_ARCS.md). All edges and circles are proposals; no friendship, family tie, romance, conflict history or shared memory is canonized.
+
+
+## Household life and residential identity blueprint
+
+- [x] Translate the nine proposed household groupings plus one reserve into distinct residential identity directions aligned to the existing cast proposal.
+- [x] Preserve the EV-HH-02 either/or ambiguity; do not place CORE-02 and CORE-03 in one household by assumption.
+- [x] Define household records, occupancy provenance, public/shared/private thresholds and selective interior-access strategy.
+- [x] Design everyday home-life activity families with privacy, consent and bounded simulation safeguards.
+- [x] Separate learner-owned plots, shared-place upgrades and Cassidy's home from core resident households.
+- [x] Define neighbourhood-specific residential life, home typology and route/access validation requirements.
+- [ ] Approve the household identity framework and final household count/occupancy.
+- [ ] Author named household records, occupant relationships, home anchors and access permissions.
+- [ ] Validate footprints, routes, slopes, drainage, noise, accessibility and home/interior scope.
+- [ ] Review cultural/architectural direction, Android simulation budgets and asset replacement contracts.
+
+**Specification:** [Household Life and Residential Identity Blueprint](EMERALD_VALLEY_HOUSEHOLD_LIFE_AND_RESIDENTIAL_IDENTITY_BLUEPRINT.md). Nine household directions and one reserve are proposed only; no occupancy, family tie, exact home or interior is canonized.
