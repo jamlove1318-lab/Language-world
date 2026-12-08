@@ -242,3 +242,7 @@ The Living Conversation System must be grounded in the authored community bible,
 ## 17. Place activity context
 
 The [Emerald Valley — Place Activity and Interaction Blueprint](EMERALD_VALLEY_PLACE_ACTIVITY_AND_INTERACTION_BLUEPRINT.md) defines how conversations fit within the operational and social life of each candidate place. It establishes when residents may be busy, absent, on break or available; what the learner can observe or join; and how service facts, private information, resident knowledge and durable state remain grounded. Conversation generation must respect these place-specific boundaries.
+
+## 18. Character presentation preferences and place assignment context
+
+Conversation identity is keyed by stable resident ID, never by the learner's custom display name. If a learner renames a core resident, speaker labels and appropriate forms of address may use the learner's chosen label, while canonical biography, relationships, voice, knowledge and memory remain attached to the same resident ID. Arbitrary custom-name pronunciation must not be promised by voice playback. If the learner selects a core resident for an eligible place slot, conversation generation must use that resident's own profile, expertise, relationships, schedule and location permissions; it must not inherit the previous slot occupant's dialogue or memories. Fixed and story-critical assignments remain protected. Full rules are in the [Emerald Valley Character Design and Personality Bible](EMERALD_VALLEY_CHARACTER_DESIGN_AND_PERSONALITY_BIBLE.md).
