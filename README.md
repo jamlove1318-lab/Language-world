@@ -77,6 +77,7 @@ The new build preserves the valuable product ideas from the original repository 
 
 - [Master Blueprint](docs/MASTER_BLUEPRINT.md) — central product specification (working draft; not approved for implementation).
 - [Blueprint Work Register](docs/BLUEPRINT_WORK_REGISTER.md) — tracks research, supporting specifications, open decisions, and approval gates.
+- [Emerald Valley Blueprint Consistency and Completion Audit](docs/EMERALD_VALLEY_BLUEPRINT_CONSISTENCY_AND_COMPLETION_AUDIT.md) — reconciles established decisions, remaining content work, approval gates and validation requirements.
 - [Cassidy Character Bible](docs/CASSIDY_CHARACTER_BIBLE.md) — independent working character specification, pending review.
 - [World & Universe Bible](docs/WORLD_UNIVERSE_BIBLE.md) — universe structure, Emerald Valley foundation, and distinct world-authoring standard.
 - [Experience Catalogue](docs/EXPERIENCE_CATALOGUE.md) — experience families, 60 research game seeds, learning integration, authoring, persistence, accessibility, and quality gates.
