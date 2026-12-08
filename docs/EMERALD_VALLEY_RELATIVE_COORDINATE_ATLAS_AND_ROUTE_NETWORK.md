@@ -1,0 +1,189 @@
+# Emerald Valley — Relative Coordinate Atlas and Route Network
+
+**Status:** Integrated planning atlas; relative anchors adopted for blueprint coordination  
+**Coordinate system:** Normalized 0–1000 map plane; origin north-west; X east, Y south  
+**Relationship:** Implements the world-level geography in [Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md).  
+**Important:** Coordinates are relative design anchors, not metres, engine units, final terrain heights or building footprints. The atlas makes the world mappable and internally consistent; detailed geometry remains a later authoring task.
+
+---
+
+## 1. How to use this atlas
+
+- Treat each coordinate as a district, landmark or place-cluster anchor.
+- A building footprint may shift within its cluster to fit terrain, street frontage, sightlines, drainage and access.
+- Routes are corridors with intermediate bends, not straight lines between pins.
+- Public, private, staff-only, passenger and restricted areas must remain distinct.
+- Neighbourhood boundaries are soft and overlapping; do not draw five rectangular districts.
+- Maintain stable IDs in future content data. Display names can change without changing IDs.
+- If a location moves, update this atlas and every dependent place/route/resident document together.
+
+## 2. Macro landscape anchors
+
+| ID | Landmark / landscape zone | X | Y | Relative elevation band | Notes |
+|---|---|---:|---:|---|---|
+| GEO-01 | Northern highland ridge | 500 | 55 | Very high | Dominant northern skyline |
+| GEO-02 | Western upland shoulder | 220 | 120 | High | Woodland and trail approach |
+| GEO-03 | Eastern upland shoulder | 790 | 130 | High | Forest/garden transition |
+| GEO-04 | Upper watershed source | 410 | 170 | High | Freshwater begins in upland catchment |
+| GEO-05 | Upper woodland clearing | 560 | 190 | High | Quiet nature destination |
+| GEO-06 | Garden plateau | 720 | 260 | Mid-high | Orchard/nursery and sanctuary edge |
+| GEO-07 | Western lower slope | 180 | 360 | Mid | Cassidy/Highland Edge transition |
+| GEO-08 | Central village terrace | 500 | 480 | Mid-low | Main settlement platform |
+| GEO-09 | Eastern culture terrace | 760 | 470 | Mid-low | Culture/learning quarter |
+| GEO-10 | Brookside water corridor | 300 | 455 | Low-mid | Freshwater residential corridor |
+| GEO-11 | Riverwalk reach | 640 | 650 | Low | Wider freshwater reach |
+| GEO-12 | Lower estuary bend | 430 | 790 | Low | River widens toward harbour |
+| GEO-13 | Navigable harbour basin | 300 | 850 | Sea level | Protected working inlet |
+| GEO-14 | Coastal transition | 690 | 800 | Low | Countryside-to-coast approach |
+| GEO-15 | Sheltered public bay | 820 | 900 | Sea level | Natural coast and beach |
+| GEO-16 | Eastern coastal headland | 950 | 760 | Mid | Viewpoint/trail landmark |
+
+## 3. Neighbourhood and civic place anchors
+
+| ID | Place / cluster | X | Y | Neighbourhood | Access/depth target |
+|---|---|---:|---:|---|---|
+| PLA-001 | Village Green / Community Square | 500 | 500 | Old Village / Centre Lanes | A |
+| PLA-002 | Café | 455 | 470 | Old Village / Centre Lanes | A |
+| PLA-003 | Market Court / Market Street | 565 | 460 | Old Village / Centre Lanes | B |
+| PLA-004 | Bakery / food counter | 445 | 535 | Old Village / Centre Lanes | B/C |
+| PLA-005 | General shop | 555 | 545 | Old Village / Centre Lanes | B/C |
+| PLA-006 | Community room / notice point | 610 | 515 | Old Village / Centre Lanes | B |
+| PLA-007 | Old lane courtyard | 420 | 420 | Old Village / Centre Lanes | C |
+| PLA-008 | Brookside bridge and landing | 285 | 420 | Brookside | C |
+| PLA-009 | Brookside local green | 250 | 500 | Brookside | C |
+| PLA-010 | Brookside shop-home cluster | 330 | 465 | Brookside | C |
+| PLA-011 | Brookside stream path | 270 | 555 | Brookside | C |
+| PLA-012 | Highland Edge homes | 335 | 300 | Highland Edge | C |
+| PLA-013 | Highland Edge trailhead | 390 | 245 | Highland Edge | B/C |
+| PLA-014 | Lower woodland lookout | 180 | 250 | Highland Edge | B |
+| PLA-015 | Cassidy's home enclave | 180 | 330 | Separate Cassidy domain | Story-specific |
+| PLA-016 | Cassidy's garden/approach | 205 | 300 | Separate Cassidy domain | Story-specific |
+| PLA-017 | West residential lane cluster A | 145 | 540 | West Residential Lanes | C |
+| PLA-018 | West residential lane cluster B | 230 | 625 | West Residential Lanes | C |
+| PLA-019 | Shared residential green | 180 | 585 | West Residential Lanes | C |
+| PLA-020 | Learner plot pocket A | 95 | 650 | Integrated residential area | Personal |
+| PLA-021 | Learner plot pocket B | 250 | 710 | Integrated residential area | Personal |
+| PLA-022 | Learner plot pocket C | 325 | 600 | Integrated residential area | Personal |
+| PLA-023 | Garden/orchard lanes | 680 | 365 | Garden and Orchard Lanes | C |
+| PLA-024 | Community orchard | 730 | 315 | Garden and Orchard Lanes | B/C |
+| PLA-025 | Nursery / greenhouse cluster | 805 | 295 | Garden and Orchard Lanes | B |
+| PLA-026 | Garden sanctuary | 760 | 225 | Garden and Orchard Lanes | B/A |
+| PLA-027 | Library | 715 | 430 | Learning and Culture Quarter | A |
+| PLA-028 | Museum / local archive | 805 | 425 | Learning and Culture Quarter | B |
+| PLA-029 | Theatre / community performance venue | 790 | 520 | Learning and Culture Quarter | A/B |
+| PLA-030 | Art/music/creative studio | 700 | 535 | Learning and Culture Quarter | B |
+| PLA-031 | Makers' workshop / repair place | 755 | 575 | Learning and Culture Quarter | B |
+| PLA-032 | Riverwalk main landing | 640 | 625 | Riverwalk / Riverside | A/B |
+| PLA-033 | Riverwalk bridge | 565 | 680 | Riverwalk / Riverside | C |
+| PLA-034 | Riverside outdoor activity lawn | 710 | 690 | Riverwalk / Riverside | B/C |
+| PLA-035 | Station forecourt | 490 | 745 | Station and Travel Quarter | A |
+| PLA-036 | Railway station | 490 | 785 | Station and Travel Quarter | A |
+| PLA-037 | Bus/road interchange | 590 | 755 | Station and Travel Quarter | B |
+| PLA-038 | Transport service yard | 555 | 820 | Station and Travel Quarter | C/Restricted |
+| PLA-039 | Harbour public quay | 385 | 825 | Station and Harbour Quarter | B |
+| PLA-040 | Passenger terminal / ship boarding | 335 | 865 | Harbour Quarter | A/Controlled |
+| PLA-041 | Working docks / cargo zone | 235 | 875 | Harbour Quarter | Restricted |
+| PLA-042 | Harbour workshop / stores | 280 | 925 | Harbour Quarter | C/Restricted |
+| PLA-043 | Estuary public viewpoint | 465 | 785 | Lower Estuary | B |
+| PLA-044 | Coastal approach trailhead | 690 | 785 | Coastal countryside | C |
+| PLA-045 | Beach arrival / orientation point | 770 | 845 | Coastal region | B |
+| PLA-046 | Main public beach | 825 | 900 | Coastal region | A |
+| PLA-047 | Quiet shoreline | 920 | 900 | Coastal region | B/C |
+| PLA-048 | Coastal nature area | 900 | 835 | Coastal region | B/C |
+| PLA-049 | Headland viewpoint | 950 | 755 | Coastal region | B |
+| PLA-050 | Coastal rest/shelter point | 735 | 875 | Coastal region | C |
+
+**Access tiers:** A = anchor explorable; B = recurring explorable; C = exterior-active or focused access. Restricted areas remain non-public even if represented on the map. Candidate place names are descriptive labels, not final canon names.
+
+## 4. Route network and waypoint corridors
+
+These route corridors define required connections. Final paths should curve with terrain, buildings, water, sightlines and street frontage.
+
+| Route ID | Corridor | Waypoint sequence (X,Y) | Character |
+|---|---|---|---|
+| RTE-01 | Village heart to Brookside | (500,500) → (420,485) → (350,470) → (285,420) | Mixed lane to stream bridge |
+| RTE-02 | Brookside to upper watershed | (285,420) → (300,340) → (350,250) → (410,170) | Uphill stream path; accessible lower alternative |
+| RTE-03 | Village heart to Highland Edge | (500,500) → (445,420) → (390,350) → (335,300) | Residential slope route |
+| RTE-04 | Highland Edge to highlands | (335,300) → (390,245) → (450,170) → (500,55) | Trail network; difficulty-labelled branches |
+| RTE-05 | Village heart to gardens | (500,500) → (585,445) → (660,390) → (730,315) | Planted residential/garden transition |
+| RTE-06 | Gardens to sanctuary | (730,315) → (760,270) → (760,225) | Quiet garden path |
+| RTE-07 | Village heart to culture quarter | (500,500) → (585,500) → (665,480) → (715,430) | Main pedestrian/cultural street |
+| RTE-08 | Village heart to west homes | (500,500) → (405,535) → (300,575) → (180,585) | Residential lanes and pocket green |
+| RTE-09 | Village heart to riverwalk | (500,500) → (565,550) → (620,595) → (640,625) | Lower village descent |
+| RTE-10 | Riverwalk to lower estuary | (640,625) → (610,700) → (520,755) → (430,790) | Riverside/countryside corridor |
+| RTE-11 | Village heart to station | (500,500) → (500,600) → (500,690) → (490,745) | Main arrival/departure route |
+| RTE-12 | Station to harbour | (490,785) → (430,820) → (385,845) → (335,865) | Passenger route; separated from cargo |
+| RTE-13 | Harbour to lower estuary viewpoint | (335,865) → (385,825) → (465,785) | Public waterfront promenade |
+| RTE-14 | Village/station to coast | (590,755) → (650,790) → (690,785) → (735,825) → (770,845) | Countryside-to-coast route |
+| RTE-15 | Beach shoreline walk | (770,845) → (825,900) → (920,900) | Public beach path; route varies with tide/shore form |
+| RTE-16 | Beach to headland | (920,900) → (945,840) → (950,755) | Coastal trail; safe return route |
+| RTE-17 | Harbour public quay to coast (optional) | (385,825) → (500,850) → (620,850) → (735,825) | Public coastal link; never through restricted docks |
+
+## 5. Waterway geometry logic
+
+The freshwater corridor begins in the upper watershed near GEO-04, descends past Brookside and continues through the lower village riverwalk. It then curves toward the lower estuary and harbour basin. The channel gradually widens and the banks change as freshwater transitions to tidal/brackish estuary conditions. The navigable harbour occupies the lower protected reach. The sea bay lies beyond the estuary mouth.
+
+The public beach sits on a separate shoreline of the sheltered bay. It is connected to the village by RTE-14 and to the headland by RTE-16. It is not located inside the ship channel, cargo dock or boarding terminal.
+
+## 6. Elevation and sightline rules
+
+Use relative elevation bands rather than invented metre heights:
+- Northern ridge: highest visible landform.
+- Upper woodland/watershed: high, with streams descending.
+- Highland Edge and garden plateau: mid-high terraces.
+- Central village: stable buildable mid-low terrace.
+- Brookside: low-mid stream corridor with flood-aware setbacks.
+- Riverwalk/lower estuary: low valley floor.
+- Harbour and sea: sea level.
+- Beach: sea level with only modest natural rises unless final coastal form justifies dunes or headlands.
+
+Important sightlines:
+- The village square should reveal at least one recognizable highland landmark.
+- The highland viewpoint should reveal the central village and water route.
+- The culture quarter should remain visually connected to the square.
+- The station should read as connected to the village rather than isolated.
+- The harbour should show navigable water and the wider sea beyond.
+- The beach should reveal a distinct horizon and coastal form.
+- Trees/buildings must not accidentally block every landmark from the map overview.
+
+## 7. Accessibility and collision requirements
+
+- Routes include gradients and terrain classifications before implementation.
+- Provide an accessible alternative around steep slopes, stairs, loose sand and narrow paths where feasible.
+- Bridges have safe width, approach space, guard boundaries and clear collision.
+- Shoreline access has safe limits and no required water entry.
+- Restricted harbour areas have visible barriers and safe public bypasses.
+- Building footprints, walls, furniture and major objects block traversal where physically expected.
+- No apparent path should lead into an invisible wall without visual explanation.
+- Camera collision and occlusion must preserve readable navigation.
+
+## 8. Map authoring and change control
+
+When creating the final map:
+1. Place macro landform anchors first.
+2. Establish watershed, river, estuary, harbour and sea before buildings.
+3. Place neighbourhood anchors and primary routes.
+4. Place anchor buildings and public spaces.
+5. Fit housing grain, learner plots and secondary places.
+6. Add local paths, bridges, pocket greens and service access.
+7. Add elevation, drainage, sightlines and restricted boundaries.
+8. Add resident homes/workplaces and schedule feasibility.
+9. Validate accessible routes and all key journeys.
+10. Export a map overview and neighbourhood detail maps with stable IDs.
+
+A coordinate change must include a reason, impacted IDs, route checks, resident schedule checks, ecology checks and updated references. Never silently move a named place while leaving resident or route records stale.
+
+## 9. Acceptance criteria
+
+- Every major place in the integrated world plan has a coordinate anchor.
+- Every neighbourhood connects to the village heart and at least one landscape/transport route.
+- The water system is continuous from watershed to estuary and sea.
+- The harbour is navigable and operationally separated from public areas.
+- The beach is beyond the built village, on the sea bay, and reached by a public coastal route.
+- No route requires passing through restricted cargo/ship operations.
+- Elevation bands and sightlines are plausible.
+- The learner can navigate the map in both axes and reach all public anchor destinations.
+- Resident homes, workplaces and schedules can be placed without impossible travel.
+- The coordinate system remains stable through asset and engine changes.
+
+**This atlas establishes relative planning anchors for the Emerald Valley blueprint. It is not a survey, final terrain mesh, building footprint plan or implementation authorization.**
