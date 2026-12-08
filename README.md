@@ -181,4 +181,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 - [Emerald Valley — Household Life and Residential Identity Blueprint](docs/EMERALD_VALLEY_HOUSEHOLD_LIFE_AND_RESIDENTIAL_IDENTITY_BLUEPRINT.md) — nine proposed household identity directions plus one reserve, residential routines, privacy/access boundaries and neighbourhood life; not final occupancy canon.
 
+- [Emerald Valley — Canonical Place Dossiers, Volume 7](docs/EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_7.md) — three supplemental place dossiers for the Community School (PLA-051), General Hospital (PLA-052) and Mall (PLA-053), with operating, access, privacy/safeguarding, activity and validation requirements.
+
 - [Emerald Valley — Public Realm Ambient Life and Cross-Place Activity Blueprint](docs/EMERALD_VALLEY_PUBLIC_REALM_AMBIENT_LIFE_AND_CROSS_PLACE_ACTIVITY_BLUEPRINT.md) — public-realm activity grammar, cross-place flows, crowd-density/fallback rules and environmental modulation; proposal only.
