@@ -172,3 +172,12 @@ A first detailed dossier batch is now authored in [Emerald Valley — Canonical 
 The dossiers specify proposed spatial composition, movement and access boundaries, operating states, learner interactions, the five learning/leisure relationships, resident-assignment constraints, upgrades, audio/animation, accessibility, Android considerations and acceptance checks. The canonical register now marks these seven as **Dossier drafted — Volume 1**; the other 43 anchors retain their prior states.
 
 **Readiness interpretation:** seven detailed drafts exist; zero of these places are certified fully complete by this milestone. Resident identities and schedules, exact geometry, final climate/coastline decisions, curriculum IDs, economy values, production assets, technical tests and product-owner approval remain open as applicable. The next authoring pass should continue with residential/neighbourhood fabric and focused everyday services, then reconcile garden/culture, river/recreation and harbour/coastal operations.
+
+
+## 13. Second detailed place-dossier milestone — residential fabric
+
+[Canonical Place Dossiers, Volume 2](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_2.md) now contains working design contracts for PLA-007 through PLA-022. The batch covers the Old Village residential courtyard; Brookside crossing, green, mixed-use shop-home cluster and stream path; Highland Edge homes, trailhead and woodland lookout; Cassidy's protected home enclave and garden/approach; two west residential lane clusters; a shared residential green; and three learner-owned plot-pocket candidates.
+
+The dossiers define residential access gradients, home privacy, route and terrain obligations, resident/household dependencies, everyday activity, learning/leisure classification, shared versus private upgrades, accessibility and Android simulation requirements. Cassidy's canonical character/home design remains authoritative. Learner plots remain optional and do not gate learning or social access.
+
+**Readiness interpretation:** these are detailed drafts, not completed or approved places. No named household assignments, final footprints, architecture/climate decisions, plot allocation/economy, production assets or technical evidence are certified by this milestone. Combined with Volume 1, 23 anchors now have detailed drafts; the other 27 remain at their prior register states.
