@@ -396,3 +396,8 @@ This is a candidate blueprint framework, not a finalized service roster, residen
 ## 15. Place activity and interaction blueprint
 
 The [Emerald Valley — Place Activity and Interaction Blueprint](EMERALD_VALLEY_PLACE_ACTIVITY_AND_INTERACTION_BLUEPRINT.md) expands the service/activity matrix into place-specific operating and interaction models. It defines service states, work and social activity, learner participation, language opportunities, leisure, repeat visits, staffing feasibility, state authority and QA. The matrix remains the service-family and daily-life source; this blueprint details candidate place behaviour without locking final staff, schedules or release scope.
+
+
+## Living calendar dependency
+
+Use the [Emerald Valley Living Calendar and Place Operations Masterplan](EMERALD_VALLEY_LIVING_CALENDAR_AND_PLACE_OPERATIONS_MASTERPLAN.md) for the coordinated day-phase, weekly, seasonal and event model, plus place operating states, resident schedule constraints and re-entry rules. This matrix remains the authority for service/activity families and their world/language value; it does not define final opening hours.
