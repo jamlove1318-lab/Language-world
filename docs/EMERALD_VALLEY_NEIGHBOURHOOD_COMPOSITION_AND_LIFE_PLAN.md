@@ -424,3 +424,7 @@ This is an integrated planning proposal, not final canon. It does not approve co
 ## 23. Complete place and landmark portfolio
 
 The [Emerald Valley — Complete Place and Landmark Masterplan](EMERALD_VALLEY_COMPLETE_PLACE_AND_LANDMARK_MASTERPLAN.md) supplies the candidate place portfolio for the neighbourhood composition defined here. It details village-wide anchors and neighbourhood-specific roles for services, public spaces, nature destinations, transport gateways and special discoveries, including their resident relationships, access tiers and repeat-visit value. Candidate places and exact distribution remain provisional.
+
+## 24. Resident roster and household distribution
+
+The [Emerald Valley — Resident Roster and Household Masterplan](EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md) provides the population tiers, household model, candidate role coverage and neighbourhood assignment rules needed to populate this composition plan. The neighbourhoods remain provisional, and resident allocation must follow approved roster and household records rather than visual quotas.
