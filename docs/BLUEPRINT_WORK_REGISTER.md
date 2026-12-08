@@ -414,3 +414,22 @@ Specification: [Emerald Valley — Natural World, Landscape and Ecology Bible](E
 - [ ] Review and approve the complete geographic masterplan before visual map production or implementation.
 
 Specification: [Emerald Valley — Complete Geographic and Neighbourhood Masterplan](EMERALD_VALLEY_COMPLETE_GEOGRAPHIC_MASTERPLAN.md).
+
+## Emerald Valley residential and housing masterplan checkpoint
+
+- [x] Define residential design principles for a rich, lived-in, human-scale village rather than a bungalow suburb or luxury estate.
+- [x] Map provisional residential character and relationships across the five candidate neighbourhoods.
+- [x] Define a varied housing typology framework without locking counts or architectural canon.
+- [x] Specify household/home identity records, frontages, public-to-private thresholds, gardens, courtyards and residential route relationships.
+- [x] Preserve a deliberate mix of explorable interiors, focused interiors, exterior-active homes and background façades.
+- [x] Keep Cassidy's personal home distinct from shared/public places and learner-owned property.
+- [x] Define learner-owned plot integration, placement/access/persistence safeguards and non-coercive progression boundaries.
+- [x] Add privacy, resident autonomy, accessibility, replaceable asset and Android simulation requirements.
+- [ ] Approve Emerald Valley's geographic/climatic inspiration and coherent architectural language.
+- [ ] Approve residential density, neighbourhood boundaries and housing distribution.
+- [ ] Author and approve named household/home assignments and the resident roster.
+- [ ] Decide interior access tiers, Cassidy's precise home placement and learner plot locations/counts.
+- [ ] Reconcile housing with the final street, service, ecology and coordinate map.
+- [ ] Review and approve the complete residential masterplan before visual reference production or implementation.
+
+Specification: [Emerald Valley — Complete Residential and Housing Masterplan](EMERALD_VALLEY_RESIDENTIAL_AND_HOUSING_MASTERPLAN.md).
