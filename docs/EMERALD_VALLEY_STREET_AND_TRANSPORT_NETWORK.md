@@ -264,3 +264,7 @@ The coastal route must reconcile with the harbour approach, station/transport qu
 ## Dedicated village-to-coast route specification
 
 The [Emerald Valley Coastal Region and Beach Masterplan](EMERALD_VALLEY_COASTAL_REGION_AND_BEACH_MASTERPLAN.md) defines the coastal arrival/transition and route requirements. Reconcile its route with the village street network, countryside paths, station and harbour approaches, accessibility alternatives and restricted operational areas. Exact distance, transport mode and coordinates remain open.
+
+## Integrated district and coastal route baseline
+
+Use the normalized district anchors and route hierarchy in [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md). The working route system connects all five neighbourhoods, station, harbour, countryside transition, beach and coastal viewpoint. The beach is reached by a public countryside/coastal approach and does not require passage through restricted harbour operations. Detailed route curves, gradients, crossings and accessible alternatives remain to be authored against terrain.
