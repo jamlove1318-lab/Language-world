@@ -247,3 +247,7 @@ The coastal region is ready for product-owner review when:
 - Exact coastline, coordinates, species, facilities and production decisions remain open until reviewed.
 
 **This is a coastal-region planning specification only. It does not authorize production or implementation.**
+
+## Integrated geographic baseline
+
+The [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) adopts a sheltered sea bay on the outer coastal edge of a temperate valley, with the public beach beyond the built village and separate from the working harbour. The freshwater stream descends from the northern highlands through Brookside and the river corridor, widens into the lower estuary/harbour and opens to the sea. Use the integrated normalized district anchors as the current relative placement baseline. Fine coastline geometry, tidal detail, species and safe-access boundaries remain detailed authoring/validation work.
