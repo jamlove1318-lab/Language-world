@@ -147,3 +147,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Canonical Place Dossiers, Volume 3](docs/EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_3.md) — detailed working dossiers for the bakery, general shop and community room / public notice point, with open dependencies and acceptance checks.
+
+
+- [Emerald Valley — Canonical Place Dossiers, Volume 4](docs/EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_4.md) — Garden and Culture Quarter working dossiers: residential garden lanes, orchard, nursery, sanctuary, museum/archive, theatre, creative studio and makers' workshop.
