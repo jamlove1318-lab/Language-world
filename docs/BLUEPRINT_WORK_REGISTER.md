@@ -798,3 +798,18 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Complete visual, voice, animation, accessibility and Android feasibility dossiers after cast approval.
 
 **Specification:** [Core Resident Identity and Character Concept Dossiers](EMERALD_VALLEY_CORE_RESIDENT_IDENTITY_AND_CHARACTER_CONCEPT_DOSSIERS.md). These are differentiated concepts, not canonical biographies or production-ready character specifications. Cassidy remains separately governed by her existing bible.
+
+
+## Proposed resident relationship network and story arcs
+
+- [x] Draft a sparse candidate relationship graph across the ten proposed core-resident IDs.
+- [x] Define overlapping social-circle candidates without forcing a single clique or universal social hub.
+- [x] Separate work familiarity, acquaintance, collaboration, friendship and household relationships.
+- [x] Define relationship-state provenance, privacy permissions, reciprocity and canon/version requirements.
+- [x] Add everyday, medium and long story-arc patterns with optional participation and absence-safe continuity.
+- [ ] Review and approve/revise/reject candidate relationship edges and social-circle membership.
+- [ ] Author canonical relationship histories, household ties and any conflict/repair arcs with explicit provenance.
+- [ ] Validate all social scenes against resident schedules, routes, access rules and event capacity.
+- [ ] Test AI dialogue against relationship knowledge/privacy boundaries and missed-event recovery.
+
+**Specification:** [Proposed Resident Relationship Network and Story Arcs](EMERALD_VALLEY_PROPOSED_RESIDENT_RELATIONSHIP_NETWORK_AND_STORY_ARCS.md). All edges and circles are proposals; no friendship, family tie, romance, conflict history or shared memory is canonized.
