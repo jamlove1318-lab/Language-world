@@ -118,3 +118,5 @@ The product direction also includes a fixed but varied learning progression (cha
 - [Emerald Valley — Complete Place and Landmark Masterplan](docs/EMERALD_VALLEY_COMPLETE_PLACE_AND_LANDMARK_MASTERPLAN.md) — neighbourhood-aware candidate portfolio for anchor places, local services, public spaces, nature destinations, transport gateways, special discoveries, resident use, access tiers and repeat visits.
 
 - [Emerald Valley — Place Activity and Interaction Blueprint](docs/EMERALD_VALLEY_PLACE_ACTIVITY_AND_INTERACTION_BLUEPRINT.md) — defines operational, social, learner, language, leisure and repeat-visit activity at candidate places throughout the village.
+
+- [Emerald Valley — Resident Roster and Household Masterplan](docs/EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md) — defines the resident tiers, household model, candidate role coverage, neighbourhood distribution, social graph, independent daily lives and character authoring gates.
