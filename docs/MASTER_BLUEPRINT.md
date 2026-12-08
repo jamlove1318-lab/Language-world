@@ -857,3 +857,8 @@ Three additional candidate institutions have been added to Emerald Valley withou
 The [Canonical Place Register](EMERALD_VALLEY_CANONICAL_PLACE_REGISTER.md), [Relative Coordinate Atlas and Route Network](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md), [Resident/Place/Household Assignment Register](EMERALD_VALLEY_RESIDENT_PLACE_AND_HOUSEHOLD_ASSIGNMENT_REGISTER.md), [Route Segment and Access-Class Register](EMERALD_VALLEY_ROUTE_SEGMENT_AND_ACCESS_CLASS_REGISTER.md) and integration/activity specifications include matching supplemental entries. The working planning catalogue is now 53 candidate PLA anchors, 16 GEO macro-landscape anchors and 20 proposed RTE corridors.
 
 These are additive scope decisions. The original 50-place baseline, five neighbourhoods, coastal geography, Cassidy's separate home, learner plots, core cast proposals, learning architecture and outstanding Emerald Valley completion gates remain intact. The new institutions do not gate essential learning and are not implementation-approved.
+
+
+## 75. Emerald Valley expanded 53-place integration crosswalk
+
+The [53 Place / 16 Landscape / 20 Route Integration Reconciliation](EMERALD_VALLEY_53_PLACE_16_LANDSCAPE_20_ROUTE_INTEGRATION_RECONCILIATION.md) consolidates the original 50-place baseline with the Community School (PLA-051), General Hospital (PLA-052) and Mall (PLA-053), and adds RTE-18–RTE-20. It provides the expanded first-pass place/landscape/route traceability needed to continue the Emerald Valley completion audit. It is not engineering, safeguarding, clinical, accessibility or production approval.
