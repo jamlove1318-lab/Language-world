@@ -185,7 +185,7 @@ If two residents are difficult to distinguish in several dimensions, revise thei
 
 ### 10.1 Product rule
 
-Every eligible core resident has:
+Every core recurring resident has:
 - An authored default/canonical display name.
 - A stable, non-user-editable resident ID.
 - A learner-specific custom display name, initially unset.
@@ -229,7 +229,7 @@ Voice playback may not be able to pronounce arbitrary custom names reliably. The
 Custom names are personal learner settings, scoped to the learner's own profile/save. They must not leak into other learners' profiles on shared devices. Sync, backup, reset and account deletion behaviour must follow the persistence and privacy specification. Names must not be used as hidden identity or authentication data.
 
 ### 10.6 Scope
-The initial product rule proposed here applies to **core recurring residents**. Supporting residents, visitors, ambient people and Cassidy are not automatically renameable. Expanding eligibility is an open product decision.
+The product rule applies by default to **all core recurring residents**. Supporting residents, occasional visitors and ambient people are outside the initial rename feature. Cassidy remains separately governed by her own character bible and is not renamed through this resident-name setting.
 
 ## 11. Learner-selected core resident place assignments
 
@@ -252,9 +252,11 @@ Cassidy remains fixed under her separate character bible. Story-critical charact
 Every selectable slot must define:
 - Stable place ID and slot ID.
 - Place purpose and public/private access classification.
-- Slot type (for example: host, regular, activity companion, community presence or optional story contact).
+- Slot type (for example: social presence, optional companion, regular visitor, activity partner, host, specialist or operational staff).
 - Eligible resident IDs or compatibility rules.
 - Required skills/knowledge, if any.
+
+**Default freedom rule:** A general social-presence or optional-companion slot should allow the learner to choose any core resident, unless a specific authored conflict makes that pairing impossible. This is the main personalization experience: the learner can decide which familiar core characters they want to see at which places. The character may visit, spend time or accompany the learner without changing their canonical occupation. Do not impose specialist-job compatibility on a purely social slot.
 - Schedule and availability constraints.
 - Whether the assignment is primary, shared or time-windowed.
 - Whether it can appear in core curriculum scenes.
@@ -267,15 +269,19 @@ Only slots explicitly marked learner-selectable appear in the learner's customiz
 
 ### 11.4 Compatibility and coherence
 
-A resident may be assigned only where the authored character profile supports the place and role. Compatibility must consider:
-- The resident's established occupation, skills and interests.
-- Their home/work relationships and travel feasibility.
+Compatibility depends on the slot type:
+- **Social-presence / optional-companion slots:** default to the full core-resident pool. The learner can choose whichever core character they want to see at that place. The character's presence is a visit, social choice or optional activity pairing—not a new job.
+- **Specialist / operational slots:** remain fixed or accept only residents whose authored skills and knowledge genuinely support the role. A learner cannot turn a character into a doctor, librarian, station operator, harbour master or other specialist by selecting them.
+- **Story-critical / curriculum slots:** remain fixed where authored continuity requires a specific character.
+
+All slot types must still respect:
+- The resident's home/work relationships and feasible travel.
 - Place access, privacy and safety boundaries.
 - Their schedule and existing commitments.
 - Story and curriculum continuity.
-- Whether the role would imply expertise or authority the resident does not have.
+- Simultaneous-location conflicts.
 
-A resident should not become a doctor, librarian, station operator or harbour master merely because the learner selects them for a location. The assignment changes who is present in a supported slot, not their canonical profession. Where a slot represents a general community presence or optional companion rather than a job, broader compatibility may be appropriate.
+Where a general social slot has a scheduling conflict, the system should offer a later time, another eligible slot or a clear unavailable state—not silently change the resident's canonical life.
 
 ### 11.5 Assignment cardinality
 
@@ -355,12 +361,12 @@ Residents may enjoy the coast for different reasons—work, recreation, walking,
 ## 15. Open decisions
 
 - Final number and identities of core residents.
-- Which core residents are eligible for custom display names, if any exceptions are required.
+- Any rare, explicitly justified exception to the default that all core residents can receive learner-customized display names.
 - Final character names, pronunciation and localization.
 - Final resident visual designs, age bands, voice casting and animation budgets.
-- Which places expose learner-selectable resident slots.
+- Which places expose learner-selectable social-presence and optional-companion slots; the default candidate pool is all core residents.
 - Which characters and slots remain fixed for story, service or curriculum reasons.
-- Assignment compatibility rules and maximum simultaneous place associations.
+- Specialist-slot compatibility rules and maximum simultaneous place associations; social slots default to the full core-resident pool.
 - Whether learner-selected placements are part of onboarding or a later village-management surface.
 - Whether custom names are included in voice synthesis or remain text-only.
 - Final geography, climate, cultural direction and exact sea/beach form and position.
