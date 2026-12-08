@@ -592,3 +592,16 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Complete product-owner review and explicit blueprint approval before implementation or asset production.
 
 **Audit:** [Emerald Valley Blueprint Consistency and Completion Audit](EMERALD_VALLEY_BLUEPRINT_CONSISTENCY_AND_COMPLETION_AUDIT.md). This audit confirms documentation consistency at the reviewed scope; it is not a full automated broken-link scan or implementation-readiness certification.
+
+
+## Emerald Valley canonical place register checkpoint
+
+- [x] Import all 50 PLA spatial anchors into a stable-ID place register.
+- [x] Include the 16 GEO macro-landscape anchors as linked environmental/place obligations.
+- [x] Define mandatory place-record fields across identity, spatial geometry, routes, access, depth, occupancy, operations, activities, learning, leisure/story, upgrades, audio/animation, safety/accessibility, production and release.
+- [x] Add place completion gates and resident/route/learning/upgrade reconciliation worksheets.
+- [x] Identify candidate cluster split/merge questions without inventing final place counts.
+- [ ] Resolve all 50 anchors into approved canonical places or documented parent clusters; assign final names, footprints, access/depth and release tiers.
+- [ ] Populate each approved place record with validated resident, activity, schedule, learning, upgrade, environment and production links.
+
+**Register:** [Emerald Valley Canonical Place Register and Place-Authoring Ledger](EMERALD_VALLEY_CANONICAL_PLACE_REGISTER.md). The register indexes all anchors but does not mark them fully authored.
