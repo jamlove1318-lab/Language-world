@@ -353,7 +353,7 @@ The village must be authored as a connected street-and-path network rather than 
 
 Walking is the primary way to inhabit the village. Vehicle and delivery access should complement pedestrian-first public spaces rather than dominate them. Routes need crossings, accessible alternatives, clear landmarks, resident home/work links, service access and safe water/terrain boundaries. Journeys between locations are part of the experience and can contain small discoveries and everyday resident activity without forcing constant interaction.
 
-See [Emerald Valley — Street, Access and Transport Network Plan](EMERALD_VALLEY_STREET_AND_TRANSPORT_NETWORK.md) for the candidate network topology, route hierarchy, nodes, accessibility, vehicle coexistence, resident movement and spatial authoring contracts. Exact geometry and coordinates remain open.
+See [Emerald Valley — Street, Access and Transport Network Plan](EMERALD_VALLEY_STREET_AND_TRANSPORT_NETWORK.md) for the candidate network topology, route hierarchy, nodes, accessibility, vehicle coexistence, resident movement and spatial authoring contracts. Normalized district/place anchors and route corridors are now established in the Relative Coordinate Atlas; detailed terrain geometry and building footprints remain open.
 
 
 ## 21. Building and place catalogue
@@ -371,11 +371,11 @@ See [Emerald Valley — Natural World, Landscape and Ecology Bible](EMERALD_VALL
 
 ## 23. Complete geographic and neighbourhood masterplan
 
-The connected spatial proposal is consolidated in [Emerald Valley — Complete Geographic and Neighbourhood Masterplan](EMERALD_VALLEY_COMPLETE_GEOGRAPHIC_MASTERPLAN.md). It reconciles the valley landform hypothesis, neighbourhood roles and adjacency, street/path network, transport corridors, resident and service distribution, settlement density, nature integration and mobile map requirements. It also records the navigable-water dependency for the ship harbour. The masterplan is provisional; geographic inspiration, watershed, harbour water-body type, neighbourhood boundaries, scale and coordinates remain open.
+The connected spatial proposal is consolidated in [Emerald Valley — Complete Geographic and Neighbourhood Masterplan](EMERALD_VALLEY_COMPLETE_GEOGRAPHIC_MASTERPLAN.md). It reconciles the valley landform hypothesis, neighbourhood roles and adjacency, street/path network, transport corridors, resident and service distribution, settlement density, nature integration and mobile map requirements. It also records the navigable-water dependency for the ship harbour. The masterplan is provisional; the integrated baseline adopts a temperate coastal valley, freshwater-to-estuary-to-sea water system and normalized district anchors; detailed terrain, elevation, neighbourhood edges and building footprints remain subject to review.
 
 ## 24. Residential and housing masterplan
 
-The [Emerald Valley — Complete Residential and Housing Masterplan](EMERALD_VALLEY_RESIDENTIAL_AND_HOUSING_MASTERPLAN.md) develops the residential fabric across the provisional neighbourhoods: housing grain and typologies, household/home records, frontages and public-to-private thresholds, gardens and shared courts, residential route connections, interior access tiers, Cassidy's separate personal home, and learner-owned plots. It preserves a rich, lived-in, human-scale village character and keeps architecture, household assignments, plot counts and coordinates provisional until geography and climate are approved.
+The [Emerald Valley — Complete Residential and Housing Masterplan](EMERALD_VALLEY_RESIDENTIAL_AND_HOUSING_MASTERPLAN.md) develops the residential fabric across the provisional neighbourhoods: housing grain and typologies, household/home records, frontages and public-to-private thresholds, gardens and shared courts, residential route connections, interior access tiers, Cassidy's separate personal home, and learner-owned plots. It preserves a rich, lived-in, human-scale village character and keeps architecture, household assignments and plot counts provisional; use the adopted geographic baseline and coordinate atlas for relative placement while detailed footprints remain to be authored.
 
 ## 25. Integrated neighbourhood composition and everyday life
 
