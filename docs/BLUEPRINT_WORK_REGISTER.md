@@ -778,3 +778,7 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Validate event capacity, schedules, routes, supporting staff, localization and Android performance.
 
 **Specification:** [Weekly, Seasonal Events and Social Network Integration](EMERALD_VALLEY_WEEKLY_SEASONAL_EVENTS_AND_SOCIAL_NETWORK_INTEGRATION.md). This is an integration proposal, not final event canon or approval of the proposed cast.
+
+
+- [x] Cross-check proposed event place anchors against the canonical place register; distinguish riverwalk landing/bridge/estuary viewpoint and public quay/passenger terminal, and preserve restricted/private boundaries.
+- [ ] Validate final event footprints, route geometry, capacity, access implementation and safety; register-level ID matching is not spatial certification.
