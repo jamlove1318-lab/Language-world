@@ -124,7 +124,7 @@ The product direction also includes a fixed but varied learning progression (cha
 ## Emerald Valley character and coastal expansion
 
 - [Emerald Valley — Character Design and Personality Bible](docs/EMERALD_VALLEY_CHARACTER_DESIGN_AND_PERSONALITY_BIBLE.md) — resident visual/personality/voice/animation identity, learner-editable core-resident display names, and compatible learner-selected place assignments.
-- Emerald Valley's surrounding geography also includes a proposed sea-and-beach area beyond the village. See the geographic, natural-world, place and transport specifications; its exact coastline, climate and route remain open.
+- Emerald Valley's working geographic baseline is a temperate coastal valley with northern highlands, a freshwater-to-estuary water system, a navigable harbour and a sheltered sea bay with a public beach beyond the village. See the Complete World Integration Masterplan and Relative Coordinate Atlas; detailed terrain and ecology remain subject to review.
 
 - [Emerald Valley — Coastal Region and Beach Masterplan](docs/EMERALD_VALLEY_COASTAL_REGION_AND_BEACH_MASTERPLAN.md) — the sea-and-beach destination beyond the village, its geographic relationship to the harbour, routes, ecology, activities, safety and open decisions.
 
