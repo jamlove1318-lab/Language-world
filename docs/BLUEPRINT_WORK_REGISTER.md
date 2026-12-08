@@ -467,3 +467,18 @@ Specification: [Emerald Valley — Neighbourhood Composition and Everyday Life P
 - [ ] Review and approve the complete place portfolio before visual production or implementation.
 
 Specification: [Emerald Valley — Complete Place and Landmark Masterplan](EMERALD_VALLEY_COMPLETE_PLACE_AND_LANDMARK_MASTERPLAN.md).
+
+## Emerald Valley place activity and interaction checkpoint
+
+- [x] Define activity layers shared across places: operations, resident social life, learner services, authored experiences, language, ambient exposure, leisure and authorized world change.
+- [x] Author place-specific candidate activity models for the square, café, market, bakery, library, workshop, repair service, garden/orchard, civic/community spaces, culture venue, museum/gallery, recreation, station, harbour, streets/courtyards and nature places.
+- [x] Specify service states, learner participation, language support, repeat-visit variation and graceful exits.
+- [x] Preserve resident feasibility, privacy, canon and domain-authority boundaries for AI conversations and world state.
+- [x] Define QA for absence, closure, interruption, repetition, privacy, accessibility and no-lesson states.
+- [ ] Approve first-release place portfolio and activity scope.
+- [ ] Assign approved residents, jobs, shifts, household links and service coverage.
+- [ ] Author final service data, schedules, events, inventories and place-specific content.
+- [ ] Map activity records to the approved core curriculum and evidence model.
+- [ ] Review and approve activity content before production or implementation.
+
+Specification: [Emerald Valley — Place Activity and Interaction Blueprint](EMERALD_VALLEY_PLACE_ACTIVITY_AND_INTERACTION_BLUEPRINT.md).
