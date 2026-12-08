@@ -121,6 +121,10 @@ The product direction also includes a fixed but varied learning progression (cha
 
 - [Emerald Valley — Resident Roster and Household Masterplan](docs/EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md) — defines the resident tiers, household model, candidate role coverage, neighbourhood distribution, social graph, independent daily lives and character authoring gates.
 
+## Emerald Valley living world operations
+
+- [Living Calendar and Place Operations Masterplan](docs/EMERALD_VALLEY_LIVING_CALENDAR_AND_PLACE_OPERATIONS_MASTERPLAN.md) — day, week, season, events, resident routines, venue operations, coastal rhythm and re-entry rules.
+
 ## Emerald Valley character and coastal expansion
 
 - [Emerald Valley — Character Design and Personality Bible](docs/EMERALD_VALLEY_CHARACTER_DESIGN_AND_PERSONALITY_BIBLE.md) — resident visual/personality/voice/animation identity, learner-editable core-resident display names, and compatible learner-selected place assignments.
