@@ -291,3 +291,7 @@ The village's overall visual direction is governed by [Emerald Valley — Villag
 ## 20. Resident-to-place coverage and everyday life
 
 The community bible defines resident identity, relationships, autonomy and simulation principles. The operational coverage of households, home/work/social place relationships, service staffing, neighbourhood presence, routine bands, movement and bounded off-screen life is specified in [Emerald Valley — Resident-to-Place Coverage and Everyday Life Plan](EMERALD_VALLEY_RESIDENT_TO_PLACE_COVERAGE_PLAN.md). That plan is a framework only: it does not finalize the cast, population, household histories or schedules.
+
+## 21. Residential and household place framework
+
+The [Emerald Valley — Complete Residential and Housing Masterplan](EMERALD_VALLEY_RESIDENTIAL_AND_HOUSING_MASTERPLAN.md) defines the residential typologies, household-to-home records, neighbourhood housing distribution, public/semi-private/private thresholds, shared courts and gardens, home access tiers, resident privacy, and the distinction between resident homes, Cassidy's personal home and learner-owned property. It does not finalize named households, family relationships, home assignments or resident counts; those require authored character and community approval.
