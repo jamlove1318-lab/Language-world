@@ -274,3 +274,28 @@ The original 50-anchor register is preserved. The following three candidate entr
 - All three require place-specific learning/leisure classification, accessibility, audio/animation, Android depth/LOD, upgrade boundaries and release disposition.
 
 **Expanded register count:** 53 candidate PLA anchors. The original 50 remain intact; the 16 GEO landscape anchors are unchanged. This supplemental entry does not imply all 53 are approved or production-ready.
+
+
+## 10. Supplemental scenic relaxation entries — PLA-054–055
+
+Two additional candidate places extend the working register to **55 PLA anchors**. They are intentionally leisure-only destinations, not learning venues.
+
+| Stable anchor ID | Current atlas label | Relative anchor | District / area | Atlas access target | Place family | Required experience coverage | Depth target | Register state |
+|---|---|---:|---|---|---|---|---|---|
+| PLA-054 | Highridge Valley Overlook | (500, 105) | Northern highland ridge / GEO-01 | Public scenic trail and safe lookout; accessible alternative to be evaluated | Natural scenic rest destination | Valley panorama, seating, quiet ambience, safe return, optional companion | B | Dossier drafted — Volume 8 |
+| PLA-055 | Ocean Crown Overlook | (900, 735) | Eastern coastal shoulder / GEO-16 | Public coastal upland route and safe ocean-facing lookout | Natural scenic rest destination | Ocean horizon, seating, wind/surf ambience, safe return, optional companion | B | Dossier drafted — Volume 8 |
+
+### 10.1 Identity and experience boundaries
+- PLA-054 is an inward-facing elevated view across the village, river corridor, gardens and distant highlands.
+- PLA-055 is an outward-facing ocean panorama from an elevated coastal shoulder.
+- PLA-055 is distinct from PLA-049 Headland Viewpoint: the latter remains a trail-facing viewpoint/route landmark; PLA-055 is a dedicated quiet rest destination with its own seating and camera anchors.
+- PLA-054 and PLA-055 are not the beach, harbour, public quay or ship terminal. The beach remains shoreline recreation; the harbour remains a working/passenger waterfront with cargo restrictions.
+- Neither viewpoint contains a learning objective, quiz, vocabulary prompt, assessment, reward, chore, attendance requirement or progression gate.
+- Learners can visit alone. They may invite Cassidy or any eligible resident; invitation acceptance is voluntary and schedule-/route-aware. No penalty or guilt follows refusal or unavailability.
+
+### 10.2 Required integration links
+- PLA-054 requires a validated RTE-21 trail approach, safe return route, terrain/edge review, seating/camera anchors, viewshed protection and optional lower/accessible alternative.
+- PLA-055 requires a validated RTE-22 coastal upland approach, safe weather/edge controls, ocean-facing viewshed, seating/camera anchors and strict separation from harbour operations and beach access.
+- Both require non-learning leisure classification, sensory controls, resident autonomy, Android LOD, collision, animation/audio and maintenance/closure states.
+
+**Expanded register count:** 55 candidate PLA anchors; original 16 GEO anchors unchanged. No claim of final terrain, accessibility or production readiness is made.
