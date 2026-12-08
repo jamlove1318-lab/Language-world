@@ -685,3 +685,18 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Obtain product-owner review and approval before implementation planning; no implementation or asset production is authorized by dossier coverage alone.
 
 **Specification:** [Emerald Valley — Canonical Place Dossiers, Volume 6](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_6.md). All 50 anchors have first-pass working dossiers, not final approval or production certification.
+
+
+## Emerald Valley integration reconciliation — first-pass traceability
+
+- [x] Create a 50-PLA to 16-GEO crosswalk using stable IDs and the relative coordinate atlas.
+- [x] Cross-reference all 17 RTE route corridors and record place-level dependencies.
+- [x] Record cross-domain gates for terrain/hydrology, routes/access, residents/schedules, operations/service truth, learning/leisure, ecology/safety, upgrades/ownership and Android production.
+- [x] Record 14 integration contradiction/risk classes and evidence required for resolution.
+- [ ] Validate all route segments against terrain, access classes, restricted boundaries and accessible alternatives.
+- [ ] Reconcile all residents, households, workplaces, schedules and travel times.
+- [ ] Finalize the coherent climate/ecology and hydrology model with reviewed species and safety boundaries.
+- [ ] Reconcile place operations, service truth, learning coverage, upgrades, ownership and release selection.
+- [ ] Obtain product-owner review and explicit approval before implementation planning.
+
+**Crosswalk:** [50 Place / 16 Landscape Integration Reconciliation Register](EMERALD_VALLEY_50_PLACE_16_LANDSCAPE_INTEGRATION_RECONCILIATION.md). This is traceability, not technical validation or approval.
