@@ -246,7 +246,7 @@ These are not optional administrative documents. They are the evidence that the 
 
 ---
 
-**Completion status:** 50 spatial anchors have been indexed and first-pass classified. None is declared fully authored by this register alone. Emerald Valley remains the active world until every linked register, approval and validation gate is closed.
+**Completion status:** 53 candidate spatial anchors (the original 50 plus PLA-051–053) have been indexed and first-pass classified. None is declared fully authored by this register alone. Emerald Valley remains the active world until every linked register, approval and validation gate is closed.
 
 
 ## 9. Supplemental canonical place entries — PLA-051–053
