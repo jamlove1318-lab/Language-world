@@ -159,3 +159,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [50 Place / 16 Landscape Integration Reconciliation Register](docs/EMERALD_VALLEY_50_PLACE_16_LANDSCAPE_INTEGRATION_RECONCILIATION.md) — crosswalk for all 50 place anchors, 16 landscape anchors and 17 route corridors, with open risks and approval gates.
+
+
+- [Emerald Valley — Route Segment and Access-Class Register](docs/EMERALD_VALLEY_ROUTE_SEGMENT_AND_ACCESS_CLASS_REGISTER.md) — first-pass segmentation and public/private/staff/restricted/passenger/habitat movement rules for all 17 route corridors, with explicit unresolved geometry and access issues.
