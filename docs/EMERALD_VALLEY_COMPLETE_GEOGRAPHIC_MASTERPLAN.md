@@ -336,3 +336,7 @@ The geographic masterplan is ready for owner review when:
 - [UX and Accessibility](UX_AND_ACCESSIBILITY_SPEC.md)
 
 **This masterplan is a proposal, not final canon. No exact coordinates, final climate, final species roster, asset production, engine choice or implementation is approved.**
+
+## 17. Neighbourhood composition and everyday life
+
+The geographic masterplan defines the provisional spatial relationships; the [Emerald Valley — Neighbourhood Composition and Everyday Life Plan](EMERALD_VALLEY_NEIGHBOURHOOD_COMPOSITION_AND_LIFE_PLAN.md) develops what makes each candidate neighbourhood feel inhabited. It integrates housing, places/services, resident distribution, everyday activity, routes, nature, atmosphere and language-learning opportunities while retaining a single connected village. It is a composition framework, not a coordinate map or final content roster.
