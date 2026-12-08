@@ -578,3 +578,14 @@ The complete place portfolio must include a sea-and-beach destination outside th
 ## Integrated world-level place coverage baseline
 
 The [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) consolidates the whole-village place portfolio and adds the coast/beach as a full outer-world destination. Use its place families and access-depth tiers when reconciling this candidate catalogue. The integrated portfolio is the coverage baseline; exact building counts, footprints, interiors, named businesses and first-release depth remain content-authoring decisions.
+
+
+## 22. Supplemental institutions — education, healthcare and retail
+
+Three additional candidate anchors extend the original 50-place baseline to 53 without removing or demoting existing locations:
+
+- **PLA-051 Community School:** an actual school with classrooms, reception, assembly/multipurpose space, supervised outdoor activity and safeguarding boundaries. It remains distinct from the public library.
+- **PLA-052 General Hospital:** a community general hospital with a subject-matter-reviewed service scope, public reception/outpatient functions, controlled clinical spaces and separate ambulance access. It is not a clinic reskin or a medical game.
+- **PLA-053 Mall:** a genuine indoor shopping mall with atrium, tenant variety, food court, amenities and separate service/loading circulation. It complements rather than replaces the market and general shop.
+
+Their candidate locations and routes are recorded in the [Relative Coordinate Atlas](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md); detailed spatial/operational dossiers are in [Volume 7](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_7.md). These are additions to the same connected Emerald Valley, not a new district/world or a change in project goal. All three require resident/service, access, environmental, calendar, cultural/architectural, accessibility and Android review. No essential learning is gated behind attendance, illness, shopping or spending.
