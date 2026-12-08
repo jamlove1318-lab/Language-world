@@ -397,3 +397,7 @@ This is a working blueprint specification. It does not authorize engine selectio
 Place selection must be validated against the community's household, occupation, service, routine and movement coverage. A place is not fully designed merely because it has an exterior, interior or interaction. Review who legitimately lives, works, visits or gathers there, how the place connects to other neighbourhoods, what happens across daily/weekly rhythms and what information remains private.
 
 See [Emerald Valley — Resident-to-Place Coverage and Everyday Life Plan](EMERALD_VALLEY_RESIDENT_TO_PLACE_COVERAGE_PLAN.md) for population tiers, neighbourhood coverage, resident-place relationship types, service/workforce coverage, social graph, schedules, route feasibility, AI knowledge boundaries and review worksheets. Named residents and assignments remain open until character development and approval.
+
+## 16. Residential and housing masterplan
+
+Residential places require deeper treatment than a generic building entry. The [Emerald Valley — Complete Residential and Housing Masterplan](EMERALD_VALLEY_RESIDENTIAL_AND_HOUSING_MASTERPLAN.md) specifies housing typologies, household/place identity, frontages, private and shared outdoor spaces, interior access tiers, resident privacy, Cassidy's separate home, learner-owned plot rules and residential upgrade boundaries. Use it alongside this catalogue when assigning residential places and validating neighbourhood coverage. Exact counts, household assignments, architecture and coordinates remain open.
