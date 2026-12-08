@@ -574,3 +574,7 @@ The [Emerald Valley — Place Activity and Interaction Blueprint](EMERALD_VALLEY
 ## Coastal destination addition
 
 The complete place portfolio must include a sea-and-beach destination outside the built village, as part of Emerald Valley's surrounding explorable landscape. Its purpose includes free exploration, relaxation, coastal nature observation, resident leisure and optional stories/activities. It is separate from the harbour's working docks and ship boarding operations, even if the final geography places them around one larger coastal water body. Exact coastline, facilities, route, ecological content and interaction depth remain open pending geographic and climate approval.
+
+## Integrated world-level place coverage baseline
+
+The [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) consolidates the whole-village place portfolio and adds the coast/beach as a full outer-world destination. Use its place families and access-depth tiers when reconciling this candidate catalogue. The integrated portfolio is the coverage baseline; exact building counts, footprints, interiors, named businesses and first-release depth remain content-authoring decisions.
