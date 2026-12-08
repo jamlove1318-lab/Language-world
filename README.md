@@ -156,3 +156,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Canonical Place Dossiers, Volume 6](docs/EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_6.md) — final coastal working dossiers; completes first-pass dossier coverage for all 50 canonical place anchors.
+
+
+- [50 Place / 16 Landscape Integration Reconciliation Register](docs/EMERALD_VALLEY_50_PLACE_16_LANDSCAPE_INTEGRATION_RECONCILIATION.md) — crosswalk for all 50 place anchors, 16 landscape anchors and 17 route corridors, with open risks and approval gates.
