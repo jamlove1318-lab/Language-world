@@ -337,3 +337,23 @@ Three new place anchors require three additional route corridors. These are conc
 - Do not claim an accessible or emergency-ready route until geometry and safety review is complete.
 
 **Expanded route proposal:** 20 corridors (the original 17 plus RTE-18–20). The original eight route issues remain open; these additions do not resolve them.
+
+
+## 12. Supplemental scenic route proposals — RTE-21–RTE-22
+
+Two additional public scenic routes serve the new relaxation destinations. Both are conceptual proposals; no route is surveyed, engineered or certified.
+
+| Route | Segment proposal | From → to | Proposed access class | Key controls |
+|---|---|---|---|---|
+| RTE-21 | RTE-21-S01 | Highland Edge trail network → PLA-054 Highridge Valley Overlook | Public managed trail; grade/difficulty labelled | Safe edge/setback, weather closure, clear return route, rest points and lower/accessible alternative if feasible |
+| RTE-22 | RTE-22-S01 | Coastal approach/headland trail network → PLA-055 Ocean Crown Overlook | Public managed coastal trail; controlled lookout | Wind/weather exposure, edge protection, habitat limits, safe return and no harbour cargo access |
+
+### 12.1 Scenic route rules
+- Neither route may be represented as universally accessible until slope, surface, turning space, rest intervals and destination access are validated.
+- Where the upper trail is not accessible, evaluate a lower scenic rest point with a comparable view; do not label an inaccessible route accessible.
+- No cliff climbing, unsafe shortcuts, water entry or route through restricted harbour operations.
+- Weather closure must preserve a safe return path and offer a clear alternative destination where available.
+- Seat/view anchors, companion positions and camera framing must not obstruct route clearance.
+- These routes lead to leisure destinations only; they do not carry learning or progression obligations.
+
+**Expanded route proposal:** 22 corridors (original 17 + school/hospital/mall RTE-18–20 + scenic RTE-21–22). Existing route contradictions remain open.
