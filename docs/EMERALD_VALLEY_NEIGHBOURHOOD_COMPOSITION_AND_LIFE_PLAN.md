@@ -428,3 +428,7 @@ The [Emerald Valley — Complete Place and Landmark Masterplan](EMERALD_VALLEY_C
 ## 24. Resident roster and household distribution
 
 The [Emerald Valley — Resident Roster and Household Masterplan](EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md) provides the population tiers, household model, candidate role coverage and neighbourhood assignment rules needed to populate this composition plan. The neighbourhoods remain provisional, and resident allocation must follow approved roster and household records rather than visual quotas.
+
+## Integrated whole-world composition baseline
+
+Use the [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) as the cross-neighbourhood reference for normalized district anchors, route hierarchy, countryside transition, estuary/harbour and the beach beyond the village. The five neighbourhoods remain connected identities rather than isolated themed zones. Detailed household, place and schedule assignments must be checked against that integrated spatial baseline.
