@@ -401,3 +401,7 @@ See [Emerald Valley — Resident-to-Place Coverage and Everyday Life Plan](EMERA
 ## 16. Residential and housing masterplan
 
 Residential places require deeper treatment than a generic building entry. The [Emerald Valley — Complete Residential and Housing Masterplan](EMERALD_VALLEY_RESIDENTIAL_AND_HOUSING_MASTERPLAN.md) specifies housing typologies, household/place identity, frontages, private and shared outdoor spaces, interior access tiers, resident privacy, Cassidy's separate home, learner-owned plot rules and residential upgrade boundaries. Use it alongside this catalogue when assigning residential places and validating neighbourhood coverage. Exact counts, household assignments, architecture and coordinates remain open.
+
+## 17. Integrated neighbourhood composition
+
+Use the [Emerald Valley — Neighbourhood Composition and Everyday Life Plan](EMERALD_VALLEY_NEIGHBOURHOOD_COMPOSITION_AND_LIFE_PLAN.md) when assigning catalogue places to neighbourhoods. It explains how homes, services, civic/cultural places, working spaces, transport, recreation and nature should relate to residents, routes and everyday rhythms across the whole village. It deliberately avoids duplicating every service in every neighbourhood or treating a neighbourhood as a list of destination buildings.
