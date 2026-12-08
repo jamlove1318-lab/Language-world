@@ -848,3 +848,12 @@ The [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERA
 ## 73. Emerald Valley relative coordinate atlas
 
 The [Emerald Valley — Relative Coordinate Atlas and Route Network](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md) translates the integrated world baseline into normalized 0–1000 planning anchors for the landscape, neighbourhoods, places and routes. It defines the north-west origin, east/south axis direction, macro landform, place-cluster anchors, route corridors, waterway logic, relative elevation bands, sightlines, accessibility and coordinate change control. These are stable planning references, not engine units or surveyed building footprints.
+
+
+## 74. Emerald Valley school, hospital and mall additions
+
+Three additional candidate institutions have been added to Emerald Valley without changing the project's priority or starting another world: PLA-051 Community School, PLA-052 General Hospital and PLA-053 Mall. Their dedicated [Canonical Place Dossiers, Volume 7](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_7.md) define their identity, spatial composition, operating states, people/role obligations, activities, learning boundaries, privacy/safeguarding, access and acceptance checks.
+
+The [Canonical Place Register](EMERALD_VALLEY_CANONICAL_PLACE_REGISTER.md), [Relative Coordinate Atlas and Route Network](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md), [Resident/Place/Household Assignment Register](EMERALD_VALLEY_RESIDENT_PLACE_AND_HOUSEHOLD_ASSIGNMENT_REGISTER.md), [Route Segment and Access-Class Register](EMERALD_VALLEY_ROUTE_SEGMENT_AND_ACCESS_CLASS_REGISTER.md) and integration/activity specifications include matching supplemental entries. The working planning catalogue is now 53 candidate PLA anchors, 16 GEO macro-landscape anchors and 20 proposed RTE corridors.
+
+These are additive scope decisions. The original 50-place baseline, five neighbourhoods, coastal geography, Cassidy's separate home, learner plots, core cast proposals, learning architecture and outstanding Emerald Valley completion gates remain intact. The new institutions do not gate essential learning and are not implementation-approved.
