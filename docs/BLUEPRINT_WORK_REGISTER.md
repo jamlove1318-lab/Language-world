@@ -559,3 +559,14 @@ Specification: [Emerald Valley — Coastal Region and Beach Masterplan](EMERALD_
 - [ ] Present the complete Emerald Valley blueprint for product-owner approval before any implementation or production.
 
 Integrated baseline: [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md).
+
+## Emerald Valley relative coordinate atlas checkpoint
+
+- [x] Establish a normalized 0–1000 planning coordinate convention.
+- [x] Assign relative anchors to the macro landscape, five neighbourhoods, civic/cultural places, residential pockets, transport, harbour, beach and coastal viewpoints.
+- [x] Define connected route corridors and waypoint sequences.
+- [x] Reconcile the freshwater stream, village river, lower estuary, harbour basin and sea bay.
+- [x] Define elevation bands, sightline checks, accessibility and collision requirements.
+- [ ] Refine building footprints, terrain/elevation geometry, path curves and detailed local maps during approved production planning.
+
+Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md).
