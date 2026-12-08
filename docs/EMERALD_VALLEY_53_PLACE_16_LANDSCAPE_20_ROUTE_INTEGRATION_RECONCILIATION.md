@@ -88,7 +88,8 @@ The original 50 place IDs and 17 route IDs remain unchanged. The three new insti
 | PLA-047 | Quiet shoreline | GEO-15 | RTE-15 | Habitat/erosion, low-impact access and no unsupported water-use claims | undefined |
 | PLA-048 | Coastal nature area | GEO-15; GEO-16 | RTE-16 | Protected habitat, species truth and seasonal access | undefined |
 | PLA-049 | Headland viewpoint | GEO-16 | RTE-16 | Geotechnical/edge safety, viewshed and route grade | undefined |
-| PLA-050 | Coastal rest/shelter point | GEO-14; GEO-15 | RTE-14; RTE-15 | Safe siting, truthful facilities and maintenance ownership | undefined || PLA-051 | Emerald Valley Community School | GEO-09; GEO-08 | RTE-18; RTE-07 | School safeguarding, public/student/staff boundaries, calendar and safe arrival/departure |
+| PLA-050 | Coastal rest/shelter point | GEO-14; GEO-15 | RTE-14; RTE-15 | Safe siting, truthful facilities and maintenance ownership | undefined |
+| PLA-051 | Emerald Valley Community School | GEO-09; GEO-08 | RTE-18; RTE-07 | School safeguarding, public/student/staff boundaries, calendar and safe arrival/departure |
 | PLA-052 | Emerald Valley General Hospital | GEO-08; GEO-11 | RTE-19; RTE-11; RTE-09 | Clinical privacy, emergency vehicle approach, drainage/flood siting and reviewed service scope |
 | PLA-053 | Emerald Valley Mall | GEO-08; GEO-09 | RTE-20; RTE-07; RTE-11 | Tenant operations, public capacity, accessible circulation and separate loading/waste access |
 
