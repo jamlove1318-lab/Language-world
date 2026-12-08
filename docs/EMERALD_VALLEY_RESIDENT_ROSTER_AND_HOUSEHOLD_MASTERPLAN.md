@@ -659,3 +659,16 @@ The resident roster and household plan is ready for approval when:
 ---
 
 This document defines a roster and household planning method, not a final cast. It does not approve names, biographies, exact population, family assignments, schedules, coordinates, models, voice, rigs, animation, implementation or production. Those require separate review and explicit approval.
+
+## 20. Learner-controlled core resident names and place assignments
+
+The [Emerald Valley Character Design and Personality Bible](EMERALD_VALLEY_CHARACTER_DESIGN_AND_PERSONALITY_BIBLE.md) adds learner-level personalization without changing canonical resident identity.
+
+- Core residents have stable resident IDs and authored/default names. Eligible residents may have a learner-specific custom display name, editable later and resettable to default.
+- A custom name changes supported learner-facing labels only. It does not change biography, household, relationships, occupation, knowledge, voice identity, authored story facts or another learner's profile.
+- The learner may choose residents for explicitly marked, compatible place slots. Fixed canon assignments, Cassidy, story-critical roles and mandatory curriculum scenes remain protected.
+- A placement changes presence in an eligible slot, not a resident's profession, skills, home, relationships or history.
+- Schedules, travel feasibility, privacy, role compatibility and simultaneous-placement constraints remain authoritative.
+- Supporting residents, visitors and ambient people are not automatically renameable or freely assignable.
+
+The final eligible core roster, name-editing scope, selectable slots and defaults remain open until the complete place and resident portfolio is reconciled.
