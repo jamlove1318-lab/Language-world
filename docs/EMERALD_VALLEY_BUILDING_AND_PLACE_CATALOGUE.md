@@ -405,3 +405,7 @@ Residential places require deeper treatment than a generic building entry. The [
 ## 17. Integrated neighbourhood composition
 
 Use the [Emerald Valley — Neighbourhood Composition and Everyday Life Plan](EMERALD_VALLEY_NEIGHBOURHOOD_COMPOSITION_AND_LIFE_PLAN.md) when assigning catalogue places to neighbourhoods. It explains how homes, services, civic/cultural places, working spaces, transport, recreation and nature should relate to residents, routes and everyday rhythms across the whole village. It deliberately avoids duplicating every service in every neighbourhood or treating a neighbourhood as a list of destination buildings.
+
+## 18. Complete place and landmark portfolio
+
+The [Emerald Valley — Complete Place and Landmark Masterplan](EMERALD_VALLEY_COMPLETE_PLACE_AND_LANDMARK_MASTERPLAN.md) develops this catalogue into a neighbourhood-aware candidate portfolio. Use it to evaluate village-wide anchors, local services, public spaces, nature destinations, transport/logistics places and special discoveries; it explains their purpose, resident use, learning/leisure possibilities, access depth and repeat-visit requirements. This catalogue remains the canonical place-record contract; the masterplan does not lock final counts, names, coordinates or release scope.
