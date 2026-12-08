@@ -536,3 +536,8 @@ Emerald Valley's blueprint is considered structurally complete when:
 ## 22. Relative coordinate atlas
 
 Detailed normalized anchors and route corridors are listed in the [Emerald Valley — Relative Coordinate Atlas and Route Network](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md). Use that atlas for consistent district/place references and the 0–1000 map plane. The coordinate atlas supplements this integrated world plan; it does not replace the geographic, place, street, ecology or resident domain specifications.
+
+
+## Living calendar and place operations
+
+The day/week/season/event operating model, place-state profiles, resident schedule constraints, coastal operations, and re-entry/offline continuity rules are specified in the [Emerald Valley Living Calendar and Place Operations Masterplan](EMERALD_VALLEY_LIVING_CALENDAR_AND_PLACE_OPERATIONS_MASTERPLAN.md). Exact clock values, named schedules and climate probabilities remain open pending their relevant approval and research gates.
