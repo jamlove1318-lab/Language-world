@@ -296,3 +296,7 @@ The new [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERA
 ## 16. Neighbourhood identity and population coverage
 
 The layout now proposes provisional neighbourhood identities—Old Village/Centre Lanes, Brookside, Garden and Orchard Lanes, Highland Edge, and Station/Harbour Quarter—and a community coverage review. These remain proposals, not final canon. The next content-design step is to settle terrain, water, street hierarchy and service locations before naming residents and fixing household/social links. This prevents arbitrary headcounts and disconnected NPC placement.
+
+## 17. Emerald Valley integrated world baseline
+
+The [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) consolidates the spatial and place specifications into one working home-world baseline. It resolves the former open-ended geographic direction at planning level: temperate coastal valley, northern highlands, freshwater stream/river, lower estuary/harbour, sheltered sea bay and beach beyond the built village. It establishes normalized district anchors and a connected route hierarchy. Remaining tasks are detailed terrain/footprint/route authoring, resident and household schedule reconciliation, ecology/safety review, final content decisions and product-owner approval. This does not authorize implementation.
