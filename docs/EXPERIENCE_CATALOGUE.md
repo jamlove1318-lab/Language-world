@@ -219,3 +219,7 @@ Experience families must be connected to a coherent language curriculum without 
 ## 19. Emerald Valley place and landmark context
 
 The [Emerald Valley — Complete Place and Landmark Masterplan](EMERALD_VALLEY_COMPLETE_PLACE_AND_LANDMARK_MASTERPLAN.md) defines the candidate places in which Emerald Valley experiences may occur. Use its place purposes, neighbourhood relationships, resident activity, access tiers and repeat-visit expectations when assigning experiences. A place is not a lesson kiosk: preserve core learning, optional focused practice, embedded language use, ambient exposure and non-learning leisure as distinct relationships. Candidate place inclusion and release scope remain open.
+
+## 20. Place activity and interaction context
+
+The [Emerald Valley — Place Activity and Interaction Blueprint](EMERALD_VALLEY_PLACE_ACTIVITY_AND_INTERACTION_BLUEPRINT.md) provides candidate place-specific activity contexts for experiences. Use it to distinguish operational activity, learner service interactions, authored experiences, embedded language, ambient exposure and non-learning leisure. Activities need a real world purpose, clear participation and exit rules, evidence limits and repeat-visit logic; a place must not become a lesson kiosk.
