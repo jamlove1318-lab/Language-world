@@ -380,3 +380,7 @@ The residential masterplan is ready for the next design gate when:
 ---
 
 This is a residential design proposal, not approved final canon. It does not authorize coordinate locking, engine selection, implementation, prototypes, image generation, asset creation or production. The user must review and explicitly approve the complete blueprint before those activities begin.
+
+## 21. Resident roster and household assignment integration
+
+The [Emerald Valley — Resident Roster and Household Masterplan](EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md) defines how approved resident identities, household records and neighbourhood roles map to residential places. This housing masterplan defines the physical and access requirements of homes; the roster masterplan governs who lives where and prevents household assignments from being invented merely to fill façades.
