@@ -501,3 +501,31 @@ Specification: [Emerald Valley — Place Activity and Interaction Blueprint](EME
 - [ ] Approve visual/audio/animation briefs before production.
 
 Specification: [Emerald Valley — Resident Roster and Household Masterplan](EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md).
+
+## Emerald Valley character identity and learner personalization checkpoint
+
+- [x] Define a reusable character identity dossier across silhouette, face, clothing, personality, interests, voice, gesture and animation.
+- [x] Establish cast differentiation checks beyond colour swaps and generic NPC traits.
+- [x] Define learner-specific custom display names for eligible core residents, including later edits and reset to authored defaults.
+- [x] Preserve stable resident IDs and canonical names, biographies, relationships, occupations, knowledge and story facts beneath learner-facing labels.
+- [x] Define fixed, learner-selectable and contextual resident/place assignment classes.
+- [x] Establish compatibility, schedule, privacy, story and curriculum constraints for learner-selected place slots.
+- [ ] Approve the final core cast and identify which residents are renameable.
+- [ ] Approve the eligible place slots, defaults, compatibility rules and fixed story-critical assignments.
+- [ ] Review custom-name behaviour across text, captions, voice, localization, shared devices and sync.
+- [ ] Approve character dossiers and differentiation before visual/voice/animation production.
+
+Specification: [Emerald Valley — Character Design and Personality Bible](EMERALD_VALLEY_CHARACTER_DESIGN_AND_PERSONALITY_BIBLE.md).
+
+## Emerald Valley coastal extension checkpoint
+
+- [x] Add a sea-and-beach destination beyond the village as part of Emerald Valley's surrounding explorable geography.
+- [x] Separate the natural/recreational coast from working harbour and ship-boarding operations.
+- [x] Preserve the distinction between freshwater village waterways, navigable harbour water and coastal sea.
+- [ ] Approve the geographic/climatic inspiration and coastline form.
+- [ ] Reconcile the coast, harbour, watershed, countryside and village route network.
+- [ ] Author coastal habitats, safety boundaries, resident use and accessible paths.
+- [ ] Add the coast to the final village overview and relative-coordinate map.
+- [ ] Approve the coastal place portfolio and first-release interaction depth.
+
+Specifications: [Natural World and Ecology Bible](EMERALD_VALLEY_NATURAL_WORLD_AND_ECOLOGY.md), [Complete Geographic Masterplan](EMERALD_VALLEY_COMPLETE_GEOGRAPHIC_MASTERPLAN.md), [Building and Place Catalogue](EMERALD_VALLEY_BUILDING_AND_PLACE_CATALOGUE.md), and [Street and Transport Network](EMERALD_VALLEY_STREET_AND_TRANSPORT_NETWORK.md).
