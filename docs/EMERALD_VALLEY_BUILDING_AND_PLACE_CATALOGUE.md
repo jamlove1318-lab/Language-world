@@ -419,3 +419,16 @@ The coast is distinct from the working harbour: the beach is primarily a natural
 ## Dedicated coastal-region specification
 
 The [Emerald Valley Coastal Region and Beach Masterplan](EMERALD_VALLEY_COASTAL_REGION_AND_BEACH_MASTERPLAN.md) is the detailed reference for the sea-and-beach destination's candidate zones, public access, facilities, resident use, optional activities and separation from working harbour operations. The catalogue records place coverage; the coastal masterplan governs the integrated coastal experience.
+
+
+## 20. Supplemental institutions — school, hospital and mall
+
+The place catalogue is extended by three candidate institutions, while retaining every existing place family and the adopted five-neighbourhood coastal-valley baseline:
+
+- **PLA-051 Community School:** a genuine community school with classrooms, reception, supervised outdoor activity, shared hall and controlled student/staff areas. It is distinct from the public library and must have an explicit safeguarding and school-calendar model.
+- **PLA-052 General Hospital:** a community general hospital with a reviewed service scope, public reception/outpatient areas, controlled clinical zones and a dedicated emergency/ambulance approach. It is not a decorative clinic; patient privacy and clinical governance are mandatory.
+- **PLA-053 Mall:** an indoor shopping destination with an atrium, curated tenant mix, food court, public amenities and separate loading/back-of-house access. It complements the market and general shop rather than replacing them.
+
+The [Canonical Place Dossiers, Volume 7](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_7.md) is the detailed place authority for these additions. The canonical register and coordinate atlas assign provisional IDs and relative anchors. The expanded working catalogue is 53 candidate PLA anchors; exact footprints, co-location, architecture, schedules, staffing, service scope, accessibility, Android depth and first-release selection remain open.
+
+School attendance, hospital use and mall shopping are optional world contexts, never curriculum prerequisites, chores or attendance/reward loops.
