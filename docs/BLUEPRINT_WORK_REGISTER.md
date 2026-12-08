@@ -782,3 +782,19 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 
 - [x] Cross-check proposed event place anchors against the canonical place register; distinguish riverwalk landing/bridge/estuary viewpoint and public quay/passenger terminal, and preserve restricted/private boundaries.
 - [ ] Validate final event footprints, route geometry, capacity, access implementation and safety; register-level ID matching is not spatial certification.
+
+
+## Core resident identity and character concept dossiers
+
+- [x] Translate all ten proposed core-resident IDs into differentiated identity concepts without inventing names, ages, cultural identities, family ties or final biographies.
+- [x] Define each concept's inner driver, defining tension, independent interest, social energy and distinctive community contribution.
+- [x] Add individual concept dossiers covering observable behaviour, conversation rhythm, performance vocabulary, personal boundaries, optional language value and possible story direction.
+- [x] Compare concepts to expose overlap and preserve distinct community functions.
+- [x] Define relationship-edge authoring requirements, growth/absence safeguards and language-learning evidence boundaries.
+- [ ] Review and approve/revise/reject the proposed core pool and each identity concept.
+- [ ] Research and approve cultural/architectural direction before names, visual design, language profiles or voice casting.
+- [ ] Author canonical biographies, household arrangements, relationships, knowledge permissions and character arcs.
+- [ ] Reconcile home/work/social routes and schedules against validated route geometry and operating hours.
+- [ ] Complete visual, voice, animation, accessibility and Android feasibility dossiers after cast approval.
+
+**Specification:** [Core Resident Identity and Character Concept Dossiers](EMERALD_VALLEY_CORE_RESIDENT_IDENTITY_AND_CHARACTER_CONCEPT_DOSSIERS.md). These are differentiated concepts, not canonical biographies or production-ready character specifications. Cassidy remains separately governed by her existing bible.
