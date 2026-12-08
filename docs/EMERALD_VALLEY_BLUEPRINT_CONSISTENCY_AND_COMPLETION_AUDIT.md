@@ -236,3 +236,15 @@ Across Volumes 1–6, **all 50 of 50 PLA atlas anchors now have a detailed worki
 This is a **traceability baseline**, not proof of resolved geometry or operations. The coordinate relationships are inherited from the relative atlas; they are not verified terrain, route engineering, ecological suitability, accessibility or resident travel evidence. In particular, hydrology, public/restricted route boundaries, resident/household assignments, operating schedules, service truth, ecology, upgrade ownership, learning coverage and Android performance remain open reconciliation work.
 
 **Current status:** 50/50 PLA dossier drafts; 16/16 GEO anchors cross-referenced; 17/17 RTE corridors included in the integration register. Full blueprint completion and implementation approval remain blocked on the evidence and decisions listed in the reconciliation register.
+
+
+
+## 19. Route-segment and access-class reconciliation
+
+The [Route Segment and Access-Class Register](EMERALD_VALLEY_ROUTE_SEGMENT_AND_ACCESS_CLASS_REGISTER.md) now decomposes all 17 atlas route corridors into proposed segment identities and movement/access classes. It distinguishes public pedestrian movement, candidate accessible movement, vehicle corridors, passenger circulation, residential-local access, private household domains, staff-only access, restricted operations, managed trails and sensitive habitat.
+
+The register preserves the atlas waypoint order and does not claim surveyed geometry. It explicitly prohibits public shortcuts through working docks, harbour workshops/stores and transport yards; keeps passenger and cargo circulation separate; protects Cassidy's home enclave and ordinary household privacy; and keeps learner plots optional. It also records unresolved route issues rather than silently repairing them: RTE-13's origin ambiguity, RTE-14's undefined junction, RTE-16's continuity from the quiet shoreline rather than main beach, RTE-02's unlocated accessible alternative, RTE-11's undefined vehicle status and RTE-17's need for a verified public boundary outside controlled harbour operations.
+
+**Readiness interpretation:** 17/17 route corridors now have first-pass segment/access proposals. This is an authoring and risk-identification milestone only. No route is certified for grade, surface, accessibility, hydrology, habitat impact, safety, vehicle operation, collision, lighting, Android navigation or final geometry. Resident schedule feasibility remains open until named households, workplaces and route travel estimates are authored.
+
+**Next reconciliation order:** resolve route-node and junction ambiguities against the place register and geographic masterplan; validate environmental and accessibility constraints; then build resident/home/workplace/schedule assignments against the resulting permitted route graph. No implementation or asset-production authorization is inferred.
