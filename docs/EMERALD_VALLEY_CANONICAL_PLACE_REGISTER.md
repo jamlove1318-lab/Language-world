@@ -32,22 +32,22 @@ The following 50 anchors are imported from the current coordinate atlas. Place f
 | PLA-004 | Bakery / food counter | (445, 535) | Old Village / Centre Lanes | B/C | Food maker / retail counter | Bread/food choices, requests, routines, takeaway | B/C | Focused candidate |
 | PLA-005 | General shop | (555, 545) | Old Village / Centre Lanes | B/C | Everyday retail | Errands, object/quantity vocabulary, practical exchanges | B/C | Focused candidate |
 | PLA-006 | Community room / notice point | (610, 515) | Old Village / Centre Lanes | B | Civic / community information | Notices, local announcements, signposting, community coordination | B | Focused candidate |
-| PLA-007 | Old lane courtyard | (420, 420) | Old Village / Centre Lanes | C | Residential shared space | Neighbour encounters, courtyard life, doorstep interactions | C | Street-fabric candidate |
-| PLA-008 | Brookside bridge and landing | (285, 420) | Brookside | C | Transport / water crossing | Bridge crossing, stream observation, route connection | C | Route-critical candidate |
-| PLA-009 | Brookside local green | (250, 500) | Brookside | C | Neighbourhood public green | Rest, informal play, neighbour activity | C | Open-air candidate |
-| PLA-010 | Brookside shop-home cluster | (330, 465) | Brookside | C | Mixed-use residential / commerce | Shop-home street life and local errands | C | Street-fabric candidate |
-| PLA-011 | Brookside stream path | (270, 555) | Brookside | C | Nature / route corridor | Streamside walking, observation, ecology | E | Open-air candidate |
-| PLA-012 | Highland Edge homes | (335, 300) | Highland Edge | C | Residential fabric | Highland-edge homes and slope-responsive streets | C | Street-fabric candidate |
-| PLA-013 | Highland Edge trailhead | (390, 245) | Highland Edge | B/C | Trail access | Wayfinding, trail choice, outdoor orientation | B/C | Focused candidate |
-| PLA-014 | Lower woodland lookout | (180, 250) | Highland Edge | B | Nature viewpoint | Landscape observation, optional discovery | B | Open-air candidate |
-| PLA-015 | Cassidy's home enclave | (180, 330) | Separate Cassidy domain | Story-specific | Cassidy private residence | Character-specific home life and authored story access | Story-specific | Protected character domain |
-| PLA-016 | Cassidy's garden/approach | (205, 300) | Separate Cassidy domain | Story-specific | Cassidy private garden / approach | Approach, garden life, invitation and privacy threshold | Story-specific | Protected character domain |
-| PLA-017 | West residential lane cluster A | (145, 540) | West Residential Lanes | C | Residential fabric | West-lane household frontage and everyday street life | C | Street-fabric candidate |
-| PLA-018 | West residential lane cluster B | (230, 625) | West Residential Lanes | C | Residential fabric | West-lane household frontage and neighbourhood transitions | C | Street-fabric candidate |
-| PLA-019 | Shared residential green | (180, 585) | West Residential Lanes | C | Shared residential open space | Neighbour interaction, informal recreation and rest | C | Open-air candidate |
-| PLA-020 | Learner plot pocket A | (95, 650) | Integrated residential area | Personal | Learner-owned property pocket | Personal plot/home building and customization | Personal | Learner property candidate |
-| PLA-021 | Learner plot pocket B | (250, 710) | Integrated residential area | Personal | Learner-owned property pocket | Personal plot/home building and customization | Personal | Learner property candidate |
-| PLA-022 | Learner plot pocket C | (325, 600) | Integrated residential area | Personal | Learner-owned property pocket | Personal plot/home building and customization | Personal | Learner property candidate |
+| PLA-007 | Old lane courtyard | (420, 420) | Old Village / Centre Lanes | C | Residential shared space | Neighbour encounters, courtyard life, doorstep interactions | C | Dossier drafted — Volume 2 |
+| PLA-008 | Brookside bridge and landing | (285, 420) | Brookside | C | Transport / water crossing | Bridge crossing, stream observation, route connection | C | Dossier drafted — Volume 2 |
+| PLA-009 | Brookside local green | (250, 500) | Brookside | C | Neighbourhood public green | Rest, informal play, neighbour activity | C | Dossier drafted — Volume 2 |
+| PLA-010 | Brookside shop-home cluster | (330, 465) | Brookside | C | Mixed-use residential / commerce | Shop-home street life and local errands | C | Dossier drafted — Volume 2 |
+| PLA-011 | Brookside stream path | (270, 555) | Brookside | C | Nature / route corridor | Streamside walking, observation, ecology | E | Dossier drafted — Volume 2 |
+| PLA-012 | Highland Edge homes | (335, 300) | Highland Edge | C | Residential fabric | Highland-edge homes and slope-responsive streets | C | Dossier drafted — Volume 2 |
+| PLA-013 | Highland Edge trailhead | (390, 245) | Highland Edge | B/C | Trail access | Wayfinding, trail choice, outdoor orientation | B/C | Dossier drafted — Volume 2 |
+| PLA-014 | Lower woodland lookout | (180, 250) | Highland Edge | B | Nature viewpoint | Landscape observation, optional discovery | B | Dossier drafted — Volume 2 |
+| PLA-015 | Cassidy's home enclave | (180, 330) | Separate Cassidy domain | Story-specific | Cassidy private residence | Character-specific home life and authored story access | Story-specific | Dossier drafted — Volume 2 |
+| PLA-016 | Cassidy's garden/approach | (205, 300) | Separate Cassidy domain | Story-specific | Cassidy private garden / approach | Approach, garden life, invitation and privacy threshold | Story-specific | Dossier drafted — Volume 2 |
+| PLA-017 | West residential lane cluster A | (145, 540) | West Residential Lanes | C | Residential fabric | West-lane household frontage and everyday street life | C | Dossier drafted — Volume 2 |
+| PLA-018 | West residential lane cluster B | (230, 625) | West Residential Lanes | C | Residential fabric | West-lane household frontage and neighbourhood transitions | C | Dossier drafted — Volume 2 |
+| PLA-019 | Shared residential green | (180, 585) | West Residential Lanes | C | Shared residential open space | Neighbour interaction, informal recreation and rest | C | Dossier drafted — Volume 2 |
+| PLA-020 | Learner plot pocket A | (95, 650) | Integrated residential area | Personal | Learner-owned property pocket | Personal plot/home building and customization | Personal | Dossier drafted — Volume 2 |
+| PLA-021 | Learner plot pocket B | (250, 710) | Integrated residential area | Personal | Learner-owned property pocket | Personal plot/home building and customization | Personal | Dossier drafted — Volume 2 |
+| PLA-022 | Learner plot pocket C | (325, 600) | Integrated residential area | Personal | Learner-owned property pocket | Personal plot/home building and customization | Personal | Dossier drafted — Volume 2 |
 | PLA-023 | Garden/orchard lanes | (680, 365) | Garden and Orchard Lanes | C | Residential / productive landscape fabric | Garden-lane homes, small growing plots and transition paths | C | Street-fabric candidate |
 | PLA-024 | Community orchard | (730, 315) | Garden and Orchard Lanes | B/C | Productive landscape / community orchard | Seasonal growing, harvesting observation and community care | B/C | Open-air candidate |
 | PLA-025 | Nursery / greenhouse cluster | (805, 295) | Garden and Orchard Lanes | B | Growing / horticulture service | Plant care, nursery activity, greenhouse operations | B | Focused candidate |
@@ -105,6 +105,13 @@ The 16 GEO anchors remain governed by the atlas and Natural World and Ecology sp
 Seven anchors now have detailed working dossiers in [Canonical Place Dossiers, Volume 1](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_1.md): PLA-001 Village Green/Community Square, PLA-002 Café, PLA-003 Market Court/Market Street, PLA-027 Library, PLA-035 Station Forecourt, PLA-036 Railway Station and PLA-046 Main Public Beach.
 
 **Status meaning:** “Dossier drafted” means a detailed design contract exists. It does not mean the place passed the completion gate, has approved resident assignments, final geometry, production assets, technical validation or product-owner approval. All open dependencies remain visible in the dossier. The other 43 anchors retain their prior states.
+
+
+### 2.3 Detailed dossier coverage — Volume 2
+
+[Canonical Place Dossiers, Volume 2](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_2.md) now details PLA-007 through PLA-022: Old Lane Courtyard; Brookside Bridge and Landing, Local Green, Shop-Home Cluster and Stream Path; Highland Edge Homes, Trailhead and Lower Woodland Lookout; Cassidy's Home Enclave and Garden/Approach; West Residential Lane Clusters A and B; Shared Residential Green; and Learner Plot Pockets A, B and C.
+
+**Status meaning:** “Dossier drafted — Volume 2” means a working design contract exists. It does not certify final footprints, resident/household assignments, architecture, ecology, economy, technical validation or approval. Cassidy's existing canon remains authoritative; her home is not learner property. Plot pockets remain optional candidate property locations, not an approved count or unlock promise. The remaining 27 anchors retain their prior states.
 
 ## 3. Canonical place record — mandatory fields
 
