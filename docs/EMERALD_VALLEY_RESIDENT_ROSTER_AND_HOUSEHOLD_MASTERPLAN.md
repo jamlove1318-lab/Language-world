@@ -672,3 +672,7 @@ The [Emerald Valley Character Design and Personality Bible](EMERALD_VALLEY_CHARA
 - Supporting residents, visitors and ambient people are not automatically renameable or freely assignable.
 
 The final eligible core roster, name-editing scope, selectable slots and defaults remain open until the complete place and resident portfolio is reconciled.
+
+## Integrated geography and resident assignment baseline
+
+Use the [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) as the current spatial baseline for neighbourhood anchors and route feasibility. Resident homes, workplaces, social presence, coastal visits and schedules must reconcile against that map. Learner-selected place presence does not relocate a resident's canonical home or silently change their job, expertise or household.
