@@ -180,3 +180,5 @@ The product direction also includes a fixed but varied learning progression (cha
 - [Emerald Valley — Proposed Resident Relationship Network and Story Arcs](docs/EMERALD_VALLEY_PROPOSED_RESIDENT_RELATIONSHIP_NETWORK_AND_STORY_ARCS.md) — sparse candidate social graph, overlapping circles, relationship provenance/privacy, optional story arcs and absence-safe participation; not final canon.
 
 - [Emerald Valley — Household Life and Residential Identity Blueprint](docs/EMERALD_VALLEY_HOUSEHOLD_LIFE_AND_RESIDENTIAL_IDENTITY_BLUEPRINT.md) — nine proposed household identity directions plus one reserve, residential routines, privacy/access boundaries and neighbourhood life; not final occupancy canon.
+
+- [Emerald Valley — Public Realm Ambient Life and Cross-Place Activity Blueprint](docs/EMERALD_VALLEY_PUBLIC_REALM_AMBIENT_LIFE_AND_CROSS_PLACE_ACTIVITY_BLUEPRINT.md) — public-realm activity grammar, cross-place flows, crowd-density/fallback rules and environmental modulation; proposal only.
