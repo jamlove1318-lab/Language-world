@@ -317,3 +317,12 @@ The [Proposed Resident Relationship Network and Story Arcs](EMERALD_VALLEY_PROPO
 The proposal includes relationship-state provenance and privacy requirements, authored conflict/repair principles, small/medium/long story-arc structures, optional learner participation and safeguards against attendance pressure. It does not establish canonical relationships, shared memories, romance, kinship or conflict history. Cassidy's links remain separately authored.
 
 **Readiness interpretation:** the social graph and story-arc framework are proposed, not canon. Candidate edges, household assignments, exact shared histories, schedules, route feasibility, event staffing and dialogue permissions require review and validation. The proposal is not approval of the cast or implementation readiness.
+
+
+## 27. Household life and residential identity blueprint
+
+The [Household Life and Residential Identity Blueprint](EMERALD_VALLEY_HOUSEHOLD_LIFE_AND_RESIDENTIAL_IDENTITY_BLUEPRINT.md) develops the existing nine candidate household groupings and one unassigned reserve into distinct residential identity directions. It explicitly preserves the EV-HH-02 either/or question and does not assume that candidate residents are family, partners, co-owners or housemates.
+
+The specification defines household-record requirements, neighbourhood-specific residential character, public/shared/private thresholds, selective interior access, ordinary home-life activity families, bounded off-screen continuity, privacy/AI knowledge limits, learner-plot separation and route/access/Android validation obligations.
+
+**Readiness interpretation:** nine residential identity directions and one reserve are drafted; zero household occupancies or family relationships are approved. Exact home anchors, household forms, additional occupants, cultural/architectural direction, interiors, footprints, safety/accessibility and production budgets remain open. This is a residential-life design milestone, not final household canon or Emerald Valley completion.
