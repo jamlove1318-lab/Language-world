@@ -347,7 +347,7 @@ The product owner has established that Emerald Valley's surrounding explorable g
 
 The geographic proposal must reconcile three related but distinct water experiences: the village's freshwater stream/tributary, the wider navigable water body required for the harbour and ship departures, and the coastal sea/beach destination. They may connect hydrologically or geographically only if the selected landform and water system support that relationship; do not assume that a narrow stream directly becomes open sea or that the beach and harbour are the same place.
 
-The coastline type, sea access, harbour relationship, climate, coastal habitats, route, scale and coordinates remain open. Update the valley overview and countryside transitions before approving a final map.
+The integrated working baseline now adopts a sheltered sea bay, a public beach beyond the village and a distinct navigable estuary/harbour. Use the normalized district anchors and route corridors in the Relative Coordinate Atlas. Exact shoreline geometry, species, terrain elevations and building footprints remain detailed authoring tasks.
 
 ## Dedicated coastal-region specification
 
