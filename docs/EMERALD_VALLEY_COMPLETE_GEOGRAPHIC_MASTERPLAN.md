@@ -356,3 +356,7 @@ The [Emerald Valley Coastal Region and Beach Masterplan](EMERALD_VALLEY_COASTAL_
 ## Adopted working geographic baseline
 
 The [Emerald Valley — Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md) now supplies the working geographic baseline: a temperate coastal valley; northern highlands and watershed; freshwater stream through Brookside and the village river corridor; a widening lower estuary with the working harbour; and a sheltered sea bay with a separate public beach beyond the settlement. It also establishes normalized 0–1000 planning coordinates and district anchors. These decisions supersede earlier open-ended alternatives at the *working blueprint* level. Detailed terrain, elevation, water engineering, path curves, footprints and camera projection remain to be authored and validated; do not treat normalized anchors as engine coordinates.
+
+## Detailed map coordinates and route corridors
+
+The [Emerald Valley — Relative Coordinate Atlas and Route Network](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md) establishes the current normalized planning coordinate system and anchor locations for major places, neighbourhoods, waterways and route corridors. Use it as the source of relative placement when creating the detailed map. It does not define final terrain mesh, surveyed elevation, building footprints or engine transforms.
