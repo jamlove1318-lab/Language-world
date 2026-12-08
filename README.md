@@ -150,3 +150,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Canonical Place Dossiers, Volume 4](docs/EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_4.md) — Garden and Culture Quarter working dossiers: residential garden lanes, orchard, nursery, sanctuary, museum/archive, theatre, creative studio and makers' workshop.
+
+
+- [Emerald Valley — Canonical Place Dossiers, Volume 5](docs/EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_5.md) — riverwalk, transport, harbour and coastal transition working dossiers, with public/restricted boundaries and safety dependencies.
