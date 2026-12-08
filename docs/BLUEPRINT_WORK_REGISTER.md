@@ -715,3 +715,19 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Reconcile resident home/work/social schedules against permitted route segments and realistic travel buffers.
 
 **Specification:** [Route Segment and Access-Class Register](EMERALD_VALLEY_ROUTE_SEGMENT_AND_ACCESS_CLASS_REGISTER.md). All 17 corridors have first-pass segment/access proposals; none is surveyed, engineered, safety-certified or approved for implementation.
+
+
+## Emerald Valley resident, place and household assignment readiness
+
+- [x] Create a 50-place assignment-readiness matrix using canonical PLA IDs and names.
+- [x] Separate HOME, FIXED-WORK, SPECIALIST, REGULAR, SOCIAL, STORY, OPTIONAL-SOCIAL-SLOT, VISITOR, AMBIENT and NONE relationships.
+- [x] Distinguish places that may need a named operator/team from public/natural places that do not need a permanent attendant.
+- [x] Preserve Cassidy's private domain and learner-owned plots outside general household assignment.
+- [x] Record staffing, household, route, schedule, access and optional social-presence constraints without inventing resident names or household identities.
+- [ ] Approve first-release staffed-service scope and choose operator/team/rotating/automated models.
+- [ ] Author the core cast and canonical resident identity dossiers.
+- [ ] Assign households and home anchors; verify neighbourhood distribution and privacy.
+- [ ] Link resident roles to route segments and validate schedule/travel feasibility.
+- [ ] Define optional social-presence places and slot cardinality only after fixed assignments are stable.
+
+**Specification:** [Resident, Place and Household Assignment Register](EMERALD_VALLEY_RESIDENT_PLACE_AND_HOUSEHOLD_ASSIGNMENT_REGISTER.md). All 50 anchors have explicit assignment obligations; zero named residents or households are approved by this register.
