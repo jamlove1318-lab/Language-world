@@ -217,3 +217,23 @@ Use the Route Segment and Access-Class Register as the movement permission autho
 - [Living Calendar and Place Operations Masterplan](EMERALD_VALLEY_LIVING_CALENDAR_AND_PLACE_OPERATIONS_MASTERPLAN.md)
 - [Route Segment and Access-Class Register](EMERALD_VALLEY_ROUTE_SEGMENT_AND_ACCESS_CLASS_REGISTER.md)
 - [50 Place / 16 Landscape Integration Reconciliation Register](EMERALD_VALLEY_50_PLACE_16_LANDSCAPE_INTEGRATION_RECONCILIATION.md)
+
+
+## 14. Supplemental assignment obligations — PLA-051–053
+
+The three new institutions add assignment obligations without authorizing named cast members or silently changing existing core-resident roles.
+
+| Place ID | Place | Required assignment classes | Staffing/ownership obligation | Protected boundaries |
+|---|---|---|---|---|
+| PLA-051 | Community School | FIXED-WORK, SPECIALIST, VISITOR, AMBIENT, NONE | School leadership, teachers, administration, support/facilities and safeguarding coverage; named recurring staff only after approval | Student, classroom, staff, records, counselling and service areas |
+| PLA-052 | General Hospital | FIXED-WORK, SPECIALIST, VISITOR, AMBIENT, NONE | Clinical leadership, clinicians, nursing, diagnostics, pharmacy, reception, support and ambulance coverage according to approved service scope | Patient privacy, clinical, records, medication, staff and emergency zones |
+| PLA-053 | Mall | FIXED-WORK, SPECIALIST, REGULAR, VISITOR, AMBIENT, NONE | Mall management, tenant operators, facilities, cleaning, security and loading/service coverage | Tenant back-of-house, loading, waste, plant, staff and security zones |
+
+No existing core resident is automatically assigned as a teacher, student, clinician, patient, nurse, hospital administrator, mall manager, shopkeeper or security worker. Residents may visit public areas only where their approved identity, schedule, interests and route permissions support it.
+
+New route dependencies:
+- RTE-18: safe public school arrival and controlled pickup/drop-off.
+- RTE-19: hospital public access and dedicated ambulance/service access.
+- RTE-20: mall public pedestrian/transit frontage and separate loading/service access.
+
+The assignment register now covers **53 candidate place anchors** (the original 50 plus three additions). The supporting-role portfolio, resident count, exact staffing, operating hours, service scope and schedules remain open. This is an assignment obligation, not a staffing roster or approval.
