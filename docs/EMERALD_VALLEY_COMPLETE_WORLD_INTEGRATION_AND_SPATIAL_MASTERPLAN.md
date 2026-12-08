@@ -40,7 +40,7 @@ The following decisions are adopted as the working baseline to prevent the bluep
 | Place scenes | Landscape-oriented exploration scenes; learning interfaces remain vertical-friendly | Preserves immersive exploration and practical learning usability |
 | Architecture | Rich, human-scale, varied and lived-in; no bungalow colony, mansion district or identical house repetition | Matches the desired village character |
 | Cast | Core recurring residents, supporting residents, visitors and ambient population; each core character has a full identity | Supports believable community life |
-| Personalization | Learner may rename eligible core residents and change supported place-presence assignments later | Gives ownership without rewriting canon |
+| Personalization | Learner may rename core residents and change supported place-presence assignments later | Gives ownership without rewriting canon |
 | Cassidy | Fixed canonical character with a separate private home and independent life | Protects the user's established Cassidy vision |
 | Learning | Fixed, varied curriculum plus optional focused practice, embedded use, ambient exposure and non-learning leisure | Keeps language learning the primary purpose while preserving freedom |
 | Progression | Learning-earned points may support optional learner property and approved shared-world improvements; no essential learning is gated | Gives visible development without coercion |
@@ -272,7 +272,7 @@ Do not invent an arbitrary headcount. Determine final population by role coverag
 
 ### 8.3 Core resident naming
 - Every core resident has a stable resident ID and authored/default name.
-- The learner may set a personal display name, change it later or reset to default.
+- Every core resident can receive a learner-specific custom display name, changed later or reset to the authored default.
 - Custom names are per learner/save and do not change canonical identity, shared story canon, voice or another learner's profile.
 - Text/captions may use the custom label; arbitrary pronunciation is not promised in voice playback.
 - Duplicate custom labels may be allowed if resident profiles remain distinguishable.
@@ -284,7 +284,7 @@ Use three classes:
 2. Learner-selectable place-presence slot.
 3. Contextual/temporary appearance.
 
-Learner selection is a choice of eligible resident for an authored slot, not a profession swap or teleportation system. A resident retains their own expertise, relationships, knowledge, schedule, home and personal story.
+For general social-presence and optional-companion slots, the default choice pool is the full core cast: the learner can choose whichever core resident they want to see at that place. Specialist, operational, story-critical and mandatory curriculum roles remain fixed or qualified. A presence choice is not a profession swap or teleportation system. A resident retains their own expertise, relationships, knowledge, schedule, home and personal story.
 
 Selectable slots should prioritize community presence, optional activity companion, regular visitor and social host roles. They must not replace mandatory curriculum characters, story-critical cast or essential service expertise.
 
