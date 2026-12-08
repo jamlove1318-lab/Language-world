@@ -643,3 +643,16 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Continue with Garden and Culture Quarter anchors PLA-023 through PLA-031, verifying exact labels and cross-document dependencies before drafting.
 
 **Specification:** [Emerald Valley — Canonical Place Dossiers, Volume 3](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_3.md). This is a documentation milestone only; no implementation, engine selection or asset production is authorized.
+
+
+## Emerald Valley canonical place dossiers — Volume 4
+
+- [x] Author detailed working dossiers for PLA-023 Garden/orchard lanes, PLA-024 Community orchard, PLA-025 Nursery / greenhouse cluster and PLA-026 Garden sanctuary.
+- [x] Author detailed working dossiers for PLA-028 Museum / local archive, PLA-029 Theatre / community performance venue, PLA-030 Art/music/creative studio and PLA-031 Makers' workshop / repair place.
+- [x] Preserve PLA-027 Library's existing Volume 1 dossier rather than duplicating it.
+- [x] Define distinct place identities, spatial/access layers, operations, resident-role dependencies, learning/leisure boundaries, privacy/canon/safety constraints, upgrades, accessibility, audio/animation and Android presentation.
+- [x] Update the canonical register and completion audit; keep final footprints, species, staffing, event rights/capacity, schedules and production validation open.
+- [ ] Reconcile the eight dossiers against resident/household assignments, routes, ecology, calendar, learning, upgrades, architecture and release scope.
+- [ ] Continue with remaining anchors PLA-032 through PLA-050, excluding already-drafted PLA-035, PLA-036 and PLA-046; select the next batch by geography and operational dependency.
+
+**Specification:** [Emerald Valley — Canonical Place Dossiers, Volume 4](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_4.md). Documentation milestone only; no implementation or asset production is authorized.
