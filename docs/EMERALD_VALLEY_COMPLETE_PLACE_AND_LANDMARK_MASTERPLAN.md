@@ -570,3 +570,7 @@ This is a candidate place and landmark masterplan, not final canon. It does not 
 ## 21. Place activity and interaction blueprint
 
 The [Emerald Valley — Place Activity and Interaction Blueprint](EMERALD_VALLEY_PLACE_ACTIVITY_AND_INTERACTION_BLUEPRINT.md) develops the candidate portfolio into place-specific operational, social, learner, language and leisure activity. Use it to define how each place functions when no lesson is active, how residents use it independently, how learners may participate or simply observe, and how service states, repeat visits, AI boundaries and accessibility are handled. It does not assign named residents or finalize schedules and release scope.
+
+## Coastal destination addition
+
+The complete place portfolio must include a sea-and-beach destination outside the built village, as part of Emerald Valley's surrounding explorable landscape. Its purpose includes free exploration, relaxation, coastal nature observation, resident leisure and optional stories/activities. It is separate from the harbour's working docks and ship boarding operations, even if the final geography places them around one larger coastal water body. Exact coastline, facilities, route, ecological content and interaction depth remain open pending geographic and climate approval.
