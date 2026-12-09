@@ -453,7 +453,7 @@ Resident life uses tiered simulation rather than keeping every character fully a
 
 PLA-056 personal video playback belongs behind a platform media adapter; domain/world systems must not receive raw media bytes or private file metadata. The presentation layer receives a short-lived playback session handle and coarse state transitions (ready, playing, paused, interrupted, unavailable, failed, stopped). It must not expose content URIs to AI, analytics, resident simulation or general world state.
 
-The Android adapter must use explicit system selection, least-privilege URI access, tested decoder/surface integration, audio focus, captions where supported, orientation handling, interruption recovery and safe cleanup. Do not assume every container/codec/subtitle/HDR profile is supported. Unsupported content must fail safely.
+The Android adapter should prefer Photo Picker for explicit video selection where supported, with Storage Access Framework fallback where appropriate; it must use least-privilege URI access, local-only selection by default, tested decoder/surface integration, audio focus, captions where supported, orientation handling, interruption recovery and safe cleanup. Do not assume every container/codec/subtitle/HDR profile is supported. Unsupported content must fail safely.
 
 Private playback is on-device by default; no upload, cloud sync, remote relay, public display, recording, AI analysis, learning assessment or resident memory. The platform adapter must not request broad media-library permission for the core flow. Temporary buffering is bounded and cleared. Device tests must cover process death, URI revocation, provider delay, low storage/memory, thermal throttling, backgrounding and app exit.
 
