@@ -371,6 +371,58 @@ The design is now sufficiently dimensioned to create a blockout and visual proto
 - [x] Architectural direction, palette, materials, building proportions and interior tiers specified.
 - [x] Vegetation, weather, lighting, camera, LOD and access rules specified.
 - [ ] Detailed polygon/mesh, spline and collision validation in an actual engine.
-- [ ] Room-by-room plans for each Tier A/B interior and selected homes.
+- [x] Room programmes, target room areas and adjacency rules for all principal indoor venues and reusable home types.
+- [ ] Detailed wall/door/window drawings, furnishing coordinates and collision-ready floor plans.
 - [ ] Visual approval through representative 360° renders.
 - [ ] Android performance and accessibility testing.
+
+
+## 4.2 Interior room programmes and adjacency
+
+These are room-level design programmes for every principal indoor venue and the reusable residential types. Room areas are target usable areas; circulation, partitions, structure and service risers are included in the gross building footprint allowance. Final wall thicknesses and door swings are to be resolved in the detailed plan export, but the room functions, relative sizes and adjacency are fixed for the authored design baseline.
+
+### Residential interior prototypes
+
+| Type | Ground floor programme | Upper floor programme | Adjacency and character |
+|---|---|---|---|
+| Attached lane home (approx. 135 m² gross over 2 floors) | Living/dining 25 m²; kitchen 10 m²; entry/stair 8 m²; WC 3 m²; utility 4 m² | Bedroom 1 14 m²; bedroom 2 10 m²; bathroom 5 m²; landing/storage 7 m² | Front door opens to living space; kitchen connects to small rear court; bedrooms stay private upstairs. |
+| Semi-detached home (approx. 165 m² gross) | Living 24 m²; dining 12 m²; kitchen 12 m²; entry/stair 9 m²; WC 3 m²; utility 5 m² | Main bedroom 15 m²; second bedroom 11 m²; flexible room 9 m²; bathroom 6 m²; landing 8 m² | Paired structural module, but mirrored/varied room placement and façade details prevent identical interiors. |
+| Small detached home (approx. 185 m² gross) | Living 26 m²; dining 13 m²; kitchen 13 m²; entry/stair 9 m²; WC 3 m²; utility 6 m² | Main bedroom 15 m²; bedroom 11 m²; flexible bedroom/study 9 m²; bathroom 6 m²; landing 9 m² | Porch to entry; kitchen/dining opens to garden; private bedrooms upstairs. |
+| Courtyard home (approx. 170 m² gross) | Living/dining 28 m²; kitchen 12 m²; bedroom 12 m²; bathroom 5 m²; entry/service 12 m² | Optional bedroom 14 m²; study 8 m²; storage/bath 8 m² | L/U plan around private 5–7 m courtyard; main living opens inward. |
+| Shop-home (approx. 210 m² gross over 2–3 floors) | Shop floor 35–45 m²; stock 8 m²; staff WC 3 m²; private stair/entry 6 m² | Living/dining 22 m²; kitchen 9 m²; bedroom 12 m²; bathroom 5 m²; upper flexible room 9 m² where third floor exists | Public shopfront and private residence stair are separate; no customer access upstairs. |
+| Worker/craft home (approx. 175 m² gross) | Living 23 m²; kitchen/dining 18 m²; utility 6 m²; workroom 16 m²; WC 3 m² | Bedroom 14 m²; bedroom/flex 10 m²; bathroom 5 m²; storage/landing 8 m² | Workroom opens to a small yard/shed, not through the private living room. |
+| Cassidy's home (approx. 250–285 m² gross) | Entry/mudroom 10 m²; living 32 m²; kitchen 16 m²; dining 14 m²; library/study 22 m²; WC 4 m²; utility 6 m² | Bedroom 18 m²; private sitting/creative room 16 m²; bathroom 8 m²; guest/flex room 12 m²; landing/storage 12 m² | Cassidy's home has a personal rhythm and coherent object history; the library/study is a defining space. Private invitation/story access only. |
+| Learner home (initial configurable module, approx. 90–150 m² gross) | Entry 6 m²; living/dining 24 m²; kitchen 10 m²; bathroom 5 m²; utility 4 m²; stair/storage 8 m² | Optional bedroom(s) 12–14 m² each; flex/study 8–10 m²; bathroom 5 m² | Upgradeable layout modules fit within the 18 × 22–24 m plot envelopes and 9 m / 2-floor cap; no essential learning requires ownership. |
+
+### Public, commercial, cultural and service venues
+
+| Place | Ground-floor room programme | Upper / secondary programme | Required adjacency |
+|---|---|---|---|
+| PLA-002 Café | Dining 72 m²; counter/queue 18 m²; kitchen/prep 32 m²; wash-up 10 m²; accessible WC 6 m²; circulation/stair/service 30 m² | Optional staff/store or small owner residence 65–85 m² | Counter visible from entry; kitchen directly behind counter; dining connects to terrace; public WC off circulation, not through kitchen. |
+| PLA-004 Bakery | Retail/display 28 m²; bake room 34 m²; prep 12 m²; dry/cold store 10 m²; wash/WC 7 m²; circulation 12 m² | Optional compact residence/storage 45–55 m² | Customer entry only reaches retail; deliveries enter rear/side service door; bake room visible through safe glazed screen. |
+| PLA-005 General shop | Retail 58 m²; checkout 8 m²; stock 18 m²; staff/WC 8 m²; circulation 12 m² | Optional owner residence/store 45–55 m² | Public retail loop remains unobstructed; stock receives deliveries from rear lane. |
+| PLA-006 Community room | Flexible hall 90 m²; foyer/notice area 24 m²; kitchenette 16 m²; storage 12 m²; accessible WC pair 12 m²; circulation 20 m² | Optional small meeting/quiet room 35–45 m² | Foyer connects directly to hall; storage opens to hall; kitchenette is adjacent but separable. |
+| PLA-027 Library | Welcome/desk 35 m²; open reading 115 m²; family/children area 55 m²; listening nook 22 m²; accessible WC 12 m²; circulation/stair 35 m² | Quiet study 55 m²; small archive 25 m²; staff/workroom 28 m²; flexible learning room 45 m² | Quiet rooms sit away from entry; listening booths are acoustically separated; family zone remains visible and welcoming. |
+| PLA-028 Museum/archive | Foyer 42 m²; main gallery 120 m²; rotating gallery 65 m²; public WC 10 m²; circulation 30 m² | Restricted archive 45 m²; conservation/store 30 m²; staff office 22 m² | Public gallery loop never enters archive/conservation; loading and staff entry are separate. |
+| PLA-029 Theatre | Foyer 95 m²; ticket/entry 18 m²; auditorium 210 m² (120–160 seats); stage 90 m²; accessible WC 18 m²; circulation/egress 55 m² | Backstage/dressing 55 m²; green room 25 m²; equipment store 20 m²; control booth 12 m² | Foyer-to-auditorium route is direct; backstage has a separate staff route; exits remain obvious and unobstructed. |
+| PLA-030 Creative studio | Main studio 95 m²; music/rehearsal room 45 m²; wash/store 18 m²; WC 8 m²; circulation 22 m² | Quiet edit/listen room 35 m²; material store 20 m²; staff nook 15 m² | Noisy music room acoustically separated from quiet listening/edit room; messy work has washable surfaces and sink access. |
+| PLA-031 Makers' workshop | Main safe work floor 190 m²; hand-tool zone 55 m²; material store 35 m²; finished-work display 25 m²; WC 8 m²; circulation/safety clearance 45 m² | Staff/plan room 35 m²; small teaching/demo room 45 m² | Public demonstration zone is separated from powered tools and loading; clear emergency egress. |
+| PLA-036 Railway station | Concourse/ticketing 110 m²; waiting 95 m²; public WC 18 m²; staff/security 18 m²; circulation 55 m² | Operations/crew room 55 m²; station store 25 m² | Concourse aligns with forecourt and platforms; staff rooms are not public shortcuts; platform edge protection and step-free boarding are required. |
+| PLA-040 Passenger terminal | Ticket/check-in 65 m²; waiting hall 155 m²; public WC 20 m²; controlled boarding lounge 70 m²; baggage/service 35 m²; circulation 45 m² | Staff/operations 35 m²; small passenger support room 25 m² | Waiting hall has direct sightline to controlled boarding; cargo does not pass through passenger areas. |
+| PLA-042 Harbour workshop/stores | Main repair bay 150 m²; tool store 35 m²; marine parts store 35 m²; staff/WC 18 m²; circulation 25 m² | Optional small office 20 m² | Large service doors open to restricted work yard; no public entry from quay. |
+| PLA-051 Community school | Entry/reception 45 m²; 4 classrooms × 48 m²; shared learning/resource room 65 m²; activity/dining room 100 m²; WC/changing 30 m²; circulation 120 m² | 2 additional classrooms × 48 m²; staff/meeting 45 m²; library/resource 55 m²; storage/services 40 m² | Public forecourt reaches reception only; classroom/campus zones are controlled; outdoor learning court is enclosed and supervised. |
+| PLA-052 General hospital | Public reception/waiting 110 m²; triage 24 m²; 4 consultation rooms × 16 m²; treatment room 35 m²; diagnostics 45 m²; pharmacy 22 m²; public WC 18 m²; circulation 130 m² | 6 short-stay rooms × 20 m²; staff base 35 m²; staff/support 65 m²; plant/store 55 m² | Public outpatient route is separate from ambulance/service entry; clinical rooms are restricted; this is a fictional service venue, not a medical simulation. |
+| PLA-053 Mall | Public atrium/circulation 260 m²; 12–18 retail units averaging 45–65 m²; food court 150 m²; public WC 35 m²; family/quiet room 18 m²; services/circulation 180 m² | Optional upper retail/experience units and seating 450–600 m² | Public atrium is the orientation centre; each shop has a clear frontage; loading, waste and staff circulation are fully separate. |
+| PLA-056 Cinema | Foyer/ticket 85 m²; main auditorium 190 m² (90–120 seats); personal theatre 48 m² (12–20 seats); public WC 20 m²; circulation 45 m² | Projection/control 18 m²; staff/store 25 m²; acoustic/service zones 35 m² | Foyer connects to both rooms; personal theatre is intimate and optional; projection/backstage remains restricted; exits are visible. |
+
+### Supporting indoor/outdoor service structures
+
+- PLA-025 Nursery: potting/work room 45 m², seed/store 22 m², staff nook 12 m², greenhouse benches and irrigation lanes inside the 42 × 18 m primary greenhouse.
+- PLA-037 Bus interchange: covered passenger shelter 18 × 6 m, waiting room/kiosk 8 × 6 m where needed, public WC module 6 × 5 m; the remainder is open bays and turning geometry.
+- PLA-038 Transport service yard: maintenance shed 24 × 14 m, store 10 × 8 m, staff room 8 × 6 m; vehicle movement remains staff-only.
+- PLA-041 Working docks: cargo sheds 28 × 16 m and 22 × 12 m, operations cabin 8 × 6 m; remaining site is wharf apron, vehicle clearance and secure loading.
+- PLA-050 Coastal shelter: one open-sided 16 × 12 m shelter; no enclosed commercial interior.
+- PLA-054 / PLA-055 overlooks: open-air terraces with a 3 × 4 m wind shelter only if needed; no café, ticketing or shop.
+- PLA-008 / PLA-033 bridges, PLA-001 / PLA-007 / PLA-009 / PLA-019 / PLA-032 / PLA-034 public spaces and PLA-011 / PLA-024 / PLA-026 / PLA-046–049 natural places are intentionally open-air and do not require artificial interiors.
+
+**Interior completion rule:** These room programmes define the intended use, approximate net area and adjacency for the principal explorable venues and reusable home types. Detailed CAD-like wall/door/window drawings, furnishing coordinates, collision meshes and accessible turning-circle validation are production tasks; do not treat the room schedule as a finished 3D floor plan.
