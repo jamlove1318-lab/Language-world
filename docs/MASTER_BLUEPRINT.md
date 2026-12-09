@@ -979,3 +979,12 @@ The [Detailed Object Inventory Batch 10 — Rail Station and Forecourt](EMERALD_
 The batch preserves the outdoor Station Forecourt, public Railway Station concourse, controlled passenger platform, restricted track/operations zones and separate bus interchange. It defines a durable journey lifecycle with review, confirmation, cancellation and interruption recovery, while keeping timetables, destinations, fares and rail engineering under one authoritative model.
 
 **Readiness:** these are design proposals, not operational railway assets. Timetable/destination/fare decisions, rail and boarding engineering, accessible circulation/egress, staff roster, route reconciliation, transforms, collision, asset licences, Android profiling and owner approval remain open.
+
+
+## 89. Detailed object inventory — Local Services, Library and Learner Plots
+
+The [Detailed Object Inventory Batch 11 — Local Services, Library and Learner Plots](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_11_LOCAL_SERVICES_LIBRARY_AND_LEARNER_PLOTS.md) expands PLA-004, PLA-005, PLA-006, PLA-020, PLA-021, PLA-022 and PLA-027 into proposed semantic object IDs, interaction tiers, access boundaries, collision expectations, state ownership and acceptance checks.
+
+The batch distinguishes bakery craft/takeaway, everyday convenience retail and civic community coordination; defines library collection provenance, optional reading/listening and private learner notes; and specifies owner-controlled plot boundaries, buildable envelopes, preview/confirmation, undo and persistence. It explicitly does not promise that learners own all three plot pockets or that property is needed for curriculum, relationships or services.
+
+**Readiness:** these are design proposals, not implemented places or economy features. Menu/stock/price policies, notice moderation, library collection/rights/retention, plot portfolio/allocation/economy, building catalogue, geometry, accessibility, transforms, collision, licensed assets, Android profiling and owner approval remain open.
