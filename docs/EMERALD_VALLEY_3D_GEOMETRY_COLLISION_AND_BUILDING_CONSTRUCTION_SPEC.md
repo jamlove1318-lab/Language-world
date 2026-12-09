@@ -1320,3 +1320,90 @@ Before any of these places can be called geometry-complete in a blockout, valida
 - [ ] The final scene is profiled on the target Android phone before high-density vegetation, crowds or water effects are enabled.
 
 **Coverage update:** This section supplies first-pass place-specific terrain/path/edge/seating/navigation instructions for PLA-007, 009, 011, 016, 019, 024, 026, 032, 034, 039, 043–050 and 054–055. Combined with Sections 6.1–6.26, every canonical PLA place now has at least a first-pass construction plan or an explicit outdoor/natural-site treatment. This is design coverage only; it is not a completed surveyed model, exported scene, collision/navmesh build or Android-tested environment.
+
+
+---
+
+## 8. Route-spline and public-realm production contract — all 23 canonical routes
+
+The 23 RTE corridors are the authoritative movement network. Their lengths, widths and named endpoints remain as specified in the Dimensioned World Layout document. This section defines how they must become continuous scene geometry. It does not invent missing survey-grade centreline coordinates; exact spline control points must be sampled from the canonical route atlas during scene authoring.
+
+### 8.1 Required route data record
+
+Every route must be represented as a versioned route record with:
+
+- Stable route ID (RTE-01 through RTE-23), canonical name, start/end place or landscape IDs and nominal length.
+- Ordered centreline spline points in world metres (X east, Y north, Z elevation), including explicit junction, bridge, ramp, crossing and rest-bay anchors.
+- Width profile, not only one width value: left/right clear width at each authored section, plus any widened node or passing bay.
+- Longitudinal grade profile, crossfall, surface type, drainage direction and step-free alternative reference.
+- Ground-following or engineered support mode: terrain-conforming path, retaining terrace, bridge deck, boardwalk, ramp or road crossing.
+- Public/private/staff/vehicle permission class, time/weather closure state and alternative route.
+- Render mesh reference, collision mesh reference, navigation polygon reference and semantic interaction anchors.
+- Validation status and measured length after spline construction. If the built length differs materially from the canonical length, revise the spline rather than silently changing the specification.
+
+### 8.2 Spline geometry rules
+
+- Use cubic or equivalent smooth splines for centreline authoring; add control points at every junction, material transition, grade break, bridge landing, switchback, rest bay and route closure gate.
+- Keep the walkable surface width constant between authored width keys; interpolate only where the landscape genuinely widens/narrows. Do not taper a path to a point at a junction.
+- Build left and right edge curves from the centreline tangent and local width profile. On tight bends, widen the inner/outer geometry as needed to avoid self-intersection and preserve the stated clear width.
+- Use terrain-conforming geometry on natural trails and garden paths. Use engineered deck geometry for bridges and boardwalks. Use retaining/terrace geometry where a route crosses a cut slope.
+- Do not let terrain smoothing erase bridge abutments, stream banks, quay walls or cliff boundaries.
+- Navigation polygons are generated from the final walkable surface and clipped by access permissions, not from a rough centreline buffer alone.
+- Collision geometry follows the final surface and its real boundaries. A decorative curb, fence or planting strip must not contradict the navigation mesh.
+- Every route junction has a readable decision space: visible continuation, landmark or sign, and sufficient turning area. Avoid three-way branches hidden behind tall foliage.
+- Rest bays are side pockets. They must never reduce the through-route width below the canonical minimum.
+
+### 8.3 Route-by-route construction instructions
+
+| Route | Canonical length and clear width | Surface/geometry and special production rules |
+|---|---|---|
+| RTE-01 Village heart–Brookside | 470 m; 4.5–6 m | Mixed village lane, paving transitions and stone bridge approach. Keep the primary step-free alignment at ≤5%; define separate pedestrian priority and any local service crossing. |
+| RTE-02 Brookside–upper watershed | 569 m; 2.2–2.8 m lower path, 1.5–2 m upper trail | Streamside gravel/stone lower route; upper branch is a grade-labelled natural trail at 5–12%. Sign the lower alternative ≤5%. Add pause bays outside the path width and tie to GEO-04 watershed source. |
+| RTE-03 Village–Highland Edge | 521 m; 3.5–5 m | Residential contour lane with switchbacks/ramps where needed; primary approach ≤6%. Use retaining edges at cut/fill transitions and preserve house access thresholds. |
+| RTE-04 Highland Edge–highlands | 598 m; 1.5–2.2 m | Natural upland trail with grade/difficulty markers, safe turnaround nodes and lower alternative. Edge protection is hazard-led, not continuous fencing across safe slopes. |
+| RTE-05 Village–garden lanes | 594 m; 3–4.5 m | Planted lane into garden paths; ≤5%. Transition from durable village paving to permeable gravel/stone without a collision lip. Keep orchard/service gates out of the public clear width. |
+| RTE-06 Garden lanes–sanctuary | 198 m; 2.2–3 m | Firm garden path ≤5%, quiet seating bays and low planting. Tie the sanctuary loop to the route without creating a dead-end or forcing a narrow turn. |
+| RTE-07 Village–culture quarter | 476 m; 4.5–6 m | Main pedestrian/cultural street with a continuous step-free spine. Create widened forecourts at library, museum, theatre and studio; queues and event props remain in recesses. |
+| RTE-08 Village–west homes | 668 m; 3.5–5 m | Residential lanes and pocket green; ≤6%. Keep front thresholds, shared courts and private yards distinct; no route cuts through private plots. |
+| RTE-09 Village–riverwalk | 378 m; 3–4.5 m | Descending public path with accessible graded alternative. Use contour switchbacks/terraces rather than a single steep direct ramp; connect to PLA-032 landing. |
+| RTE-10 Riverwalk–lower estuary | 566 m; 3–4 m | Riverside/countryside path with raised or retreating sections near wet ground. Wetland exclusion polygons and flood-state closures must be explicit; preserve an inland bypass where required. |
+| RTE-11 Village–station/interchange | 693 m; 4.5–6 m pedestrian spine | Primary passenger route; crossings and station forecourt remain clear. Separate vehicle access and emergency/service movement; maintain a legible direct path to station entrance. |
+| RTE-12 Station–harbour | 350 m; 4–5.5 m | Passenger promenade/roadside walk; no cargo shortcut. Use physical boundary and distinct paving/lighting where the passenger route approaches restricted port operations. |
+| RTE-13 Public quay–estuary viewpoint | 179 m; 4–5 m | Waterfront promenade with protected public edge. Keep the route continuous behind viewing bays and never route through dock gates. |
+| RTE-14 Interchange–coast/beach arrival | 421 m; 3–4 m | Countryside coastal trail with firm surface and rest points. Provide drainage, clear wayfinding and a step-free/low-grade alternative where the terrain permits. |
+| RTE-15 Beach shoreline walk | 346 m; 2.5–3.5 m | Boardwalk/firm-sand route whose alignment may respond visually to tide. The navigation path must remain on stable ground; wave/tide animation cannot move collision or strand the learner. |
+| RTE-16 Quiet shore–headland | 300 m; 1.5–2.2 m | Coastal trail with safe cliff setback and weather closure states. Use durable ground/boardwalk at fragile habitat; closure barrier and return route must be visible. |
+| RTE-17 Quay–coastal public link | 711 m; 3–4 m | Public bypass route that never crosses cargo work zone. Keep the separation physical and navigation-enforced; no shortcut through PLA-041/042. |
+| RTE-18 Village–community school | 367 m; 3–4.5 m | Safe public approach to a controlled school gate. Separate pickup/drop-off movement from the pedestrian route; public navmesh terminates at reception/visitor entrance. |
+| RTE-19 Village/station network–hospital | 247 m; 4–5.5 m public | Public approach plus dedicated emergency access. Ambulance turning and service access are separate from the public forecourt and pedestrian crossings. |
+| RTE-20 Village–mall | 231 m; 4.5–6 m | Public pedestrian street. Loading/waste route is separate; shop queues, temporary stalls and event props must not narrow the public spine. |
+| RTE-21 Highland trail–Highridge overlook | 356 m; 1.5–2 m | Scenic upland trail with grade labels, safe return/turnaround and lower alternative. The overlook edge closure must not block the trail bypass. |
+| RTE-22 Coastal trail–Ocean Crown overlook | 432 m; 1.5–2.2 m | Ocean-facing upland trail with cliff setback, wind exposure and weather closure. Keep the exposed terrace access state separate from the through-trail. |
+| RTE-23 Culture street–cinema | 128 m; 4–5 m | Fully accessible pedestrian approach. Keep ticket queues in the cinema forecourt and do not cross backstage/service access. |
+
+### 8.4 Route junction and crossing standards
+
+- A junction record names every connected RTE ID and destination PLA/GEO ID. Route endpoints must snap to one shared junction anchor; visually touching paths with disconnected navigation polygons are invalid.
+- Main public junctions use a 1.8 m minimum turning node where practicable; larger passenger/civic junctions should widen to match the incoming corridor.
+- Bridge approaches meet the deck with flush transitions. The deck's collision and navmesh begin/end exactly at the abutment; no gap or overlapping step.
+- Stream/river/estuary crossings are only at canonical bridge/approved crossing locations. Do not create hidden ford routes.
+- Road/vehicle crossings have a distinct surface marking, controlled vehicle state and a pedestrian crossing trigger. Vehicle colliders must not be baked into pedestrian navigation.
+- School, hospital, station, terminal and harbour access boundaries are semantic gates with matching visible states, not invisible navmesh cuts.
+- Route closure logic must identify an alternate route before closing a required destination. If no alternate exists, the closure must be a story/event state that does not trap the learner.
+
+### 8.5 Route validation and export gate
+
+A route is not complete until all checks pass in the target runtime:
+
+- [ ] Built centreline length recorded and compared with canonical nominal length.
+- [ ] Clear width measured at bends, junctions, furniture, queue points and door approaches.
+- [ ] Longitudinal grade and crossfall sampled along the entire route, including junctions and bridge approaches.
+- [ ] Terrain, path mesh, collision mesh and navigation polygon have matching boundaries.
+- [ ] NPCs can traverse permitted routes without crossing private, staff, vehicle, school, hospital, rail or cargo exclusions.
+- [ ] Learner can traverse in both directions and recover from a blocked/closed segment using the signed alternate route.
+- [ ] Camera does not clip through retaining walls, cliff guards, bridge rails or dense foliage at supported zoom levels.
+- [ ] Rain, snow/frost if authored, tide, season and event variants do not break collision or route width.
+- [ ] Android profiling records frame pacing, draw calls, memory, thermal behaviour and navigation cost for a representative dense route.
+- [ ] Exported route, collision and navigation assets carry the same RTE ID and version.
+
+**Route status:** The 23 canonical route corridors now have explicit construction and validation rules, but their exact world-space spline control points, final width/grade samples, exported meshes and navigation polygons have not yet been authored or runtime-tested. The canonical route lengths and widths remain the design authority.
