@@ -157,3 +157,8 @@ The [Detailed Object Inventory Batch 03 — Garden, Orchard and Sanctuary](EMERA
 ## 7. Detailed object inventory linkage — Batch 04
 
 The [Detailed Object Inventory Batch 04 — Culture and Creative Quarter](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_04_CULTURE_AND_CREATIVE_QUARTER.md) expands PLA-028 Museum/Local Archive, PLA-029 Theatre, PLA-030 Art/Music/Creative Studio and PLA-031 Makers' Workshop into semantic object IDs and access/interaction/collision/state contracts. It distinguishes public exhibits from restricted archives, audience from backstage, private creative work from consented display, and supervised workshop tasks from staff-only tools. Provenance, rights, privacy, safety, event fairness and Android validation remain open.
+
+
+## 8. Detailed object inventory linkage — Batch 05
+
+The [Detailed Object Inventory Batch 05 — Riverside and Riverwalk](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_05_RIVERSIDE_AND_RIVERWALK.md) expands PLA-032 Riverwalk Main Landing, PLA-033 Riverwalk Bridge and PLA-034 Riverside Outdoor Activity Lawn into semantic object IDs and access/interaction/collision/state contracts. It separates landing, crossing and recreation identities; defines water-edge, barrier, closure and alternate-route safeguards; and keeps all water-contact and potable-water features unapproved pending review.
