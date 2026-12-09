@@ -933,3 +933,15 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Source/licence and Android-profile final assets.
 
 **Specification:** [Detailed Object Inventory Batch 02 — Highland, Woodland and Residential Lanes](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_02_HIGHLAND_WOODLAND_AND_RESIDENTIAL_LANES.md). Nine place inventories are drafted; none are implemented or physically validated.
+
+
+## Detailed physical object inventory — Batch 03
+
+- [x] Draft semantic object IDs and place-specific object/access/collision/state contracts for PLA-023 Garden/Orchard Lanes, PLA-024 Community Orchard, PLA-025 Nursery/Greenhouse and PLA-026 Garden Sanctuary.
+- [x] Separate private household planting, community-managed orchard, staff/customer horticulture service and quiet public garden.
+- [x] Define plant phenology, irrigation, greenhouse climate, habitat boundary, privacy and optional leisure safeguards.
+- [ ] Approve climate/species/habitat and seasonal profiles with ecological review.
+- [ ] Decide orchard governance/harvest, nursery services and operations ownership.
+- [ ] Survey geometry/accessibility, assign transforms/collision, source/licence assets and profile on Android.
+
+**Specification:** [Detailed Object Inventory Batch 03 — Garden, Orchard and Sanctuary](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_03_GARDEN_ORCHARD_AND_SANCTUARY.md). Four additional place inventories are drafted, not implemented or validated.
