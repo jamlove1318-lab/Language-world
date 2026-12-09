@@ -291,22 +291,22 @@ These are not reasons to abandon the current layout. They are explicit design qu
 ## 9. Acceptance criteria for the next route gate
 
 The route/access layer can advance to geometry review when:
-- All 23 RTE corridors have stable segment identities and proposed access classes.
+- All 23 RTE corridors have stable segment identities and proposed access classes, including supplemental RTE-18–23.
 - Every public-to-private or public-to-restricted transition is explicit.
 - Passenger and cargo routes are separated.
 - Cassidy's enclave and learner plots remain protected.
 - Accessible-route claims are evidence-based.
-- The eight issues in Section 8 are resolved or explicitly deferred with safe, coherent alternatives.
+- Remaining issues in Section 8 are resolved or explicitly deferred with safe, coherent alternatives.
 - Resident assignment feasibility can be checked against route permissions.
 - The atlas, place register, dossiers and this register agree on route IDs and boundaries.
 
-**Current conclusion:** the 17 corridors now have a first-pass access-class design. None is certified as surveyed, engineered, accessible, safe under all conditions or ready for implementation. Route geometry and owner approval remain open.
+**Current conclusion:** all 23 corridors have a first-pass access-class proposal: RTE-01–17 have route-by-route segment narratives; RTE-18–23 have supplemental segment tables (including separate emergency/service legs where needed). None is certified as surveyed, engineered, accessible, safe under all conditions or ready for implementation. Route geometry and owner approval remain open.
 
 ## 10. Related documents
 
 - [Relative Coordinate Atlas and Route Network](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md)
 - [Complete Geographic Masterplan](EMERALD_VALLEY_COMPLETE_GEOGRAPHIC_MASTERPLAN.md)
-- [50 Place / 16 Landscape Integration Reconciliation Register](EMERALD_VALLEY_50_PLACE_16_LANDSCAPE_INTEGRATION_RECONCILIATION.md)
+- [Current 56 Place / 16 Landscape / 23 Route Integration Reconciliation](EMERALD_VALLEY_56_PLACE_16_LANDSCAPE_23_ROUTE_INTEGRATION_RECONCILIATION.md)
 - [Canonical Place Register](EMERALD_VALLEY_CANONICAL_PLACE_REGISTER.md)
 - [Resident-to-Place Coverage Plan](EMERALD_VALLEY_RESIDENT_TO_PLACE_COVERAGE_PLAN.md)
 - [Resident Roster and Household Masterplan](EMERALD_VALLEY_RESIDENT_ROSTER_AND_HOUSEHOLD_MASTERPLAN.md)
@@ -372,4 +372,4 @@ Two additional public scenic routes serve the new relaxation destinations. Both 
 - Cinema darkness and house-light states must never conceal route edges, aisle clearance or exit signs.
 - No route or access state implies fire/egress certification; specialist review and measured design are mandatory.
 
-**Expanded route proposal:** 23 corridors (original 17 + RTE-18–20 civic additions + RTE-21–22 scenic routes + RTE-23 cinema). Existing route contradictions remain open.
+**Current route proposal:** 23 corridors (RTE-01–17 base network + RTE-18–20 civic additions + RTE-21–22 scenic routes + RTE-23 cinema). RTE-13, RTE-14 and RTE-16 naming/topology have been clarified; remaining route validation issues are listed in Section 8.
