@@ -1,7 +1,7 @@
 # Emerald Valley — 56 Place / 16 Landscape / 23 Route Integration Reconciliation
 
 **Status:** Expanded first-pass traceability crosswalk; validation and approval remain open  
-**Purpose:** Consolidate the original 50-place / 16-landscape / 17-route baseline with three new institutional places and three additional route corridors.  
+**Purpose:** Consolidate the original 50-place / 16-landscape / 17-route baseline with six additive place anchors (school, hospital, mall, two scenic overlooks and cinema) and six additional route corridors.  
 **Authority:** Canonical Place Register, Relative Coordinate Atlas, Complete Geographic Masterplan, Complete World Integration and Spatial Masterplan, Place Dossiers Volumes 1–7, Route Segment and Access-Class Register and relevant domain specifications.  
 **Boundary:** This is a planning crosswalk, not a survey, engineering report, environmental assessment, clinical/safeguarding review, accessibility certification, production approval or implementation authorization.
 
@@ -12,7 +12,7 @@
 - New corridors: RTE-18 school access, RTE-19 hospital public/emergency access, RTE-20 mall public/service access, RTE-21 Highridge Valley Overlook access, RTE-22 Ocean Crown Overlook access and RTE-23 cinema access.
 - Expanded working inventory: **56 candidate PLA anchors, 16 GEO anchors and 23 proposed route corridors**.
 
-The original 50 place IDs and 17 route IDs remain unchanged. The three civic institutions and two scenic destinations are additive and must not cause silent deletion, merging or relocation of existing places.
+The original 50 place IDs and 17 route IDs remain unchanged. The three civic institutions, two scenic destinations and cinema are additive and must not cause silent deletion, merging or relocation of existing places.
 
 ## 2. GEO macro-landscape reconciliation
 
