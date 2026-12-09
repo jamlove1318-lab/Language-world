@@ -5,6 +5,9 @@
 **Dependencies:** Complete Geographic and Neighbourhood Masterplan; Village Visual Identity; Residents and Community Bible; Resident-to-Place Coverage Plan; Building and Place Catalogue; Street and Transport Network; Natural World and Ecology Bible; UX and Accessibility; Persistence, Privacy and Sync.  
 **Production gate:** This document authorizes design planning only. It does not authorize coordinate locking, engine selection, implementation, prototypes, image generation, asset creation or production.
 
+
+> **Spatial-dimension authority (9 Dec 2026):** Metric placement, site envelopes, building footprints/heights, landscape extents/elevations, water dimensions and route widths/lengths are governed by the [Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md). This file remains authoritative for its own domain (place behavior, geography narrative, household logic or dossier interactions), but older statements that exact physical dimensions/scale are still wholly open are superseded by that specification. Dimensions are authored design values, not a real-world survey or tested runtime geometry.
+
 ---
 
 ## 1. Purpose
