@@ -1,8 +1,8 @@
 # Emerald Valley — Village Visual Identity and Art Direction
 
-**Status:** Working art-direction specification for product-owner review  
+**Status:** Adopted visual direction and built-form language; detailed production references and asset execution remain outstanding  
 **Scope:** Architecture, streets, public places, homes, residents, clothing, props, animation, lighting and environmental storytelling  
-**Authority:** This document defines the desired visual quality and design principles. It does not lock final art style, cultural references, exact architecture, palette, engine, asset format or production method.
+**Authority:** The selected art direction and metric building/landscape dimensions are consolidated in [Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md). This document remains the detailed visual quality and art-direction reference.
 
 ## 1. The intended feeling: rich village life
 
@@ -317,3 +317,34 @@ Do not imitate IMAX, INOX or any other cinema chain's logo, trademark, exact tra
 The target visual identity is premium stylized, distinctive and richly authored—not generic low-poly. Android performance is a production constraint, not permission to lower the artistic identity. Optimize with LODs, streaming, texture/material budgets, occlusion and carefully chosen 2D/2.5D/3D representations while preserving strong silhouettes, coherent materials, lighting, colour, architectural variation and character expression.
 
 The currently retained Blender-origin character candidates remain provisional review candidates. They are not final-approved until provenance/licence, source completeness, rig/animation compatibility, visual consistency and Android performance are checked. Do not replace them with generic low-poly characters merely to fill the cast. Internal greybox geometry is acceptable for development tests only and must never be mistaken for the target look in user-facing builds or showcases.
+
+
+---
+
+## 18. Adopted visual direction — 9 December 2026
+
+The previous open-ended art-style choice is closed as an authored design decision:
+
+**Premium stylized cinematic realism with handcrafted storybook warmth.** Emerald Valley is a richly authored, believable temperate coastal village, not generic low-poly, not photorealism, not a flat mobile diorama and not a direct copy of a named real-world town.
+
+The adopted built-form language is:
+- Warm ivory/oat/mineral plaster, pale weathered stone bases and retaining walls.
+- Muted sage, sea-glass green and soft blue-grey secondary façades.
+- Slate-blue/charcoal tiled roofs, selected warm shingle roofs and varied gables/hips.
+- Timber lintels, shutters, balconies, doors and visible joinery.
+- Restrained clay/terracotta and flower accents; aged metal only for small details.
+- Deep eaves, chimneys, dormers, bay windows, covered porches, shop awnings, flower boxes, low garden walls and planted courtyards.
+- A deliberately varied settlement grain: attached/semi-attached homes, shop-homes, courtyard homes, small detached homes, workshops and a small number of civic landmarks.
+
+The adopted landscape language is:
+- Layered green northern highlands with exposed pale stone and atmospheric depth.
+- Mixed woodland, moss, fern and meadow transitions.
+- A coherent freshwater-to-river-to-estuary-to-harbour-to-sea system.
+- A sheltered public bay with a broad separate beach, quiet shoreline and coastal headland.
+- Seasonally responsive vegetation and restrained coastal weather.
+
+The adopted character language is premium stylized human design with expressive faces, readable silhouettes, natural body proportions, carefully authored hair/fabric and consistent identity across LODs. Cassidy's specific appearance remains governed by her character bible.
+
+The adopted mobile presentation is near-field 3D, mid-field optimized 3D/2.5D and far-field layered 2.5D/2D, with stable identity and no obvious LOD popping. The exploration camera is landscape-first and two-axis; learning interfaces may remain vertical-friendly.
+
+**What remains open is production evidence, not the broad art direction:** final approved reference board, final per-building concept renders, production asset selection/licensing, character turnarounds, material/lighting tests and Android performance validation. Do not reopen the art style without a specific failure in a representative render or build.
