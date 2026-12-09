@@ -375,7 +375,7 @@ The curriculum path is fixed; the learner's whole world is not. Learners may pau
 - Mistakes and retries do not create shame or punitive progression loss.
 \n\n## 19. Conversation as an optional learning surface\n\nAI-supported resident conversation can reinforce language through comprehension, vocabulary, pragmatics, turn-taking, follow-up questions, opinions, contextual retrieval and optional correction. It does not replace the fixed authored curriculum, reorder required activities or award mastery merely because a learner completes a casual conversation. The learner controls whether to observe, participate, request help or enter focused practice. Correction is proportionate and can be explicitly requested. See [Living Conversations and Resident Social Life](LIVING_CONVERSATIONS_AND_RESIDENT_SOCIAL_LIFE.md).\n
 
-## 19. Language learning and freedom in the living world
+## 20. Language learning and freedom in the living world
 
 Language-world's primary purpose is language learning through meaningful participation in a living universe. World freedom is not a competing feature or a distraction from that purpose: it gives learners reasons to encounter, understand and use language in varied, memorable contexts.
 
@@ -388,10 +388,10 @@ A location or resident may support a core scenario and still remain available fo
 See [Emerald Valley — Services, Occupations and Daily Activity Matrix](EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md) for the language-first service/activity design rule and examples.
 
 
-## 20. Learning across the universe
+## 21. Learning across the universe
 
 The detailed cross-world relationship between core curriculum, free exploration, world identities, stories, residents, games, culture, creativity, travel, skill coverage, transfer, evidence and learner agency is specified in [Language Learning Across the Universe — Integrated Learning World Plan](LANGUAGE_LEARNING_ACROSS_THE_UNIVERSE.md). This document complements the learning model here; it does not replace the authoritative learning objectives, evidence rules or open curriculum decisions.
 
-## 21. Resident personalization must not alter curriculum truth
+## 22. Resident personalization must not alter curriculum truth
 
 Learner-customized core-resident names and compatible place assignments can make Emerald Valley feel personal, but they must not reorder the fixed curriculum, remove required learning characters, change authored learning content or imply that a selected resident has expertise they do not possess. Required scenes retain their canonical participant/role constraints. Optional encounters may reflect the learner's chosen resident placement when compatible. The character rules are specified in the [Emerald Valley Character Design and Personality Bible](EMERALD_VALLEY_CHARACTER_DESIGN_AND_PERSONALITY_BIBLE.md).
