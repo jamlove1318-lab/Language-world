@@ -82,7 +82,7 @@ A document link is traceability, not proof that a feature works or is production
 |---|---|---|
 | Android-first quality without sacrificing the intended visual ambition | Technical Architecture; Engine Evaluation; Complete World Integration | Requirement documented; engine and device matrix not selected/tested |
 | Replaceable premium assets, not a pipeline tied to temporary filenames | Asset Handoff Standard; Technical Architecture; Object Schema | Documented; actual free/licensed asset selection and integration not complete |
-| Every physical object has complete collision, state, access, persistence, LOD, accessibility and rights metadata | Object Production Metadata Schema and Audit | Schema proposal exists; all 651 records remain incomplete for production |
+| Every physical object has complete collision, state, access, persistence, LOD, accessibility and rights metadata | Object Production Metadata Schema and Audit | Schema proposal exists; all 658 records remain incomplete for production |
 | Privacy, sync, offline and recovery are reliable | Persistence/Privacy/Sync; Technical Architecture; Journey | Requirements documented; provider/backend decisions and failure tests open |
 | No implementation until blueprint review and explicit approval | Master Blueprint; Work Register; Journey | Documented governance gate; approval not granted |
 
@@ -105,7 +105,7 @@ The most important remaining work is not to add more feature ideas. It is to clo
 2. validate terrain, water, coordinates, route continuity, physical access and safety;
 3. validate resident schedules, place operations and household/privacy rules;
 4. author and review the actual curriculum and activity content;
-5. complete production metadata for all 651 objects;
+5. complete production metadata for all 658 objects;
 6. prove representative Android rendering, navigation, interaction, persistence and personal-video playback;
 7. obtain explicit product-owner approval.
 
