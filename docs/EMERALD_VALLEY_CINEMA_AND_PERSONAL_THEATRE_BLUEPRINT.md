@@ -28,7 +28,7 @@ No real-money purchase, premium currency, learner points or ownership requiremen
 
 **Default:** playback is local on the device from a file explicitly selected by the learner. The app must not upload, copy to a cloud library, publish, share, analyse, train on, or transmit the video by default.
 
-- Use Android's system media picker / Storage Access Framework for explicit user selection. Request only the chosen item; do not request broad video-library permission for the core flow.
+- Prefer Android Photo Picker for explicit video selection where supported; use Storage Access Framework (ACTION_OPEN_DOCUMENT) as a compatibility/provider fallback where appropriate. Request only the chosen item; do not request broad video-library permission for the core flow. Prefer local-only selection for the initial release. If a provider returns a cloud-backed item, do not fetch it remotely by default; explain the local-only limitation and let the learner choose a locally available file.
 - Treat the returned content URI as a user-granted capability. Keep access only as long as needed; persistent access is optional and must be separately explained and user-controlled.
 - Do not scan the gallery, enumerate unrelated files, infer personal interests, create thumbnails for unselected files, or send file names, paths, metadata, thumbnails or content to analytics/AI.
 - Prefer streaming from the selected URI without making a second persistent copy. Any temporary cache must be bounded, app-private, securely cleared on exit/session completion, and documented.
@@ -109,3 +109,11 @@ No engine or playback library is selected by this document.
 - Final architectural, accessibility, fire/egress and operational review.
 
 **Decision recommendation:** approve PLA-056 as a candidate place and approve private, local-only personal playback as a design direction for technical proof—not as an implementation commitment.
+
+## 12. Platform references
+
+- [Android Photo Picker and shared media guidance](https://developer.android.com/training/data-storage/shared/media)
+- [Android documents and files / Storage Access Framework](https://developer.android.com/training/data-storage/shared/documents-files)
+- [Android Storage Access Framework provider guide](https://developer.android.com/guide/topics/providers/document-provider)
+
+These references inform the least-privilege design direction; actual picker availability, API behaviour and playback support must be verified on the target Android versions/devices.
