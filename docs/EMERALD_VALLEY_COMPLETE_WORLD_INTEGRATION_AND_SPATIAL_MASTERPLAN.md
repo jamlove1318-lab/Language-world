@@ -589,6 +589,6 @@ The cinema supports optional authored screenings and private local playback of a
 
 
 
-## 15. Hybrid visual representation by distance
+## 25. Hybrid visual representation by distance
 
 The world uses a deliberate distance-based hybrid: high-quality 2D/layered 2.5D for far valley panorama, mountain/sea horizons and distant settlement; 2.5D plus optimized 3D for semi-distant neighbourhoods and street blocks; premium stylized 3D for near, walkable, explorable locations, characters, interactive objects and interiors. Transitions must preserve the same landmark/building/character identity, world scale and lighting logic without visible popping or collision/interaction mismatch. This is a product visual requirement, not an engine selection. See the Village Visual Identity and Asset Pipeline specifications.
