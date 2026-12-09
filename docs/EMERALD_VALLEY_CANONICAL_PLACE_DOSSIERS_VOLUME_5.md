@@ -5,6 +5,9 @@
 **Authority:** Canonical Place Register; Relative Coordinate Atlas and Route Network; Complete Geographic Masterplan; Complete World Integration and Spatial Masterplan; Coastal Region and Beach Masterplan; Natural World and Ecology; Street and Transport Network; Living Calendar and Place Operations; Resident Roster and Household Masterplan; Place Activity and Interaction; Learning Design; UX and Accessibility.  
 **Boundary:** Documentation only. No route engineering, maritime certification, final transport timetable, vehicle specification, exact capacity, final terrain, safety certification, named resident assignment, economy values or asset production is authorized.
 
+
+> **Spatial-dimension authority (9 Dec 2026):** Metric placement, site envelopes, building footprints/heights, landscape extents/elevations, water dimensions and route widths/lengths are governed by the [Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md). This file remains authoritative for its own domain (place behavior, geography narrative, household logic or dossier interactions), but older statements that exact physical dimensions/scale are still wholly open are superseded by that specification. Dimensions are authored design values, not a real-world survey or tested runtime geometry.
+
 ---
 
 ## 1. District operating principles
