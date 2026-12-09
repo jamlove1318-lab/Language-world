@@ -1,6 +1,9 @@
 # Emerald Valley — 53 Place / 16 Landscape / 20 Route Integration Reconciliation
 
 **Status:** Expanded first-pass traceability crosswalk; validation and approval remain open  
+
+> **Historical snapshot — superseded as current authority.** This earlier crosswalk is retained for project history. Use [56 Place / 16 Landscape / 23 Route Integration Reconciliation](EMERALD_VALLEY_56_PLACE_16_LANDSCAPE_23_ROUTE_INTEGRATION_RECONCILIATION.md) as the current integrated crosswalk. Stable IDs and prior decisions are preserved; this notice does not delete or invalidate the historical record.
+
 **Purpose:** Consolidate the original 50-place / 16-landscape / 17-route baseline with three new institutional places and three additional route corridors.  
 **Authority:** Canonical Place Register, Relative Coordinate Atlas, Complete Geographic Masterplan, Complete World Integration and Spatial Masterplan, Place Dossiers Volumes 1–7, Route Segment and Access-Class Register and relevant domain specifications.  
 **Boundary:** This is a planning crosswalk, not a survey, engineering report, environmental assessment, clinical/safeguarding review, accessibility certification, production approval or implementation authorization.
