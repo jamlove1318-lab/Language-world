@@ -1,14 +1,14 @@
 # Emerald Valley — Object Production Metadata Schema and Audit
 
 **Status:** Schema proposal and gap audit v0.1 — not approved for implementation  
-**Scope:** Canonical metadata required to turn the 651 semantic object proposals across the 13 place inventory batches into reviewable, replaceable, testable production object records.  
+**Scope:** Canonical metadata required to turn the 658 semantic object proposals across the 13 place inventory batches into reviewable, replaceable, testable production object records.  
 **Authority:** Complements the Interactive Objects and Physical Environment Blueprint, Object and Physical Environment Coverage Matrix, canonical place register, place dossiers, route/access register and individual detailed inventory batches.
 
 ---
 
 ## 1. Audit finding
 
-The current inventory establishes **651 unique semantic object IDs** across 13 batches, with all 56 candidate PLA parent-place ranges represented and no duplicate IDs detected in the latest scan.
+The latest re-fetch of all 13 inventory batches finds **658 unique semantic object IDs** (up from the previously reported 651), with all 56 candidate PLA parent-place prefixes represented and no duplicate IDs detected. Batch counts: 01=62, 02=72, 03=52, 04=55, 05=37, 06=68, 07=44, 08=56, 09=47, 10=32, 11=77, 12=29, 13=27.
 
 However, the inventory tables currently use a compact five-column planning format:
 
@@ -20,7 +20,7 @@ However, the inventory tables currently use a compact five-column planning forma
 
 This is valuable design coverage, but it is **not yet the complete production metadata schema**. Many requirements are described in prose, but they are not consistently stored as individually queryable, validated fields. A row-shape or ID scan cannot prove the collision profile, asset provenance, persistence policy, state owner, LOD or accessibility alternative is complete.
 
-**Conclusion:** 651 semantic object proposals are inventoried; zero should be treated as production-ready solely on the strength of those tables. This is a known specification gap, not a reason to delete or discard any object proposal.
+**Conclusion:** 658 semantic object proposals are inventoried; zero should be treated as production-ready solely on the strength of those tables. This is a known specification gap, not a reason to delete or discard any object proposal.
 
 ## 2. Canonical object record
 
@@ -161,7 +161,7 @@ An object cannot skip a gate because it is low-detail or decorative. A genuinely
 | 12 | Scenic overlooks | Semantic inventory exists; production metadata incomplete |
 | 13 | Cinema and personal theatre | Semantic inventory exists; production metadata incomplete |
 
-The 651 records must be migrated/expanded in controlled batches after the schema and controlled vocabularies are approved. Do not mechanically fill missing values with guesses.
+The 658 records must be migrated/expanded in controlled batches after the schema and controlled vocabularies are approved. Do not mechanically fill missing values with guesses.
 
 ## 7. Cross-system validation requirements
 
@@ -185,7 +185,7 @@ Manual reviews remain necessary for geometry, accessibility, cultural/ecological
 1. Approve the schema and controlled vocabularies.
 2. Select a representative sample from each batch and validate the schema against real object families.
 3. Refine the schema where the sample exposes missing fields or unnecessary complexity.
-4. Expand all 651 records in batch order without changing semantic IDs.
+4. Expand all 658 records in batch order without changing semantic IDs.
 5. Re-run uniqueness, parent-place, access, state-owner and schema completeness scans.
 6. Attach actual blockout, asset, rights, accessibility, device and acceptance evidence.
 7. Keep production approval blocked until required evidence exists.
