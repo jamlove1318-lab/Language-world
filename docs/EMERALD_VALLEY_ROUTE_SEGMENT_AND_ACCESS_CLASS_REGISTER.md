@@ -1,13 +1,13 @@
 # Emerald Valley — Route Segment and Access-Class Register
 
 **Status:** First-pass access and movement reconciliation; proposed design controls, not surveyed or technically validated routes  
-**Scope:** Convert the 17 relative-atlas route corridors into reviewable movement segments, access classes, user groups, operational boundaries and validation obligations.  
+**Scope:** Convert the current 23 relative-atlas route corridors (RTE-01–17 base network plus RTE-18–23 supplementary corridors) into reviewable movement segments, access classes, user groups, operational boundaries and validation obligations.  
 **Authority:** The Relative Coordinate Atlas remains the source for provisional corridor waypoints. Place dossiers remain the source for local place access. This register reconciles their intended relationship; it does not silently move anchors or certify geometry.  
 **No implementation authorization:** This is a blueprint document only.
 
 ## 1. Why this register is required
 
-The atlas identifies 17 route corridors, but a corridor label such as “mixed lane”, “public waterfront promenade” or “passenger route” is not sufficient to determine who may traverse each segment. The same continuous-looking path can change access class at a neighbourhood edge, station threshold, harbour gate, habitat boundary or private-home approach.
+The original base register describes 17 route corridors; the current atlas has 23 after civic, scenic and cinema additions. A corridor label such as “mixed lane”, “public waterfront promenade” or “passenger route” is not sufficient to determine who may traverse each segment. The same continuous-looking path can change access class at a neighbourhood edge, station threshold, harbour gate, habitat boundary or private-home approach.
 
 This register makes those transitions explicit. It prevents:
 - Public pedestrian shortcuts through cargo, workshop, service-yard or other controlled operational spaces.
