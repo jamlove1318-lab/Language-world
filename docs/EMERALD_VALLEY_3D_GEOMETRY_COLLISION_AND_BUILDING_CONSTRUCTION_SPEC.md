@@ -765,3 +765,272 @@ Each major outdoor place receives semantic anchors for:
 These are interaction/audio/lighting anchors, not collision objects. Ambient effects never block required movement.
 
 **Important:** PLA-001, 007, 009, 019, 024, 026, 032, 034, 039, 043, 045–050, 054 and 055 are outdoor/public/natural places with designed seating or rest where appropriate. They do not need artificial indoor rooms merely to count as complete places.
+
+
+---
+
+## 6.13 PLA-003 — Market Court and Market Street
+
+**World anchor:** (1,130 m E, 920 m S). **Court envelope:** 55 × 35 m. **Stall canopy height:** approx. 3.5 m. **Stall module:** 3 × 3 m.
+
+**Spatial arrangement**
+- Treat the court as a public outdoor room opening into a short market street, not as a roofed shopping hall.
+- Establish a 4 m minimum continuous public movement spine through the court, with a secondary 2.4 m circulation loop around the active stall groups.
+- Arrange 8–12 modular stalls in two loose banks. Keep a clear visual and physical opening between the banks so the market does not become a narrow maze.
+- Each 3 × 3 m stall module contains a counter/display edge, rear vendor work strip and optional canopy supports. Keep crates, baskets, signs and produce inside the stall envelope.
+- Reserve one 3 × 6 m delivery/set-up edge at the service side. Delivery access is time/state controlled and never crosses the busiest public seating or learning interaction area.
+- Provide a small public pause zone with movable tables or low seating outside the main movement spine. Do not turn the market into a food court; that belongs to PLA-053.
+- Stall positions are modular but snap to authored sockets. Seasonal layouts may change the merchandise and canopy dressing, not the public route topology.
+
+**Collision, navigation and interaction**
+- COL-WALK: court paving, market street and designated stall approach pads.
+- COL-SOLID: stall counter bases, canopy posts and fixed planters. Fabric canopies are render-only unless a low-cost broad collision is specifically needed.
+- COL-TRIGGER: vendor conversation, purchase/display, notice/event and stall-open/close anchors.
+- NAV-PUBLIC: all customer circulation; NAV-STAFF: rear vendor strips and delivery edge.
+- Crowd and queue positions are authored outside the 4 m spine. A queue must shorten or move to a designated holding strip rather than block the route.
+- Temporary stall props may not spawn inside route-clearance polygons.
+
+## 6.14 PLA-005 — General Shop
+
+**World anchor:** (1,110 m E, 1,090 m S). **Site:** 24 × 20 m. **Building:** 14 × 11 m. **Height:** approx. 8 m, two floors.
+
+**Ground floor plan**
+- Public retail floor approx. 58 m², with a readable entrance-to-checkout loop and 1.5 m preferred aisle clearance.
+- Checkout/counter approx. 8 m², placed near but not directly across the entrance.
+- Stock room approx. 18 m² behind the sales floor; staff door connects to the side/rear delivery edge.
+- Staff/WC provision approx. 8 m² and circulation/service allowance approx. 12 m².
+- Front display window and striped awning are real façade openings/details; do not place opaque collision across the display glazing.
+- Shelves use shallow wall-mounted or low island arrangements. Keep the central route and turning node open.
+- Optional owner residence/store above is a separate private level of approx. 45–55 m²; it is not required for the first public interaction.
+
+**Collision and interaction**
+- COL-WALK: sales floor, entry landing and authorized upper residential floor.
+- COL-SOLID: shell, partitions, checkout body, shelf footprints and closed staff door.
+- COL-TRIGGER: entry, checkout, selected display/shelf groups, notice/window display and residential stair access.
+- NAV-PUBLIC: retail floor only. NAV-STAFF: stock and staff/WC. NAV-PRIVATE-HOME: upper residence.
+- Shelf collision follows the actual base footprint, not every product. Individual products are interaction targets, not physical obstacles.
+- Keep the queue/checkout trigger clear of the entrance swing.
+
+## 6.15 PLA-006 — Community Room and Notice Point
+
+**World anchor:** (1,220 m E, 1,030 m S). **Site:** 30 × 24 m. **Building:** 20 × 14 m. **Height:** approx. 7 m, one or two floors.
+
+**Ground-floor arrangement**
+- Covered porch and public notice frontage face the village approach; maintain a 3 m clear entrance landing.
+- Foyer/notice area approx. 24 m² with notice boards, community calendar and a clear sightline to the hall.
+- Flexible multipurpose hall approx. 90 m²; use a furniture state system for open gathering, class/workshop, small performance and meeting layouts.
+- Kitchenette approx. 16 m², adjacent to the hall but closable from the public room.
+- Storage approx. 12 m² opens to the hall for event furniture without opening onto the public route.
+- Accessible WC pair approx. 12 m² and circulation allowance approx. 20 m².
+- Optional upper quiet/meeting room approx. 35–45 m² only if the final 1–2-floor shell and access arrangement support it. Do not add a full second civic programme by default.
+
+**Collision and interaction**
+- COL-WALK: porch, foyer, hall and public WC route.
+- COL-SOLID: shell, partitions, fixed kitchenette and stored furniture in its parked state.
+- COL-TRIGGER: notice board, calendar, hall activity zones, kitchenette access and event setup points.
+- NAV-PUBLIC: foyer/hall/WC; NAV-STAFF: kitchenette/store; optional upper room has its own access state.
+- Furniture layouts are state variants. Validate every layout against the same 1.8 m principal route and exit paths.
+- Event props must not block doors, notice boards or the public route.
+
+## 6.16 PLA-010, PLA-012, PLA-017, PLA-018 and PLA-023 — Residential fabric construction set
+
+These are neighbourhood clusters, not single giant buildings. Their canonical cluster envelopes and house counts remain those in the dimensioned world specification. Construct them from a controlled family of individually addressable house modules rather than repeating one house mesh.
+
+**House module families**
+- Attached/paired village house: typical 8–10 m frontage × 7–10 m depth; party-wall option; 1–2 floors.
+- Narrow shop-home: typical 8–12 m × 7–10 m; public ground-floor frontage and private upper floor.
+- Small detached/courtyard house: typical 9–12 m × 9–11 m; compact yard, porch and garden threshold.
+- Highland stepped house: same room module family, but foundation/plinth and retaining terrace adapt to contour; never tilt the house shell to match a slope.
+- Worker/craft home: robust service entrance, modest yard and optional small store/work bay.
+
+**Reusable two-floor home plan**
+- Ground floor: entry/coat zone, living/dining approx. 18–24 m², kitchen approx. 8–11 m², WC approx. 3–4 m², stair and circulation approx. 7–10 m².
+- Upper floor: one or two bedrooms approx. 10–14 m² each, bathroom approx. 4–5 m², landing/storage approx. 4–6 m².
+- Total internal area varies by module; keep the external envelope within the canonical typical footprints and 9 m height limit where specified.
+- Each home gets an identifiable front threshold, window rhythm, roof profile, small private outdoor area and service access. Do not make every home a bungalow or duplicate façade.
+- Private yards have visible boundaries: low walls, hedges, gates or planting. They are not invisible navigation exclusions.
+
+**Cluster-specific rules**
+- PLA-010: 5–7 mixed shop-home buildings in the 85 × 65 m cluster; keep a compact shared lane junction, one small service/delivery edge and a clear stream-side setback.
+- PLA-012: 8–12 contour-following homes in 125 × 90 m; use stepped retaining pads, contour lanes and the accessible lower route. No house foundation floats over a slope.
+- PLA-017: 10–14 older mixed homes in 145 × 100 m; attached pairs and small detached homes form a gently bending lane with front steps, hedges and occasional shared courts.
+- PLA-018: 10–16 homes in 155 × 110 m; courtyard pairs and worker homes form a looser grain, with shared paths and small garden sheds.
+- PLA-023: 8–12 varied homes inside the 190 × 125 m garden/orchard neighbourhood; preserve the 4.5 m lane, garden gates and productive planted gaps.
+
+**Collision and navigation**
+- Each building shell, private yard, shared lane and service path has separate geometry.
+- COL-SOLID: walls, foundations, retaining walls, closed gates and fixed large furniture.
+- COL-WALK: public/shared lanes, authorized home floors and private paths only when access is granted.
+- COL-BOUNDARY: retaining edges and any unsafe slope/drop.
+- NAV-PUBLIC: shared lanes; NAV-RESIDENTIAL: semi-private shared courts; NAV-PRIVATE-HOME: interiors and private yards.
+- NPCs do not enter a home merely because its door is physically reachable. Door access checks resident identity, invitation, schedule and story state.
+- All house variants retain a consistent 1.0 m minimum authored door opening target and an accessible ground-floor interaction alternative where the activity requires it.
+
+## 6.17 PLA-020, PLA-021 and PLA-022 — Learner plot pockets
+
+**Canonical plot counts and envelopes:** Pocket A 105 × 75 m / six plots approx. 18 × 22 m; Pocket B 120 × 85 m / seven plots approx. 18 × 24 m; Pocket C 110 × 80 m / six plots approx. 18 × 22 m. Maximum home height 9 m / two floors.
+
+- Each plot is a distinct parcel with a stable plot ID, buildable polygon, setback band, entry edge, utility/service point and shared-lane connection.
+- The configurable learner home must fit inside its plot's buildable polygon; the parcel envelope is not itself the building footprint.
+- Preserve a minimum 1.5 m clear shared pedestrian path and a 1.8 m turning/interaction node at shared junctions where the site allows.
+- Pocket B may use gentle stepped pads following terrain; each pad needs a retaining edge and a step-free route alternative.
+- Pocket C must face residential/shared lanes and remain outside the river flood edge; no learner plot may be oriented toward a service road as its primary frontage.
+- Shared green strips and planting are communal, not privately buildable by default.
+- Build/upgrade preview uses a ghost mesh and footprint collision test. Reject placements that intersect route clearance, neighbouring plots, tree protection, drainage, retaining walls or utility/service access.
+- Confirm placement only after the footprint, height, door approach, access route and neighbour clearance pass.
+- A learner may change façade, roof, materials, garden and approved extensions without changing the canonical plot boundary or blocking shared access.
+
+**Collision/navigation:** COL-WALK for shared paths and authorized home floors; COL-SOLID for home shells and retaining structures; COL-BOUNDARY for plot edges where a real drop exists; NAV-PUBLIC for shared lanes and NAV-PRIVATE-HOME for the learner's own interior. Plot boundaries are not automatically full-height walls.
+
+## 6.18 PLA-025 — Nursery and Greenhouse Cluster
+
+**World anchor:** (1,610 m E, 590 m S). **Site:** 95 × 70 m. **Primary greenhouse:** 42 × 18 m. **Secondary greenhouse:** 24 × 12 m. **Height:** approx. 5.5 m.
+
+- Primary greenhouse: central 1.8 m walk aisle, parallel planting benches, irrigation/service strip and clear turning pads at both ends.
+- Secondary greenhouse: propagation/seasonal plant area with a separate climate/lighting state; retain the same accessible aisle principle.
+- Potting/work room approx. 45 m², seed/store approx. 22 m² and staff nook approx. 12 m², placed in a compact shed/service wing within the site.
+- Rainwater tanks, compost/soil bays and deliveries sit in a screened service yard; they do not occupy the public approach.
+- Shading, condensation, rain streaks and seasonal plant states are visual/environment systems. They must not change walkable collision unexpectedly.
+- Use real frame/door openings in the greenhouse shell. Glass is physically solid only where the learner could collide with it; use simple broad colliders, not per-pane collision.
+- COL-WALK: greenhouse aisles, potting room and designated visitor route. COL-SOLID: frame posts, benches, tanks and closed doors. NAV-STAFF: soil/chemical/service storage and work-only areas.
+- Interaction anchors: plant trays, seed table, potting bench, irrigation demonstration, seasonal display and staff conversation point.
+
+## 6.19 PLA-028 — Museum and Local Archive
+
+**World anchor:** (1,610 m E, 850 m S). **Site:** 46 × 34 m. **Building:** 26 × 20 m. **Height:** approx. 9 m, two floors.
+
+**Public ground floor**
+- Foyer approx. 42 m² with reception/wayfinding and a clear orientation point.
+- Main gallery approx. 120 m² arranged as a readable loop; exhibit islands remain outside the accessible circulation line.
+- Rotating gallery approx. 65 m² with modular plinth and wall-display sockets.
+- Public WC approx. 10 m² and circulation allowance approx. 30 m².
+- Provide a direct public exit path that does not pass through staff or archive rooms.
+
+**Restricted upper/back-of-house**
+- Archive approx. 45 m², conservation/store approx. 30 m² and staff office approx. 22 m².
+- Archive access is role- and story-controlled; no public navmesh is baked through it.
+- Staff/service entry and delivery route are separate from the visitor entrance.
+
+**Collision and interaction**
+- COL-WALK: foyer and gallery loop.
+- COL-SOLID: shell, exhibit plinths, display cases and closed archive doors.
+- COL-TRIGGER: exhibit inspection, audio/listening point, timeline/map, rotating display and visitor orientation.
+- NAV-PUBLIC: foyer and galleries; NAV-STAFF: archive/conservation/office.
+- Display cases use broad low-cost colliders and camera-safe transparent surfaces. The exhibit content is an interaction target, not a mesh collision maze.
+- Each exhibit anchor supports readable text/audio alternatives and reduced-motion presentation.
+
+## 6.20 PLA-030 — Art, Music and Creative Studio
+
+**World anchor:** (1,400 m E, 1,070 m S). **Site:** 38 × 30 m. **Building:** 24 × 18 m. **Height:** approx. 8 m, two floors.
+
+- Main creative studio approx. 95 m² with washable work surface zones, storage wall and a clear central activity area.
+- Music/rehearsal room approx. 45 m², acoustically separated from the main studio and quiet room.
+- Wash/store approx. 18 m², WC approx. 8 m² and circulation approx. 22 m².
+- Upper level: quiet edit/listen room approx. 35 m², material store approx. 20 m² and staff nook approx. 15 m².
+- North/east glazing provides soft daylight; use controllable blinds for bright sun and projection/audio activities.
+- Outdoor work court sits inside the site envelope; messy work props and drying racks remain inside its defined zone.
+- COL-WALK: public studio, authorized rehearsal and upper quiet room; COL-SOLID: work benches, storage, instruments on stands and shell; COL-TRIGGER: art stations, instrument try-out points, listening/edit controls and work display.
+- NAV-PUBLIC covers visitor/learner activity areas; NAV-STAFF covers material storage and staff-only areas. Noisy music state must not force all NPCs into the room.
+- Instrument collision uses the instrument's broad body envelope; strings, cables and small decorative parts are not individual blockers.
+
+## 6.21 PLA-031 — Makers' Workshop and Repair Place
+
+**World anchor:** (1,510 m E, 1,150 m S). **Site:** 45 × 36 m. **Building:** 30 × 22 m. **Height:** approx. 8 m, one or two floors.
+
+- Main safe work floor approx. 190 m² with a central clear demonstration zone.
+- Hand-tool zone approx. 55 m²; material store approx. 35 m²; finished-work display approx. 25 m².
+- WC approx. 8 m² and circulation/safety clearance approx. 45 m².
+- Optional staff/plan room approx. 35 m² and small teaching/demo room approx. 45 m² on a separated upper or rear zone.
+- Covered loading edge connects to the restricted service yard, not the public entrance.
+- Powered-tool zone is physically separated from public demonstration. Use locked guards/visual barriers and a controlled access trigger; do not simulate unsafe tool operation as an open learner interaction.
+- COL-WALK: public demo route and designated teaching zone; COL-SOLID: benches, guarded machines, material racks and shell; COL-BOUNDARY: machine safety perimeter; COL-TRIGGER: demonstration point, repair intake, tool display and completed-work display.
+- NAV-PUBLIC and NAV-STAFF are separate. Powered-tool and loading areas remain staff-controlled.
+- Tool props are simplified interaction assets; loose screws, cables and small parts do not create physical collision.
+
+## 6.22 PLA-008 and PLA-033 — Brookside and Riverwalk Bridges
+
+**PLA-008:** 24 m span × 4.5 m deck; site envelope 36 × 22 m; deck approx. 1.2 m above normal Brookside water.  
+**PLA-033:** 42 m span × 5 m deck; site envelope 48 × 18 m; low arch with clearance governed by the river profile.
+
+- Each bridge is one continuous walkable deck surface with separately modelled visible planks/stone joints. Do not create collision gaps at deck seams.
+- Provide a continuous 1.8 m clear pedestrian route where the deck width and rail geometry allow; the full deck remains 4.5 m or 5 m respectively, not a widened path hidden by props.
+- Bridge approaches transition into landing pads and route splines without a lip. PLA-008 landing pads target 6 × 8 m at each bank where the site permits.
+- Rails/parapets have continuous COL-BOUNDARY geometry; visible openings are not walk-through gaps unless explicitly designed as a controlled access point.
+- Bridge piers/abutments use COL-SOLID; water below uses COL-WATER. No pedestrian navmesh crosses the water outside the deck.
+- Add bridge vibration, sound and subtle material response as animation/audio only; no physics simulation is required for ordinary foot traffic.
+- NPC crowd capacity is capped to avoid crowd agents blocking the deck. Opposing pedestrian flows use yielding points at approaches rather than stopping in the narrowest span.
+- Bridge closure state may be triggered by severe weather; a safe alternative route must be identified before a required destination is made inaccessible.
+
+## 6.23 PLA-035 and PLA-036 — Station Forecourt and Railway Station
+
+**Forecourt PLA-035:** 75 × 48 m. **Station site PLA-036:** 100 × 55 m. **Main building:** 40 × 16 m. **Building height:** approx. 12 m, two floors.
+
+**PLA-035 forecourt**
+- Create a clear arrival square with a direct, unobstructed sightline to the station entrance and public information board.
+- Separate the pedestrian arrival zone from taxi/drop-off and service movement with visible paving/material changes, kerbs and crossing points.
+- Shelter, seating and planted edges sit outside the main accessible path; retain a continuous 3 m clear arrival route and 1.8 m turning areas at the information and seating nodes.
+- Bus transfer is directed to PLA-037; do not let the forecourt become an unmarked bus bay.
+
+**PLA-036 station building and platform**
+- Concourse/ticketing approx. 110 m²; waiting hall approx. 95 m²; public WC approx. 18 m²; staff/security approx. 18 m²; circulation approx. 55 m².
+- Upper/operations level: crew/operations room approx. 55 m² and station store approx. 25 m².
+- Concourse aligns with forecourt and platform access. Provide a visible route board, ticket/help point and waiting zones.
+- Platform edge is a protected boundary, never a walkable route. The rail corridor is a separate operational volume.
+- Step-free boarding is a design requirement; exact platform/vehicle interface remains a runtime/transport-system validation task.
+- COL-WALK: concourse, waiting, public WC and designated platform pedestrian zone. COL-BOUNDARY: platform edge and track-side fence. COL-VEHICLE: rail vehicle/track operational zone.
+- NAV-PUBLIC covers public station spaces; NAV-RAIL-SERVICE covers staff/operations only.
+- Interaction anchors: timetable/route board, ticket/help counter, waiting seats, platform information and boarding gate. NPCs must not cross the track or enter the rail service zone.
+
+## 6.24 PLA-037 and PLA-038 — Bus Interchange and Transport Service Yard
+
+**PLA-037 site:** 95 × 70 m; 3–4 bus berths; passenger shelter 18 × 6 m; optional waiting/kiosk room 8 × 6 m; public WC module 6 × 5 m.  
+**PLA-038 site:** 80 × 65 m; maintenance shed 24 × 14 m; store 10 × 8 m; staff room 8 × 6 m; shed height approx. 7 m.
+
+**Bus interchange**
+- Use a compact bus-bay arrangement with 3–4 berths and a one-way low-speed turning loop. No highway-scale interchange.
+- Passenger island has a continuous 2.4 m target clear zone, boarding positions and weather shelter; marked crossings connect it to the forecourt/public path.
+- Keep bus swept paths separate from pedestrian waiting and crossing polygons. Vehicle movement is scheduled and slow.
+- The 8 × 6 m waiting/kiosk room and 6 × 5 m WC module are optional enclosed elements only if needed; do not expand them beyond the site programme.
+- COL-VEHICLE defines bus lanes and swept paths; COL-BOUNDARY protects pedestrian islands; COL-WALK covers platforms and crossings.
+
+**Transport service yard**
+- Enclose staff-only maintenance and storage behind a visible screened perimeter with a controlled vehicle gate.
+- Vehicle circulation, parking and reversing space are authored separately from pedestrian staff access.
+- Public bypass remains outside the yard; no route or NPC schedule may use it as a shortcut.
+- NAV-STAFF and vehicle navigation are separate; COL-VEHICLE controls yard movement and COL-ONEWAY controls access gates.
+- Interaction anchors are limited to approved public-facing information and service reception; maintenance machinery is not a learner play area.
+
+## 6.25 PLA-040, PLA-041 and PLA-042 — Passenger Terminal, Working Docks and Harbour Workshop
+
+**PLA-040 terminal:** site 65 × 48 m; building 34 × 24 m; approx. 12 m / two floors.  
+**PLA-041 cargo zone:** restricted site 180 × 120 m; cargo sheds 28 × 16 m and 22 × 12 m; operations cabin 8 × 6 m; cranes/sheds up to approx. 14 m.  
+**PLA-042 workshop:** restricted site 55 × 42 m; building 28 × 18 m; approx. 7 m / one floor.
+
+**Passenger terminal PLA-040**
+- Ticket/check-in approx. 65 m²; waiting hall approx. 155 m²; public WC approx. 20 m²; controlled boarding lounge approx. 70 m²; baggage/service approx. 35 m²; circulation approx. 45 m².
+- Staff/operations approx. 35 m² and passenger support room approx. 25 m².
+- Waiting hall has a direct sightline to the controlled boarding gate. Queue rails and seating do not block the accessible route.
+- Gangway connection is a separate authored connector with boarding state, vessel compatibility and weather closure. Never use an unbounded walkable plank over water.
+- Passenger baggage and service flows remain behind staff-controlled doors; cargo does not pass through the passenger hall.
+- COL-WALK: public terminal, waiting and authorized boarding connector. COL-BOUNDARY: quay edge and gangway sides. COL-ONEWAY: controlled boarding gate. NAV-PUBLIC and NAV-STAFF remain separate.
+
+**Working docks PLA-041**
+- Keep the 180 × 120 m site as a restricted operational zone with fenced boundary, two cargo sheds and an operations cabin.
+- Remaining apron is divided into marked cargo staging, vehicle movement, crane operating envelope and emergency clearance; no pedestrian public path crosses it.
+- Cranes are visual/animated machinery with simplified swept-volume safety exclusion; do not simulate uncontrolled heavy machinery physics.
+- Public viewing occurs from PLA-039 Harbour Public Quay, not from inside the cargo zone.
+- NAV-HARBOUR-STAFF and vehicle navigation only; COL-VEHICLE and COL-ONEWAY control gates and service lanes.
+
+**Harbour workshop PLA-042**
+- Main repair bay approx. 150 m²; tool store approx. 35 m²; marine parts store approx. 35 m²; staff/WC approx. 18 m²; circulation approx. 25 m²; optional office approx. 20 m².
+- Large service doors open only to the restricted work yard. No public door opens directly from the quay.
+- Repair bay uses broad workbench/machine colliders; small tools remain interaction props.
+- NAV-HARBOUR-STAFF only. Interaction is limited to authored story/maintenance conversations or supervised demonstrations.
+
+## 6.26 Detailed-plan coverage and remaining drawing work
+
+The following places now have first-pass place-specific construction plans in this document: PLA-001, 002, 003, 004, 005, 006, 008, 010, 012, 013, 014, 015, 017, 018, 020, 021, 022, 023, 025, 027, 028, 029, 030, 031, 033, 035, 036, 037, 038, 040, 041, 042, 051, 052, 053 and 056, plus the shared outdoor rest-space network.
+
+This is not a claim that every place is a fully drawn, modelled or tested asset. Remaining place-specific construction detail includes, at minimum, PLA-007, 009, 011, 016, 019, 024, 026, 032, 034, 039, 043–050 and 054–055, plus final opening schedules, furniture coordinates, elevations, terrain joins, utility routing and collision/nav exports for all places. Several of those are intentionally open-air places and need landscape/edge/route drawings rather than indoor floor plans.
+
+**Production truth:** room areas and layouts above are first-pass spatial allocations constrained by the canonical footprints and programmes. They are not code-compliant architectural drawings, surveyed site plans, exported meshes, collision files, a selected engine implementation or Android validation.
