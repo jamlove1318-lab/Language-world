@@ -499,3 +499,10 @@ All 651 strict semantic object IDs across the 13 inventory batches were re-fetch
 ## 95. Cinema design family — 9 December 2026
 
 Three public auditorium concepts are now documented within PLA-056: Classic Screen, Grand Screen and Premiere Lounge. Private Personal Theatre is a separate private local-playback mode. The designs are original and do not claim IMAX certification or imitate INOX/other cinema-chain trade dress. This is a design proposal, not final room count or construction approval. Accessibility, capacity, acoustics, egress, media rights, Android playback and release phasing remain open.
+
+
+
+
+## 96. Supplemental route segmentation update — 9 December 2026
+
+RTE-18, RTE-21, RTE-22 and RTE-23 now have two provisional segment rows each. RTE-23 has a proposed connection from the RTE-07 culture-quarter public network via a junction to PLA-056 cinema. The route register now contains at least two segment rows for each of RTE-01–RTE-23. This is a conceptual segmentation improvement only; all alignments, grades, widths, crossings, accessible alternatives, closures and safety remain unvalidated.
