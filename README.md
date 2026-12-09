@@ -161,7 +161,7 @@ The product direction also includes a fixed but varied learning progression (cha
 - [Emerald Valley — Canonical Place Dossiers, Volume 6](docs/EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_6.md) — final coastal working dossiers; completes first-pass dossier coverage for all 50 canonical place anchors.
 
 
-- [50 Place / 16 Landscape Integration Reconciliation Register](docs/EMERALD_VALLEY_50_PLACE_16_LANDSCAPE_INTEGRATION_RECONCILIATION.md) — crosswalk for all 50 place anchors, 16 landscape anchors and 17 route corridors, with open risks and approval gates.
+- [50 Place / 16 Landscape Integration Reconciliation Register](docs/EMERALD_VALLEY_50_PLACE_16_LANDSCAPE_INTEGRATION_RECONCILIATION.md) — historical 50-place checkpoint; superseded by the current 56/16/23 register.
 
 
 - [Emerald Valley — Route Segment and Access-Class Register](docs/EMERALD_VALLEY_ROUTE_SEGMENT_AND_ACCESS_CLASS_REGISTER.md) — first-pass segmentation and public/private/staff/restricted/passenger/habitat movement rules for all 17 route corridors, with explicit unresolved geometry and access issues.
@@ -184,7 +184,7 @@ The product direction also includes a fixed but varied learning progression (cha
 
 - [Emerald Valley — Household Life and Residential Identity Blueprint](docs/EMERALD_VALLEY_HOUSEHOLD_LIFE_AND_RESIDENTIAL_IDENTITY_BLUEPRINT.md) — nine proposed household identity directions plus one reserve, residential routines, privacy/access boundaries and neighbourhood life; not final occupancy canon.
 
-- [Emerald Valley — 53 Place / 16 Landscape / 20 Route Integration Reconciliation](docs/EMERALD_VALLEY_53_PLACE_16_LANDSCAPE_20_ROUTE_INTEGRATION_RECONCILIATION.md) — expanded first-pass crosswalk covering the original 50 places plus the school, hospital and mall, all 16 landscape anchors and 20 proposed route corridors.
+- [Emerald Valley — 53 Place / 16 Landscape / 20 Route Integration Reconciliation](docs/EMERALD_VALLEY_53_PLACE_16_LANDSCAPE_20_ROUTE_INTEGRATION_RECONCILIATION.md) — historical 53-place checkpoint; superseded by the current 56/16/23 register.
 - [Emerald Valley — Canonical Place Dossiers, Volume 7](docs/EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_7.md) — three supplemental place dossiers for the Community School (PLA-051), General Hospital (PLA-052) and Mall (PLA-053), with operating, access, privacy/safeguarding, activity and validation requirements.
 
 - [Emerald Valley — Public Realm Ambient Life and Cross-Place Activity Blueprint](docs/EMERALD_VALLEY_PUBLIC_REALM_AMBIENT_LIFE_AND_CROSS_PLACE_ACTIVITY_BLUEPRINT.md) — public-realm activity grammar, cross-place flows, crowd-density/fallback rules and environmental modulation; proposal only.
@@ -221,3 +221,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — 56 Place / 16 Landscape / 23 Route Integration Reconciliation](docs/EMERALD_VALLEY_56_PLACE_16_LANDSCAPE_23_ROUTE_INTEGRATION_RECONCILIATION.md) — current candidate place/landscape/route crosswalk, including PLA-056 cinema and RTE-23.
+
+
+- [Emerald Valley — Complete Learner Experience Journey](docs/EMERALD_VALLEY_COMPLETE_LEARNER_EXPERIENCE_JOURNEY.md) — integrated first-launch-to-exit journey covering onboarding, learning, free exploration, residents, leisure, cinema, plots, stories, travel, return, privacy and approval gates; working draft.
