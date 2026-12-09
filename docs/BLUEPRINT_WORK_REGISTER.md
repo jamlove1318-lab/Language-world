@@ -1243,3 +1243,8 @@ See [Owner Requirement Traceability](EMERALD_VALLEY_OWNER_REQUIREMENT_TRACEABILI
 - [ ] Define and validate the separate emergency/ambulance approach geometry for RTE-19-S02.
 - [ ] Define and validate the separate mall loading/service approach geometry for RTE-20-S02.
 - [ ] Validate all route junctions, crossings, widths, grades, surfaces, drainage, accessible alternatives and closures in a coherent terrain model.
+
+
+
+
+- [x] Final strict table scan: 56 unique PLA rows in canonical/crosswalk/object coverage/resident assignment registers; 16 GEO rows; 23 RTE rows; 61 route segment rows; 651 unique object IDs across 13 batches.
