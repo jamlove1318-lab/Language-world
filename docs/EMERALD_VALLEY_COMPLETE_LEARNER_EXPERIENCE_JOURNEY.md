@@ -54,9 +54,12 @@ Onboarding should gather only what is required to make the first experience unde
 
 The established first-run order is deliberately simple:
 1. **Onboarding has one language choice only:** select the language identity used in Emerald Valley. The current desired starting direction is French, with a broad, varied Francophone identity rather than treating France as the only French-speaking place. The learner can change this setting later.
-2. **Cassidy's welcome cinematic comes afterwards.** During the authored welcome, Cassidy asks which language the learner wants to learn. This is a separate target-language choice and may be the same as or different from Emerald Valley's language identity.
+2. **The opening cinematic introduces Emerald Valley.** It establishes the valley, its atmosphere and home-world identity before the learner is asked to choose a target language.
+3. **Cassidy welcomes the learner and introduces the home world.** This is an invitation to discover the place, not a target-language questionnaire.
+4. **The learner explores and discovers Emerald Valley first.** They encounter the village, its residents, places, activities and everyday atmosphere at their own pace. The first exploration is short, welcoming and optional; it does not require visiting every place.
+5. **After this first discovery phase, Cassidy asks which language the learner wants to learn.** This is a separate target-language choice, not the Emerald Valley identity choice. French is the first intended target-language offering in the current starting direction; the broader catalogue and availability remain open.
 
-Do not combine these into one ambiguous selector, add a long language questionnaire to onboarding, or infer nationality from either choice. The interface/support language is a separate accessibility/localization concern and should use a sensible default with a later settings control, not a second mandatory first-run question. The exact target-language catalogue, availability and proficiency placement remain open.
+Do not combine the two language decisions into one selector, move the target-language question into onboarding or the opening cinematic, add a long language questionnaire, or infer nationality from either choice. The interface/support language is a separate accessibility/localization concern and should use a sensible default with a later settings control, not a second mandatory first-run question.
 
 ### 4.2 Accessibility and presentation preferences
 
@@ -75,9 +78,13 @@ Proposed beat sequence:
 2. Cassidy appears as the established human character and welcomes the learner naturally.
 3. She explains that Emerald Valley is the learner's home base, while the wider universe contains distinct worlds and languages.
 4. A few clear landmarks are revealed: village heart, natural setting and a glimpse of the routes beyond.
-5. Cassidy asks which language the learner wants to learn; this is separate from the single Emerald Valley language choice made during onboarding.
+5. Cassidy welcomes the learner and introduces Emerald Valley; the target-language question is deliberately deferred until after the learner's first discovery/exploration phase.
 6. The learner can continue, pause, skip or replay the sequence; skipping never loses durable state.
 7. The camera/control handoff is clear and the learner enters the world with one optional next step, not a compulsory checklist.
+
+### 6.1 After first discovery — Cassidy's target-language invitation
+
+Once the learner has had an initial opportunity to discover Emerald Valley, Cassidy naturally asks which language they would like to learn. The question is presented in context, not as a forced modal that interrupts exploration. The learner may choose the first intended offering (French in the current starting direction), review supported options when available, or defer the decision if the product's first-release design supports a later choice. The chosen target language then leads into Cassidy's preparation for the first language-world journey. This handoff must not imply that Emerald Valley itself changes language identity.
 
 The first arrival must not imply that Cassidy controls every destination, that the village is the whole universe, or that every location must be visited in order.
 
