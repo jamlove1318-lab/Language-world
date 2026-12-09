@@ -357,3 +357,18 @@ Two additional public scenic routes serve the new relaxation destinations. Both 
 - These routes lead to leisure destinations only; they do not carry learning or progression obligations.
 
 **Expanded route proposal:** 22 corridors (original 17 + school/hospital/mall RTE-18–20 + scenic RTE-21–22). Existing route contradictions remain open.
+
+
+## 13. Supplemental cinema route proposal — RTE-23
+
+| Route | Segment proposal | From → to | Proposed access class | Key controls |
+|---|---|---|---|---|
+| RTE-23 | RTE-23-S01 | Learning and Culture Quarter public street network → PLA-056 Cinema and Personal Theatre | Public pedestrian; candidate accessible route | Clear public approach, measured width/grade/turning space, lighting and safe return; no backstage, archive, studio workroom, mall loading or staff-only shortcut |
+
+### 13.1 Cinema access and egress rules
+- The route serves the public foyer, not the projection booth, staff room, storage or service entrance.
+- Public entry and screening-room routes must preserve accessible circulation, companion seating access and clear emergency egress.
+- Cinema darkness and house-light states must never conceal route edges, aisle clearance or exit signs.
+- No route or access state implies fire/egress certification; specialist review and measured design are mandatory.
+
+**Expanded route proposal:** 23 corridors (original 17 + RTE-18–20 civic additions + RTE-21–22 scenic routes + RTE-23 cinema). Existing route contradictions remain open.
