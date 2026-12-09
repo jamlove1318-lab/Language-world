@@ -458,7 +458,7 @@ Four places now have proposed object-level inventories: PLA-023 Garden/Orchard L
 
 The repository-backed [Whole-World Cross-System Audit](EMERALD_VALLEY_WHOLE_WORLD_CROSS_SYSTEM_AUDIT.md) records the current state across geography, places, routes, residents, operations, learning/leisure, ecology, objects, accessibility, privacy, Android and governance. It confirms that the blueprint is extensive but not perfect, approved or implementation-ready.
 
-The audit found historical count statements (50/53/55) retained in older register sections. The current working baseline is now **56 PLA / 16 GEO / 23 RTE** after adding PLA-056 and RTE-23. Historical counts must remain labelled as earlier checkpoints, not current totals.
+The audit found historical count statements (50/53/55) retained in older register sections. The current working baseline is now **56 PLA / 16 GEO / 23 RTE** after adding PLA-056 and RTE-23. A strict re-fetch scan of all 13 object inventory batches confirmed 651 unique semantic IDs, zero duplicates and coverage of all 56 parent-place prefixes. Historical counts remain earlier checkpoints, not current totals.
 
 **Cinema finding:** PLA-029 is the live community performance theatre. No dedicated cinema existed in the canonical 55-place register. PLA-056 Emerald Valley Cinema and Personal Theatre is now proposed as a separate place. Its personal playback mode is private, local-only and user-selected; no upload, sharing, AI analysis, resident memory or learning assessment is permitted by default.
 
@@ -468,6 +468,6 @@ New linked documents:
 - [Detailed Object Inventory, Batch 13](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_13_CINEMA_AND_PERSONAL_THEATRE.md)
 - [Whole-World Cross-System Audit](EMERALD_VALLEY_WHOLE_WORLD_CROSS_SYSTEM_AUDIT.md)
 
-Batch 13 adds 27 unique PLA056 semantic object IDs. Together with the prior reported 624 IDs, the current document set contains **651 proposed semantic object IDs**. This count must be re-run as part of the complete cross-batch scan; it is not proof of required metadata or runtime correctness.
+Batch 13 adds 27 unique PLA056 semantic object IDs. Together with the prior reported 624 IDs, the current document set contains **651 proposed semantic object IDs**. The strict count is verified; required metadata, semantics, state ownership and runtime correctness remain unverified.
 
 **Next mandatory work:** reconcile all 56 place IDs, 16 GEO anchors and 23 route corridors; schema-check every object; resolve route and resident coverage gaps; validate geography/ecology/accessibility; complete Android proof-of-concepts; and prepare explicit product-owner approval. This section does not certify completion or authorize implementation.
