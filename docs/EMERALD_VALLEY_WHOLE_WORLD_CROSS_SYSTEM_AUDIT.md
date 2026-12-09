@@ -9,16 +9,16 @@
 
 Emerald Valley has a broad, unusually detailed design baseline. It is **not yet perfect, fully reconciled, approved, or implementation-ready**. The repository itself repeatedly marks the work as provisional and identifies unresolved owner decisions and validation dependencies. The correct next phase is cross-register reconciliation and decision closure—not asset production or code implementation.
 
-The existing detailed object inventory milestone is meaningful: 12 batch documents claim coverage of PLA-001–PLA-055, with 624 unique semantic IDs and no duplicates under the current naming pattern. This is documentation-level evidence only. It does not prove the IDs have complete metadata, that every object is needed, that all place/route relationships work, or that scenes are safe, accessible, performant or built.
+The earlier 12-batch milestone covered PLA-001–PLA-055. Following the cinema addition, 13 batch documents now cover the current 56-place working baseline, with a strict scan finding 651 unique semantic IDs and no duplicates under the current naming pattern. This is documentation-level evidence only. It does not prove the IDs have complete metadata, that every object is needed, that all place/route relationships work, or that scenes are safe, accessible, performant or built.
 
 ## 2. Verified baseline
 
 | Area | Current documented baseline | Audit interpretation |
 |---|---|---|
-| Candidate places | PLA-001–PLA-055 | 55 indexed candidates before this audit's proposed cinema addition |
+| Candidate places | PLA-001–PLA-056 | 56 indexed candidates after the cinema addition |
 | Macro landscapes | GEO-01–GEO-16 | 16 planning anchors; not surveyed terrain |
-| Route corridors | RTE-01–RTE-22 | 22 proposed corridors; not engineered or certified |
-| Object inventory | 12 batches; 624 unique semantic object IDs reported | ID coverage/uniqueness only |
+| Route corridors | RTE-01–RTE-23 | 23 proposed corridors; not engineered or certified |
+| Object inventory | 13 batches; 651 unique semantic object IDs verified | ID coverage/uniqueness only |
 | Core cast | 10 proposed residents plus Cassidy separately governed | Not approved final roster |
 | Households | Nine provisional household groupings plus reserve | Not approved occupancy or kinship canon |
 | Scenic destinations | PLA-054 Highridge Valley Overlook; PLA-055 Ocean Crown Overlook | Leisure-only proposals, not surveyed |
@@ -29,7 +29,7 @@ The existing detailed object inventory milestone is meaningful: 12 batch documen
 
 The canonical register identifies PLA-029 as **Theatre / community performance venue**. Its object inventory includes stage, curtains, audience seats, lights, sound equipment and props; its dossier defines performance, rehearsal, audience and backstage functions. It is not a cinema.
 
-No separate cinema appears in the inspected canonical place register or the 55-place coverage baseline. Add **PLA-056 — Emerald Valley Cinema and Personal Theatre** as a separate candidate in the Learning and Culture Quarter. Keep it distinct from PLA-029, PLA-028 Museum, PLA-030 Creative Studio and PLA-053 Mall.
+Before this audit's addition, no separate cinema appeared in the canonical 55-place register. **PLA-056 — Emerald Valley Cinema and Personal Theatre** is now registered as a separate candidate in the Learning and Culture Quarter, with a Volume 9 dossier, Batch 13 object inventory and RTE-23 proposal. Keep it distinct from PLA-029, PLA-028 Museum, PLA-030 Creative Studio and PLA-053 Mall.
 
 The recommended product direction is a real in-world cinema with optional authored screenings plus a private single-device personal theatre. A learner explicitly chooses a local video through Android's system picker; playback stays on-device. No upload, cloud copy, public display, remote broadcast, AI analysis, resident memory, analytics of content/metadata or learning assessment by default. Shared screenings are deferred to a separate future proposal because they add consent, rights, privacy and moderation complexity.
 
@@ -54,12 +54,12 @@ The candidate cinema is not an implementation commitment. Final siting, room cou
 - Existing route register records unresolved issues including RTE-11 vehicle permissions, RTE-13 origin ambiguity, RTE-14 undefined junction, RTE-16 shoreline continuity and RTE-02 accessible alternative. Preserve these as blockers until resolved.
 - Harbour cargo, passenger terminal, public quay, beach and coast routes must remain separated.
 - Private homes, Cassidy's enclave, learner plots, school student/staff areas, hospital clinical zones, mall back-of-house and cinema projection/staff spaces require explicit access classes.
-- PLA-056 requires a new route candidate RTE-23 from the public culture-quarter network, with no shortcut through restricted service areas.
+- PLA-056 is now linked to proposed RTE-23 from the public culture-quarter network; route geometry, access and egress remain unvalidated.
 
 ### 4.4 Residents, households and social life
 - Ten core residents are proposed, not approved. Their identities, households, relationships and schedules remain provisional.
 - Supporting-role coverage is a category plan, not a staffed simulation.
-- Resident-place assignments were originally scoped for the first 50 anchors; additions PLA-051–055 and PLA-056 need explicit coverage review. Do not invent a resident to staff every building.
+- The resident/place assignment register now adds obligations for PLA-051–056; validate role coverage and schedule feasibility without inventing mandatory core residents for every venue.
 - Schedule windows, off-duty, travel times, absences, privacy, voluntary social slots and resident autonomy require simulation-level consistency tests.
 - Cassidy remains separately governed; do not treat her as a generic service worker or place her in a cinema by default.
 
@@ -102,7 +102,7 @@ The candidate cinema is not an implementation commitment. Final siting, room cou
 
 1. Several earlier sections in the canonical place register and supporting documents retain historical 50- or 53-place counts while later sections extend the portfolio to 55. Update all current-authority statements to one canonical count and label historical baselines explicitly.
 2. The coordinate atlas says 55 PLA / 16 GEO / 22 RTE; the route register includes known unresolved route contradictions. A count match is not a resolved route graph.
-3. The resident/place assignment register's original coverage was built around the first 50 places. Reconcile PLA-051–055 and proposed PLA-056 without forcing named attendants.
+3. The resident/place assignment register's original 50-place coverage has a supplemental obligation for PLA-051–056. Validate all 56 place states without forcing named attendants.
 4. The complete place masterplan, place dossiers, object matrix, route graph, calendar, resident assignments and work register must all use the same latest IDs and names.
 5. The object-ID pattern is consistent at a superficial level, but a full metadata/schema audit is still required.
 6. README has historical duplicate links/formatting artifacts and needs a careful navigation cleanup after authoritative document links are consolidated.
@@ -111,12 +111,12 @@ The candidate cinema is not an implementation commitment. Final siting, room cou
 ## 6. Prioritized action plan
 
 ### P0 — Canonical reconciliation
-- [ ] Add PLA-056 to the canonical place register and complete a place dossier.
-- [ ] Add a provisional culture-quarter coordinate only after checking adjacency and route topology.
-- [ ] Add RTE-23 to the coordinate atlas and route segment/access register.
-- [ ] Add PLA-056 to the object coverage matrix and detailed inventory.
-- [ ] Update the complete place masterplan, Master Blueprint, README, work register and completion audit.
-- [ ] Normalize current 56-PLA / 16-GEO / 23-RTE counts; label earlier counts historical.
+- [x] Add PLA-056 to the canonical place register and complete a place dossier.
+- [x] Record a provisional culture-quarter coordinate and route proposal; final siting/topology review remains open.
+- [x] Add RTE-23 to the coordinate atlas and route segment/access register.
+- [x] Add PLA-056 to the object coverage matrix and detailed inventory.
+- [x] Update the complete place masterplan, Master Blueprint, README, work register and completion audit.
+- [x] Publish the 56-PLA / 16-GEO / 23-RTE crosswalk and label the 55/16/22 crosswalk historical.
 
 ### P1 — Cross-register semantic audit
 - [ ] Parse all object IDs; detect duplicates, malformed IDs, missing parents and unregistered parent places.
@@ -161,10 +161,10 @@ Emerald Valley is ready to move forward only when:
 
 The cinema addition has now been connected to the canonical place register, object coverage matrix, relative coordinate atlas, route segment register, complete place masterplan, complete world integration masterplan, resident/place assignment obligations, Master Blueprint, Work Register and README. A new [56 Place / 16 Landscape / 23 Route Integration Reconciliation](EMERALD_VALLEY_56_PLACE_16_LANDSCAPE_23_ROUTE_INTEGRATION_RECONCILIATION.md) supersedes the older 55/16/22 crosswalk.
 
-A strict re-fetch scan of all 13 detailed object inventory batch files found:
+A strict re-fetch scan of all 13 detailed object inventory batch files confirmed:
 - **651 unique semantic object IDs** matching the documented `PLA###-FAMILY-##` pattern.
 - **Zero duplicate IDs** across the 13 files.
-- Previous 55-place inventory coverage plus the new PLA-056 batch gives a 56-place documentation coverage baseline.
+- The scan's parent-place prefixes cover PLA-001 through PLA-056, with no missing place IDs.
 - Batch 13 contributes 27 unique PLA056 IDs.
 
 This scan validates identifier presence and uniqueness only. It does not prove all object records have required metadata, correct access classes, coherent state ownership, valid collision, safe geometry, assets, accessibility or runtime behavior.
