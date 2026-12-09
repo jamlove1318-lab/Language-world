@@ -342,3 +342,10 @@ Every experience must state whether it is core learning, optional focused learni
 A place must have a believable world purpose beyond hosting a lesson. A service can offer authentic language use while still allowing browsing, observation or social participation without assessment. Completing a lesson must not exhaust the location or resident. Essential curriculum access cannot depend on points, property ownership, optional attendance or village-management chores.
 
 See [Emerald Valley — Services, Occupations and Daily Activity Matrix](EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md).
+
+
+
+
+## 16. First-run language identity and target language
+
+Onboarding contains one language selection for Emerald Valley's authored language identity; the current desired starting direction is French with a broad Francophone scope rather than France-only representation. Cassidy separately asks the learner which language they want to learn during the welcome cinematic. Keep interface/support language distinct and avoid a second mandatory onboarding selector. The exact target-language catalogue, regional varieties, proficiency placement and release scope remain open.
