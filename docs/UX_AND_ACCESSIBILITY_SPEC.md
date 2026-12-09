@@ -375,3 +375,14 @@ The required design direction is horizontal/landscape-oriented mobile locations 
 ## 21. Whole-village navigation and wayfinding
 
 The two-axis map represents a complete village rather than a compact destination hub. Navigation includes multiple residential streets, mixed-use areas, everyday paths, public spaces, village edges and countryside transitions, not just shortcuts between named buildings. Wayfinding should preserve orientation across neighbourhoods and make ordinary routes discoverable. Use a deliberate mix of explorable interiors and meaningful exterior spaces; communicate which doors can be entered. The entire settlement should be coherent at baseline while interaction depth may vary by location. See [Emerald Valley — Spatial World Layout Plan](EMERALD_VALLEY_WORLD_LAYOUT.md), section 15.
+
+
+
+
+## 22. Cinema and personal-video user journey
+
+The learner may enter PLA-056, browse the authored programme or choose a private personal-theatre room. The local-video flow starts only after an explicit learner action and opens the Android system picker. The learner chooses a single video, sees a clear preview/confirmation state, and starts playback intentionally. No autoplay with sound, gallery scanning, public display or upload occurs.
+
+Playback controls remain visible and understandable: pause/resume, seek where supported, volume/mute, captions/subtitles where supported, screen fit, stop and exit. The learner can leave at any time and returns to the cinema room/foyer with world navigation safely restored. Unsupported formats, missing/revoked files and interruptions receive plain recovery messages.
+
+Accessibility requirements include captions, readable control labels, large touch targets, screen-reader semantics, high-contrast controls, reduced motion, no strobe effects, safe audio defaults, visible aisle/exit cues and an alternative quiet waiting experience. The cinema is optional leisure and must not require a purchase, ticket, points, property, attendance or lesson completion. Personal videos are private and never treated as learning evidence.
