@@ -1295,3 +1295,13 @@ Exact coordinate agreement is not physical route validation.
 - [ ] Validate the complete sequence with a clickable/animated Android prototype and user walkthrough before release.
 
 Do not move the target-language question into onboarding or the opening cinematic.
+
+
+
+
+## Learner-controlled resident placement reconciliation
+
+- [x] Align the journey and assignment register with the user's requirement to choose which eligible core resident is associated with supported places.
+- [x] Define general social-presence/optional-companion slots as accepting any core resident by default unless a specific authored conflict applies.
+- [x] Preserve canonical home, occupation, specialist skill, identity, memories, relationships and permissions; Cassidy and protected roles remain fixed.
+- [ ] Complete the per-place selectable slot inventory and validate schedules, routes, privacy and simultaneous-presence conflicts.
