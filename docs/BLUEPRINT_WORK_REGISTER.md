@@ -1221,3 +1221,17 @@ See [Object Production Metadata Schema and Audit](EMERALD_VALLEY_OBJECT_PRODUCTI
 - [ ] Test the 10 proposed core resident schedules for simultaneous presence, route feasibility, service coverage, off-duty and continuity.
 
 Coverage scans pass; semantic and physical feasibility remain open.
+
+
+
+
+## Owner requirement and coordinate consistency audit
+
+- [x] Create an owner-requirement traceability matrix mapping major user-established requirements to specifications and open evidence.
+- [x] Scan all 56 coordinate rows: unique IDs, within planning bounds, no exact duplicate coordinate pairs.
+- [ ] Resolve PLA-006 / PLA-053 close-proximity footprint and circulation fit (20 atlas units).
+- [ ] Resolve PLA-036 / PLA-043 close-proximity footprint and circulation fit (25 atlas units).
+- [ ] Expand single-row conceptual route corridors RTE-18, RTE-21, RTE-22 and RTE-23.
+- [ ] Complete cross-system geometry review before locking any footprint or route alignment.
+
+See [Owner Requirement Traceability](EMERALD_VALLEY_OWNER_REQUIREMENT_TRACEABILITY.md).
