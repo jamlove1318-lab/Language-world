@@ -157,3 +157,10 @@ This revision clarifies the intended distinction:
 - A small visible upgrade loop is recommended as a first-release proof point because it demonstrates that vision.
 - The exact scope of personal plot construction and the final economy remain decisions to resolve.
 - No detailed economy, construction editor or production implementation is approved by this document.
+
+
+
+
+## 9. First-run language-choice sequence
+
+The first-run path should keep onboarding deliberately short: one selection establishes the language identity used in Emerald Valley (current desired direction: French, with broad Francophone representation). Cassidy then asks the learner which language they want to learn during the first-open welcome cinematic. These are separate decisions. The interface/support-language default and the target-language catalogue/proficiency placement remain explicit scope decisions; do not add a long first-run questionnaire.
