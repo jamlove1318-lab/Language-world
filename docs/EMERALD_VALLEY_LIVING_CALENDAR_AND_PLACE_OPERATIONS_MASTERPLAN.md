@@ -283,3 +283,14 @@ The operational calendar is ready for detailed content authoring when:
 - [World Simulation Specification](WORLD_SIMULATION_SPEC.md)
 - [Learning Design](LEARNING_DESIGN.md)
 - [UX and Accessibility](UX_AND_ACCESSIBILITY_SPEC.md)
+
+
+
+
+## 17. Cinema operating profile — PLA-056
+
+The cinema is an optional cultural venue with a fictional authored programme schedule. Its operating profile may include opening/closing, screening setup, audience arrival, screening, intermission only where authored, exit/cleanup and quiet periods. Exact hours, screening frequency, staffing, room capacity and event calendar remain open until release scope and operations are approved.
+
+Private personal playback uses a separate room/session state. It may be available only while the venue is in an open/accessible state, but must not require a scheduled film, ticket, concession, points or lesson completion. The selected local video is not part of the world calendar, resident knowledge, memory or public programme. A private session can be paused or ended at any time; no absence penalty or missable-content mechanic applies.
+
+Public foyer activity must remain proportionate to venue capacity and route state. Do not create crowds that block the culture-quarter pedestrian network or emergency exits. Closure/maintenance states must be visible and offer a safe return route. All schedules, staff roles and event states remain proposals pending validation.
