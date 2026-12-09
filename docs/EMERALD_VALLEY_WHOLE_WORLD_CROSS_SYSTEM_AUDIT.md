@@ -1,0 +1,157 @@
+# Emerald Valley — Whole-World Cross-System Audit
+
+**Audit date:** 9 December 2026  
+**Status:** Repository-backed design audit; active findings; not an approval certificate.  
+**Scope:** Emerald Valley geography, place portfolio, route network, buildings/interiors, objects, residents/households, daily operations, learning/leisure, environment/ecology, scenic destinations, accessibility, privacy, Android readiness and governance.  
+**Method:** Re-fetched authoritative GitHub documents, inspected their status language and cross-references, checked the canonical place register, object coverage matrix, coordinate atlas, route segment register, master blueprint, work register, and 12 detailed object inventory batches. This is a static documentation audit; it does not execute a game, inspect a built scene, survey terrain, test Android devices or validate legal/engineering claims.
+
+## 1. Executive finding
+
+Emerald Valley has a broad, unusually detailed design baseline. It is **not yet perfect, fully reconciled, approved, or implementation-ready**. The repository itself repeatedly marks the work as provisional and identifies unresolved owner decisions and validation dependencies. The correct next phase is cross-register reconciliation and decision closure—not asset production or code implementation.
+
+The existing detailed object inventory milestone is meaningful: 12 batch documents claim coverage of PLA-001–PLA-055, with 624 unique semantic IDs and no duplicates under the current naming pattern. This is documentation-level evidence only. It does not prove the IDs have complete metadata, that every object is needed, that all place/route relationships work, or that scenes are safe, accessible, performant or built.
+
+## 2. Verified baseline
+
+| Area | Current documented baseline | Audit interpretation |
+|---|---|---|
+| Candidate places | PLA-001–PLA-055 | 55 indexed candidates before this audit's proposed cinema addition |
+| Macro landscapes | GEO-01–GEO-16 | 16 planning anchors; not surveyed terrain |
+| Route corridors | RTE-01–RTE-22 | 22 proposed corridors; not engineered or certified |
+| Object inventory | 12 batches; 624 unique semantic object IDs reported | ID coverage/uniqueness only |
+| Core cast | 10 proposed residents plus Cassidy separately governed | Not approved final roster |
+| Households | Nine provisional household groupings plus reserve | Not approved occupancy or kinship canon |
+| Scenic destinations | PLA-054 Highridge Valley Overlook; PLA-055 Ocean Crown Overlook | Leisure-only proposals, not surveyed |
+| School/health/retail | PLA-051 school, PLA-052 general hospital, PLA-053 mall | Added candidates with safeguarding/clinical/operational dependencies |
+| Project stage | Blueprint consolidation | No implementation approval |
+
+## 3. Cinema discovery and proposed addition
+
+The canonical register identifies PLA-029 as **Theatre / community performance venue**. Its object inventory includes stage, curtains, audience seats, lights, sound equipment and props; its dossier defines performance, rehearsal, audience and backstage functions. It is not a cinema.
+
+No separate cinema appears in the inspected canonical place register or the 55-place coverage baseline. Add **PLA-056 — Emerald Valley Cinema and Personal Theatre** as a separate candidate in the Learning and Culture Quarter. Keep it distinct from PLA-029, PLA-028 Museum, PLA-030 Creative Studio and PLA-053 Mall.
+
+The recommended product direction is a real in-world cinema with optional authored screenings plus a private single-device personal theatre. A learner explicitly chooses a local video through Android's system picker; playback stays on-device. No upload, cloud copy, public display, remote broadcast, AI analysis, resident memory, analytics of content/metadata or learning assessment by default. Shared screenings are deferred to a separate future proposal because they add consent, rights, privacy and moderation complexity.
+
+The candidate cinema is not an implementation commitment. Final siting, room count, scope, audience/age policy, supported codecs, playback technology, rights and accessibility/egress require review.
+
+## 4. Cross-system findings and open gates
+
+### 4.1 Geography and coordinate authority
+- The 0–1000 atlas is a relative planning plane, not metres or final terrain.
+- Macro landforms, watershed, stream/river, brackish estuary, harbour and sea-bay transition require hydrology/ecology/terrain review.
+- PLA-054 and PLA-055 have provisional anchors and dedicated route proposals; viewsheds, grades, edge safety, accessible alternatives and weather closures remain unvalidated.
+- New PLA-056 siting must be tested against the culture quarter, theatre, museum, creative studio, mall, resident homes and pedestrian routes. Do not lock a coordinate before map review.
+
+### 4.2 Places and place identity
+- PLA-029 is performance theatre, not cinema.
+- PLA-051 school, PLA-052 hospital and PLA-053 mall are separate functions from library, shop and market; their operational/privacy boundaries must survive later content work.
+- PLA-054 and PLA-055 remain distinct from PLA-014 lower woodland lookout, PLA-049 headland viewpoint, PLA-046 beach and harbour waterfront.
+- Each candidate place still needs a complete record: canonical name, purpose, neighbourhood, footprint, access, operating profile, resident roles, route links, interior depth, objects, interaction contracts, environment response, accessibility, asset provenance, acceptance evidence, release status and owner.
+
+### 4.3 Routes and access
+- RTE-01–RTE-22 are proposals, not surveyed paths.
+- Existing route register records unresolved issues including RTE-11 vehicle permissions, RTE-13 origin ambiguity, RTE-14 undefined junction, RTE-16 shoreline continuity and RTE-02 accessible alternative. Preserve these as blockers until resolved.
+- Harbour cargo, passenger terminal, public quay, beach and coast routes must remain separated.
+- Private homes, Cassidy's enclave, learner plots, school student/staff areas, hospital clinical zones, mall back-of-house and cinema projection/staff spaces require explicit access classes.
+- PLA-056 requires a new route candidate RTE-23 from the public culture-quarter network, with no shortcut through restricted service areas.
+
+### 4.4 Residents, households and social life
+- Ten core residents are proposed, not approved. Their identities, households, relationships and schedules remain provisional.
+- Supporting-role coverage is a category plan, not a staffed simulation.
+- Resident-place assignments were originally scoped for the first 50 anchors; additions PLA-051–055 and PLA-056 need explicit coverage review. Do not invent a resident to staff every building.
+- Schedule windows, off-duty, travel times, absences, privacy, voluntary social slots and resident autonomy require simulation-level consistency tests.
+- Cassidy remains separately governed; do not treat her as a generic service worker or place her in a cinema by default.
+
+### 4.5 Learning and leisure
+- A structured curriculum and optional embedded practice must remain distinct from ambient exposure and leisure.
+- Scenic viewpoints and cinema personal playback are leisure, not evidence of mastery.
+- Personal video must never be analysed, transcribed, scored, used as AI context or remembered by residents.
+- School activity cannot become the only path to core language learning; age policy and safeguarding must be decided before school scenes are authored.
+- Optional cinema programme learning requires authored objectives, review and clear separation from simply watching.
+
+### 4.6 Environment and ecology
+- Climate values, season duration, weather probabilities, species, habitats, tide/flood/erosion assumptions and coastal operating limits remain open.
+- No water safety, swimming permission, tide prediction, habitat claim or species-specific content may be presented as authoritative without validated source data and review.
+- Lighting, night routes, audio, vegetation and water must respect habitat and accessibility requirements.
+
+### 4.7 Objects and physical interaction
+- Current inventory documents define semantic object candidates, not final placed instances.
+- Required metadata must be schema-checked across all IDs: parent place, family, interaction tier, access class, collision, action/state contract, state owner, animation/audio, persistence, environment response, LOD, accessibility, provenance/licence and tests.
+- T0–T5 interactions must be checked against actual use; no fake buttons or decorative objects presented as functional.
+- Cross-batch naming uniqueness does not prove semantic consistency, necessity, completeness or runtime behaviour.
+
+### 4.8 Visual identity, architecture and interiors
+- Rich architectural identity is a stated requirement, but final reference boards, building footprints, elevations, material palette, interior plans and visual approval remain open.
+- Avoid repeating generic house shells or oversized resort-style buildings.
+- Confirm all important buildings have coherent public/private/staff transitions, realistic circulation and exterior-to-interior continuity.
+- The cinema needs its own architectural identity and acoustic/lighting design; it must not be a copy of the theatre.
+
+### 4.9 Accessibility, safety and privacy
+- Candidate accessible routes and viewpoints are not certified. Measure gradients, widths, turning areas, thresholds, seating, transfer spaces, captions, controls and sensory alternatives.
+- School safeguarding, hospital privacy/clinical scope, harbour restrictions, cinema egress and coastal edge safety require specialist review.
+- Local video playback should use least-privilege system selection and avoid broad media permissions; no video bytes or metadata should leave the device in private mode.
+
+### 4.10 Android and production readiness
+- No engine has been selected; Android proof-of-concept evaluation remains mandatory.
+- No actual scene, terrain, collision, asset licence, device performance, battery, thermal or memory test is proven by markdown documents.
+- Every final asset needs provenance/licence and a replaceable asset contract.
+- Rendering, simulation, AI, audio, persistence and playback need representative low/mid/high-tier device budgets.
+
+## 5. Reconciliation discrepancies to resolve
+
+1. Several earlier sections in the canonical place register and supporting documents retain historical 50- or 53-place counts while later sections extend the portfolio to 55. Update all current-authority statements to one canonical count and label historical baselines explicitly.
+2. The coordinate atlas says 55 PLA / 16 GEO / 22 RTE; the route register includes known unresolved route contradictions. A count match is not a resolved route graph.
+3. The resident/place assignment register's original coverage was built around the first 50 places. Reconcile PLA-051–055 and proposed PLA-056 without forcing named attendants.
+4. The complete place masterplan, place dossiers, object matrix, route graph, calendar, resident assignments and work register must all use the same latest IDs and names.
+5. The object-ID pattern is consistent at a superficial level, but a full metadata/schema audit is still required.
+6. README has historical duplicate links/formatting artifacts and needs a careful navigation cleanup after authoritative document links are consolidated.
+7. Cinema addition increases the candidate place baseline to 56 and the route proposal baseline to 23 only after its cross-register entries are added and verified.
+
+## 6. Prioritized action plan
+
+### P0 — Canonical reconciliation
+- [ ] Add PLA-056 to the canonical place register and complete a place dossier.
+- [ ] Add a provisional culture-quarter coordinate only after checking adjacency and route topology.
+- [ ] Add RTE-23 to the coordinate atlas and route segment/access register.
+- [ ] Add PLA-056 to the object coverage matrix and detailed inventory.
+- [ ] Update the complete place masterplan, Master Blueprint, README, work register and completion audit.
+- [ ] Normalize current 56-PLA / 16-GEO / 23-RTE counts; label earlier counts historical.
+
+### P1 — Cross-register semantic audit
+- [ ] Parse all object IDs; detect duplicates, malformed IDs, missing parents and unregistered parent places.
+- [ ] Validate required metadata and interaction/access/state vocabulary for every object.
+- [ ] Reconcile every place to neighbourhood, GEO context, route, operations, resident role (or explicit no-attendant), learning/leisure class and upgrade ownership.
+- [ ] Resolve route issues RTE-02, RTE-11, RTE-13, RTE-14 and RTE-16; check RTE-18–RTE-23.
+- [ ] Reconcile school, hospital, mall, viewpoints and cinema with residents, schedules, safeguarding/privacy and access.
+
+### P2 — Product and world quality closure
+- [ ] Finalize audience/age policy, first-release scope and accessibility conformance target.
+- [ ] Approve core cast, household occupancy, names, routines, supporting population and social network.
+- [ ] Finalize geography, hydrology, climate, ecology, seasons and weather model with evidence.
+- [ ] Approve visual reference boards, architectural families, building footprints, interiors, landmark compositions and cinematic quality bar.
+- [ ] Complete curriculum map, activity catalogue, language coverage, review and assessment evidence model.
+- [ ] Complete economy/property/building upgrade rules without gating essential learning.
+
+### P3 — Evidence and owner approval
+- [ ] Complete Android engine/rendering/animation/audio/navigation/persistence/media-playback proof-of-concepts.
+- [ ] Test representative devices, memory, battery, thermal behaviour, loading, accessibility and offline recovery.
+- [ ] Review asset/media rights, privacy, security, safeguarding, medical/clinical, fire/egress and environmental safety dependencies.
+- [ ] Produce an acceptance evidence pack and explicit unresolved-risk register.
+- [ ] Obtain product-owner approval of the complete Emerald Valley blueprint before implementation or other worlds.
+
+## 7. Completion definition
+
+Emerald Valley is ready to move forward only when:
+1. All canonical registers agree on place, landscape, route, object and resident IDs.
+2. Every place has an approved identity, location, access, operations, route, interior-depth, interaction, learning/leisure, accessibility, asset and acceptance definition.
+3. Every object has complete metadata and traceable state/access contracts.
+4. Every route is topologically coherent, access-classified, safely designed and validated for intended use.
+5. Resident and environmental simulation is internally consistent and absence-safe.
+6. Learning curriculum, optional practice and leisure remain correctly separated.
+7. Privacy, safeguarding, rights and accessibility have explicit reviewed policies.
+8. Visual and technical quality is proven on representative Android hardware.
+9. All remaining decisions are either resolved or explicitly deferred with owner approval and no hidden blockers.
+10. The product owner explicitly approves the blueprint.
+
+**Final audit conclusion:** Emerald Valley is extensive and substantially specified, but not perfect or complete. This audit is a control document for closing the remaining gaps. It does not authorize implementation or certify real-world safety, legal compliance, accessibility or device performance.
