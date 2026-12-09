@@ -6,6 +6,9 @@
 **Authority:** Stable IDs and relative anchors remain governed by the [Canonical Place Register](EMERALD_VALLEY_CANONICAL_PLACE_REGISTER.md) and [Relative Coordinate Atlas](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md). Housing and household principles remain governed by the [Residential and Housing Masterplan](EMERALD_VALLEY_RESIDENTIAL_AND_HOUSING_MASTERPLAN.md), [Neighbourhood Composition and Everyday Life Plan](EMERALD_VALLEY_NEIGHBOURHOOD_COMPOSITION_AND_LIFE_PLAN.md), and [Resident-to-Place Coverage Plan](EMERALD_VALLEY_RESIDENT_TO_PLACE_COVERAGE_PLAN.md).
 **Important:** These are place design contracts, not a finalized housing census, named cast, exact building count, final architecture canon, approved plot economy or implementation authorization.
 
+
+> **Spatial-dimension authority (9 Dec 2026):** Metric placement, site envelopes, building footprints/heights, landscape extents/elevations, water dimensions and route widths/lengths are governed by the [Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md). This file remains authoritative for its own domain (place behavior, geography narrative, household logic or dossier interactions), but older statements that exact physical dimensions/scale are still wholly open are superseded by that specification. Dimensions are authored design values, not a real-world survey or tested runtime geometry.
+
 ---
 
 ## 1. Shared residential-place rules
