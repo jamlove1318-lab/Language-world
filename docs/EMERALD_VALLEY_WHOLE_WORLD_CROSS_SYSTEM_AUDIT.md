@@ -301,3 +301,15 @@ The route segment scan found at least one segment row for every RTE-01–RTE-23 
 RTE-18, RTE-21, RTE-22 and RTE-23 have each been expanded from one conceptual segment row to two provisional segment rows. RTE-18 now distinguishes the village-to-civic transition from the school-forecourt approach; RTE-21 separates the Highland Edge trailhead from the upper viewpoint approach; RTE-22 separates the coastal trailhead from the ocean-overlook approach; and RTE-23 defines a candidate connection from the RTE-07 culture-quarter street via a junction to PLA-056 cinema.
 
 The relative atlas now includes explicit provisional RTE-23 waypoints. These additions improve route readability and auditability, but do not prove legal access, terrain, width, grade, accessible continuity, crossings, drainage, weather closure, egress or safety. All coordinates remain relative planning anchors and all segment geometry remains unvalidated.
+
+
+
+
+## 17. Route endpoint and atlas alignment check — 9 December 2026
+
+A coordinate comparison was run between the route atlas and the segment register:
+- RTE-01–RTE-17: the first and last coordinates in the detailed segment chains match the corresponding atlas corridor endpoints for all 17 routes; no endpoint mismatch was detected.
+- RTE-18, RTE-21, RTE-22 and RTE-23: their two provisional segment rows connect through matching intermediate nodes and match their atlas start/end waypoints.
+- RTE-19 and RTE-20: the public pedestrian segment rows match their atlas start/end waypoints. Their separate emergency/ambulance and mall service-vehicle approaches intentionally have no numeric route geometry yet.
+
+This verifies coordinate-string consistency only. It does not prove the routes connect safely in physical terrain, that route crossings/junctions exist, that accessible grades or widths are achievable, or that the unanchored RTE-19-S02 and RTE-20-S02 vehicle approaches are feasible. Those service/emergency alignments require a separate spatial and expert review.
