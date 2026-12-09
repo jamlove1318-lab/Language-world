@@ -506,3 +506,24 @@ Three public auditorium concepts are now documented within PLA-056: Classic Scre
 ## 96. Supplemental route segmentation update — 9 December 2026
 
 RTE-18, RTE-21, RTE-22 and RTE-23 now have two provisional segment rows each. RTE-23 has a proposed connection from the RTE-07 culture-quarter public network via a junction to PLA-056 cinema. The route register now contains at least two segment rows for each of RTE-01–RTE-23. This is a conceptual segmentation improvement only; all alignments, grades, widths, crossings, accessible alternatives, closures and safety remain unvalidated.
+
+
+
+
+## 97. Complete learner journey integration — 9 December 2026
+
+[Emerald Valley Complete Learner Experience Journey](EMERALD_VALLEY_COMPLETE_LEARNER_EXPERIENCE_JOURNEY.md) now integrates first discovery, the single onboarding language choice, Cassidy's later target-language question, free exploration, structured learning, residents, places/interiors, leisure, cinema, personal media, stories, learner plots, progression, travel, return/recovery, settings/privacy and app exit. This is an integrated working design, not user-tested or owner-approved.
+
+## 98. Object production metadata gap — 9 December 2026
+
+[Object Production Metadata Schema and Audit](EMERALD_VALLEY_OBJECT_PRODUCTION_METADATA_SCHEMA_AND_AUDIT.md) defines the canonical production record and promotion gates. The 651 IDs are semantic proposals, not production-complete object records. Asset provenance/licence, state owner, persistence, environment response, LOD, accessibility alternatives and test evidence remain incomplete or not consistently represented as structured fields.
+
+## 99. Owner requirement traceability and coordinate spot-check — 9 December 2026
+
+[Owner Requirement Traceability](EMERALD_VALLEY_OWNER_REQUIREMENT_TRACEABILITY.md) maps major established requirements to their evidence and open gates. The coordinate scan found 56 unique PLA rows, all within the 0–1000 planning plane, with no exact duplicate coordinate pairs. PLA-006/PLA-053 are 20 atlas units apart; PLA-036/PLA-043 are 25 units apart. Both pairs need footprint/circulation review; the coordinates are not surveyed geometry.
+
+## 100. Route segmentation and current validation status — 9 December 2026
+
+All 23 route corridors now have at least two provisional segment rows. RTE-18, RTE-21, RTE-22 and RTE-23 were expanded from one to two conceptual segments; RTE-23 now has a candidate connection from the RTE-07 cultural street network to PLA-056 cinema. The route register remains unvalidated: no survey, grade/width measurement, crossing, accessible continuity, weather closure, safety or egress certification is claimed.
+
+**Current completion verdict:** Emerald Valley has a broad and increasingly traceable blueprint, but the product-owner approval, semantic cross-system validation, full production object metadata, route/terrain/accessibility review, resident schedule feasibility, ecological/cultural review, content authoring, Android evidence and rights/safety gates remain open.
