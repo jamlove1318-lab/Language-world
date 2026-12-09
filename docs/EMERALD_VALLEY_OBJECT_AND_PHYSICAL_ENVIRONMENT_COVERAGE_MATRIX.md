@@ -199,16 +199,16 @@ The [Detailed Object Inventory Batch 11 — Local Services, Library and Learner 
 The [Detailed Object Inventory Batch 12 — Scenic Overlooks](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_12_SCENIC_OVERLOOKS.md) expands PLA-054 Highridge Valley Overlook and PLA-055 Ocean Crown Overlook into semantic object IDs and seating/camera/companion/environment contracts. Both remain non-learning leisure destinations with safe approach/return, optional autonomous companionship and solitude as the baseline.
 
 
-## 16. Twelve-batch object inventory coverage check
+## 16. Thirteen-batch object inventory coverage check
 
-All 12 detailed object inventory batch files were re-fetched from the repository and scanned for place-prefixed semantic object IDs. The scan found object-ID coverage for **55 of 55 candidate PLA anchors (PLA-001–PLA-055)** and no missing place IDs. This verifies that every candidate place has at least one detailed inventory object identifier in the batch set; it does not verify final object count, physical transforms, geometry, collision correctness, accessibility, asset licences, performance or implementation.
+All 13 detailed object inventory batch files were re-fetched from the repository and scanned for semantic object IDs. The current scan found object-ID coverage for **56 of 56 candidate PLA anchors (PLA-001–PLA-056)** and no missing place IDs. This verifies that every candidate place has at least one detailed inventory object identifier in the batch set; it does not verify final object count, physical transforms, geometry, collision correctness, accessibility, asset licences, performance or implementation.
 
 **Next:** review cross-batch naming/state consistency, reconcile objects with final place/route/resident/operations authority, then proceed to transforms, asset provenance and validation.
 
 
-## 17. Semantic object ID uniqueness scan
+## 17. Semantic object ID uniqueness scan — 651 IDs
 
-A second repository re-fetch and scan of all 12 inventory batches found **624 unique semantic object IDs** and **zero duplicate IDs** under the documented PLA###-FAMILY-## pattern. Together with the 55/55 parent-place coverage scan, this confirms unique identifier presence in the current inventory documents. It does not validate object semantics, final counts, transforms or implementation.
+A repository re-fetch and strict scan of all 13 inventory batches found **651 unique semantic object IDs** and **zero duplicate IDs** under the documented PLA###-FAMILY-## pattern. Together with the 56/56 parent-place coverage scan, this confirms unique identifier presence in the current inventory documents. It does not validate object semantics, final counts, transforms or implementation.
 
 
 ## 18. Detailed object inventory linkage — Batch 13
