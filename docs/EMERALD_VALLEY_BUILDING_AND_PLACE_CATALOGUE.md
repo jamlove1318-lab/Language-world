@@ -429,14 +429,14 @@ The place catalogue is extended by three candidate institutions, while retaining
 - **PLA-052 General Hospital:** a community general hospital with a reviewed service scope, public reception/outpatient areas, controlled clinical zones and a dedicated emergency/ambulance approach. It is not a decorative clinic; patient privacy and clinical governance are mandatory.
 - **PLA-053 Mall:** an indoor shopping destination with an atrium, curated tenant mix, food court, public amenities and separate loading/back-of-house access. It complements the market and general shop rather than replacing them.
 
-The [Canonical Place Dossiers, Volume 7](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_7.md) is the detailed place authority for these additions. The canonical register and coordinate atlas assign provisional IDs and relative anchors. The expanded working catalogue is 53 candidate PLA anchors; exact footprints, co-location, architecture, schedules, staffing, service scope, accessibility, Android depth and first-release selection remain open.
+The [Canonical Place Dossiers, Volume 7](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_7.md) is the detailed place authority for these additions. The canonical register and coordinate atlas assign provisional IDs and relative anchors. At that historical checkpoint, the working catalogue contained 53 candidate PLA anchors; later additions are recorded below. Exact footprints, co-location, architecture, schedules, staffing, service scope, accessibility, Android depth and first-release selection remain open.
 
 School attendance, hospital use and mall shopping are optional world contexts, never curriculum prerequisites, chores or attendance/reward loops.
 
 
 ## 21. Scenic rest destinations — non-learning places
 
-Two natural scenic destinations extend the working catalogue from 53 to **55 candidate places**:
+At that historical checkpoint, two natural scenic destinations extended the working catalogue from 53 to **55 candidate places**:
 - **PLA-054 Highridge Valley Overlook:** a hilltop/ridge rest destination with a wide inward-facing view over Emerald Valley.
 - **PLA-055 Ocean Crown Overlook:** a separate elevated ocean-facing rest destination on the coastal shoulder.
 
@@ -445,3 +445,12 @@ Their detailed experience, candidate anchors, routes, seating, companion rules a
 These are places to enjoy, not places to study. No learning, quizzes, tasks, rewards, collectibles, attendance or progression requirements. The learner may sit alone or invite Cassidy/any eligible resident; companion attendance is voluntary and governed by character autonomy and valid routes.
 
 The beach remains separate from the working harbour. Ocean Crown is neither a beach nor a harbour destination, and it remains distinct from PLA-049 Headland Viewpoint.
+
+
+
+
+## 22. Cinema addition — PLA-056
+
+The current candidate catalogue contains **56 place anchors**. PLA-056 is the Emerald Valley Cinema and Personal Theatre in the Learning and Culture Quarter at a provisional relative coordinate. It is one destination with three proposed public auditorium identities—Classic Screen, Grand Screen and Premiere Lounge—plus a separate private single-user mode for learner-selected local video playback. It is distinct from PLA-029 live-performance theatre.
+
+See [Cinema and Personal Theatre Blueprint](EMERALD_VALLEY_CINEMA_AND_PERSONAL_THEATRE_BLUEPRINT.md), [Volume 9 dossier](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_9.md) and [Batch 13 object inventory](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_13_CINEMA_AND_PERSONAL_THEATRE.md). Siting, capacity, architecture, media rights, accessibility, egress, technology and Android playback remain open.
