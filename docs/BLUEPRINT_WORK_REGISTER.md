@@ -1360,3 +1360,19 @@ Current routine patterns are broad day phases, not a validated minute-by-minute 
 - [ ] Build and test a playable Emerald Valley vertical slice.
 
 **Stop line:** Do not create more general Emerald Valley planning documents. Use the dimensioned specification as the current world-layout authority and proceed to visual blockout/production evidence. Do not call the playable world complete until the unchecked runtime and validation gates pass.
+
+
+## 3D geometry, collision and construction specification — 9 December 2026
+
+- [x] Establish a metric/world-axis and local-building coordinate contract.
+- [x] Define separate render, physical-collision, navigation and interaction geometry layers.
+- [x] Define collision classes for walkable surfaces, solids, low obstacles, boundaries, water, triggers, vehicles and camera obstruction.
+- [x] Define terrain authoring layers, macro/district/near-field refinement targets and water/shoreline construction rules.
+- [x] Define route spline, junction, door-threshold, public/private navigation and NPC navigation requirements.
+- [x] Author first-pass dimensioned construction and collision plans for PLA-001 Village Green, PLA-002 Café, PLA-004 Bakery, PLA-027 Library, PLA-015 Cassidy's Home and a reusable learner-home module.
+- [ ] Produce complete floor plans, elevations, opening schedules, furniture coordinates and collision proxies for every explorable Tier A/B building.
+- [ ] Produce the actual terrain control-point/heightfield and water/shoreline mesh dataset.
+- [ ] Produce route spline, walkable polygon and navigation datasets for all 23 routes.
+- [ ] Export a connected blockout and test player/NPC collision, doors, accessibility, camera and Android performance.
+
+**New focused authority:** [Emerald Valley — 3D Geometry, Collision, Navigation and Building Construction Specification](EMERALD_VALLEY_3D_GEOMETRY_COLLISION_AND_BUILDING_CONSTRUCTION_SPEC.md). This is a first-pass production design contract, not exported geometry or a tested build. It supplements rather than replaces the 56/16/23 dimensioned world authority.
