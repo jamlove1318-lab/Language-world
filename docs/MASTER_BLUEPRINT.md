@@ -1035,3 +1035,10 @@ The cinema is optional leisure, never a ticket/purchase/points/property/attendan
 The cinema design is expanded to three distinct public auditorium concepts within one venue: **Classic Screen** (warm community cinema), **Grand Screen** (original large-format panoramic auditorium) and **Premiere Lounge** (boutique recliner/lounge experience). **Private Personal Theatre** is a separate private single-user mode for local videos, not a public auditorium.
 
 This is deliberately one cinema destination rather than three separate buildings. The designs are original and must not copy IMAX/INOX branding, trade dress or certification claims. All room dimensions, count, capacity, screen/projection/audio specifications, access, egress and production scope remain open. See the Cinema and Personal Theatre Blueprint, Volume 9 dossier and Batch 13 object inventory.
+
+
+
+
+## 95. Cross-register audit checkpoint — 9 December 2026
+
+Current authoritative register scan: 56/56 unique place rows in the canonical register, integration crosswalk, object coverage matrix and resident assignment register; 16/16 GEO rows; 23/23 route rows; 651 unique semantic object IDs across 13 inventory batches, covering all 56 parent places. A duplicate resident assignment entry for PLA-051–053 was found and removed. This is an identifier/coverage pass only; route, resident, environmental, metadata, accessibility, safety, assets, Android and owner-approval gates remain open. See [Whole-World Cross-System Audit](EMERALD_VALLEY_WHOLE_WORLD_CROSS_SYSTEM_AUDIT.md).
