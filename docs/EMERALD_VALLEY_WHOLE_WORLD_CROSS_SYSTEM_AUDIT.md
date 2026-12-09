@@ -383,3 +383,10 @@ The Complete Learner Experience Journey was reconciled against the previously es
 6. The selected target language leads into preparation for the first language-world journey.
 
 The target-language question must not appear in onboarding or be asked before the learner has experienced the home world. The first intended target-language offering is French in the current starting direction; broader catalogue and availability remain open. The journey document's section order has been corrected so the invitation appears after the first exploration section, not before it.
+
+
+
+
+## 20. Learner-controlled resident place assignment reconciliation — 9 December 2026
+
+The core-resident personalization requirement is broader than a follow-me companion button. Learners choose which eligible core resident is associated with explicitly supported place slots and may change those choices later. General social-presence and optional-companion slots default to the full core-resident pool unless a specific authored conflict makes a pairing impossible. The selection does not change a resident's home, permanent occupation, specialist skill, memories, relationships, story/curriculum role or permissions. Cassidy and protected specialist/operational/story-critical assignments remain fixed. The assignment register, character bible, daily-routine specification and learner journey now use this shared rule. Exact slot inventory, schedule and route feasibility remain open.
