@@ -1082,3 +1082,10 @@ A heading-level scan across all nine canonical place dossier volumes found 56 un
 ## 99. First-run language-choice order
 
 The first-run experience uses one onboarding language choice for Emerald Valley's authored language identity; the current desired starting direction is French with a broad Francophone scope. After onboarding, Cassidy's first-open welcome cinematic separately asks which language the learner wants to learn. Do not merge these into one selector or add a long language questionnaire to onboarding. The target-language catalogue, proficiency placement and interface/support-language default remain separate design decisions. See the Complete Learner Experience Journey.
+
+
+
+
+## 100. Owner-requirement traceability
+
+[Emerald Valley Owner Requirement Traceability](EMERALD_VALLEY_OWNER_REQUIREMENT_TRACEABILITY.md) maps the major product-owner requirements to current design evidence and open validation. The coordinate spot-check found no duplicate/out-of-range place anchors, but two close pairs require footprint/circulation review: PLA-006/PLA-053 (20 atlas units) and PLA-036/PLA-043 (25 atlas units). This does not validate physical geometry.
