@@ -575,3 +575,13 @@ The [Interactive Objects and Physical Environment Blueprint](EMERALD_VALLEY_INTE
 Both viewpoints are non-learning leisure spaces. The learner can sit, look, listen and leave without prompts, lessons, quizzes, rewards or progression gates. The learner may invite Cassidy or any eligible resident; the character may accept, decline or be unavailable according to their own schedule, personality, boundaries and route feasibility. No penalty follows refusal; no teleporting or duplicate character presence is allowed.
 
 **Updated working catalogue:** 55 candidate PLA anchors, 16 GEO macro-landscape anchors and 22 proposed RTE corridors. Exact terrain, viewsheds, route geometry, safe edges, weather, accessibility, resident schedule compatibility and Android performance remain open. This is additive scope, not completion or implementation approval.
+
+
+
+## Supplemental cinema integration — PLA-056 and RTE-23
+
+The current working catalogue extends to 56 candidate places, 16 macro-landscape anchors and 23 proposed route corridors. PLA-056 Emerald Valley Cinema and Personal Theatre is proposed in the Learning and Culture Quarter at provisional (755,480), served by RTE-23. It remains separate from PLA-029 live-performance theatre and from the museum, creative studio and mall.
+
+The cinema supports optional authored screenings and private local playback of a user-selected video. Personal media is not uploaded, shared, analysed by AI, remembered by residents or treated as learning evidence. The public foyer and screening rooms are separate from staff/projection/service spaces. See the cinema blueprint, Volume 9 dossier, Batch 13 inventory and 56/16/23 integration reconciliation.
+
+**Open:** final siting, route geometry, public/staff boundaries, egress, accessibility, schedule, rights, audience policy, playback compatibility and Android device validation. This addition does not close the existing geographic, route, ecology or approval blockers.
