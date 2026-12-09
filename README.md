@@ -224,3 +224,8 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Complete Learner Experience Journey](docs/EMERALD_VALLEY_COMPLETE_LEARNER_EXPERIENCE_JOURNEY.md) — integrated first-launch-to-exit journey covering onboarding, learning, free exploration, residents, leisure, cinema, plots, stories, travel, return, privacy and approval gates; working draft.
+
+
+
+
+- [Emerald Valley — Object Production Metadata Schema and Audit](docs/EMERALD_VALLEY_OBJECT_PRODUCTION_METADATA_SCHEMA_AND_AUDIT.md) — canonical object record fields, validation rules, promotion gates and the gap between 651 semantic proposals and production-ready records.
