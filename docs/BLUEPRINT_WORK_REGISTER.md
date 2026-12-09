@@ -1235,3 +1235,11 @@ Coverage scans pass; semantic and physical feasibility remain open.
 - [ ] Complete cross-system geometry review before locking any footprint or route alignment.
 
 See [Owner Requirement Traceability](EMERALD_VALLEY_OWNER_REQUIREMENT_TRACEABILITY.md).
+
+
+
+
+- [x] Compare RTE-01–RTE-23 public route atlas endpoints with segment register waypoints; no endpoint mismatch detected in the coordinate strings.
+- [ ] Define and validate the separate emergency/ambulance approach geometry for RTE-19-S02.
+- [ ] Define and validate the separate mall loading/service approach geometry for RTE-20-S02.
+- [ ] Validate all route junctions, crossings, widths, grades, surfaces, drainage, accessible alternatives and closures in a coherent terrain model.
