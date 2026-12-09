@@ -317,3 +317,8 @@ This increases authored spatial-plan coverage; it does not close the production 
 The 3D construction specification now also contains place-specific outdoor terrain, path, edge, seating, water-boundary and navigation instructions for the remaining public/natural sites: Old Lane Courtyard, Brookside Local Green and Stream Path, Cassidy's Garden approach, Shared Residential Green, Community Orchard, Garden Sanctuary, Riverwalk Main Landing, Riverside Activity Lawn, Harbour Public Quay, Estuary Viewpoint, Coastal Approach Trailhead, Beach Arrival, Main Public Beach, Quiet Shoreline, Coastal Nature Area, Headland Viewpoint, Coastal Rest Shelter, Highridge Valley Overlook and Ocean Crown Overlook.
 
 Together with the building and civic plans already recorded, all 56 canonical PLA places now have at least a first-pass construction plan or an explicit outdoor/natural-site treatment in the 3D specification. This is documentation coverage, not a claim that 56 places have been modelled or connected. Engine selection, terrain/mesh production, collision and navigation exports, route integration, streaming, and actual Android validation remain open.
+
+
+### Canonical route network construction specification — 9 December 2026
+
+All 23 canonical route corridors now have route-by-route construction instructions covering their specified lengths and widths, surface/terrain treatment, grade intent, junctions, access permissions, crossing rules and validation gates. Exact world-space spline control points, measured grade/width samples, final route meshes, collision and navigation exports remain unbuilt and untested. This is a route-construction design contract, not an implemented navigation network.
