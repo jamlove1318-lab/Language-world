@@ -660,7 +660,7 @@ The resident roster and household plan is ready for approval when:
 
 This document defines a roster and household planning method, not a final cast. It does not approve names, biographies, exact population, family assignments, schedules, coordinates, models, voice, rigs, animation, implementation or production. Those require separate review and explicit approval.
 
-## 20. Learner-controlled core resident names and place assignments
+## 23. Learner-controlled core resident names and place assignments
 
 The [Emerald Valley Character Design and Personality Bible](EMERALD_VALLEY_CHARACTER_DESIGN_AND_PERSONALITY_BIBLE.md) adds learner-level personalization without changing canonical resident identity.
 
