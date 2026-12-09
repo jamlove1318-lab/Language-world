@@ -1412,3 +1412,21 @@ These additions supplement the six initial plans; they do not mean all 56 places
 - [ ] Validate all plans in a connected blockout on the target Android device.
 
 The new plans are first-pass authored spatial layouts, not surveyed/code-compliant drawings or built/tested geometry. See [3D Geometry, Collision, Navigation and Building Construction Specification](EMERALD_VALLEY_3D_GEOMETRY_COLLISION_AND_BUILDING_CONSTRUCTION_SPEC.md).
+
+
+### Remaining outdoor environment construction plans — 9 December 2026
+
+- [x] Add local site-drawing convention for outdoor places, continuous terrain, path splines, collision and navigation layers.
+- [x] Add detailed courtyard/green construction plans for PLA-007, PLA-009 and PLA-019.
+- [x] Add stream corridor and private garden approach plans for PLA-011 and PLA-016.
+- [x] Add orchard and garden sanctuary terrain, planting, paths and interaction plans for PLA-024 and PLA-026.
+- [x] Add river landing and activity meadow geometry for PLA-032 and PLA-034.
+- [x] Add public harbour quay and estuary viewpoint geometry for PLA-039 and PLA-043.
+- [x] Add coastal trailhead, beach arrival, main beach, quiet shoreline and coastal habitat reserve plans for PLA-044–048.
+- [x] Add headland viewpoint and coastal shelter plans for PLA-049–050.
+- [x] Add distinct inland valley and ocean panorama overlook plans for PLA-054–055.
+- [ ] Convert all place drawings into engine-specific terrain, mesh, collision and navigation data after selecting and validating the Android-capable runtime pipeline.
+- [ ] Connect all 56 place scenes and 23 route splines into a streamed playable blockout.
+- [ ] Validate weather/tide/season collision stability, accessibility, camera framing, NPC permissions and Android performance.
+
+All newly checked items are authored design instructions only. No place is marked mesh-built or runtime-tested by this documentation update.
