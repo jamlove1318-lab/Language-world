@@ -182,3 +182,8 @@ The [Detailed Object Inventory Batch 08 — School, Hospital and Mall](EMERALD_V
 ## 12. Detailed object inventory linkage — Batch 09
 
 The [Detailed Object Inventory Batch 09 — Estuary and Public Beach Access](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_09_ESTUARY_AND_PUBLIC_BEACH_ACCESS.md) expands PLA-043–046 into semantic object IDs and access/interaction/collision/state contracts. It defines the estuary viewpoint, coastal trailhead, beach arrival/orientation and main public beach as separate connected places, with habitat, route, water-edge, closure and truthful safety/facility boundaries. Water-entry/swimming and unverified services remain excluded pending approval.
+
+
+## 13. Detailed object inventory linkage — Batch 10
+
+The [Detailed Object Inventory Batch 10 — Rail Station and Forecourt](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_10_RAIL_STATION_AND_FORECOURT.md) expands PLA-035 Station Forecourt and PLA-036 Railway Station into semantic object IDs and access/interaction/collision/state contracts. It defines passenger/public vs rail-staff/track boundaries, authoritative journey lifecycle, accessible boarding information, and interruption/cancellation recovery. Timetables, destinations, fares, rail engineering and safety remain open.
