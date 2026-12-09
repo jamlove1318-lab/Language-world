@@ -390,3 +390,17 @@ The target-language question must not appear in onboarding or be asked before th
 ## 23. Learner-controlled resident place assignment reconciliation — 9 December 2026
 
 The core-resident personalization requirement is broader than a follow-me companion button. Learners choose which eligible core resident is associated with explicitly supported place slots and may change those choices later. General social-presence and optional-companion slots default to the full core-resident pool unless a specific authored conflict makes a pairing impossible. The selection does not change a resident's home, permanent occupation, specialist skill, memories, relationships, story/curriculum role or permissions. Cassidy and protected specialist/operational/story-critical assignments remain fixed. The assignment register, character bible, daily-routine specification and learner journey now use this shared rule. Exact slot inventory, schedule and route feasibility remain open.
+
+
+
+
+## 24. Resident, household and schedule feasibility audit — 9 December 2026
+
+The current resident documents contain the following coverage:
+- Ten proposed core resident IDs (EV-CORE-01–10) are present in both the proposed cast and the daily-routine phase-pattern register.
+- The cast proposal contains nine candidate resident households plus one unassigned reserve household.
+- The current household table maps EV-CORE-02 **or** EV-CORE-03 to the centre mixed-use household, explicitly not automatically both. The other resident's canonical home/household mapping therefore remains unresolved until a separate home or an authored shared-household arrangement is approved.
+- The schedule model uses broad day phases (dawn, morning, midday, afternoon, evening, night), not exact clock times. This is appropriate for a proposal, but it does not yet prove commute feasibility, service shift coverage or simultaneous presence.
+- Learner-selected place assignments are separate from permanent home/work/specialist roles. General social slots can use any core resident by default; protected roles and Cassidy remain fixed.
+
+**Required next checks:** finalize each core resident's home/household mapping without inventing family relationships; test home-to-work/public-place routes and schedule overlaps; define minimum support staffing for services; author the per-place learner-selectable slot inventory; validate availability, travel, access and simultaneous-location conflicts. No schedule or household is approved merely because it appears in a table.
