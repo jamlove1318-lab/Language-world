@@ -418,3 +418,18 @@ A proportionate indoor shopping destination with mall management, tenant operati
 
 ### 16.4 Shared design rule
 School attendance, healthcare use, shopping and spending are never chores, attendance gates or prerequisites for core learning. Baseline public-service safety, accessibility, privacy and essential operation cannot be locked behind points or decorative upgrades. Exact service capacity, staffing, calendar, tenant mix and first-release depth remain open for research and approval.
+
+
+
+
+## 17. Cinema service and operations — PLA-056
+
+Candidate supporting-role categories, subject to release scope:
+- Venue operations/foyer attendant.
+- Programme and rights administration.
+- Projection/technical operations for authored screenings.
+- Cleaning and maintenance support.
+
+These are role categories, not approved named core residents or final staffing levels. A small cinema may use bounded supporting staff simulation and scheduled event states rather than assigning a permanent core resident to every shift. Personal playback is a private learner-controlled function and does not require a resident operator to observe or access the video.
+
+Authored screenings require programme ownership, media rights, suitability classification, captions/localization and an approved schedule. Private local playback does not create a public screening or licensing claim. No required ticket or concession purchase; no service interaction is a core learning gate.
