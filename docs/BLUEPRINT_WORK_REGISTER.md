@@ -1118,3 +1118,17 @@ The historical 55-place / 624-ID checks above are superseded by the current 13-b
 - [ ] Validate full production metadata schema for every object (semantic asset key, parent place, collision, state owner, persistence, environment, LOD, accessibility, provenance/licence and acceptance tests).
 
 This row-shape scan does not replace the required production metadata/schema validation.
+
+
+
+
+## Cinema design refinement — three room identities
+
+- [x] Define three differentiated public cinema room concepts within PLA-056: Classic Screen, Grand Screen and Premiere Lounge.
+- [x] Keep private personal-video playback in a separate single-user Private Personal Theatre mode.
+- [x] Add room-family object contracts and original visual identity rules; avoid branded cinema-chain imitation.
+- [ ] Validate auditorium count, room dimensions, capacity, screen/projection/audio approach, acoustic separation, accessible seating and fire/egress.
+- [ ] Prototype Android media playback and world-to-player transition on representative devices.
+- [ ] Decide which room variants belong in the first release after performance and production-budget review.
+
+The room names and design concepts are proposals; they do not lock final architecture, brand, capacity or release scope.
