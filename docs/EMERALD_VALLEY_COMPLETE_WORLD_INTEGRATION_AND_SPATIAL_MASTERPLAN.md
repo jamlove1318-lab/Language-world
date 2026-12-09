@@ -559,7 +559,7 @@ These institutions add real operational and social systems: school staff and saf
 
 The school, hospital and mall are not curriculum gates, reward farms or required learner chores. They enrich the world and provide optional, authentic language contexts. Essential learning remains available independently of attendance, health status, property, shopping or spending.
 
-**Catalogue update:** 53 candidate PLA anchors, 16 GEO macro-landscape anchors and 20 proposed route corridors. The original 50-place/17-route baseline remains traceable; the three new places and routes require a supplemental integration review. This addition does not complete Emerald Valley or authorize implementation.
+**Historical catalogue update at this checkpoint:** 53 candidate PLA anchors, 16 GEO macro-landscape anchors and 20 proposed route corridors. This checkpoint is superseded by later scenic and cinema additions; the current authoritative baseline is 56 PLA / 16 GEO / 23 RTE in the 56/16/23 integration reconciliation. This historical section does not complete Emerald Valley or authorize implementation.
 
 
 ## 24. Scenic relaxation destinations and physical environment system
