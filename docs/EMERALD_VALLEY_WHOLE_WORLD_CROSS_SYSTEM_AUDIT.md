@@ -170,3 +170,12 @@ A strict re-fetch scan of all 13 detailed object inventory batch files confirmed
 This scan validates identifier presence and uniqueness only. It does not prove all object records have required metadata, correct access classes, coherent state ownership, valid collision, safe geometry, assets, accessibility or runtime behavior.
 
 **Remaining high-priority blockers:** reconcile route topology and unresolved route issues; extend and validate resident/place obligations; schema-check all 651 object IDs and references; validate all 56 place records and 23 route corridors; review ecology, safety, accessibility, rights and Android performance; and obtain explicit product-owner approval.
+
+
+
+
+## 9. Detailed object row-shape scan — 9 December 2026
+
+A second static scan examined every strict semantic object identifier in all 13 inventory files. All **651 IDs** occur in structured Markdown inventory rows with the expected multi-column row shape; no ID was found outside a structured row or in a short/incomplete row. The two scan batches returned 385 and 266 IDs respectively, for 651 total, with no within-batch duplicates; the PLA parent ranges are disjoint across those batches.
+
+This verifies row presence and basic table structure only. It does **not** validate each row's semantic correctness or prove the full production schema is populated. In particular, a later canonical data-schema pass must add or validate stable semantic asset key, parent place, exact interaction tier, access class, collision profile, state owner, persistence, environment response, LOD, accessibility alternative, provenance/licence and automated acceptance tests for every object.
