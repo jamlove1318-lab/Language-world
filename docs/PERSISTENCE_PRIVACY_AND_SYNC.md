@@ -415,7 +415,7 @@ Resident biographies, household links, addresses, work assignments, social relat
 
 The proposed PLA-056 Cinema and Personal Theatre may open a video that the learner explicitly selects from their device. This is not a personal creation upload workflow and must not inherit the upload, cloud-sync, thumbnail, analytics or AI-processing behaviour of other media features.
 
-- Use an Android system media picker or Storage Access Framework selection flow; request access only to the chosen item. Do not scan the media library or request broad video access for the basic feature.
+- Prefer Android Photo Picker where supported; use Storage Access Framework selection as an appropriate compatibility fallback. Request access only to the chosen item. Prefer local-only selection in the first release; do not silently fetch cloud-backed media. Do not scan the media library or request broad video access for the basic feature.
 - Treat the selected content URI as a scoped capability. Session-only access is the default; persistent permission requires a separate, understandable opt-in and revocation path.
 - Playback is local-only. Do not upload, cloud-copy, stream to another user, expose on public world screens, transcribe, summarize, classify, analyse, train on or use the video as model context.
 - Do not send file names, paths, duration, codec, thumbnails, subtitles, content hashes or other media metadata to routine analytics. Diagnostics may record only non-content technical error categories after minimization.
