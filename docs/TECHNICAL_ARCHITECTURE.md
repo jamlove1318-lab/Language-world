@@ -442,11 +442,6 @@ These are not blockers to completing product design, but they are blockers to im
 **Current decision:** architecture design only. This document is a working specification, not an engine selection or authorization to create a project, prototype, or production asset.
 
 
-## 20. Living Conversation System integration
-
-AI dialogue is a provider-neutral application capability behind a dedicated service boundary. Context assembly, conversation planning, generation, grounding/safety validation, learning observation, durable continuity writes and presentation are separate responsibilities. Generated text cannot directly mutate authoritative domain state. Resident schedules and lightweight social simulation determine when an exchange exists; model generation is bounded and on demand or hybrid, not a continuous per-NPC loop. The system must provide timeout/cancellation, budgets, caching, idempotent writes, offline fallback, observability and provider independence. See [Living Conversations and Resident Social Life](LIVING_CONVERSATIONS_AND_RESIDENT_SOCIAL_LIFE.md).
-
-
 ## 18. Village-scale resident simulation architecture
 
 Resident life uses tiered simulation rather than keeping every character fully active. Near/active residents receive richer movement, interaction and presentation; nearby residents receive lightweight state updates; distant residents use compact schedule/activity state; off-screen residents use bounded event scheduling and deterministic summaries without continuous animation, pathfinding or model dialogue. Promotion and demotion must preserve stable resident identity, location, activity and story continuity, and must prevent duplicate appearances or implausible teleporting. Social-event selection is driven by authored routines, relationships, locations and current events. AI dialogue is generated on demand or through bounded preparation, never as a continuous per-resident loop. See [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md).
@@ -463,3 +458,9 @@ The Android adapter should prefer Photo Picker for explicit video selection wher
 Private playback is on-device by default; no upload, cloud sync, remote relay, public display, recording, AI analysis, learning assessment or resident memory. The platform adapter must not request broad media-library permission for the core flow. Temporary buffering is bounded and cleared. Device tests must cover process death, URI revocation, provider delay, low storage/memory, thermal throttling, backgrounding and app exit.
 
 The feature remains a proposed platform capability, not an engine or playback-library selection. See the Cinema and Personal Theatre Blueprint and Privacy/Synchronization specification.
+
+
+## 20. Living Conversation System integration
+
+AI dialogue is a provider-neutral application capability behind a dedicated service boundary. Context assembly, conversation planning, generation, grounding/safety validation, learning observation, durable continuity writes and presentation are separate responsibilities. Generated text cannot directly mutate authoritative domain state. Resident schedules and lightweight social simulation determine when an exchange exists; model generation is bounded and on demand or hybrid, not a continuous per-NPC loop. The system must provide timeout/cancellation, budgets, caching, idempotent writes, offline fallback, observability and provider independence. See [Living Conversations and Resident Social Life](LIVING_CONVERSATIONS_AND_RESIDENT_SOCIAL_LIFE.md).
+
