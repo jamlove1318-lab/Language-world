@@ -1051,3 +1051,10 @@ Current authoritative register scan: 56/56 unique place rows in the canonical re
 The end-to-end learner experience is now consolidated in [Emerald Valley — Complete Learner Experience Journey](EMERALD_VALLEY_COMPLETE_LEARNER_EXPERIENCE_JOURNEY.md). It connects first discovery, onboarding, language identity, Cassidy's first arrival, free exploration, structured learning, everyday language, residents, places/interiors, leisure, cinema, stories, personal plots and creative work, travel, seasonal life, progression, return/recovery, settings/privacy, support and exit.
 
 This integration is a coherence specification, not an implementation approval. It explicitly preserves open decisions, including audience/age policy, language-choice order, first target language and proficiency, account/offline promise, final cast and schedules, physical route validation, economy, cinema capacity/technology/rights, Android budgets and first-release scope. The journey document's Gates A–H define the evidence and approval required before implementation.
+
+
+
+
+## 97. Production object metadata gate
+
+The 651 unique semantic object proposals are not yet complete production records. Their compact planning tables do not consistently encode all canonical production fields. The [Object Production Metadata Schema and Audit](EMERALD_VALLEY_OBJECT_PRODUCTION_METADATA_SCHEMA_AND_AUDIT.md) now defines the record contract, validation rules and promotion gates. This is a required audit/authoring task before object production approval; no IDs are to be discarded or guessed into completion.
