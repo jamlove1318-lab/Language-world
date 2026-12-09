@@ -289,7 +289,17 @@ Each authored location should support a horizontal, landscape-oriented mobile pr
 ## 15. Learning route within the wider universe
 
 Emerald Valley remains home, not the curriculum destination. The language-learning journey is a separate, intentionally sequenced progression that can use experiences located in Emerald Valley and other worlds. The path should alternate social interaction, stories, audio, quizzes, puzzles, games, and renewed resident conversations in a deliberate rhythm, while home exploration and everyday life remain open and optional.
-\n\n## 16. Living resident conversations\n\nResidents are social inhabitants, not interactive lesson dispensers. They may converse with one another and respond to local time, place, schedules, interests, events and relationships. The learner may observe, join, ask questions, request language support or choose a structured practice mode. Dynamic dialogue must follow resident canon and knowledge boundaries, and persistent developments require authored rules. See [Living Conversations and Resident Social Life](LIVING_CONVERSATIONS_AND_RESIDENT_SOCIAL_LIFE.md).\n\n\n## 17. Emerald Valley spatial layout proposal\n\nThe working layout proposal places the central community square at the valley's social heart, connects residential and learner-owned plots to the west, Cassidy's private home enclave to the north-west, culture and learning destinations to the east, river/nature corridors to the south-east and north, and station/road and harbour/ship connections along the southern edge. It reserves outer expansion land and distinguishes public facilities, private learner property, Cassidy's home and natural areas. This is a reviewable proposal, not final coordinates or canon. See [Emerald Valley — Spatial World Layout Plan](EMERALD_VALLEY_WORLD_LAYOUT.md).\n
+
+
+## 16. Living resident conversations
+
+Residents are social inhabitants, not interactive lesson dispensers. They may converse with one another and respond to local time, place, schedules, interests, events and relationships. The learner may observe, join, ask questions, request language support or choose a structured practice mode. Dynamic dialogue must follow resident canon and knowledge boundaries, and persistent developments require authored rules. See [Living Conversations and Resident Social Life](LIVING_CONVERSATIONS_AND_RESIDENT_SOCIAL_LIFE.md).
+
+
+## 17. Emerald Valley spatial layout proposal
+
+The working layout proposal places the central community square at the valley's social heart, connects residential and learner-owned plots to the west, Cassidy's private home enclave to the north-west, culture and learning destinations to the east, river/nature corridors to the south-east and north, and station/road and harbour/ship connections along the southern edge. It reserves outer expansion land and distinguishes public facilities, private learner property, Cassidy's home and natural areas. This is a reviewable proposal, not final coordinates or canon. See [Emerald Valley — Spatial World Layout Plan](EMERALD_VALLEY_WORLD_LAYOUT.md).
+
 
 ## 18. Emerald Valley as a complete village
 
