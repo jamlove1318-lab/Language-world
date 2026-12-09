@@ -167,3 +167,8 @@ The [Detailed Object Inventory Batch 05 — Riverside and Riverwalk](EMERALD_VAL
 ## 9. Detailed object inventory linkage — Batch 06
 
 The [Detailed Object Inventory Batch 06 — Transport and Harbour Operations](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_06_TRANSPORT_AND_HARBOUR_OPERATIONS.md) expands PLA-037–042 into semantic object IDs and access/interaction/collision/state contracts. It separates the public bus interchange, restricted transport service yard, public harbour quay, controlled passenger terminal, restricted cargo zone and harbour workshop/stores. Canonical service-state, passenger/cargo separation, maritime/road safety and Android validation remain open.
+
+
+## 10. Detailed object inventory linkage — Batch 07
+
+The [Detailed Object Inventory Batch 07 — Coastal Landscapes and Rest Points](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_07_COASTAL_LANDSCAPES_AND_REST_POINTS.md) expands PLA-047–050 into semantic object IDs and access/interaction/collision/state contracts. It preserves the quiet shoreline, conservation-led nature area, route-linked headland viewpoint and practical rest shelter as distinct places; excludes unapproved water-contact and emergency/facility claims; and defines ecology, closure and accessible-alternative safeguards.
