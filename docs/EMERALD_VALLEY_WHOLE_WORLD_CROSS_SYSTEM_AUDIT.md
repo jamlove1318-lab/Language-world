@@ -215,3 +215,36 @@ A fresh re-fetch and exact-ID scan was run across the current authoritative regi
 The scan found and corrected a real documentation duplication: PLA-051–053 appeared in both the earlier supplemental assignment section and the later PLA-051–056 section. The later section now covers PLA-054–056 only. Re-fetch confirmed exactly 56 unique place rows in the resident assignment register.
 
 **Scope of this pass:** stable identifier coverage and duplicate detection. It does not validate semantic correctness, route continuity, exact geometry, resident schedule feasibility, ecological suitability, production metadata, assets, accessibility, safety or runtime behaviour. In particular, the 651 object rows still need a full production-schema audit.
+
+
+
+
+## 12. End-to-end learner journey audit — 9 December 2026
+
+A whole-journey integration specification has been added: [Emerald Valley — Complete Learner Experience Journey](EMERALD_VALLEY_COMPLETE_LEARNER_EXPERIENCE_JOURNEY.md). It covers first discovery, onboarding, language identity, first arrival, free exploration, ordinary return, core learning, everyday language, Cassidy/resident autonomy, place/interior quality, non-learning leisure, cinema and private personal video, stories, plots/upgrades, creative archive, travel, seasonal life, persistence/recovery, settings/privacy/support and app/account exit.
+
+### 12.1 Integration strengths
+
+- The product promise remains dual: structured language learning plus meaningful freedom in a living world.
+- Emerald Valley remains a home world, not a curriculum completion gate.
+- Learning evidence, points, story state, discoveries, upgrades, personal creations and travel remain separate.
+- Leisure and scenic relaxation remain genuinely non-learning and non-coercive.
+- Cassidy and residents have autonomy, bounded knowledge, privacy and absence-safe schedules.
+- Personal video playback remains private and separate from public cinema programming.
+- Travel and cinematics are separated from durable domain state.
+- Every journey stage has pause/exit/save/recovery expectations and an explicit owner-approval gate.
+
+### 12.2 Critical unresolved product decisions
+
+1. **Language-choice order:** distinguish Emerald Valley's authored language identity, interface/support language, and target language. The exact first-run sequence and default are not yet approved.
+2. **Audience and age policy:** this changes safeguarding, content suitability, accounts, AI, media, social features and privacy.
+3. **First target language and curriculum:** language variety, proficiency placement, reviewed content volume, assessment evidence and review spacing remain to be frozen.
+4. **First-release scope:** the complete long-term vision is broader than one initial release. A coherent first release must be selected without deleting or misrepresenting later pillars.
+5. **Identity and offline promise:** account requirement, local-first scope, sync and guest-to-account migration need one explicit decision.
+6. **World and human validation:** route topology/engineering, accessibility, resident schedule feasibility, service staffing, ecology and water safety remain unvalidated.
+7. **Production truth:** all 651 object rows need a full metadata schema audit; assets/licences, device performance, media compatibility, support and operations need evidence.
+8. **Cinema:** the three room concepts are defined, but room count/capacity, screening rights, projection/audio, egress/accessibility and supported local-video formats remain open.
+
+### 12.3 Whole-journey audit verdict
+
+The end-to-end experience is now documented as an integrated design baseline. It is **not yet proven coherent in implementation or fully approved**. No claim of “perfect”, production-ready or implementation-ready is justified until Gates A–H in the journey specification are evidenced and signed off. The next audit work should focus on resolving the highest-impact contradictions and validating feasibility rather than generating more isolated feature documents.
