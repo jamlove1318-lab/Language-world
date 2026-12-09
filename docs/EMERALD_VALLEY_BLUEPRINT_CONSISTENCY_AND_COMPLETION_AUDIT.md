@@ -426,3 +426,6 @@ Four places now have proposed object-level inventories: PLA-023 Garden/Orchard L
 
 
 - [Emerald Valley — Detailed Object Inventory, Batch 06: Transport and Harbour Operations](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_06_TRANSPORT_AND_HARBOUR_OPERATIONS.md) — proposed semantic object IDs and access/interaction/collision/state contracts for PLA-037–042, with passenger/cargo separation, service-state truth and restricted operations safeguards; not implemented or approved.
+
+
+- [Emerald Valley — Detailed Object Inventory, Batch 07: Coastal Landscapes and Rest Points](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_07_COASTAL_LANDSCAPES_AND_REST_POINTS.md) — proposed semantic object IDs and access/interaction/collision/state contracts for PLA-047–050, with habitat, shoreline, viewpoint, closure and truthful facility safeguards; not implemented or approved.
