@@ -894,3 +894,17 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Validate environmental animation, water/weather response, collision and LOD on representative Android devices.
 
 **Specification:** [Object and Physical Environment Coverage Matrix](EMERALD_VALLEY_OBJECT_AND_PHYSICAL_ENVIRONMENT_COVERAGE_MATRIX.md).
+
+
+## Scenic viewpoint interaction anchors
+
+- [x] Define stable semantic anchors for both PLA-054 Highridge Valley Overlook and PLA-055 Ocean Crown Overlook: primary/secondary views, solo seating, accessible rest candidates, companion positions and quiet zones.
+- [x] Specify camera-control boundaries, horizon/LOD continuity, personal space, seat occupancy and public circulation rules.
+- [x] Define invitation lifecycle states for Cassidy and eligible residents, including voluntary decline, unavailability, travel, interruption and departure.
+- [x] Specify quiet-mode/audio behaviour, weather/route closure handling, absence-safe persistence and Android constraints.
+- [ ] Survey final terrain and assign transforms, camera headings/FOV, seat footprints and collision/interaction volumes.
+- [ ] Validate route round trips, edge protection, weather/night operation and accessible alternatives with qualified review.
+- [ ] Produce and profile final scenic assets/audio on representative Android devices.
+- [ ] Obtain product-owner approval before implementation.
+
+**Specification:** [Scenic Seat, Camera, Companion and Viewpoint Anchor Register](EMERALD_VALLEY_SCENIC_SEAT_CAMERA_COMPANION_AND_VIEWPOINT_ANCHOR_REGISTER.md). The register defines logical anchors and behaviour; it does not certify physical placement or safety.
