@@ -1042,3 +1042,12 @@ This is deliberately one cinema destination rather than three separate buildings
 ## 95. Cross-register audit checkpoint — 9 December 2026
 
 Current authoritative register scan: 56/56 unique place rows in the canonical register, integration crosswalk, object coverage matrix and resident assignment register; 16/16 GEO rows; 23/23 route rows; 651 unique semantic object IDs across 13 inventory batches, covering all 56 parent places. A duplicate resident assignment entry for PLA-051–053 was found and removed. This is an identifier/coverage pass only; route, resident, environmental, metadata, accessibility, safety, assets, Android and owner-approval gates remain open. See [Whole-World Cross-System Audit](EMERALD_VALLEY_WHOLE_WORLD_CROSS_SYSTEM_AUDIT.md).
+
+
+
+
+## 96. Complete Emerald Valley learner journey integration
+
+The end-to-end learner experience is now consolidated in [Emerald Valley — Complete Learner Experience Journey](EMERALD_VALLEY_COMPLETE_LEARNER_EXPERIENCE_JOURNEY.md). It connects first discovery, onboarding, language identity, Cassidy's first arrival, free exploration, structured learning, everyday language, residents, places/interiors, leisure, cinema, stories, personal plots and creative work, travel, seasonal life, progression, return/recovery, settings/privacy, support and exit.
+
+This integration is a coherence specification, not an implementation approval. It explicitly preserves open decisions, including audience/age policy, language-choice order, first target language and proficiency, account/offline promise, final cast and schedules, physical route validation, economy, cinema capacity/technology/rights, Android budgets and first-release scope. The journey document's Gates A–H define the evidence and approval required before implementation.
