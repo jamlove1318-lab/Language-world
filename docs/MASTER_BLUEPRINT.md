@@ -1006,3 +1006,10 @@ Twelve detailed object inventory batch files now cover the full candidate place 
 This is a verified documentation coverage milestone: each candidate place has at least one proposed object ID in the detailed inventory set. It does **not** mean every final object instance, transform, dimension, collision proxy, interaction, animation, asset, accessibility behavior or acceptance test is complete. The inventories remain proposals.
 
 **Next validation gate:** cross-batch consistency for duplicate IDs, object families, interaction tiers, access classes, state ownership, route/place integration and privacy/safety rules. Then validate geometry/transforms, accessibility, asset provenance/licences, Android performance and owner decisions. Do not mark Emerald Valley implementation-ready from this coverage count alone.
+
+
+## 92. Semantic object identifier uniqueness — 624 IDs
+
+A second fetch of all 12 detailed inventory batch files produced **624 unique semantic object IDs** matching the current PLA###-FAMILY-## naming pattern, with **zero duplicate identifiers**. The earlier parent-place scan found 55/55 candidate PLA anchors represented.
+
+These checks establish current document-level identifier coverage and uniqueness only. They do not prove each object is necessary, correctly placed, technically implementable, accessible, safe, licensed or tested. A later schema-level audit must validate family naming, required metadata, state ownership and cross-register references.
