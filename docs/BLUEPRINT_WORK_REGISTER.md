@@ -1100,7 +1100,7 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Validate the candidate cinema siting and RTE-23 topology against the final culture-quarter layout.
 - [ ] Reconcile all 56 places, 16 landscapes and 23 routes across every authoritative register.
 - [ ] Complete schema-level audit of all 651 current semantic object IDs and required metadata.
-- [ ] Resolve outstanding route issues RTE-02, RTE-11, RTE-13, RTE-14 and RTE-16; validate RTE-18–RTE-23.
+- [ ] Map/validate RTE-02's lower accessible alternative; validate RTE-11 vehicle/crossing geometry and RTE-17 public boundary; survey clarified RTE-13/14/16 and RTE-18–RTE-23.
 - [ ] Reconcile resident/place coverage for PLA-051–056 without inventing mandatory attendants.
 - [ ] Validate cinema Android picker/URI lifecycle, codecs, subtitles, audio focus, orientation, interruption and privacy on representative devices.
 - [ ] Complete safeguarding, clinical, fire/egress, accessibility, rights, ecology and Android performance reviews.
