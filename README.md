@@ -193,3 +193,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Object and Physical Environment Coverage Matrix](docs/EMERALD_VALLEY_OBJECT_AND_PHYSICAL_ENVIRONMENT_COVERAGE_MATRIX.md) — first-pass object families, interaction focus, environmental response and access/safety coverage for all 55 candidate places.
+
+
+- [Emerald Valley — Scenic Seat, Camera, Companion and Viewpoint Anchor Register](docs/EMERALD_VALLEY_SCENIC_SEAT_CAMERA_COMPANION_AND_VIEWPOINT_ANCHOR_REGISTER.md) — stable logical anchors and detailed camera, seating, accessibility-candidate, companion-autonomy, quiet-mode, route/weather and Android behaviour for PLA-054/055; not surveyed or implementation-approved.
