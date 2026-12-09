@@ -142,3 +142,8 @@ This is the first all-place object coverage pass. Next work is to reconcile each
 ## 4. Detailed object inventory linkage — Batch 01
 
 The [Detailed Object Inventory Batch 01 — Village Core and Brookside](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_01_VILLAGE_CORE_AND_BROOKSIDE.md) expands seven coverage rows into semantic object IDs and proposed interaction/access/collision/state contracts: PLA-001, PLA-002, PLA-003, PLA-007, PLA-008, PLA-009 and PLA-010. It remains a design inventory, not a placed or validated scene.
+
+
+## 5. Detailed object inventory linkage — Batch 02
+
+The [Detailed Object Inventory Batch 02 — Highland, Woodland and Residential Lanes](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_02_HIGHLAND_WOODLAND_AND_RESIDENTIAL_LANES.md) expands nine place anchors, PLA-011–019, into proposed semantic object IDs and access/interaction/collision/state contracts. Cassidy's home and garden are limited to protected exterior/threshold contracts; private interiors and possessions are not invented. Learner plot pockets are intentionally reserved for a separate build-system inventory.
