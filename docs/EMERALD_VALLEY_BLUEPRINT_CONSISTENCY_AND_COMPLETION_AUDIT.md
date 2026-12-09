@@ -444,3 +444,6 @@ Four places now have proposed object-level inventories: PLA-023 Garden/Orchard L
 
 
 - [Emerald Valley — Detailed Object Inventory, Batch 12: Scenic Overlooks](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_12_SCENIC_OVERLOOKS.md) — proposed semantic object IDs and camera/seating/companion/environment contracts for PLA-054–055, with leisure-only and autonomy safeguards; not implemented or approved.
+
+
+- **Detailed object inventory coverage:** 12 batches cover PLA-001–PLA-055. All 12 files were re-fetched and scanned; 55/55 candidate place IDs have semantic object IDs. This is documentation coverage, not implementation or safety approval.
