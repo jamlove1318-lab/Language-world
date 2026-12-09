@@ -1376,3 +1376,17 @@ Current routine patterns are broad day phases, not a validated minute-by-minute 
 - [ ] Export a connected blockout and test player/NPC collision, doors, accessibility, camera and Android performance.
 
 **New focused authority:** [Emerald Valley — 3D Geometry, Collision, Navigation and Building Construction Specification](EMERALD_VALLEY_3D_GEOMETRY_COLLISION_AND_BUILDING_CONSTRUCTION_SPEC.md). This is a first-pass production design contract, not exported geometry or a tested build. It supplements rather than replaces the 56/16/23 dimensioned world authority.
+
+
+### Additional civic buildings and outdoor-place construction plans — 9 December 2026
+
+- [x] Add first-pass 3D floor/collision/navigation plans for PLA-029 Theatre.
+- [x] Add first-pass campus, access-control and floor plans for PLA-051 Community School.
+- [x] Add first-pass public/clinical/service separation and floor plans for PLA-052 General Hospital.
+- [x] Add first-pass atrium, tenant, food-court and loading/service geometry for PLA-053 Mall.
+- [x] Add first-pass foyer, auditorium, personal theatre and projection-zone plans for PLA-056 Cinema.
+- [x] Add a place-specific outdoor seating/rest/viewpoint geometry standard for village greens, orchard/garden, riverwalk, harbour, estuary, beach, shoreline, coastal shelter and both scenic overlooks.
+- [ ] Complete detailed drawings and collision/nav datasets for the remaining canonical places and all explorable interiors.
+- [ ] Validate the entire public seating network, route clearances, edge protection and accessible approaches in the 3D blockout.
+
+These additions supplement the six initial plans; they do not mean all 56 places are fully detailed or built.
