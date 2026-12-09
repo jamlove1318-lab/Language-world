@@ -1444,3 +1444,10 @@ All newly checked items are authored design instructions only. No place is marke
 - [ ] Test route traversal, accessibility, NPC permissions, weather states and Android performance in the selected runtime.
 
 The route specification is authored; the actual spline geometry and runtime data are still pending.
+
+
+### Sculta pilot preparation
+
+- `tools/3d-pipeline/sculta/PLA-002-cafe-shell-smoke-test.sculta` contains a first dimensioned shell/opening/awning/sign geometry test.
+- `tools/3d-pipeline/sculta/README.md` contains pinned Termux setup and execution instructions, expected outputs and the phone-side Mesh Editor inspection checklist.
+- **State:** source and instructions committed; not run on the user's phone. No generated GLB or Android compatibility claim exists yet.
