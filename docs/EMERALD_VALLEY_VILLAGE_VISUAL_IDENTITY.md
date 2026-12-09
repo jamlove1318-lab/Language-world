@@ -287,3 +287,18 @@ Keep visual differences clear:
 - PLA-053 Mall is a larger mixed-use retail destination.
 
 The exterior should remain interesting when the venue is closed; poster/programme content must be rights-cleared and authored. Inside, house-light transitions may create atmosphere but must preserve aisle and exit visibility. Do not render a learner's private video on public-facing screens or allow residents to observe it. Final architectural references, materials, massing, signage and interior palette remain open for art-direction approval.
+
+
+
+
+## 17. Cinema room art direction — three distinct experiences
+
+All three rooms belong to PLA-056 and should feel like one carefully designed cultural venue, not unrelated commercial franchises.
+
+- **Classic Screen:** warm, welcoming, village-scale cinema. Use a clear marquee identity, comfortable fabric seating, subtle retro-modern details, warm foyer and legible aisle lighting. Avoid making it look dated, shabby or budget-only.
+- **Grand Screen:** the architectural statement room. Give it a visibly larger volume, panoramic screen surround, deep acoustic wall/ceiling treatment, carefully controlled indirect lighting and a more dramatic entrance. Convey scale through architecture and composition, not constant visual effects or excessive brightness.
+- **Premiere Lounge:** intimate boutique room. Use generous recliners or lounge seats, warm low-glare lighting, tactile materials, acoustic softness and more personal space. Its premium quality is comfort and atmosphere, never a paywall or status hierarchy.
+
+The **Private Personal Theatre** should feel like a calm private screening suite, not a public auditorium. Its door/threshold and UI state should clearly communicate privacy. The selected personal video must never appear on the exterior marquee, foyer posters, public screen, resident-facing surface or another learner's view.
+
+Do not imitate IMAX, INOX or any other cinema chain's logo, trademark, exact trade dress or certification. Use original Emerald Valley names, signage, material language and room silhouettes. The three rooms must be visually distinguishable even with text labels hidden. Maintain a coherent architectural family across foyer, corridors and auditorium doors.
