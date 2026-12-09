@@ -248,3 +248,36 @@ Treat this audit as the end of the broad Emerald Valley documentation expansion.
 Keep the 56-place world vision. Stop expanding the paperwork. The next substantial work should be visual direction and a focused first-release/vertical-slice plan—not another round of generic place lists.
 
 **No implementation, asset production, engine selection or final visual canon is authorized by this audit.**
+
+
+---
+
+## 7. Dimensioned spatial and visual-design closure — 9 December 2026
+
+A follow-up authoring pass has converted the former normalized-only spatial baseline into an explicit metric design system and adopted the broad visual direction.
+
+**New authoritative specification:** [Emerald Valley — Dimensioned World Layout, Placement and Built-Form Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md).
+
+It now defines:
+- A 2,000 m × 2,000 m world envelope and 2 m per normalized atlas unit.
+- Metric anchor coordinates, site envelopes, building footprints, approximate heights/floors and visual treatment for all 56 PLA places.
+- Site extents, elevation bands and terrain character for all 16 GEO landscape anchors.
+- Width/depth ranges for the upper stream, Brookside stream, village river, lower estuary, harbour channel, sea bay and beach.
+- Approximate waypoint-derived lengths, clear widths, surfaces and grade classes for all 23 route corridors.
+- Residential home modules and learner plot pocket dimensions.
+- Shared architecture/material language, vegetation, lighting, weather, 360-degree presentation, LOD and access/privacy rules.
+
+**Visual direction adopted:** premium stylized cinematic realism with handcrafted storybook warmth; fictional temperate coastal architecture; warm plaster and pale stone, muted sage/sea-glass/blue-grey façades, slate/charcoal roofs, timber details, varied human-scale homes and a coherent highland-to-coast landscape. The detailed visual identity document now records this as the selected direction.
+
+### Updated status by domain
+
+| Domain | Status after follow-up |
+|---|---|
+| Macro geography and place placement | Metric design baseline authored for all 56 PLA and 16 GEO anchors |
+| Site/building dimensions | Site envelopes, representative footprints and heights specified for all 56 places; room-by-room plans remain tiered/future |
+| Terrain/water | Extents, elevation bands and water width/depth design ranges specified |
+| Routes | All 23 route corridors have approximate lengths and width/surface/grade targets |
+| Visual direction | Broad art direction adopted; final reference renders and asset production remain open |
+| Production/engine | Not implemented or tested; no claim of build readiness |
+
+**Truthful completion boundary:** The dimensioned design specification is authored and is suitable as the source for a world blockout. It is not a surveyed or engineered site plan, a final polygon/spline/collision dataset, a set of finished 3D assets, a room-by-room plan for every Tier A/B space, a tested Android build or a completed playable world. These production stages remain unproven and must not be described as finished.
