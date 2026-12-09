@@ -417,3 +417,6 @@ Four places now have proposed object-level inventories: PLA-023 Garden/Orchard L
 **Key distinctions and safeguards:** private household gardens are not community property; the orchard is not a commercial nursery; nursery work zones are staff-restricted; sanctuary leisure is not productivity; plant species/advice and harvest rules require authoritative review. Passive observation is not language mastery, and no maintenance chore or attendance penalty is created.
 
 **Readiness:** four more place inventories are documented, not implemented. Climate/species approval, orchard governance, service operations, route/terrain survey, accessibility, transforms, collision, licensed assets, Android profiling and owner approval remain open.
+
+
+- [Emerald Valley — Detailed Object Inventory, Batch 04: Culture and Creative Quarter](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_04_CULTURE_AND_CREATIVE_QUARTER.md) — proposed semantic object IDs and access/interaction/collision/state contracts for PLA-028–031, including provenance, rights, privacy, workshop safety and event-fairness safeguards; not implemented or approved.
