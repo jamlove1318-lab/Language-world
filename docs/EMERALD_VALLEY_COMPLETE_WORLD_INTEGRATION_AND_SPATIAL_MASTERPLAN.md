@@ -5,6 +5,9 @@
 **Purpose:** Move Emerald Valley from many compatible candidate documents toward one complete, coherent home-world plan.  
 **Production gate:** Blueprint only. No engine, prototype, asset creation, implementation or production is authorized.
 
+
+> **Spatial-dimension authority (9 Dec 2026):** Metric placement, site envelopes, building footprints/heights, landscape extents/elevations, water dimensions and route widths/lengths are governed by the [Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md). This file remains authoritative for its own domain (place behavior, geography narrative, household logic or dossier interactions), but older statements that exact physical dimensions/scale are still wholly open are superseded by that specification. Dimensions are authored design values, not a real-world survey or tested runtime geometry.
+
 ---
 
 ## 1. The finished-world promise
