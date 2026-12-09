@@ -847,3 +847,17 @@ PLA-056 adds optional film culture and private personal-video leisure. Keep it d
 Personal playback is private local session content. Residents and other learners cannot see, comment on, summarize, remember or react to the selected video. No upload, public display, AI analysis, transcript, learning assessment, social broadcast or analytics of content/metadata. Watching a personal video is leisure, not learning evidence. Optional discussion or study after an authored screening is a separate activity with explicit objectives and evidence boundaries.
 
 No mandatory ticket, concession purchase, points, property, attendance or lesson completion. See Cinema and Personal Theatre Blueprint and Batch 13 inventory.
+
+
+
+
+## 25. Cinema room selection and experience — PLA-056
+
+The cinema complex offers three proposed public auditorium experiences:
+- **Classic Screen:** familiar, warm community screening.
+- **Grand Screen:** large-format panoramic presentation with carefully controlled immersive audio.
+- **Premiere Lounge:** smaller boutique room with generous recliner/lounge seating and quiet ambience.
+
+The learner chooses a room based on the experience they want, not on a learning level, rank or currency. Public authored programmes may be scheduled in any room when rights, suitability, captions, localization, operations and room capacity are approved. No room is a mandatory curriculum gate.
+
+Private Personal Theatre remains a separate single-user local playback session. It must not be selectable as a public programme or expose personal content to residents, other learners or public displays. A room can be closed, occupied or unavailable without creating a missed reward or absence penalty.
