@@ -219,3 +219,12 @@ The [Detailed Object Inventory Batch 13 — Cinema and Personal Theatre](EMERALD
 ## 23. Cinema privacy and playback boundary
 
 The [Cinema and Personal Theatre Blueprint](EMERALD_VALLEY_CINEMA_AND_PERSONAL_THEATRE_BLUEPRINT.md) defines Android system-picker selection, least-privilege URI access, bounded temporary buffering, local playback, codec/device proof gates, interruption/revocation handling and explicit exclusion of shared screenings from initial scope. The feature remains a proposal pending product-owner and technical review.
+
+
+
+
+## 24. Production metadata schema and audit gate
+
+The 651 semantic object proposals are not yet production-ready records. Their current compact five-column tables capture ID, family/tier, access/physical contract, interaction/state intent and acceptance focus, but do not consistently provide individually queryable asset key, state owner, persistence, environmental response, LOD, accessibility alternative, provenance/licence and acceptance-test fields.
+
+Use [Object Production Metadata Schema and Audit](EMERALD_VALLEY_OBJECT_PRODUCTION_METADATA_SCHEMA_AND_AUDIT.md) as the required promotion contract. Do not populate missing fields by guessing. Preserve all existing semantic IDs; expand records in controlled batches after the schema and controlled vocabularies are approved.
