@@ -952,3 +952,12 @@ The [Detailed Object Inventory Batch 07 — Coastal Landscapes and Rest Points](
 The batch preserves four distinct identities: a quiet shoreline, a conservation-led coastal nature area, a safe route-linked headland viewpoint and a practical coastal rest/shelter point. It defines habitat/public boundaries, safe shoreline setbacks, viewpoint edge controls, closure and alternate-route behaviour, and truthful facility information. It does not assume swimming, wildlife interaction, potable water, toilets, first aid or emergency services.
 
 **Readiness:** these are design proposals, not surveyed or ecologically validated assets. Habitat/species, erosion/tide/swell, cliff safety, route grades, accessible alternatives, shelter siting, facility/maintenance scope, transforms, collision, licences, Android profiling and owner approval remain open.
+
+
+## 86. Detailed object inventory — School, Hospital and Mall
+
+The [Detailed Object Inventory Batch 08 — School, Hospital and Mall](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_08_SCHOOL_HOSPITAL_AND_MALL.md) expands PLA-051 through PLA-053 into proposed semantic object IDs, interaction tiers, access boundaries, collision expectations, state ownership and acceptance checks.
+
+The school inventory protects student/staff areas and public/private information; the hospital inventory separates public wayfinding from patient, clinical, records and ambulance operations; the mall inventory separates public circulation and tenants from loading, stockrooms, security and staff zones. Each place retains a distinct identity and does not replace the existing library, market, general shop or core curriculum.
+
+**Readiness:** these are design proposals, not operational facilities. School safeguarding/age/term model, hospital service scope and expert review, mall tenant/licensing/commerce model, staff rosters, site survey, accessibility/egress, transforms, collision, asset licences, Android profiling and owner approval remain open.
