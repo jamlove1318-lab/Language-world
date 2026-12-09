@@ -898,3 +898,12 @@ The [Detailed Object Inventory Batch 01 — Village Core and Brookside](EMERALD_
 The batch explicitly distinguishes public/customer and staff zones, shared courtyard and private home thresholds, bridge and non-walkable stream edges, and public green circulation. It also defines shared contracts for doors, seating, signs, water, events, persistence and privacy. The coverage matrix links to this detailed batch.
 
 This is authored design data, not proof of final object count, asset availability, physical placement, collision correctness, accessibility or Android performance. Exact transforms, dimensions, route clearance, asset provenance, state integration and product-owner approval remain open.
+
+
+## 80. Detailed object inventory — Highland, Woodland and Residential Lanes
+
+The [Detailed Object Inventory Batch 02 — Highland, Woodland and Residential Lanes](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_02_HIGHLAND_WOODLAND_AND_RESIDENTIAL_LANES.md) expands PLA-011 through PLA-019 into proposed semantic object IDs, interaction tiers, access boundaries, collision expectations, state contracts and acceptance checks.
+
+The batch covers Brookside Stream Path, Highland Edge homes and trailhead, Lower Woodland Lookout, Cassidy's home enclave and garden approach, West Residential Lane Clusters A/B and Shared Residential Green. It distinguishes water/bank from walkable path, managed trail access from public trailhead, and the lower woodland lookout from the two major scenic overlooks. Cassidy's entries deliberately stop at exterior and permission thresholds; no private rooms or possessions are invented. Learner-owned plot pockets are reserved for a separate build-system inventory.
+
+This is design data, not proof of surveyed placement, final geometry, asset sourcing, collision correctness, accessibility or Android performance. Route/terrain reconciliation, final transforms, asset licences, state integration and owner approval remain open.
