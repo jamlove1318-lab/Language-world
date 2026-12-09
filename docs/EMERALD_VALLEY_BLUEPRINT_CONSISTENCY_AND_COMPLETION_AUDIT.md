@@ -541,3 +541,10 @@ The segment-chain endpoints for RTE-01–RTE-17 match the atlas endpoints for al
 ## 101. Latest object-inventory recount — 9 December 2026
 
 A new re-fetch/table-row scan across all 13 inventory batches finds 658 unique semantic object IDs, seven more than the prior 651-ID scan. Batch counts: 62, 72, 52, 55, 37, 68, 44, 56, 47, 32, 77, 29 and 27 (total 658). All 56 PLA parent prefixes are represented; no duplicate IDs were found. Older 651 totals remain historical checkpoints and are superseded by this latest count. This does not close production metadata or any physical/runtime validation gate.
+
+
+
+
+## 102. First-run sequence alignment
+
+The canonical learner journey now follows the established order: one Emerald Valley language choice in onboarding; opening cinematic; Cassidy's welcome and introduction to the home world; first exploration/discovery; then Cassidy asks the target-language question; then preparation for the first language-world journey. The target-language question has been moved to section 6.1, after the first exploration section. It must not appear in onboarding or before the learner experiences Emerald Valley.
