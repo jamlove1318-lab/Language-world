@@ -322,3 +322,10 @@ This verifies coordinate-string consistency only. It does not prove the routes c
 A strict table-row scan confirms **61 explicit route segment rows** across all 23 corridor IDs. RTE-01–RTE-17 contribute 49 segment rows; RTE-18–RTE-23 contribute 12 supplemental rows. Every corridor has at least two segment rows. The 56-place canonical, crosswalk, object coverage and resident assignment registers each contain 56 unique place rows; the integration crosswalk contains 16 GEO and 23 RTE rows; all 13 object inventories contain 651 unique semantic object IDs spanning all 56 parent-place prefixes.
 
 This is the current identifier and table-row baseline. It does not validate semantic completeness, route physical geometry, emergency/service vehicle access, terrain, safety, accessibility or production object metadata.
+
+
+
+
+## 19. Core-document local link integrity — 9 December 2026
+
+A local Markdown-link existence scan was run against the repository root and `docs/` directory for eight core entry documents: root README, Master Blueprint, Work Register, Whole-World Audit, Complete Learner Journey, Owner Requirement Traceability, Object Production Metadata Schema/Audit and the 56/16/23 integration crosswalk. **Zero broken local file links** were detected in that set. This check does not validate external links, anchors within documents, semantic authority or completeness of the linked content.
