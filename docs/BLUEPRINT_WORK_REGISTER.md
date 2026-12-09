@@ -1083,3 +1083,27 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Validate object-state contracts and cross-system references.
 
 **Scope:** static documentation scan only; no implementation or runtime validation.
+
+
+
+
+## Emerald Valley cinema and whole-world cross-system audit
+
+- [x] Confirm PLA-029 is the live community performance theatre, not a cinema.
+- [x] Add proposed PLA-056 Emerald Valley Cinema and Personal Theatre as a separate cultural destination.
+- [x] Draft the Cinema and Personal Theatre Blueprint with local-only personal playback, privacy, Android picker, rights and accessibility constraints.
+- [x] Create canonical place dossier Volume 9.
+- [x] Create detailed object inventory Batch 13 with 27 proposed PLA-056 semantic object IDs.
+- [x] Add PLA-056 to the canonical place register and object coverage matrix.
+- [x] Add provisional relative anchor (755,480) and RTE-23 proposal to the coordinate atlas and route register.
+- [x] Create the Whole-World Cross-System Audit and link cinema design.
+- [ ] Validate the candidate cinema siting and RTE-23 topology against the final culture-quarter layout.
+- [ ] Reconcile all 56 places, 16 landscapes and 23 routes across every authoritative register.
+- [ ] Complete schema-level audit of all 651 current semantic object IDs and required metadata.
+- [ ] Resolve outstanding route issues RTE-02, RTE-11, RTE-13, RTE-14 and RTE-16; validate RTE-18–RTE-23.
+- [ ] Reconcile resident/place coverage for PLA-051–056 without inventing mandatory attendants.
+- [ ] Validate cinema Android picker/URI lifecycle, codecs, subtitles, audio focus, orientation, interruption and privacy on representative devices.
+- [ ] Complete safeguarding, clinical, fire/egress, accessibility, rights, ecology and Android performance reviews.
+- [ ] Obtain explicit product-owner approval of the complete Emerald Valley blueprint before implementation or other worlds.
+
+**Current audit conclusion:** broad documentation coverage is achieved, but cross-register, evidence and approval gates remain open. The cinema is a candidate addition, not implementation authorization.
