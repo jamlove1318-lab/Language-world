@@ -6,6 +6,7 @@ on:
       - emerald-valley-prototype
     paths:
       - "preview/**"
+      - "test/**"
       - ".github/workflows/emerald-valley-pages.yml"
   workflow_dispatch:
 
@@ -28,10 +29,16 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Assemble preview and test workspace
+        run: |
+          mkdir -p _site
+          cp -R preview/. _site/
+          mkdir -p _site/test
+          cp -R test/. _site/test/
       - name: Upload browser preview
         uses: actions/upload-pages-artifact@v3
         with:
-          path: preview
+          path: _site
 
   deploy:
     needs: build
