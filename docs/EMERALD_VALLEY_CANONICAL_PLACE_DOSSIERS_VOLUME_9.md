@@ -1,5 +1,9 @@
 # Emerald Valley — Canonical Place Dossiers, Volume 9: Cinema and Personal Theatre
 
+
+
+> **Spatial-dimension authority (9 Dec 2026):** Metric placement, site envelopes, building footprints/heights, landscape extents/elevations, water dimensions and route widths/lengths are governed by the [Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md). This dossier remains authoritative for cinema behavior and interaction design; older statements that exact physical dimensions/scale are still wholly open are superseded. Dimensions are authored design values, not survey or tested runtime geometry.
+
 **Status:** Working candidate dossier; not approved for implementation.  
 **Coverage:** PLA-056 Emerald Valley Cinema and Personal Theatre.  
 **Dependencies:** Canonical Place Register, Complete Place and Landmark Masterplan, Relative Coordinate Atlas, RTE-23 Route Segment Register, Cinema and Personal Theatre Blueprint, Batch 13 Object Inventory, Visual Identity, UX and Accessibility, Technical Architecture, Privacy/Synchronization, Audio/Voice and World Simulation.
