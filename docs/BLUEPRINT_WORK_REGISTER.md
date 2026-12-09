@@ -1206,3 +1206,18 @@ Identifier reconciliation passes; design and physical validation remain open.
 - [ ] Re-run automated and expert review gates before production approval.
 
 See [Object Production Metadata Schema and Audit](EMERALD_VALLEY_OBJECT_PRODUCTION_METADATA_SCHEMA_AND_AUDIT.md).
+
+
+
+
+## Dossier, resident schedule and route segment coverage scan
+
+- [x] Scan all nine place dossier volumes: 56 unique PLA dossier headings, PLA-001–PLA-056 covered.
+- [x] Compare proposed core cast and daily-routine IDs: EV-CORE-01–10 present in both.
+- [x] Confirm at least one segment row for every RTE-01–23 corridor.
+- [ ] Expand RTE-18, RTE-21, RTE-22 and RTE-23 beyond single-row conceptual segments with junctions, intermediate nodes, access transitions and closure alternatives.
+- [ ] Validate RTE-19/20 segment geometry and operational access transitions.
+- [ ] Validate the semantic completeness and cross-document consistency of all 56 place dossiers.
+- [ ] Test the 10 proposed core resident schedules for simultaneous presence, route feasibility, service coverage, off-duty and continuity.
+
+Coverage scans pass; semantic and physical feasibility remain open.
