@@ -82,3 +82,18 @@ RTE-23 is the candidate public pedestrian approach from the culture-quarter stre
 - Product-owner approval of release scope.
 
 **Dossier conclusion:** PLA-056 is a useful candidate addition. It is not yet an approved final place, engineered building, licensed cinema programme or tested media-player feature.
+
+
+
+
+## 2. Cinema design family — three public room identities plus private theatre
+
+PLA-056 is one cinema destination with three proposed public auditorium identities, not three separate cinema place anchors:
+
+1. **Classic Screen:** welcoming community auditorium with conventional wide-screen presentation, comfortable standard seating, warm architectural character and clear sightlines.
+2. **Grand Screen:** original large-format auditorium with a panoramic screen, immersive but controlled sound, larger room volume and a strong sense of scale. It is not an IMAX-branded or certified format.
+3. **Premiere Lounge:** smaller boutique auditorium with recliners/lounge seating, generous personal space, refined materials and quiet premium ambience. It must not copy INOX or another cinema chain's trade dress, logos or brand identity.
+
+A separate **Private Personal Theatre** mode allows local personal-video playback in an isolated single-user room/session. It is not a fourth public screening auditorium and is not connected to public programme or resident memory.
+
+All room counts, dimensions, capacities, screen ratios, acoustics, seating plans, fire/egress and accessibility remain open. The three concepts may be staged; do not assume all require full implementation in the first release.
