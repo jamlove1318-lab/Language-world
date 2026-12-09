@@ -920,3 +920,16 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Source/licence assets and profile on Android.
 
 **Specification:** [Detailed Object Inventory Batch 01 — Village Core and Brookside](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_01_VILLAGE_CORE_AND_BROOKSIDE.md). Seven place inventories are drafted; they are not implemented or physically validated.
+
+
+## Detailed physical object inventory — Batch 02
+
+- [x] Draft semantic object IDs and place-specific interaction/access/collision/state contracts for PLA-011 through PLA-019.
+- [x] Distinguish stream path from water/bank, trailhead from managed trail, and lower woodland lookout from the two major scenic overlooks.
+- [x] Preserve private/invited thresholds for ordinary homes and Cassidy's separate home/garden domain.
+- [x] Keep learner-owned plot pockets out of resident housing and reserve them for a dedicated build-system inventory.
+- [ ] Reconcile object families with route segments, final blockout, surveyed geometry and accessibility review.
+- [ ] Assign transforms, dimensions, collision proxies, final assets, audio and state owners.
+- [ ] Source/licence and Android-profile final assets.
+
+**Specification:** [Detailed Object Inventory Batch 02 — Highland, Woodland and Residential Lanes](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_02_HIGHLAND_WOODLAND_AND_RESIDENTIAL_LANES.md). Nine place inventories are drafted; none are implemented or physically validated.
