@@ -111,12 +111,12 @@ The original 50 place IDs and 17 route IDs remain unchanged. The three civic ins
 | RTE-08 | Village heart ↔ west homes | PLA-017–022; GEO-08/07/10 | Housing grain, learner-plot access and household allocation open |
 | RTE-09 | Village heart ↔ riverwalk | PLA-001/032/034/035; GEO-08/11 | Descent, floodplain, route grade and station/riverwalk separation open |
 | RTE-10 | Riverwalk ↔ lower estuary | PLA-032/033/034/043; GEO-11/12 | Bank stability, crossing, tidal transition and habitat open |
-| RTE-11 | Village heart ↔ station | PLA-001/035/036/037/038; GEO-08/12 | Passenger wayfinding, service access and road/rail crossings open |
+| RTE-11 | Village heart ↔ station forecourt ↔ bus/road interchange | PLA-001/035/036/037; GEO-08/12 | Public pedestrian continuity, passenger wayfinding and separately controlled vehicle crossings open |
 | RTE-12 | Station ↔ harbour | PLA-035/036/038/039/040/041/042; GEO-12/13 | Passenger/cargo separation and restricted-yard bypass open |
-| RTE-13 | Harbour ↔ estuary viewpoint | PLA-039/040/043; GEO-13/12 | Public quay continuity, terminal control and water-edge safety open |
-| RTE-14 | Village/station ↔ coast | PLA-037/044/045/046/050; GEO-12/14/15 | Coastal access, grades, weather, route information and service access open |
+| RTE-13 | Harbour public quay ↔ estuary viewpoint | PLA-039/043; GEO-13/12 | Public quay origin clarified; bypass terminal/cargo; water-edge and accessible continuity open |
+| RTE-14 | Bus/road interchange ↔ coast | PLA-037/044/045/046/050; GEO-12/14/15 | Origin at PLA-037; RTE-11-S4 junction proposed; grades, crossings, weather and access open |
 | RTE-15 | Beach shoreline walk | PLA-045/046/047/050; GEO-15 | Shore/tide variation, accessible alternative and safe access open |
-| RTE-16 | Beach ↔ headland | PLA-047/048/049; GEO-15/16 | Cliff/edge safety, habitat protection, grade and closure alternative open |
+| RTE-16 | Quiet shoreline ↔ headland | PLA-047/048/049; GEO-15/16 | RTE-15 provides beach-to-shoreline continuity; cliff/edge safety, habitat, grade and closure open |
 | RTE-17 | Public quay ↔ coast (optional) | PLA-039/043/044/045/050; GEO-13/12/14 | Public corridor must bypass PLA-041/042 restricted cargo/support zones |
 | RTE-18 | Village heart ↔ Community School | PLA-001/027/051; GEO-08/09 | School forecourt, safeguarding, safe pickup/drop-off, step-free route and crossings open |
 | RTE-19 | Village/station-road network ↔ General Hospital | PLA-001/035/037/052; GEO-08/11/12 | Public drop-off and ambulance route separation, turning/clearance, flood/drainage and accessible approach open |
