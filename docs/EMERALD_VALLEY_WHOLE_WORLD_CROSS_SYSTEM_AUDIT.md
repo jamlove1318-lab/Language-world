@@ -248,3 +248,14 @@ A whole-journey integration specification has been added: [Emerald Valley — Co
 ### 12.3 Whole-journey audit verdict
 
 The end-to-end experience is now documented as an integrated design baseline. It is **not yet proven coherent in implementation or fully approved**. No claim of “perfect”, production-ready or implementation-ready is justified until Gates A–H in the journey specification are evidenced and signed off. The next audit work should focus on resolving the highest-impact contradictions and validating feasibility rather than generating more isolated feature documents.
+
+
+
+
+## 13. Production object metadata audit — 9 December 2026
+
+The 651-object scan establishes unique semantic IDs and complete parent-place coverage, but the inventory rows use a compact five-column planning schema. They do not consistently encode the full production record as individually validated fields.
+
+A new [Object Production Metadata Schema and Audit](EMERALD_VALLEY_OBJECT_PRODUCTION_METADATA_SCHEMA_AND_AUDIT.md) defines the required canonical fields, controlled consistency rules, promotion gates and batch-by-batch remediation. The missing explicit fields include asset key/provenance/licence, state owner, persistence policy, environment response, LOD profile, accessibility alternative and test evidence. Some concepts appear in freeform prose, but that is not equivalent to validated structured metadata.
+
+**Verdict:** 651 semantic proposals are covered; production metadata completeness is not proven and should be treated as open for all 13 batches. No object is approved for production solely because it has a semantic ID or appears in a table.
