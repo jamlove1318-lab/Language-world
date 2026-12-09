@@ -292,3 +292,12 @@ A coordinate-table scan found 56 unique PLA rows, all within the 0–1000 planni
 These are not automatically conflicts because the atlas is a relative planning plane, not surveyed geometry. Resolve their building footprints, route clearances, sightlines, noise and co-location explicitly before coordinate lock.
 
 The route segment scan found at least one segment row for every RTE-01–RTE-23 corridor, but the four single-row proposals RTE-18, RTE-21, RTE-22 and RTE-23 need more detailed junction/intermediate/access-transition/closure authoring. The two close coordinate pairs and under-detailed routes are now explicit audit tasks, not silent assumptions.
+
+
+
+
+## 16. Supplemental route segment-detail pass — 9 December 2026
+
+RTE-18, RTE-21, RTE-22 and RTE-23 have each been expanded from one conceptual segment row to two provisional segment rows. RTE-18 now distinguishes the village-to-civic transition from the school-forecourt approach; RTE-21 separates the Highland Edge trailhead from the upper viewpoint approach; RTE-22 separates the coastal trailhead from the ocean-overlook approach; and RTE-23 defines a candidate connection from the RTE-07 culture-quarter street via a junction to PLA-056 cinema.
+
+The relative atlas now includes explicit provisional RTE-23 waypoints. These additions improve route readability and auditability, but do not prove legal access, terrain, width, grade, accessible continuity, crossings, drainage, weather closure, egress or safety. All coordinates remain relative planning anchors and all segment geometry remains unvalidated.
