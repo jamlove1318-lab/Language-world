@@ -1013,3 +1013,16 @@ This is a verified documentation coverage milestone: each candidate place has at
 A second fetch of all 12 detailed inventory batch files produced **624 unique semantic object IDs** matching the current PLA###-FAMILY-## naming pattern, with **zero duplicate identifiers**. The earlier parent-place scan found 55/55 candidate PLA anchors represented.
 
 These checks establish current document-level identifier coverage and uniqueness only. They do not prove each object is necessary, correctly placed, technically implementable, accessible, safe, licensed or tested. A later schema-level audit must validate family naming, required metadata, state ownership and cross-register references.
+
+
+
+
+## 93. Cinema and private personal theatre — Emerald Valley
+
+A separate cinema candidate, PLA-056 Emerald Valley Cinema and Personal Theatre, extends the working place portfolio to 56. PLA-029 remains the community performance theatre and must not be relabelled as a cinema. The candidate cinema supports optional authored, rights-cleared screenings and private local playback of a learner-selected video from their own Android device.
+
+Personal media is private session content: no upload, cloud copy, public display, sharing, remote broadcast, AI analysis, resident memory, analytics of content/metadata or learning assessment by default. The core flow should use Android's system media picker/least-privilege URI access rather than broad gallery scanning. Shared screenings are deferred to a separately reviewed future proposal.
+
+The cinema is optional leisure, never a ticket/purchase/points/property/attendance/lesson gate. See [Cinema and Personal Theatre Blueprint](EMERALD_VALLEY_CINEMA_AND_PERSONAL_THEATRE_BLUEPRINT.md), [Canonical Place Dossiers Volume 9](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_9.md), [Batch 13 Object Inventory](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_13_CINEMA_AND_PERSONAL_THEATRE.md), and [Whole-World Cross-System Audit](EMERALD_VALLEY_WHOLE_WORLD_CROSS_SYSTEM_AUDIT.md).
+
+**Working planning counts after addition:** 56 candidate PLA anchors, 16 GEO macro-landscape anchors and 23 proposed RTE corridors. This does not mean geometry, routes, assets, accessibility, safety, Android playback or product approval are complete.
