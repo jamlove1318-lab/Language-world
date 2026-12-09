@@ -1164,3 +1164,18 @@ Identifier reconciliation passes; design and physical validation remain open.
 - [ ] Obtain explicit blueprint approval before implementation or asset production.
 
 **Status:** Journey integration document created and re-fetched successfully. It is a working baseline, not an approved or implementation-ready design.
+
+
+
+
+## Production object metadata schema
+
+- [x] Define canonical object production metadata fields and validation/promotion gates.
+- [x] Document the gap between 651 semantic proposal IDs and production-ready object records.
+- [ ] Approve controlled vocabularies and schema.
+- [ ] Pilot the schema on representative object families from all 13 batches.
+- [ ] Expand the 651 semantic proposals into complete records without changing stable IDs.
+- [ ] Validate asset provenance/licences, state owners, persistence, environment, LOD, accessibility and acceptance evidence.
+- [ ] Re-run automated and expert review gates before production approval.
+
+See [Object Production Metadata Schema and Audit](EMERALD_VALLEY_OBJECT_PRODUCTION_METADATA_SCHEMA_AND_AUDIT.md).
