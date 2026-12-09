@@ -450,3 +450,24 @@ Four places now have proposed object-level inventories: PLA-023 Garden/Orchard L
 
 
 - **Semantic object ID scan:** 624 unique IDs across the 12 detailed inventory batches; zero duplicate IDs under the current PLA###-FAMILY-## pattern. Documentation-only check, not runtime validation.
+
+
+
+
+## 85. Whole-world cross-system audit and cinema addition — 9 December 2026
+
+The repository-backed [Whole-World Cross-System Audit](EMERALD_VALLEY_WHOLE_WORLD_CROSS_SYSTEM_AUDIT.md) records the current state across geography, places, routes, residents, operations, learning/leisure, ecology, objects, accessibility, privacy, Android and governance. It confirms that the blueprint is extensive but not perfect, approved or implementation-ready.
+
+The audit found historical count statements (50/53/55) retained in older register sections. The current working baseline is now **56 PLA / 16 GEO / 23 RTE** after adding PLA-056 and RTE-23. Historical counts must remain labelled as earlier checkpoints, not current totals.
+
+**Cinema finding:** PLA-029 is the live community performance theatre. No dedicated cinema existed in the canonical 55-place register. PLA-056 Emerald Valley Cinema and Personal Theatre is now proposed as a separate place. Its personal playback mode is private, local-only and user-selected; no upload, sharing, AI analysis, resident memory or learning assessment is permitted by default.
+
+New linked documents:
+- [Cinema and Personal Theatre Blueprint](EMERALD_VALLEY_CINEMA_AND_PERSONAL_THEATRE_BLUEPRINT.md)
+- [Canonical Place Dossiers, Volume 9](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_9.md)
+- [Detailed Object Inventory, Batch 13](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_13_CINEMA_AND_PERSONAL_THEATRE.md)
+- [Whole-World Cross-System Audit](EMERALD_VALLEY_WHOLE_WORLD_CROSS_SYSTEM_AUDIT.md)
+
+Batch 13 adds 27 unique PLA056 semantic object IDs. Together with the prior reported 624 IDs, the current document set contains **651 proposed semantic object IDs**. This count must be re-run as part of the complete cross-batch scan; it is not proof of required metadata or runtime correctness.
+
+**Next mandatory work:** reconcile all 56 place IDs, 16 GEO anchors and 23 route corridors; schema-check every object; resolve route and resident coverage gaps; validate geography/ecology/accessibility; complete Android proof-of-concepts; and prepare explicit product-owner approval. This section does not certify completion or authorize implementation.
