@@ -196,3 +196,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Scenic Seat, Camera, Companion and Viewpoint Anchor Register](docs/EMERALD_VALLEY_SCENIC_SEAT_CAMERA_COMPANION_AND_VIEWPOINT_ANCHOR_REGISTER.md) — stable logical anchors and detailed camera, seating, accessibility-candidate, companion-autonomy, quiet-mode, route/weather and Android behaviour for PLA-054/055; not surveyed or implementation-approved.
+
+
+- [Emerald Valley — Detailed Object Inventory, Batch 01: Village Core and Brookside](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_01_VILLAGE_CORE_AND_BROOKSIDE.md) — proposed semantic object IDs, interaction tiers, access/collision/state contracts and acceptance checks for PLA-001–003 and PLA-007–010; not placed or implementation-approved.
