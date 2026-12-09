@@ -277,3 +277,18 @@ A core-resident ID scan compared the proposed core cast with the daily-routine r
 The route segment register contains at least one segment row for every RTE-01–RTE-23 corridor. However, this is not uniform detail: supplemental corridors RTE-18, RTE-21, RTE-22 and RTE-23 currently have only one segment row each; RTE-19 and RTE-20 have two. These are still conceptual proposals, and the single-row routes need junction, intermediate node, access transition and closure/alternative detail before route-level approval.
 
 **Interpretation:** dossier and proposed schedule coverage are present. This does not establish that place dossiers contain complete, non-conflicting design decisions, that schedules are physically feasible, or that routes are navigable, accessible or safe.
+
+
+
+
+## 15. Owner-requirement traceability and coordinate spot-check — 9 December 2026
+
+A product-owner requirement matrix has been created: [Emerald Valley Owner Requirement Traceability](EMERALD_VALLEY_OWNER_REQUIREMENT_TRACEABILITY.md). It maps the established requirements for the full learner journey, language-choice order, geography, 360-degree navigation, landscape exploration, hybrid 2D/2.5D/3D presentation, residents, homes, learning, leisure, cinema, travel, progression, Android quality and privacy to current specifications and remaining evidence.
+
+A coordinate-table scan found 56 unique PLA rows, all within the 0–1000 planning plane, with no exact duplicate coordinate pairs. Two pairs are close enough to require footprint/circulation review:
+- PLA-006 Community Room / Notice Point and PLA-053 Mall: 20 relative atlas units.
+- PLA-036 Railway Station and PLA-043 Estuary Public Viewpoint: 25 relative atlas units.
+
+These are not automatically conflicts because the atlas is a relative planning plane, not surveyed geometry. Resolve their building footprints, route clearances, sightlines, noise and co-location explicitly before coordinate lock.
+
+The route segment scan found at least one segment row for every RTE-01–RTE-23 corridor, but the four single-row proposals RTE-18, RTE-21, RTE-22 and RTE-23 need more detailed junction/intermediate/access-transition/closure authoring. The two close coordinate pairs and under-detailed routes are now explicit audit tasks, not silent assumptions.
