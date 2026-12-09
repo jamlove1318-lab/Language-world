@@ -3,7 +3,7 @@
 **Audit date:** 9 December 2026  
 **Status:** Repository-backed design audit; active findings; not an approval certificate.  
 **Scope:** Emerald Valley geography, place portfolio, route network, buildings/interiors, objects, residents/households, daily operations, learning/leisure, environment/ecology, scenic destinations, accessibility, privacy, Android readiness and governance.  
-**Method:** Re-fetched authoritative GitHub documents, inspected their status language and cross-references, checked the canonical place register, object coverage matrix, coordinate atlas, route segment register, master blueprint, work register, and 12 detailed object inventory batches. This is a static documentation audit; it does not execute a game, inspect a built scene, survey terrain, test Android devices or validate legal/engineering claims.
+**Method:** Re-fetched authoritative GitHub documents, inspected their status language and cross-references, checked the canonical place register, object coverage matrix, coordinate atlas, route segment register, master blueprint, work register, and all 13 detailed object inventory batches. This is a static documentation audit; it does not execute a game, inspect a built scene, survey terrain, test Android devices or validate legal/engineering claims.
 
 ## 1. Executive finding
 
@@ -50,7 +50,7 @@ The candidate cinema is not an implementation commitment. Final siting, room cou
 - Each candidate place still needs a complete record: canonical name, purpose, neighbourhood, footprint, access, operating profile, resident roles, route links, interior depth, objects, interaction contracts, environment response, accessibility, asset provenance, acceptance evidence, release status and owner.
 
 ### 4.3 Routes and access
-- RTE-01–RTE-22 are proposals, not surveyed paths.
+- RTE-01–RTE-23 are proposals, not surveyed paths.
 - The route register now clarifies RTE-13's public-quay origin, RTE-14's start at PLA-037 and its proposed RTE-11-S4 junction, RTE-16's quiet-shoreline-to-headland identity, and RTE-11's pedestrian/passenger default. Remaining blockers are RTE-02's unanchored lower accessible alternative, RTE-11 vehicle/crossing geometry, RTE-17's public/restricted boundary, and surveyed validation of RTE-13/14/16 and RTE-18–23.
 - Harbour cargo, passenger terminal, public quay, beach and coast routes must remain separated.
 - Private homes, Cassidy's enclave, learner plots, school student/staff areas, hospital clinical zones, mall back-of-house and cinema projection/staff spaces require explicit access classes.
@@ -101,7 +101,7 @@ The candidate cinema is not an implementation commitment. Final siting, room cou
 ## 5. Reconciliation discrepancies to resolve
 
 1. Several earlier sections in the canonical place register and supporting documents retain historical 50- or 53-place counts while later sections extend the portfolio to 55. Update all current-authority statements to one canonical count and label historical baselines explicitly.
-2. The coordinate atlas says 55 PLA / 16 GEO / 22 RTE; the route register includes known unresolved route contradictions. A count match is not a resolved route graph.
+2. The current authoritative baseline is 56 PLA / 16 GEO / 23 RTE. Earlier 50/53/55-place and 17/20/22-route counts are historical checkpoints. A count match is not a resolved route graph.
 3. The resident/place assignment register's original 50-place coverage has a supplemental obligation for PLA-051–056. Validate all 56 place states without forcing named attendants.
 4. The complete place masterplan, place dossiers, object matrix, route graph, calendar, resident assignments and work register must all use the same latest IDs and names.
 5. The object-ID pattern is consistent at a superficial level, but a full metadata/schema audit is still required.
