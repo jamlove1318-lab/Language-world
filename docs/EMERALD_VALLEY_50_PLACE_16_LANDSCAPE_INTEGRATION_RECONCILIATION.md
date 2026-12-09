@@ -1,6 +1,9 @@
 # Emerald Valley — 50 Place / 16 Landscape Integration Reconciliation Register
 
 **Status:** First-pass traceability audit; open issues remain  
+
+> **Historical snapshot — superseded as current authority.** This earlier crosswalk is retained for project history. Use [56 Place / 16 Landscape / 23 Route Integration Reconciliation](EMERALD_VALLEY_56_PLACE_16_LANDSCAPE_23_ROUTE_INTEGRATION_RECONCILIATION.md) as the current integrated crosswalk. Stable IDs and prior decisions are preserved; this notice does not delete or invalidate the historical record.
+
 **Purpose:** Reconcile the 50 canonical PLA anchors against the 16 GEO macro-landscape anchors and 17 route corridors before blueprint approval.  
 **Authority:** Relative Coordinate Atlas and Route Network; Canonical Place Register; Complete Geographic Masterplan; Complete World Integration and Spatial Masterplan; domain-specific place dossiers Volumes 1–6.  
 **Boundary:** This document is a design crosswalk, not a survey, route-engineering report, environmental assessment, production certification or approval to implement.
