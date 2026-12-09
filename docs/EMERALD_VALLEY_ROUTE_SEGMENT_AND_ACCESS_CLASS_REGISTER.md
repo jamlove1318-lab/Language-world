@@ -325,9 +325,9 @@ Three new place anchors require three additional route corridors. These are conc
 |---|---|---|---|---|
 | RTE-18 | RTE-18-S01 | Village heart (500,500) → civic transition node (555,445) | Public pedestrian; candidate accessible | Keep a clear through-route, safe crossing and readable school direction; no student/staff access implied. |
 | RTE-18 | RTE-18-S02 | Civic transition node (555,445) → PLA-051 school forecourt (610,355) | Public pedestrian up to controlled school threshold | Step-free approach, safe crossing, supervised arrival; any pickup/drop-off lane is separately mapped and must not cross the pedestrian clear route. |
-| RTE-19 | RTE-19-S01 | Village heart / station-road network → PLA-052 hospital public entrance | Public pedestrian / candidate accessible | Clear wayfinding, drop-off, accessible approach and emergency egress |
+| RTE-19 | RTE-19-S01 | Village heart (500,500) → west civic transition (450,530) → PLA-052 hospital public entrance (390,555) | Public pedestrian / candidate accessible | Clear wayfinding, separated drop-off, accessible approach and emergency egress; confirm exact junction and frontage geometry. |
 | RTE-19 | RTE-19-S02 | Approved vehicle network → PLA-052 ambulance entrance | Emergency/service vehicle; controlled | Dedicated turning/clearance envelope; no public pedestrian conflict; never used as a shortcut |
-| RTE-20 | RTE-20-S01 | Village heart / public street → PLA-053 mall entrance | Public pedestrian / candidate accessible | Capacity, crossings, accessible circulation and public transport connection |
+| RTE-20 | RTE-20-S01 | Village heart (500,500) → mixed-use transition (555,515) → PLA-053 mall entrance (610,535) | Public pedestrian / candidate accessible | Capacity, crossings, accessible circulation and public transport connection; confirm the close relationship to PLA-006 before footprint lock. |
 | RTE-20 | RTE-20-S02 | Approved service road → PLA-053 loading/service entrance | Staff/service vehicle; restricted at destination | Separate from atrium, public forecourt, school and hospital access |
 
 ### 11.1 New route validation dependencies
