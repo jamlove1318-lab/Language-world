@@ -1430,3 +1430,16 @@ The new plans are first-pass authored spatial layouts, not surveyed/code-complia
 - [ ] Validate weather/tide/season collision stability, accessibility, camera framing, NPC permissions and Android performance.
 
 All newly checked items are authored design instructions only. No place is marked mesh-built or runtime-tested by this documentation update.
+
+
+### Canonical route-spline construction contract — 9 December 2026
+
+- [x] Define required versioned route records for all 23 canonical RTE corridors.
+- [x] Define spline, width-profile, grade, crossfall, surface, collision and navigation construction rules.
+- [x] Add route-by-route production instructions for RTE-01 through RTE-23, retaining canonical lengths and widths.
+- [x] Define junction snapping, bridge/stream crossing, vehicle/pedestrian separation and route-closure rules.
+- [ ] Author exact world-space spline control points from the canonical route atlas.
+- [ ] Generate and inspect final route surfaces, collision meshes and navigation polygons.
+- [ ] Test route traversal, accessibility, NPC permissions, weather states and Android performance in the selected runtime.
+
+The route specification is authored; the actual spline geometry and runtime data are still pending.
