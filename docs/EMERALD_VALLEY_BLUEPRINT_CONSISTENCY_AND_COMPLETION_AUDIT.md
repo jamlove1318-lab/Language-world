@@ -471,3 +471,17 @@ New linked documents:
 Batch 13 adds 27 unique PLA056 semantic object IDs. Together with the prior reported 624 IDs, the current document set contains **651 proposed semantic object IDs**. The strict count is verified; required metadata, semantics, state ownership and runtime correctness remain unverified.
 
 **Next mandatory work:** reconcile all 56 place IDs, 16 GEO anchors and 23 route corridors; schema-check every object; resolve route and resident coverage gaps; validate geography/ecology/accessibility; complete Android proof-of-concepts; and prepare explicit product-owner approval. This section does not certify completion or authorize implementation.
+
+
+
+
+## 86. Route topology clarification pass — 9 December 2026
+
+The route segment register, relative coordinate atlas and 56/16/23 crosswalk now clarify three earlier naming/topology conflicts:
+- **RTE-13** starts at PLA-039 Harbour Public Quay and follows the public waterfront to PLA-043, bypassing PLA-040 passenger gates and cargo/service zones.
+- **RTE-14** is renamed **Bus/Road Interchange to Coast**, beginning at PLA-037. A candidate pedestrian connector, RTE-11-S4, links PLA-035 Station Forecourt to PLA-037.
+- **RTE-16** is renamed **Quiet Shoreline to Headland**. RTE-15 connects PLA-046 Main Public Beach to PLA-047 Quiet Shoreline; RTE-16 continues from PLA-047 to PLA-049.
+
+RTE-11 is explicitly pedestrian/passenger by default; no general vehicle permission is implied. Any bus, taxi, drop-off or service lane requires separate mapping and approval.
+
+These are documentation/topology clarifications, not surveyed route geometry. Remaining route blockers include RTE-02's unanchored lower accessible alternative, RTE-11 vehicle/crossing geometry, RTE-17's public/restricted boundary, and physical/accessibility validation for all route corridors.
