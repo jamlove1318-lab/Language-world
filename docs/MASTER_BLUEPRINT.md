@@ -1075,3 +1075,10 @@ The 651 unique semantic object proposals are not yet complete production records
 ## 98. Place dossier and resident schedule coverage checkpoint
 
 A heading-level scan across all nine canonical place dossier volumes found 56 unique PLA dossier headings covering PLA-001–PLA-056. A separate ID scan found EV-CORE-01–10 in both the proposed cast and daily-routine register. Every RTE-01–23 corridor has at least one segment row, but RTE-18, RTE-21, RTE-22 and RTE-23 remain single-row conceptual route proposals. Coverage is not proof of semantic consistency, schedule feasibility, accessible route geometry or safety. See the Whole-World Cross-System Audit and Work Register.
+
+
+
+
+## 99. First-run language-choice order
+
+The first-run experience uses one onboarding language choice for Emerald Valley's authored language identity; the current desired starting direction is French with a broad Francophone scope. After onboarding, Cassidy's first-open welcome cinematic separately asks which language the learner wants to learn. Do not merge these into one selector or add a long language questionnaire to onboarding. The target-language catalogue, proficiency placement and interface/support-language default remain separate design decisions. See the Complete Learner Experience Journey.
