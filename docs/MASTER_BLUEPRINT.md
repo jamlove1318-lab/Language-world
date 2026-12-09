@@ -907,3 +907,12 @@ The [Detailed Object Inventory Batch 02 — Highland, Woodland and Residential L
 The batch covers Brookside Stream Path, Highland Edge homes and trailhead, Lower Woodland Lookout, Cassidy's home enclave and garden approach, West Residential Lane Clusters A/B and Shared Residential Green. It distinguishes water/bank from walkable path, managed trail access from public trailhead, and the lower woodland lookout from the two major scenic overlooks. Cassidy's entries deliberately stop at exterior and permission thresholds; no private rooms or possessions are invented. Learner-owned plot pockets are reserved for a separate build-system inventory.
 
 This is design data, not proof of surveyed placement, final geometry, asset sourcing, collision correctness, accessibility or Android performance. Route/terrain reconciliation, final transforms, asset licences, state integration and owner approval remain open.
+
+
+## 81. Detailed object inventory — Garden, Orchard and Sanctuary
+
+The [Detailed Object Inventory Batch 03 — Garden, Orchard and Sanctuary](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_03_GARDEN_ORCHARD_AND_SANCTUARY.md) expands PLA-023 through PLA-026 into proposed semantic object IDs, interaction tiers, access boundaries, collision expectations, state contracts and acceptance checks.
+
+The four place identities remain distinct: residential garden/orchard lanes; a community-managed orchard; a working nursery/greenhouse service; and a quiet public garden sanctuary. The inventory covers plant and seasonal states, irrigation/climate systems, staff/customer boundaries, habitat protection, seating, paths, privacy and optional leisure.
+
+No species, horticultural advice, harvest permissions, exact climate parameters, final terrain geometry or accessibility certification is invented. These remain dependent on ecology/governance review, surveyed blockout, asset licensing, Android profiling and owner approval. This is a design proposal, not implemented environment content.
