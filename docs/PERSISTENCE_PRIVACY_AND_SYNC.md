@@ -403,7 +403,12 @@ These decisions require product-owner input, technical evaluation, and where rel
 - [ ] Product owner approves this specification.
 
 **Implementation remains blocked until the complete Language-world blueprint is reviewed and explicitly approved.**
-\n\n## 19. Conversation data, AI processing and memory boundaries\n\nResident conversations introduce additional privacy requirements: learner-scoped session records, minimal context assembly, separation of ephemeral context/transcripts/durable memories/learning evidence/analytics, clear AI and voice disclosure, retention and deletion rules, and no private-memory disclosure to residents or other learners. Raw audio is not stored by default. AI-generated dialogue is not itself a durable memory; only validated, meaningful facts may be written through the appropriate domain service with provenance and learner controls. See [Living Conversations and Resident Social Life](LIVING_CONVERSATIONS_AND_RESIDENT_SOCIAL_LIFE.md).\n
+
+
+## 19. Conversation data, AI processing and memory boundaries
+
+Resident conversations introduce additional privacy requirements: learner-scoped session records, minimal context assembly, separation of ephemeral context/transcripts/durable memories/learning evidence/analytics, clear AI and voice disclosure, retention and deletion rules, and no private-memory disclosure to residents or other learners. Raw audio is not stored by default. AI-generated dialogue is not itself a durable memory; only validated, meaningful facts may be written through the appropriate domain service with provenance and learner controls. See [Living Conversations and Resident Social Life](LIVING_CONVERSATIONS_AND_RESIDENT_SOCIAL_LIFE.md).
+
 
 ## 20. Resident and household data boundaries
 
