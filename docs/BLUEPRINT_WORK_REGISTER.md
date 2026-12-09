@@ -1149,3 +1149,18 @@ The room names and design concepts are proposals; they do not lock final archite
 - [ ] Validate the 16 GEO anchors against terrain, hydrology, ecology and all adjoining route/place constraints.
 
 Identifier reconciliation passes; design and physical validation remain open.
+
+
+
+
+## Complete Emerald Valley learner journey integration
+
+- [x] Create an end-to-end learner journey specification from first discovery through onboarding, first arrival, free exploration, learning, leisure, stories, personal spaces, travel, return, settings, privacy and exit.
+- [x] Reconcile cinema room experiences, private local-video mode, resident autonomy, non-learning leisure, structured learning, points/upgrades and travel into one journey.
+- [x] Define journey-level Gates A–H and record open decisions without inventing owner approval.
+- [ ] Product-owner review the complete journey and resolve the language-choice order and audience/age policy.
+- [ ] Complete the full semantic cross-system audit: route feasibility, resident schedules, object metadata, place operations, ecology, accessibility, safety and Android proof.
+- [ ] Freeze a realistic first-release scope that preserves the full product vision without claiming every long-term feature ships at once.
+- [ ] Obtain explicit blueprint approval before implementation or asset production.
+
+**Status:** Journey integration document created and re-fetched successfully. It is a working baseline, not an approved or implementation-ready design.
