@@ -908,3 +908,15 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Obtain product-owner approval before implementation.
 
 **Specification:** [Scenic Seat, Camera, Companion and Viewpoint Anchor Register](EMERALD_VALLEY_SCENIC_SEAT_CAMERA_COMPANION_AND_VIEWPOINT_ANCHOR_REGISTER.md). The register defines logical anchors and behaviour; it does not certify physical placement or safety.
+
+
+## Detailed physical object inventory — Batch 01
+
+- [x] Draft semantic object IDs and object-level interaction/access/collision/state contracts for PLA-001, PLA-002, PLA-003, PLA-007, PLA-008, PLA-009 and PLA-010.
+- [x] Distinguish public/customer, vendor/staff, private household, bridge/water-edge and shared-green boundaries.
+- [x] Define place-specific acceptance checks and cross-place shared door/seat/sign/water/persistence rules.
+- [ ] Reconcile each proposed object against full dossier, route segments and surveyed blockout.
+- [ ] Assign transforms, dimensions, collision proxies, animation/audio and final asset keys.
+- [ ] Source/licence assets and profile on Android.
+
+**Specification:** [Detailed Object Inventory Batch 01 — Village Core and Brookside](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_01_VILLAGE_CORE_AND_BROOKSIDE.md). Seven place inventories are drafted; they are not implemented or physically validated.
