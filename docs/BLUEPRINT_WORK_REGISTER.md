@@ -1268,3 +1268,18 @@ See [Owner Requirement Traceability](EMERALD_VALLEY_OWNER_REQUIREMENT_TRACEABILI
 - [ ] Run full parent-place, family vocabulary, access, collision, state-owner, persistence, LOD, accessibility, provenance and acceptance-test validation.
 
 The latest count supersedes earlier 651-ID totals. It does not change the production-readiness status.
+
+
+
+
+## Route waypoint reconciliation — 9 December 2026
+
+- [x] Compare all RTE-01–RTE-17 segment waypoint sequences with the relative atlas: all 17 match exactly.
+- [x] Compare all RTE-18–RTE-23 spatial segment waypoint sequences with the relative atlas: all six match exactly.
+- [x] Confirm 61 segment rows across 23 corridors, at least two per corridor.
+- [x] Identify the two intentionally unanchored service/vehicle legs: RTE-19-S02 hospital ambulance access and RTE-20-S02 mall loading access.
+- [ ] Site and engineer the two service/vehicle legs independently from public pedestrian routes.
+- [ ] Resolve RTE-02 accessible alternative, RTE-11 vehicle/crossing boundaries and RTE-17 harbour operational boundary.
+- [ ] Validate all 23 corridors against final terrain, grades, widths, crossings, accessible alternatives, weather/closure and safety requirements.
+
+Exact coordinate agreement is not physical route validation.
