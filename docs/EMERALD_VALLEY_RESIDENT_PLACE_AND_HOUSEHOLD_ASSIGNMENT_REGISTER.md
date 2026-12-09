@@ -236,12 +236,12 @@ New route dependencies:
 - RTE-19: hospital public access and dedicated ambulance/service access.
 - RTE-20: mall public pedestrian/transit frontage and separate loading/service access.
 
-At this historical checkpoint, the assignment register covered **53 candidate place anchors** (the original 50 plus three additions). Section 12 adds the later PLA-054–056 obligations. The supporting-role portfolio, resident count, exact staffing, operating hours, service scope and schedules remain open. This is an assignment obligation, not a staffing roster or approval.
+At this historical checkpoint, the assignment register covered **53 candidate place anchors** (the original 50 plus three additions). Section 15 adds the later PLA-054–056 obligations. The supporting-role portfolio, resident count, exact staffing, operating hours, service scope and schedules remain open. This is an assignment obligation, not a staffing roster or approval.
 
 
 
 
-## 12. Supplemental assignment obligation — PLA-051–056
+## 15. Supplemental assignment obligation — PLA-051–056
 
 The working place portfolio now includes PLA-051 Community School, PLA-052 General Hospital, PLA-053 Mall, PLA-054 Highridge Valley Overlook, PLA-055 Ocean Crown Overlook and PLA-056 Cinema and Personal Theatre. The earlier 53-place coverage statement is a historical checkpoint and is superseded by this six-place supplemental obligation.
 
