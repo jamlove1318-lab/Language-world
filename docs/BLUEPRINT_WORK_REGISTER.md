@@ -994,3 +994,16 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Survey routes/accessibility, confirm facilities and maintenance, source licensed assets and profile Android.
 
 **Specification:** [Detailed Object Inventory Batch 07 — Coastal Landscapes and Rest Points](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_07_COASTAL_LANDSCAPES_AND_REST_POINTS.md). Four additional place inventories are drafted, not implemented or validated.
+
+
+## Detailed physical object inventory — Batch 08
+
+- [x] Draft semantic object IDs and place-specific contracts for PLA-051 Community School, PLA-052 General Hospital and PLA-053 Mall.
+- [x] Define school public/student/staff zones and safeguarding boundaries; hospital public/clinical/patient/ambulance separation; mall public/tenant/loading separation.
+- [x] Define authoritative school/service/tenant state, privacy, consent, accessible circulation and no-purchase/no-curriculum-gate safeguards.
+- [ ] Approve school age/term/safeguarding model and staff roles.
+- [ ] Obtain qualified hospital service, medical-content, ambulance, clinical privacy and egress review.
+- [ ] Approve mall tenant/licensing, commerce, price/stock authority and service operations.
+- [ ] Survey footprints, accessibility/egress, assign transforms/collision, source licensed assets and profile Android.
+
+**Specification:** [Detailed Object Inventory Batch 08 — School, Hospital and Mall](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_08_SCHOOL_HOSPITAL_AND_MALL.md). Three additional place inventories are drafted, not implemented or validated.
