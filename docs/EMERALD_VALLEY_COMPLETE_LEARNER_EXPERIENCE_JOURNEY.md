@@ -52,13 +52,11 @@ Onboarding should gather only what is required to make the first experience unde
 
 ### 4.1 Language identity must be unambiguous
 
-The design distinguishes:
-- the language(s) heard and displayed in Emerald Valley;
-- the interface/support language the learner understands;
-- the target language the learner intends to learn;
-- language variety/region and proficiency starting point.
+The established first-run order is deliberately simple:
+1. **Onboarding has one language choice only:** select the language identity used in Emerald Valley. The current desired starting direction is French, with a broad, varied Francophone identity rather than treating France as the only French-speaking place. The learner can change this setting later.
+2. **Cassidy's welcome cinematic comes afterwards.** During the authored welcome, Cassidy asks which language the learner wants to learn. This is a separate target-language choice and may be the same as or different from Emerald Valley's language identity.
 
-These are not automatically the same. The existing product direction includes a French-language Emerald Valley identity and a later Cassidy-led target-language choice. Before implementation, confirm the exact first-run order, labels, default choices, and whether the learner can select more than one target language. Never infer the learner's nationality from a language choice.
+Do not combine these into one ambiguous selector, add a long language questionnaire to onboarding, or infer nationality from either choice. The interface/support language is a separate accessibility/localization concern and should use a sensible default with a later settings control, not a second mandatory first-run question. The exact target-language catalogue, availability and proficiency placement remain open.
 
 ### 4.2 Accessibility and presentation preferences
 
@@ -77,7 +75,7 @@ Proposed beat sequence:
 2. Cassidy appears as the established human character and welcomes the learner naturally.
 3. She explains that Emerald Valley is the learner's home base, while the wider universe contains distinct worlds and languages.
 4. A few clear landmarks are revealed: village heart, natural setting and a glimpse of the routes beyond.
-5. Cassidy invites the learner to choose the target language if that choice has not already been made.
+5. Cassidy asks which language the learner wants to learn; this is separate from the single Emerald Valley language choice made during onboarding.
 6. The learner can continue, pause, skip or replay the sequence; skipping never loses durable state.
 7. The camera/control handoff is clear and the learner enters the world with one optional next step, not a compulsory checklist.
 
