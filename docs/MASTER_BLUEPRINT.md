@@ -1026,3 +1026,12 @@ Personal media is private session content: no upload, cloud copy, public display
 The cinema is optional leisure, never a ticket/purchase/points/property/attendance/lesson gate. See [Cinema and Personal Theatre Blueprint](EMERALD_VALLEY_CINEMA_AND_PERSONAL_THEATRE_BLUEPRINT.md), [Canonical Place Dossiers Volume 9](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_9.md), [Batch 13 Object Inventory](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_13_CINEMA_AND_PERSONAL_THEATRE.md), and [Whole-World Cross-System Audit](EMERALD_VALLEY_WHOLE_WORLD_CROSS_SYSTEM_AUDIT.md).
 
 **Working planning counts after addition:** 56 candidate PLA anchors, 16 GEO macro-landscape anchors and 23 proposed RTE corridors. The updated [56/16/23 Integration Reconciliation](EMERALD_VALLEY_56_PLACE_16_LANDSCAPE_23_ROUTE_INTEGRATION_RECONCILIATION.md) is the current crosswalk; the 55/16/22 file is historical. A strict scan of all 13 inventory batches found 651 unique semantic IDs, zero duplicates and 56/56 parent-place coverage. This does not mean metadata, geometry, routes, assets, accessibility, safety, Android playback or product approval are complete. This whole-world audit is recorded in [Whole-World Cross-System Audit](EMERALD_VALLEY_WHOLE_WORLD_CROSS_SYSTEM_AUDIT.md).
+
+
+
+
+## 94. Three cinema room experiences — PLA-056
+
+The cinema design is expanded to three distinct public auditorium concepts within one venue: **Classic Screen** (warm community cinema), **Grand Screen** (original large-format panoramic auditorium) and **Premiere Lounge** (boutique recliner/lounge experience). **Private Personal Theatre** is a separate private single-user mode for local videos, not a public auditorium.
+
+This is deliberately one cinema destination rather than three separate buildings. The designs are original and must not copy IMAX/INOX branding, trade dress or certification claims. All room dimensions, count, capacity, screen/projection/audio specifications, access, egress and production scope remain open. See the Cinema and Personal Theatre Blueprint, Volume 9 dossier and Batch 13 object inventory.
