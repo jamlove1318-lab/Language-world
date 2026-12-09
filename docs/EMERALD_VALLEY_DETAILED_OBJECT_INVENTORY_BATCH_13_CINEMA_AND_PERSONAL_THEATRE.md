@@ -78,3 +78,20 @@ All production objects require stable ID, parent place ID, semantic asset key, f
 - All dimensions, object quantities, transforms, licences, egress and device performance remain open until reviewed.
 
 **Readiness:** proposed object inventory only; no geometry, safety, rights or device certification.
+
+
+
+## 6. Distinct auditorium object families
+
+The object inventory must support three different room identities under PLA-056 without duplicating venue-level operations:
+
+| Room family | Distinct object families | Interaction/state notes |
+|---|---|---|
+| Classic Screen | Standard screen frame, comfortable seat rows, aisle markers, wall acoustic panels, warm house lights | Public programme state; seat/aisle collision; caption and accessible seating support |
+| Grand Screen | Large panoramic screen frame, deep auditorium volume, immersive audio zones, acoustic wall/ceiling treatment, stepped seating/aisle lighting | Large-format presentation state; controlled audio intensity; no unverified projection/certification claims |
+| Premiere Lounge | Recliner/lounge seating, side tables where safe, low-glare lighting, refined acoustic treatment, wider personal-space layout | Boutique room state; recliner interaction only if physically validated; no purchase/service gate |
+| Private Personal Theatre | Private room marker, local player surface, session controls, captions, URI session, exit/cleanup state | Single-user local playback; private from residents/public programme; no upload, sharing or analytics |
+
+Shared venue systems (foyer, programme, ticket/entry state if later approved, staff circulation, maintenance, fire/egress, accessibility signage) remain single canonical systems. Do not clone them per auditorium without a real operational need.
+
+Every room must have its own seat/aisle/exit collision layout and accessibility review. The inventory remains semantic; exact counts, transforms, dimensions, capacity, material, asset provenance and acoustic performance are not yet approved.
