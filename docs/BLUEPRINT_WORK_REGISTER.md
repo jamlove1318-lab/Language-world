@@ -1046,3 +1046,14 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Survey access/geometry, assign transforms/collision, source/licence assets and profile Android performance.
 
 **Specification:** [Detailed Object Inventory Batch 11 — Local Services, Library and Learner Plots](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_11_LOCAL_SERVICES_LIBRARY_AND_LEARNER_PLOTS.md). Seven additional place inventories are drafted, not implemented or validated.
+
+
+## Detailed physical object inventory — Batch 12
+
+- [x] Draft semantic object IDs and place-specific contracts for PLA-054 Highridge Valley Overlook and PLA-055 Ocean Crown Overlook.
+- [x] Define inward valley vs outward ocean views, camera bounds, solo/companion seats, personal space, closure and environment states.
+- [x] Preserve no-learning/no-reward/no-chore/no-attendance rules and voluntary companion refusal without penalty.
+- [ ] Validate terrain/edge safety, RTE-21/RTE-22, viewshed, accessible alternative and night access.
+- [ ] Confirm seat/companion transforms, collision, environmental audio/lighting, asset licences and Android performance.
+
+**Specification:** [Detailed Object Inventory Batch 12 — Scenic Overlooks](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_12_SCENIC_OVERLOOKS.md). Both inventories are drafted, not implemented or validated.
