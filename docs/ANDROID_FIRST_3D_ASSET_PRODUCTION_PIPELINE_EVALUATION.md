@@ -25,7 +25,7 @@ Sculta is a compact pure-Rust procedural/polyhedral modelling engine. Its reposi
 - Declarative Sculta-Pipe construction using primitives and operations such as bevel, shell, cut, sweep, loft and patterns.
 - Watertight/manifold-oriented geometry, Boolean operations, geometric clearance checks, section queries and deterministic lint/inspection.
 - Import of GLB/OBJ/STL and export of GLB, OBJ, STL, STEP, 3MF and other engineering outputs.
-- GLB export in metres, with PBR material factors and generated UVs.
+- GLB export in metres, with PBR material factors and optional newly generated UVs. Its documented GLB round-trip is deliberately limited: imported image textures, existing UVs, vertex colours, skeletons, skin weights, morph targets and animations are dropped; it exports solid PBR factors and generates fresh UVs only when asked. It also converts internal Z-up coordinates to glTF Y-up.
 - A WebAssembly build and npm CLI route, as well as a native Rust CLI.
 
 Official project source: https://github.com/wrong-nebula/sculta
@@ -46,7 +46,7 @@ Official project source: https://github.com/wrong-nebula/sculta
 - Character rigging, facial animation, cinematic performance or final lighting.
 - Runtime scene assembly, navmesh baking or Android packaging.
 
-Its documented GLB/PBR-factor export is not proof of a complete texture-authoring workflow. Use Sculta for what it is good at: precise, repeatable geometry.
+Its documented GLB/PBR-factor export is not a complete texture-authoring workflow. **Never send a texture-finished GLB back through Sculta and expect its image textures or authored UVs to survive.** Sculta is an upstream geometry producer; after its export, do UV/material/texture finishing in Mesh Editor or another verified DCC, then treat that finished file as downstream-only. Keep a separate collision proxy and render mesh as named outputs; do not assume Sculta automatically creates engine-specific collision metadata. Its Z-up to glTF Y-up conversion must be tested against the runtime import contract.
 
 ### Android/Termux risk
 
@@ -130,8 +130,8 @@ This makes Godot a practical candidate to test first on a phone, not a final eng
 2. Inspect scale, orientation, normals, openings and hierarchy.
 3. Add or refine non-structural geometry only where needed.
 4. Create/adjust UVs and materials; bake or optimize textures where the tool supports the required result.
-5. Export a new GLB without overwriting the procedural source export.
-6. Reopen the exported GLB to verify that materials, textures, transforms and mesh hierarchy survived the round trip.
+5. Export a new GLB without overwriting the procedural source export. This becomes the downstream finished asset; do not re-import it into Sculta because Sculta's documented importer drops image textures and existing UVs.
+6. Reopen the exported GLB in Mesh Editor and then the runtime importer to verify that materials, textures, transforms and mesh hierarchy survived the round trip.
 
 ### Stage D — runtime assembly
 1. Import the asset into the selected engine.
@@ -159,8 +159,8 @@ The first pilot should be **PLA-002 Café**, because it tests an exterior, an in
 - Counter, seating, tables, kitchen/service boundary and accessible circulation.
 - Separate render and collision geometry.
 - Door interaction trigger, counter interaction point and at least two seat interaction points.
-- Correct metric scale and documented origin/axes.
-- Materials and textures that demonstrate the premium stylized direction.
+- Correct metric scale and documented origin/axes, including a verified Z-up (Sculta) to Y-up (glTF) conversion.
+- Materials and textures that demonstrate the premium stylized direction, authored downstream of Sculta so they are not lost in a later Sculta import/export.
 - GLB export plus editable source.
 - Runtime scene with a controllable character capsule.
 - Walk-in/walk-out test, wall/door/furniture collision test and Android performance capture.
@@ -261,5 +261,7 @@ These are production rules and test hypotheses, not measured frame-rate claims.
 4. Add a separate collision proxy and a controllable capsule.
 5. Complete the PLA-002 Café pilot gates and record evidence.
 6. Only then decide whether this pipeline is reliable enough to scale to the rest of Emerald Valley.
+
+**Technical constraint discovered:** Sculta's published format matrix explicitly states that GLB image textures and existing UVs are dropped on import; skeletons, skin weights, morph targets and animations are also not preserved. Therefore Sculta must remain an upstream geometry stage, not a general-purpose round-trip editor. Mesh Editor or another verified finishing tool must own final texture/UV work after Sculta.
 
 **Truthful status:** This document is a researched pipeline proposal. Sculta, Mesh Editor and Godot have not yet been installed, run together, or validated as a production workflow on the user's phone. No 3D asset or playable Emerald Valley build is claimed complete.
