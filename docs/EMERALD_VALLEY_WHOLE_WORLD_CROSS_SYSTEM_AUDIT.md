@@ -179,3 +179,17 @@ This scan validates identifier presence and uniqueness only. It does not prove a
 A second static scan examined every strict semantic object identifier in all 13 inventory files. All **651 IDs** occur in structured Markdown inventory rows with the expected multi-column row shape; no ID was found outside a structured row or in a short/incomplete row. The two scan batches returned 385 and 266 IDs respectively, for 651 total, with no within-batch duplicates; the PLA parent ranges are disjoint across those batches.
 
 This verifies row presence and basic table structure only. It does **not** validate each row's semantic correctness or prove the full production schema is populated. In particular, a later canonical data-schema pass must add or validate stable semantic asset key, parent place, exact interaction tier, access class, collision profile, state owner, persistence, environment response, LOD, accessibility alternative, provenance/licence and automated acceptance tests for every object.
+
+
+
+
+## 10. Cinema design-family review — 9 December 2026
+
+PLA-056 now has three differentiated public auditorium concepts within one cinema destination:
+- Classic Screen — welcoming community cinema.
+- Grand Screen — original large-format panoramic auditorium; no IMAX certification or brand claim.
+- Premiere Lounge — boutique comfort auditorium; no INOX or other chain trade-dress imitation.
+
+Private Personal Theatre remains a separate single-user local playback mode, not a public auditorium. The three room concepts have been added to the cinema blueprint, Volume 9 dossier, Batch 13 object inventory, village visual identity, place activity blueprint, experience catalogue, master blueprint and work register.
+
+The design direction is recorded; exact room count, layout, dimensions, capacity, seating, screen/projection/audio technology, acoustic isolation, fire/egress, accessibility and Android performance remain open. The room concepts are not a production commitment and should be phased according to performance and release budget.
