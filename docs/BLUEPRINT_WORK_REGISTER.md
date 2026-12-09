@@ -1132,3 +1132,20 @@ This row-shape scan does not replace the required production metadata/schema val
 - [ ] Decide which room variants belong in the first release after performance and production-budget review.
 
 The room names and design concepts are proposals; they do not lock final architecture, brand, capacity or release scope.
+
+
+
+
+## Cross-register identifier reconciliation
+
+- [x] Re-fetch canonical place register: 56/56 unique PLA rows.
+- [x] Re-fetch current integration crosswalk: 56 PLA / 16 GEO / 23 RTE rows.
+- [x] Re-fetch object coverage matrix: 56/56 unique PLA rows.
+- [x] Re-fetch resident/place assignment register: 56/56 unique PLA rows after removing duplicate PLA-051–053 supplemental entries.
+- [x] Re-fetch route/access register: all 23 RTE identifiers represented.
+- [x] Re-scan all 13 object inventories: 651 unique semantic IDs covering all 56 parent-place IDs.
+- [ ] Continue semantic validation of route endpoints, junctions, access classes and resident feasibility.
+- [ ] Complete production-schema audit for all 651 object rows.
+- [ ] Validate the 16 GEO anchors against terrain, hydrology, ecology and all adjoining route/place constraints.
+
+Identifier reconciliation passes; design and physical validation remain open.
