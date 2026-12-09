@@ -276,9 +276,9 @@ The original 50-anchor register is preserved. The following three candidate entr
 **Historical checkpoint (superseded):** this section added PLA-051–053 to the original 50-place baseline. Later scenic and cinema additions extend the current working register to 56 PLA anchors. This historical section does not imply any place is approved or production-ready.
 
 
-## 10. Supplemental scenic relaxation entries — PLA-054–055
+## 10. Historical scenic relaxation addition — PLA-054–055 (current register later extended to 56)
 
-Two additional candidate places extend the working register to **55 PLA anchors**. They are intentionally leisure-only destinations, not learning venues.
+At this historical checkpoint, two additional candidate places extended the working register to **55 PLA anchors**. The later PLA-056 cinema addition extends the current register to 56. The two viewpoints remain intentionally leisure-only destinations, not learning venues.
 
 | Stable anchor ID | Current atlas label | Relative anchor | District / area | Atlas access target | Place family | Required experience coverage | Depth target | Register state |
 |---|---|---:|---|---|---|---|---|---|
