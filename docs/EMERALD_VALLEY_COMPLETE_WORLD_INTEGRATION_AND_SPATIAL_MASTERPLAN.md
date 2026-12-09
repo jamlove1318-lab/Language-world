@@ -585,3 +585,10 @@ The current working catalogue extends to 56 candidate places, 16 macro-landscape
 The cinema supports optional authored screenings and private local playback of a user-selected video. Personal media is not uploaded, shared, analysed by AI, remembered by residents or treated as learning evidence. The public foyer and screening rooms are separate from staff/projection/service spaces. See the cinema blueprint, Volume 9 dossier, Batch 13 inventory and 56/16/23 integration reconciliation.
 
 **Open:** final siting, route geometry, public/staff boundaries, egress, accessibility, schedule, rights, audience policy, playback compatibility and Android device validation. This addition does not close the existing geographic, route, ecology or approval blockers.
+
+
+
+
+## 15. Hybrid visual representation by distance
+
+The world uses a deliberate distance-based hybrid: high-quality 2D/layered 2.5D for far valley panorama, mountain/sea horizons and distant settlement; 2.5D plus optimized 3D for semi-distant neighbourhoods and street blocks; premium stylized 3D for near, walkable, explorable locations, characters, interactive objects and interiors. Transitions must preserve the same landmark/building/character identity, world scale and lighting logic without visible popping or collision/interaction mismatch. This is a product visual requirement, not an engine selection. See the Village Visual Identity and Asset Pipeline specifications.
