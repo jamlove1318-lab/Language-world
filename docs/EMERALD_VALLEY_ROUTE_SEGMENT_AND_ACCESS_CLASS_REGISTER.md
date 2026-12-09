@@ -285,6 +285,7 @@ The first pass identifies the following concrete issues to resolve before route 
 6. **RTE-11 vehicle boundary:** it is a public pedestrian/passenger approach by default. Any vehicle lane, bus/taxi/drop-off or service movement must be separately mapped and approved; no end-to-end road permission is implied.
 7. **PUB-ROLL claims:** candidate accessible routes are not validated; grade, surface, widths, crossings and turning space remain unknown.
 8. **GEO / hydrology dependencies:** water-edge route setbacks, flood bypasses, tidal shoreline changes and habitat buffers require environmental review.
+9. **RTE-19/20 vehicle approaches:** the public pedestrian approaches have provisional waypoints, but the separate hospital ambulance and mall loading/service approaches have no numeric alignment. They must be separately sited and checked against public circulation and emergency/service operations.
 
 These are not reasons to abandon the current layout. They are explicit design questions so the layout can be improved without hiding uncertainty.
 
