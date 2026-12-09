@@ -193,3 +193,25 @@ PLA-056 now has three differentiated public auditorium concepts within one cinem
 Private Personal Theatre remains a separate single-user local playback mode, not a public auditorium. The three room concepts have been added to the cinema blueprint, Volume 9 dossier, Batch 13 object inventory, village visual identity, place activity blueprint, experience catalogue, master blueprint and work register.
 
 The design direction is recorded; exact room count, layout, dimensions, capacity, seating, screen/projection/audio technology, acoustic isolation, fire/egress, accessibility and Android performance remain open. The room concepts are not a production commitment and should be phased according to performance and release budget.
+
+
+
+
+## 11. Cross-register identifier reconciliation — 9 December 2026
+
+A fresh re-fetch and exact-ID scan was run across the current authoritative registers.
+
+| Register / inventory | Expected | Found | Result |
+|---|---:|---:|---|
+| Canonical place register | 56 PLA | 56 unique | Pass |
+| 56/16/23 integration crosswalk — places | 56 PLA | 56 unique | Pass |
+| 56/16/23 integration crosswalk — landscapes | 16 GEO | 16 rows | Pass |
+| 56/16/23 integration crosswalk — routes | 23 RTE | 23 unique | Pass |
+| Physical object coverage matrix | 56 PLA | 56 unique | Pass |
+| Resident/place assignment register | 56 PLA | 56 unique | Pass after removing duplicated supplemental PLA-051–053 rows |
+| Detailed object inventories | 651 IDs | 651 unique across 13 files | Pass; all 56 parent-place IDs represented |
+| Route/access register | 23 RTE references | 23 unique | Pass |
+
+The scan found and corrected a real documentation duplication: PLA-051–053 appeared in both the earlier supplemental assignment section and the later PLA-051–056 section. The later section now covers PLA-054–056 only. Re-fetch confirmed exactly 56 unique place rows in the resident assignment register.
+
+**Scope of this pass:** stable identifier coverage and duplicate detection. It does not validate semantic correctness, route continuity, exact geometry, resident schedule feasibility, ecological suitability, production metadata, assets, accessibility, safety or runtime behaviour. In particular, the 651 object rows still need a full production-schema audit.
