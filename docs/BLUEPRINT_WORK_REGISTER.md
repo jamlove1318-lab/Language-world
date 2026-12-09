@@ -1059,7 +1059,7 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 **Specification:** [Detailed Object Inventory Batch 12 — Scenic Overlooks](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_12_SCENIC_OVERLOOKS.md). Both inventories are drafted, not implemented or validated.
 
 
-## All-place detailed object inventory coverage audit
+## Historical all-place detailed object inventory coverage audit — 12 batches / 55 places (superseded)
 
 - [x] Create 12 detailed object inventory batches.
 - [x] Re-fetch all 12 batch files from GitHub.
@@ -1073,7 +1073,7 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 **Important:** 55/55 semantic ID presence is a documentation coverage check only. It is not proof of final scene completeness, engineering, safety, implementation or product-owner approval.
 
 
-## Semantic object identifier uniqueness check
+## Historical semantic object identifier uniqueness check — 624 IDs (superseded)
 
 - [x] Re-fetch all 12 detailed object inventory files.
 - [x] Scan identifiers matching the documented PLA###-FAMILY-## pattern.
@@ -1107,3 +1107,6 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Obtain explicit product-owner approval of the complete Emerald Valley blueprint before implementation or other worlds.
 
 **Current audit conclusion:** broad documentation coverage is achieved, but cross-register, evidence and approval gates remain open. The cinema is a candidate addition, not implementation authorization.
+
+
+The historical 55-place / 624-ID checks above are superseded by the current 13-batch, 56-place, 651-ID strict scan recorded in the Emerald Valley cinema and whole-world audit section below. The current crosswalk is 56/16/23.
