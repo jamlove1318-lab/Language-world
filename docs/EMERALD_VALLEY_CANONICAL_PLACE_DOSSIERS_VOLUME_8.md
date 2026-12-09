@@ -1,6 +1,10 @@
 # Emerald Valley — Canonical Place Dossiers, Volume 8
 ## Scenic Viewpoints and Quiet Leisure Destinations
 
+
+
+> **Spatial-dimension authority (9 Dec 2026):** Metric placement, site envelopes, building footprints/heights, landscape extents/elevations, water dimensions and route widths/lengths are governed by the [Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md). This dossier remains authoritative for place behavior and interaction design; older statements that exact physical dimensions/scale are still wholly open are superseded. Dimensions are authored design values, not survey or tested runtime geometry.
+
 **Status:** Two supplemental candidate place dossiers; owner approval and route/terrain validation pending  
 **Place IDs:** PLA-054 Highridge Valley Overlook; PLA-055 Ocean Crown Overlook  
 **Purpose:** Add places where the learner can simply sit, enjoy a distant view, relax and optionally share the moment with Cassidy or a resident.  
