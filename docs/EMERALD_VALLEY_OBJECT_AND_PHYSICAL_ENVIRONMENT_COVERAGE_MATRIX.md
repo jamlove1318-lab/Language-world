@@ -140,82 +140,82 @@ This is the first all-place object coverage pass. Next work is to reconcile each
 **Conclusion:** all 56 candidate places now have a first-pass physical-object coverage obligation. This is not proof that every object is authored, sourced, animated, tested or implemented. Emerald Valley remains in blueprint completion.
 
 
-## 5. Detailed object inventory linkage — Batch 01
+## 8. Detailed object inventory linkage — Batch 01
 
 The [Detailed Object Inventory Batch 01 — Village Core and Brookside](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_01_VILLAGE_CORE_AND_BROOKSIDE.md) expands seven coverage rows into semantic object IDs and proposed interaction/access/collision/state contracts: PLA-001, PLA-002, PLA-003, PLA-007, PLA-008, PLA-009 and PLA-010. It remains a design inventory, not a placed or validated scene.
 
 
-## 6. Detailed object inventory linkage — Batch 02
+## 9. Detailed object inventory linkage — Batch 02
 
 The [Detailed Object Inventory Batch 02 — Highland, Woodland and Residential Lanes](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_02_HIGHLAND_WOODLAND_AND_RESIDENTIAL_LANES.md) expands nine place anchors, PLA-011–019, into proposed semantic object IDs and access/interaction/collision/state contracts. Cassidy's home and garden are limited to protected exterior/threshold contracts; private interiors and possessions are not invented. Learner plot pockets are intentionally reserved for a separate build-system inventory.
 
 
-## 7. Detailed object inventory linkage — Batch 03
+## 10. Detailed object inventory linkage — Batch 03
 
 The [Detailed Object Inventory Batch 03 — Garden, Orchard and Sanctuary](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_03_GARDEN_ORCHARD_AND_SANCTUARY.md) expands PLA-023–026 into semantic object IDs and interaction/access/collision/state contracts. It separates private household gardens, the shared orchard, the working nursery/greenhouse and the quiet sanctuary. Species, plant advice, harvest governance, climate and final geometry remain unapproved.
 
 
-## 8. Detailed object inventory linkage — Batch 04
+## 11. Detailed object inventory linkage — Batch 04
 
 The [Detailed Object Inventory Batch 04 — Culture and Creative Quarter](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_04_CULTURE_AND_CREATIVE_QUARTER.md) expands PLA-028 Museum/Local Archive, PLA-029 Theatre, PLA-030 Art/Music/Creative Studio and PLA-031 Makers' Workshop into semantic object IDs and access/interaction/collision/state contracts. It distinguishes public exhibits from restricted archives, audience from backstage, private creative work from consented display, and supervised workshop tasks from staff-only tools. Provenance, rights, privacy, safety, event fairness and Android validation remain open.
 
 
-## 9. Detailed object inventory linkage — Batch 05
+## 12. Detailed object inventory linkage — Batch 05
 
 The [Detailed Object Inventory Batch 05 — Riverside and Riverwalk](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_05_RIVERSIDE_AND_RIVERWALK.md) expands PLA-032 Riverwalk Main Landing, PLA-033 Riverwalk Bridge and PLA-034 Riverside Outdoor Activity Lawn into semantic object IDs and access/interaction/collision/state contracts. It separates landing, crossing and recreation identities; defines water-edge, barrier, closure and alternate-route safeguards; and keeps all water-contact and potable-water features unapproved pending review.
 
 
-## 10. Detailed object inventory linkage — Batch 06
+## 13. Detailed object inventory linkage — Batch 06
 
 The [Detailed Object Inventory Batch 06 — Transport and Harbour Operations](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_06_TRANSPORT_AND_HARBOUR_OPERATIONS.md) expands PLA-037–042 into semantic object IDs and access/interaction/collision/state contracts. It separates the public bus interchange, restricted transport service yard, public harbour quay, controlled passenger terminal, restricted cargo zone and harbour workshop/stores. Canonical service-state, passenger/cargo separation, maritime/road safety and Android validation remain open.
 
 
-## 11. Detailed object inventory linkage — Batch 07
+## 14. Detailed object inventory linkage — Batch 07
 
 The [Detailed Object Inventory Batch 07 — Coastal Landscapes and Rest Points](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_07_COASTAL_LANDSCAPES_AND_REST_POINTS.md) expands PLA-047–050 into semantic object IDs and access/interaction/collision/state contracts. It preserves the quiet shoreline, conservation-led nature area, route-linked headland viewpoint and practical rest shelter as distinct places; excludes unapproved water-contact and emergency/facility claims; and defines ecology, closure and accessible-alternative safeguards.
 
 
-## 12. Detailed object inventory linkage — Batch 08
+## 15. Detailed object inventory linkage — Batch 08
 
 The [Detailed Object Inventory Batch 08 — School, Hospital and Mall](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_08_SCHOOL_HOSPITAL_AND_MALL.md) expands PLA-051–053 into semantic object IDs and access/interaction/collision/state contracts. It defines school safeguarding and student/staff boundaries, hospital patient/clinical privacy and separate ambulance access, and mall tenant/public vs loading/back-of-house boundaries. Medical, education, commerce, egress and Android validation remain open.
 
 
-## 13. Detailed object inventory linkage — Batch 09
+## 16. Detailed object inventory linkage — Batch 09
 
 The [Detailed Object Inventory Batch 09 — Estuary and Public Beach Access](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_09_ESTUARY_AND_PUBLIC_BEACH_ACCESS.md) expands PLA-043–046 into semantic object IDs and access/interaction/collision/state contracts. It defines the estuary viewpoint, coastal trailhead, beach arrival/orientation and main public beach as separate connected places, with habitat, route, water-edge, closure and truthful safety/facility boundaries. Water-entry/swimming and unverified services remain excluded pending approval.
 
 
-## 14. Detailed object inventory linkage — Batch 10
+## 17. Detailed object inventory linkage — Batch 10
 
 The [Detailed Object Inventory Batch 10 — Rail Station and Forecourt](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_10_RAIL_STATION_AND_FORECOURT.md) expands PLA-035 Station Forecourt and PLA-036 Railway Station into semantic object IDs and access/interaction/collision/state contracts. It defines passenger/public vs rail-staff/track boundaries, authoritative journey lifecycle, accessible boarding information, and interruption/cancellation recovery. Timetables, destinations, fares, rail engineering and safety remain open.
 
 
-## 15. Detailed object inventory linkage — Batch 11
+## 18. Detailed object inventory linkage — Batch 11
 
 The [Detailed Object Inventory Batch 11 — Local Services, Library and Learner Plots](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_11_LOCAL_SERVICES_LIBRARY_AND_LEARNER_PLOTS.md) expands PLA-004–006, PLA-020–022 and PLA-027 into semantic object IDs and access/interaction/collision/state contracts. It separates bakery, general shop and civic room functions; protects library content/reading privacy; and defines owner-controlled, optional plot boundaries and recoverable customization without committing to three simultaneous properties.
 
 
-## 16. Detailed object inventory linkage — Batch 12
+## 19. Detailed object inventory linkage — Batch 12
 
 The [Detailed Object Inventory Batch 12 — Scenic Overlooks](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_12_SCENIC_OVERLOOKS.md) expands PLA-054 Highridge Valley Overlook and PLA-055 Ocean Crown Overlook into semantic object IDs and seating/camera/companion/environment contracts. Both remain non-learning leisure destinations with safe approach/return, optional autonomous companionship and solitude as the baseline.
 
 
-## 17. Thirteen-batch object inventory coverage check
+## 20. Thirteen-batch object inventory coverage check
 
 All 13 detailed object inventory batch files were re-fetched from the repository and scanned for semantic object IDs. The current scan found object-ID coverage for **56 of 56 candidate PLA anchors (PLA-001–PLA-056)** and no missing place IDs. This verifies that every candidate place has at least one detailed inventory object identifier in the batch set; it does not verify final object count, physical transforms, geometry, collision correctness, accessibility, asset licences, performance or implementation.
 
 **Next:** review cross-batch naming/state consistency, reconcile objects with final place/route/resident/operations authority, then proceed to transforms, asset provenance and validation.
 
 
-## 18. Semantic object ID uniqueness scan — 651 IDs
+## 21. Semantic object ID uniqueness scan — 651 IDs
 
 A repository re-fetch and strict scan of all 13 inventory batches found **651 unique semantic object IDs** and **zero duplicate IDs** under the documented PLA###-FAMILY-## pattern. Together with the 56/56 parent-place coverage scan, this confirms unique identifier presence in the current inventory documents. It does not validate object semantics, final counts, transforms or implementation.
 
 
-## 19. Detailed object inventory linkage — Batch 13
+## 22. Detailed object inventory linkage — Batch 13
 
 The [Detailed Object Inventory Batch 13 — Cinema and Personal Theatre](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_13_CINEMA_AND_PERSONAL_THEATRE.md) expands PLA-056 into foyer, screening room, accessible seating, programme, private local player, system picker, selected-URI session, captions, audio, exit, restricted booth/staff, lighting and egress objects. Private playback is local-only by default; no media upload, content analytics, AI analysis, resident memory, public display or learning assessment is permitted.
 
-## 20. Cinema privacy and playback boundary
+## 23. Cinema privacy and playback boundary
 
 The [Cinema and Personal Theatre Blueprint](EMERALD_VALLEY_CINEMA_AND_PERSONAL_THEATRE_BLUEPRINT.md) defines Android system-picker selection, least-privilege URI access, bounded temporary buffering, local playback, codec/device proof gates, interruption/revocation handling and explicit exclusion of shared screenings from initial scope. The feature remains a proposal pending product-owner and technical review.
