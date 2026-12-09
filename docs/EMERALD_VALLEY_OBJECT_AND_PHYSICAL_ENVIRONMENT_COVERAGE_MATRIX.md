@@ -1,7 +1,7 @@
 # Emerald Valley — Object and Physical Environment Coverage Matrix
 
 **Status:** First-pass place-by-place object coverage; all details remain subject to dossier reconciliation and production review  
-**Coverage:** All 55 candidate PLA anchors; 16 GEO landscapes are handled by the landscape/environment system rather than treated as buildings.  
+**Coverage:** All 56 candidate PLA anchors; 16 GEO landscapes are handled by the landscape/environment system rather than treated as buildings.  
 **Authority:** Interactive Objects and Physical Environment Blueprint, Canonical Place Register, place dossiers and Route Segment/Access-Class Register.  
 **Boundary:** This matrix describes object families and interaction expectations, not final asset counts, exact meshes, final collision geometry or implementation approval.
 
@@ -80,7 +80,7 @@ A listed T2/T3 interaction is a candidate, not permission to add it without its 
 | PLA-052 | Emerald Valley General Hospital | Reception seating, wayfinding, public information displays, controlled doors | T2 public wayfinding only | Service states; no simulated patient records | Public reception vs clinical/records/diagnostic zones |
 | PLA-053 | Emerald Valley Mall | Atrium seating, directories, shopfronts, lifts/escalators if approved, food-court furniture | T2 browse/find/sit; T3 fictional transparent purchase | Tenant/opening/seasonal display states | Public mall vs loading/staff/security zones |
 | PLA-054 | Highridge Valley Overlook | View benches, safe lookout rail if required, wind shelter, orientation marker | T2 sit/look/listen/leave | Wind, foliage, distant village ambience | Public scenic trail; safe return and accessible alternative review |
-| PLA-055 | Ocean Crown Overlook | Ocean-facing seats, sheltered nook, safe edge treatment, discreet path lights | T2 sit/look/listen/leave | Wind, distant surf, clouds and sea horizon | Public coastal upland trail; no harbour cargo or unsafe cliff access |
+| PLA-055 | Ocean Crown Overlook | Ocean-facing seats, sheltered nook, safe edge treatment, discreet path lights | T2 sit/look/listen/leave | Wind, distant surf, clouds and sea horizon | Public coastal upland trail; no harbour cargo or unsafe cliff access |\n| PLA-056 | Emerald Valley Cinema and Personal Theatre | Foyer, programme displays, screening rooms, accessible seating, projection surface, private local player controls, exits | T2 browse/sit/enter; T3 select and play user-chosen local video | Programme, screening-room, playback-session, house-light and closure states | Public foyer/screening areas vs staff/projection restricted; private media never public or uploaded |
 
 ## 4. Shared object contracts
 
@@ -136,7 +136,7 @@ Temporary assets are replaceable through semantic keys. Do not bind place identi
 
 This is the first all-place object coverage pass. Next work is to reconcile each row with its individual dossier, produce detailed object inventories for priority places, define seat/camera/companion transforms, author collision proxies, source/licence assets, and profile Android performance. Numerical budgets, final engine and production tooling remain open.
 
-**Conclusion:** all 55 candidate places now have a first-pass physical-object coverage obligation. This is not proof that every object is authored, sourced, animated, tested or implemented. Emerald Valley remains in blueprint completion.
+**Conclusion:** all 56 candidate places now have a first-pass physical-object coverage obligation. This is not proof that every object is authored, sourced, animated, tested or implemented. Emerald Valley remains in blueprint completion.
 
 
 ## 4. Detailed object inventory linkage — Batch 01
@@ -209,3 +209,12 @@ All 12 detailed object inventory batch files were re-fetched from the repository
 ## 17. Semantic object ID uniqueness scan
 
 A second repository re-fetch and scan of all 12 inventory batches found **624 unique semantic object IDs** and **zero duplicate IDs** under the documented PLA###-FAMILY-## pattern. Together with the 55/55 parent-place coverage scan, this confirms unique identifier presence in the current inventory documents. It does not validate object semantics, final counts, transforms or implementation.
+
+
+## 18. Detailed object inventory linkage — Batch 13
+
+The [Detailed Object Inventory Batch 13 — Cinema and Personal Theatre](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_13_CINEMA_AND_PERSONAL_THEATRE.md) expands PLA-056 into foyer, screening room, accessible seating, programme, private local player, system picker, selected-URI session, captions, audio, exit, restricted booth/staff, lighting and egress objects. Private playback is local-only by default; no media upload, content analytics, AI analysis, resident memory, public display or learning assessment is permitted.
+
+## 19. Cinema privacy and playback boundary
+
+The [Cinema and Personal Theatre Blueprint](EMERALD_VALLEY_CINEMA_AND_PERSONAL_THEATRE_BLUEPRINT.md) defines Android system-picker selection, least-privilege URI access, bounded temporary buffering, local playback, codec/device proof gates, interruption/revocation handling and explicit exclusion of shared screenings from initial scope. The feature remains a proposal pending product-owner and technical review.
