@@ -4,6 +4,9 @@
 **Purpose:** Reconcile the village layout, street network, natural-world plan, resident distribution and place catalogue into one coherent spatial model.  
 **Boundary:** This is a topology and design blueprint. It does not authorize exact coordinates, a final map illustration, asset production, engine prototypes or implementation.
 
+
+> **Spatial-dimension authority (9 Dec 2026):** Metric placement, site envelopes, building footprints/heights, landscape extents/elevations, water dimensions and route widths/lengths are governed by the [Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md). This file remains authoritative for its own domain (place behavior, geography narrative, household logic or dossier interactions), but older statements that exact physical dimensions/scale are still wholly open are superseded by that specification. Dimensions are authored design values, not a real-world survey or tested runtime geometry.
+
 ---
 
 ## 1. What this masterplan resolves
