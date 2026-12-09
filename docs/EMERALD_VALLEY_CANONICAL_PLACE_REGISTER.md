@@ -246,7 +246,7 @@ These are not optional administrative documents. They are the evidence that the 
 
 ---
 
-**Completion status:** 53 candidate spatial anchors (the original 50 plus PLA-051–053) have been indexed and first-pass classified. None is declared fully authored by this register alone. Emerald Valley remains the active world until every linked register, approval and validation gate is closed.
+**Historical checkpoint (superseded):** 53 candidate spatial anchors (the original 50 plus PLA-051–053) had been indexed and first-pass classified at that point. Subsequent additions extended the current working register to 56 candidate PLA anchors; none is declared fully authored by this register alone. Emerald Valley remains the active world until every linked register, approval and validation gate is closed.
 
 
 ## 9. Supplemental canonical place entries — PLA-051–053
@@ -273,7 +273,7 @@ The original 50-anchor register is preserved. The following three candidate entr
 - PLA-053 requires tenant/management/service coverage, authoritative opening/price/stock data, public/back-of-house access classes, loading/waste separation and RTE-20.
 - All three require place-specific learning/leisure classification, accessibility, audio/animation, Android depth/LOD, upgrade boundaries and release disposition.
 
-**Expanded register count:** 53 candidate PLA anchors. The original 50 remain intact; the 16 GEO landscape anchors are unchanged. This supplemental entry does not imply all 53 are approved or production-ready.
+**Historical checkpoint (superseded):** this section added PLA-051–053 to the original 50-place baseline. Later scenic and cinema additions extend the current working register to 56 PLA anchors. This historical section does not imply any place is approved or production-ready.
 
 
 ## 10. Supplemental scenic relaxation entries — PLA-054–055
