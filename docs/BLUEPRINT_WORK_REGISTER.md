@@ -982,3 +982,15 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Assign final transforms/collision, source/licence assets and profile Android performance.
 
 **Specification:** [Detailed Object Inventory Batch 06 — Transport and Harbour Operations](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_06_TRANSPORT_AND_HARBOUR_OPERATIONS.md). Six additional place inventories are drafted, not implemented or validated.
+
+
+## Detailed physical object inventory — Batch 07
+
+- [x] Draft semantic object IDs and place-specific contracts for PLA-047 Quiet Shoreline, PLA-048 Coastal Nature Area, PLA-049 Headland Viewpoint and PLA-050 Coastal Rest/Shelter Point.
+- [x] Preserve distinctions from the main beach (PLA-046) and Ocean Crown Overlook (PLA-055).
+- [x] Define habitat/public boundaries, shoreline setbacks, viewpoint edge protection, closure states, route alternatives and truthful shelter-service claims.
+- [ ] Approve coastal climate, habitat/species, shoreline processes and seasonal access model.
+- [ ] Obtain qualified erosion, tide/swell, cliff/edge and shelter siting reviews.
+- [ ] Survey routes/accessibility, confirm facilities and maintenance, source licensed assets and profile Android.
+
+**Specification:** [Detailed Object Inventory Batch 07 — Coastal Landscapes and Rest Points](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_07_COASTAL_LANDSCAPES_AND_REST_POINTS.md). Four additional place inventories are drafted, not implemented or validated.
