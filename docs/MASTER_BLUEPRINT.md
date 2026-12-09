@@ -970,3 +970,12 @@ The [Detailed Object Inventory Batch 09 — Estuary and Public Beach Access](EME
 The batch separates the Estuary Public Viewpoint, Coastal Approach Trailhead, Beach Arrival/Orientation Point and Main Public Beach. It defines continuous route and water-system relationships, public/habitat/service boundaries, route closures and accessible alternatives. Swimming and water entry are excluded from the baseline design; lifeguards, water quality, emergency services, tide forecasts and other facilities are not claimed without an approved source and operating model.
 
 **Readiness:** these are design proposals, not surveyed or safety-approved coastal assets. Hydrology/tidal ecology, shore type, erosion, route grades, accessibility, water-entry policy, service availability, transforms, collision, asset licences, Android profiling and owner approval remain open.
+
+
+## 88. Detailed object inventory — Rail Station and Forecourt
+
+The [Detailed Object Inventory Batch 10 — Rail Station and Forecourt](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_10_RAIL_STATION_AND_FORECOURT.md) expands PLA-035 and PLA-036 into proposed semantic object IDs, interaction tiers, access boundaries, collision expectations, state ownership and acceptance checks.
+
+The batch preserves the outdoor Station Forecourt, public Railway Station concourse, controlled passenger platform, restricted track/operations zones and separate bus interchange. It defines a durable journey lifecycle with review, confirmation, cancellation and interruption recovery, while keeping timetables, destinations, fares and rail engineering under one authoritative model.
+
+**Readiness:** these are design proposals, not operational railway assets. Timetable/destination/fare decisions, rail and boarding engineering, accessible circulation/egress, staff roster, route reconciliation, transforms, collision, asset licences, Android profiling and owner approval remain open.
