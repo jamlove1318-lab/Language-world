@@ -236,7 +236,7 @@ A whole-journey integration specification has been added: [Emerald Valley — Co
 
 ### 12.2 Critical unresolved product decisions
 
-1. **Language identity and target-language catalogue:** first-run order is established as one onboarding choice for Emerald Valley's language identity (current desired direction: French), followed by Cassidy's separate target-language question during the welcome cinematic. The target-language catalogue, proficiency placement and interface/support-language default remain open.
+1. **Language identity and target-language catalogue:** first-run order is one onboarding choice for Emerald Valley's language identity (current desired direction: French), then the Emerald Valley opening cinematic and Cassidy's welcome, then first home-world exploration/discovery, and only afterwards Cassidy's separate target-language question. The target-language catalogue, proficiency placement and interface/support-language default remain open.
 2. **Audience and age policy:** this changes safeguarding, content suitability, accounts, AI, media, social features and privacy.
 3. **First target language and curriculum:** language variety, proficiency placement, reviewed content volume, assessment evidence and review spacing remain to be frozen.
 4. **First-release scope:** the complete long-term vision is broader than one initial release. A coherent first release must be selected without deleting or misrepresenting later pillars.
@@ -368,3 +368,18 @@ A coordinate-sequence comparison was run between the Relative Coordinate Atlas a
 - 59 segment rows have explicit numeric waypoint spans. RTE-19-S02 (hospital ambulance/service access) and RTE-20-S02 (mall loading/service access) intentionally remain unanchored as "approved vehicle network" legs pending separate engineering/site planning.
 
 This is a documentation-level topology check: the segment paths and atlas agree. It does not validate that the routes connect to surveyed terrain, that the intermediate nodes are physically buildable, or that vehicle approaches, crossings, widths, gradients, drainage, accessibility, emergency operations, closures or safety are adequate. RTE-02's lower-gradient alternative and RTE-11/RTE-17 boundary questions remain open.
+
+
+
+
+## 19. First-run journey sequence correction — 9 December 2026
+
+The Complete Learner Experience Journey was reconciled against the previously established product-owner sequence. The correct order is:
+1. One onboarding choice establishes Emerald Valley's language identity.
+2. An opening cinematic introduces Emerald Valley.
+3. Cassidy welcomes the learner and introduces the home world.
+4. The learner explores/discovers Emerald Valley first.
+5. Only after that first discovery phase does Cassidy ask which language the learner wants to learn.
+6. The selected target language leads into preparation for the first language-world journey.
+
+The target-language question must not appear in onboarding or be asked before the learner has experienced the home world. The first intended target-language offering is French in the current starting direction; broader catalogue and availability remain open. The journey document's section order has been corrected so the invitation appears after the first exploration section, not before it.
