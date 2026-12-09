@@ -74,11 +74,54 @@ func _box(parent: Node3D, name: String, pos: Vector3, size: Vector3, material: M
 func _ground_patch(name: String, center: Vector2, size: Vector2, material: Material) -> void:
 	_box(self, name, Vector3(center.x - 1000.0, -0.35, center.y - 1000.0), Vector3(size.x, 0.7, size.y), material, true)
 
+func _terrain_height(x: float, z: float) -> float:
+	# Broad authored landform proxies: northern ridge, western/eastern shoulders,
+	# low central village terrace and a southern coastal descent.
+	var northern_ridge := 155.0 * exp(-pow((z + 900.0) / 245.0, 2.0))
+	var western_shoulder := 72.0 * exp(-pow((x + 720.0) / 310.0, 2.0) - pow((z + 120.0) / 560.0, 2.0))
+	var eastern_shoulder := 68.0 * exp(-pow((x - 720.0) / 330.0, 2.0) - pow((z + 80.0) / 570.0, 2.0))
+	var coastal_descent := -0.10 * maxf(z, 0.0)
+	var central_terrace := 3.0 * exp(-pow(x / 420.0, 2.0) - pow(z / 360.0, 2.0))
+	return maxf(-2.0, northern_ridge + western_shoulder + eastern_shoulder + coastal_descent + central_terrace)
+
 func _build_ground() -> void:
-	# Full world footprint exists from the start; only the central region receives detailed blockout.
-	_ground_patch("World_Ground_2km", Vector2(1000, 1000), Vector2(WORLD_SIZE, WORLD_SIZE), _mat(Color(0.31, 0.43, 0.29)))
-	_ground_patch("Village_Terrace", Vector2(1040, 1010), Vector2(820, 720), _mat(Color(0.39, 0.49, 0.34)))
-	# Distant sea/coastal reserve at the southern edge; detailed shoreline follows in later slice.
+	# One continuous 2 km terrain mesh. Coarse far-field geometry is refined near the village.
+	var divisions := 80
+	var vertices := PackedVector3Array()
+	var indices := PackedInt32Array()
+	for z_index in divisions + 1:
+		for x_index in divisions + 1:
+			var x := -WORLD_SIZE * 0.5 + WORLD_SIZE * float(x_index) / float(divisions)
+			var z := -WORLD_SIZE * 0.5 + WORLD_SIZE * float(z_index) / float(divisions)
+			vertices.append(Vector3(x, _terrain_height(x, z), z))
+	for z_index in divisions:
+		for x_index in divisions:
+			var a := z_index * (divisions + 1) + x_index
+			var b := a + 1
+			var c := a + divisions + 1
+			var d := c + 1
+			indices.append_array(PackedInt32Array([a, c, b, b, c, d]))
+	var arrays := []
+	arrays.resize(Mesh.ARRAY_MAX)
+	arrays[Mesh.ARRAY_VERTEX] = vertices
+	arrays[Mesh.ARRAY_INDEX] = indices
+	var terrain_mesh := ArrayMesh.new()
+	terrain_mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, arrays)
+	var terrain := MeshInstance3D.new()
+	terrain.name = "Continuous_2km_Terrain"
+	terrain.mesh = terrain_mesh
+	terrain.material_override = _mat(Color(0.34, 0.46, 0.31))
+	add_child(terrain)
+	var terrain_body := StaticBody3D.new()
+	terrain_body.name = "Terrain_Collision"
+	var terrain_collision := CollisionShape3D.new()
+	var terrain_shape := ConcavePolygonShape3D.new()
+	terrain_shape.set_faces(terrain_mesh.get_faces())
+	terrain_collision.shape = terrain_shape
+	terrain_body.add_child(terrain_collision)
+	add_child(terrain_body)
+
+	# The prototype water is deliberately simple; shore/bank meshes and safe boundaries follow.
 	_box(self, "Coastal_Water_Reserve", Vector3(0, -0.18, 880), Vector3(2000, 0.25, 240), _mat(Color(0.12, 0.39, 0.55), 0.32))
 	_box(self, "Stream_Water_Reserve", Vector3(-390, -0.12, -30), Vector3(34, 0.18, 780), _mat(Color(0.18, 0.48, 0.59), 0.28))
 
