@@ -172,3 +172,8 @@ The [Detailed Object Inventory Batch 06 — Transport and Harbour Operations](EM
 ## 10. Detailed object inventory linkage — Batch 07
 
 The [Detailed Object Inventory Batch 07 — Coastal Landscapes and Rest Points](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_07_COASTAL_LANDSCAPES_AND_REST_POINTS.md) expands PLA-047–050 into semantic object IDs and access/interaction/collision/state contracts. It preserves the quiet shoreline, conservation-led nature area, route-linked headland viewpoint and practical rest shelter as distinct places; excludes unapproved water-contact and emergency/facility claims; and defines ecology, closure and accessible-alternative safeguards.
+
+
+## 11. Detailed object inventory linkage — Batch 08
+
+The [Detailed Object Inventory Batch 08 — School, Hospital and Mall](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_08_SCHOOL_HOSPITAL_AND_MALL.md) expands PLA-051–053 into semantic object IDs and access/interaction/collision/state contracts. It defines school safeguarding and student/staff boundaries, hospital patient/clinical privacy and separate ambulance access, and mall tenant/public vs loading/back-of-house boundaries. Medical, education, commerce, egress and Android validation remain open.
