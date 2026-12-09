@@ -19,6 +19,7 @@
 | Document | Role | Current state |
 |---|---|---|
 | [Master Blueprint](MASTER_BLUEPRINT.md) | Central product vision and system index | Working draft v0.3+; idea recovery, reconciliation and technical architecture linked; approval pending |
+| [Emerald Valley Final Blueprint Audit and Design-Freeze Gate](EMERALD_VALLEY_FINAL_BLUEPRINT_AUDIT_AND_DESIGN_FREEZE_GATE.md) | Consolidated audit verdict, verified counts, unresolved decisions and handoff to visual design | Completed documentation audit; blueprint owner review and later visual/production gates remain |
 | [Product Systems Audit](PRODUCT_SYSTEMS_AUDIT.md) | Evidence and limitations from selected reference files | Sections 1–57; ongoing |
 | [Archive Gap Audit](GOPAL_ARCHIVE_TO_LANGUAGE_WORLD_GAP_AUDIT.md) | Recovered product concepts and new-product gaps | Working research document |
 | [Cassidy Character Bible](CASSIDY_CHARACTER_BIBLE.md) | Independent Language-world character canon and production direction | Working draft v0.1; review required |
@@ -1322,3 +1323,19 @@ Do not move the target-language question into onboarding or the opening cinemati
 - [ ] Validate slot availability, travel, access, privacy and simultaneous-location conflicts.
 
 Current routine patterns are broad day phases, not a validated minute-by-minute timetable.
+
+
+
+## Emerald Valley — comprehensive audit and documentation stop line (9 December 2026)
+
+- [x] Reconcile the current place/landscape/route authority baseline: 56 PLA / 16 GEO / 23 RTE.
+- [x] Confirm 56 place IDs in the canonical place register and latest integration crosswalk.
+- [x] Confirm the 13 object inventory batches cover all 56 place prefixes; latest recorded semantic ID count is 658.
+- [x] Create first-pass learner-selectable resident place-slot inventory for PLA-001–056.
+- [x] Consolidate the current design status, genuine open decisions, technical evidence gaps and next-phase gates in `EMERALD_VALLEY_FINAL_BLUEPRINT_AUDIT_AND_DESIGN_FREEZE_GATE.md`.
+- [x] Identify earlier 50/17, 53/20 and 55/22 crosswalks as historical snapshots, not current authorities.
+- [ ] Product-owner review of the bounded decisions in the final audit.
+- [ ] Approve first-release depth and visual direction before broad asset production.
+- [ ] Build and test a representative Android vertical slice before selecting/locking the production engine and scaling implementation.
+
+**Documentation stop line:** do not add more broad Emerald Valley place, object or feature documents by default. Update the existing authoritative domain document when a specific gap is found. Preserve the 56-place long-term world. The next major design activity after owner review is the focused visual-design package, not another general blueprint expansion. No implementation or asset production is authorized yet.
