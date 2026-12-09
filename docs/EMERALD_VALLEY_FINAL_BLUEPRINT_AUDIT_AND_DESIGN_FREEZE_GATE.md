@@ -303,3 +303,10 @@ It now establishes:
 - A connected first blockout scope and explicit geometry/collision/accessibility/Android validation gates.
 
 **Remaining gap:** This is authored construction guidance, not the actual terrain vertex/control-point dataset, detailed wall/opening/furniture drawings for all explorable places, exported collision meshes, route navigation polygons or a running build. Those remain open production tasks. The world is not yet 3D-built or collision-tested.
+
+
+### 3D place-plan expansion — 9 December 2026
+
+The focused 3D specification has since been expanded beyond the initial six representative locations. First-pass place-specific plans now also cover the market court, general shop, community room, residential clusters and learner plot pockets, nursery/greenhouses, museum, creative studio, makers' workshop, Brookside/Riverwalk bridges, station forecourt and railway station, bus interchange, transport service yard, passenger terminal, working docks and harbour workshop. Existing theatre, school, hospital, mall, cinema and outdoor rest-space plans remain included.
+
+This increases authored spatial-plan coverage; it does not close the production gap. The plans still require detailed elevations/opening schedules/furniture coordinates, terrain and route integration, exported geometry/collision/navigation data, engine/runtime implementation and Android validation. Remaining outdoor/natural place drawings are tracked in the Work Register and the 3D construction specification. No playable-world or implementation-complete claim is made.
