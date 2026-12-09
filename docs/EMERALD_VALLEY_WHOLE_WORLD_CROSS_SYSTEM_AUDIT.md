@@ -51,7 +51,7 @@ The candidate cinema is not an implementation commitment. Final siting, room cou
 
 ### 4.3 Routes and access
 - RTE-01–RTE-22 are proposals, not surveyed paths.
-- Existing route register records unresolved issues including RTE-11 vehicle permissions, RTE-13 origin ambiguity, RTE-14 undefined junction, RTE-16 shoreline continuity and RTE-02 accessible alternative. Preserve these as blockers until resolved.
+- The route register now clarifies RTE-13's public-quay origin, RTE-14's start at PLA-037 and its proposed RTE-11-S4 junction, RTE-16's quiet-shoreline-to-headland identity, and RTE-11's pedestrian/passenger default. Remaining blockers are RTE-02's unanchored lower accessible alternative, RTE-11 vehicle/crossing geometry, RTE-17's public/restricted boundary, and surveyed validation of RTE-13/14/16 and RTE-18–23.
 - Harbour cargo, passenger terminal, public quay, beach and coast routes must remain separated.
 - Private homes, Cassidy's enclave, learner plots, school student/staff areas, hospital clinical zones, mall back-of-house and cinema projection/staff spaces require explicit access classes.
 - PLA-056 is now linked to proposed RTE-23 from the public culture-quarter network; route geometry, access and egress remain unvalidated.
