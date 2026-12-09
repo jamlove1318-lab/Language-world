@@ -574,7 +574,7 @@ The [Interactive Objects and Physical Environment Blueprint](EMERALD_VALLEY_INTE
 
 Both viewpoints are non-learning leisure spaces. The learner can sit, look, listen and leave without prompts, lessons, quizzes, rewards or progression gates. The learner may invite Cassidy or any eligible resident; the character may accept, decline or be unavailable according to their own schedule, personality, boundaries and route feasibility. No penalty follows refusal; no teleporting or duplicate character presence is allowed.
 
-**Updated working catalogue:** 55 candidate PLA anchors, 16 GEO macro-landscape anchors and 22 proposed RTE corridors. Exact terrain, viewsheds, route geometry, safe edges, weather, accessibility, resident schedule compatibility and Android performance remain open. This is additive scope, not completion or implementation approval.
+**Historical working catalogue at this checkpoint:** 55 candidate PLA anchors, 16 GEO macro-landscape anchors and 22 proposed RTE corridors. This is superseded by the cinema addition (56/16/23) in the supplemental section below. Exact terrain, viewsheds, route geometry, safe edges, weather, accessibility, resident schedule compatibility and Android performance remain open. This is additive scope, not completion or implementation approval.
 
 
 
