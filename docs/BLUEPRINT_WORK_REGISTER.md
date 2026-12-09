@@ -1231,7 +1231,7 @@ Coverage scans pass; semantic and physical feasibility remain open.
 - [x] Scan all 56 coordinate rows: unique IDs, within planning bounds, no exact duplicate coordinate pairs.
 - [ ] Resolve PLA-006 / PLA-053 close-proximity footprint and circulation fit (20 atlas units).
 - [ ] Resolve PLA-036 / PLA-043 close-proximity footprint and circulation fit (25 atlas units).
-- [ ] Expand single-row conceptual route corridors RTE-18, RTE-21, RTE-22 and RTE-23.
+- [x] Expand RTE-18, RTE-21, RTE-22 and RTE-23 to two conceptual segment rows each; geometry validation remains open.
 - [ ] Complete cross-system geometry review before locking any footprint or route alignment.
 
 See [Owner Requirement Traceability](EMERALD_VALLEY_OWNER_REQUIREMENT_TRACEABILITY.md).
