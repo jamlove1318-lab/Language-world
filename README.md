@@ -202,3 +202,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Detailed Object Inventory, Batch 02: Highland, Woodland and Residential Lanes](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_02_HIGHLAND_WOODLAND_AND_RESIDENTIAL_LANES.md) — proposed object IDs and access/interaction/collision/state contracts for PLA-011–019, with explicit privacy and route safeguards; not implemented or physically validated.
+
+
+- [Emerald Valley — Detailed Object Inventory, Batch 03: Garden, Orchard and Sanctuary](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_03_GARDEN_ORCHARD_AND_SANCTUARY.md) — proposed semantic object IDs and access/interaction/collision/state contracts for PLA-023–026, with ecology, privacy and no-chore safeguards; not implemented or approved.
