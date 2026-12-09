@@ -191,7 +191,7 @@ A coordinate change must include a reason, impacted IDs, route checks, resident 
 
 ## 10. Supplemental civic, health and retail anchors — PLA-051–053
 
-The original 50 place anchors remain unchanged. Three additional candidate anchors extend the working atlas to 53 places:
+At this historical checkpoint, the original 50 place anchors remained unchanged and three civic/health/retail anchors extended the working atlas to 53 places:
 
 | Place ID | Candidate place | X | Y | Neighbourhood relationship | Access intent |
 |---|---|---:|---:|---|---|
@@ -211,7 +211,7 @@ These are relative planning anchors, not surveyed sites, final footprints or bui
 
 The waypoint sequences are conceptual only. RTE-19 requires an emergency vehicle envelope and turning access; RTE-18 requires safeguarding and safe arrival/departure design; RTE-20 requires separation of public circulation from loading and waste operations. None is engineered, surveyed or certified.
 
-The expanded atlas now contains **53 candidate PLA anchors and 20 proposed route corridors** (the original 50/17 plus these three/three). The original 16 GEO macro-landscape anchors remain unchanged. All new links require route-segment, access-class, terrain, accessibility, resident, calendar and environmental reconciliation.
+At this historical checkpoint, the atlas contained **53 candidate PLA anchors and 20 proposed route corridors** (the original 50/17 plus these three/three). This is superseded by the current 56/16/23 baseline; see the latest integration reconciliation. The original 16 GEO macro-landscape anchors remain unchanged.
 
 
 ## 11. Supplemental scenic relaxation anchors — PLA-054–055
