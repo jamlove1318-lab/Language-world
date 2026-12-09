@@ -20,7 +20,7 @@ A document link is traceability, not proof that a feature works or is production
 |---|---|---|
 | Emerald Valley is the first home world, not the entire language-learning goal | Master Blueprint; Product Scope; Complete Learner Experience Journey | Documented; first-release scope still open |
 | Complete experience from first launch to exit and return | Complete Learner Experience Journey; UX Specification | Documented; usability tests not run |
-| One onboarding language choice for Emerald Valley; Cassidy later asks target language | Complete Learner Experience Journey; Master Blueprint; UX Specification | Documented; target-language catalogue and support-language default open |
+| One onboarding language choice for Emerald Valley; opening cinematic and first home-world discovery happen before Cassidy asks target language | Complete Learner Experience Journey; Master Blueprint; UX Specification; First-Release Portfolio | Documented sequence; target-language catalogue and support-language default open |
 | French is the desired starting language identity with broad Francophone representation | Journey; Product Scope | Proposed direction; cultural/linguistic review and exact world scope open |
 | Cassidy is human, canonical, independent and not an emotional attendance mechanism | Cassidy Character Bible; Character Design Bible; Journey | Documented principles; final production performance and user research open |
 | Learner can enjoy the world without lessons or compulsory tasks | Learning Design; Place Activity Blueprint; Journey | Documented; every activity still needs classification and review |
