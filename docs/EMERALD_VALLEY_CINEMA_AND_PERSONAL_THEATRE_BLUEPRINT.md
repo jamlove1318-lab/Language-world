@@ -117,3 +117,66 @@ No engine or playback library is selected by this document.
 - [Android Storage Access Framework provider guide](https://developer.android.com/guide/topics/providers/document-provider)
 
 These references inform the least-privilege design direction; actual picker availability, API behaviour and playback support must be verified on the target Android versions/devices.
+
+
+
+
+## 13. Three distinct cinema experiences — proposed design direction
+
+**Design principle:** Emerald Valley should have one coherent cinema destination (PLA-056), not three competing cinema buildings scattered around a village. Inside that destination, provide three recognizably different screening experiences. The concepts below are original design directions, not copies of branded cinema chains or trademarked auditorium formats.
+
+### 13.1 Classic Screen — community cinema
+
+- Warm, welcoming, familiar village cinema character.
+- Conventional wide screen, comfortable standard seating, clear sightlines and intimate scale.
+- A little nostalgia in the foyer and auditorium detailing, without making the venue look old, neglected or low quality.
+- Best for everyday authored screenings, community film nights and accessible first-time visits.
+- Calm, legible lighting and a clear aisle/exit layout.
+
+### 13.2 Grand Screen — large-format cinematic room
+
+- The largest public auditorium in the complex, with a much larger panoramic screen and carefully designed immersive sound.
+- Strong sense of scale and visual impact, with deep but comfortable seating rows and clear sightlines.
+- Use restrained architectural drama: high ceiling, acoustic wall treatment, concealed technical infrastructure and a striking entrance.
+- This is an *original large-format experience*, not an IMAX-branded room and not a claim of IMAX certification, screen ratio, projection specification or sound certification.
+- Visual and audio intensity must have a lower-stimulation alternative; no compulsory strobe, flashing, excessive bass or motion effects.
+
+### 13.3 Premiere Lounge — boutique premium room
+
+- Smaller, quieter and more intimate than the Grand Screen.
+- Premium recliners or generous lounge seating, wider personal space, warm indirect lighting and refined materials.
+- A more relaxed, comfortable viewing experience rather than simply a larger screen.
+- May include optional service ambience, but no required food, drink, upgrade purchase or premium currency.
+- Avoid copying any real cinema chain's interior identity, logo, naming or trade dress.
+
+### 13.4 Private Personal Theatre — separate privacy-controlled mode
+
+The learner's own videos should play in a private single-user room/session, not in a public auditorium. This protects the learner's content from being visible to residents or other learners and avoids confusing private playback with a licensed public screening.
+
+- Private screen and room state are isolated from public programme state.
+- Only the learner-selected local file is opened, using the privacy contract in section 3.
+- No resident enters, comments, remembers, records or observes the selected content.
+- Personal playback does not create a public performance, upload or watch party.
+- The private room can borrow the warm design language of the Premiere Lounge while remaining clearly private.
+
+### 13.5 Layout, capacity and phased delivery
+
+Treat the three public auditorium styles as room concepts within PLA-056. Final auditorium count, room dimensions, seat count, capacity, screen dimensions, projection method, audio design, circulation, acoustic separation and construction footprint remain open pending spatial and technical validation.
+
+Recommended delivery sequence:
+1. Approve the overall cinema architecture and foyer.
+2. Prototype one auditorium with representative Android/mobile performance and world-navigation transitions.
+3. Add the Classic Screen and Private Personal Theatre baseline.
+4. Add Grand Screen and Premiere Lounge only after performance, accessibility, operations and asset budgets are proven.
+
+Do not build three fully staffed or fully simulated cinema venues. Reuse venue operations and programme systems while giving each room its own authored identity and state.
+
+### 13.6 Acceptance criteria for differentiated designs
+
+- A learner can identify the three public room types by architecture, seating, lighting, acoustics and scale even without reading a label.
+- Classic Screen feels welcoming and comfortable, not cheap or unfinished.
+- Grand Screen feels genuinely large-format without unsupported brand/certification claims.
+- Premiere Lounge feels intimate and premium without purchase gates or exclusionary progression.
+- Personal Theatre is visually distinct as private and never exposes local video on a public screen.
+- All rooms preserve accessible circulation, wheelchair/companion seating options, captions where available, readable exits and sensory alternatives.
+- The three concepts share a coherent Emerald Valley architectural identity while remaining visibly different.
