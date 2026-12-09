@@ -1283,3 +1283,15 @@ The latest count supersedes earlier 651-ID totals. It does not change the produc
 - [ ] Validate all 23 corridors against final terrain, grades, widths, crossings, accessible alternatives, weather/closure and safety requirements.
 
 Exact coordinate agreement is not physical route validation.
+
+
+
+
+## First-run journey sequence reconciliation
+
+- [x] Reconcile first-launch order against the previously established product-owner requirement.
+- [x] Correct journey: single Emerald Valley language choice → opening cinematic → Cassidy welcome → first home-world exploration/discovery → Cassidy's target-language question → first language-world journey preparation.
+- [x] Place the target-language invitation after the first exploration section in the canonical learner journey.
+- [ ] Validate the complete sequence with a clickable/animated Android prototype and user walkthrough before release.
+
+Do not move the target-language question into onboarding or the opening cinematic.
