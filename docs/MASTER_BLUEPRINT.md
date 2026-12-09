@@ -872,14 +872,14 @@ The [Interactive Objects and Physical Environment Blueprint](EMERALD_VALLEY_INTE
 
 Two dedicated scenic leisure destinations extend the working catalogue: **PLA-054 Highridge Valley Overlook** (inward-facing valley panorama) and **PLA-055 Ocean Crown Overlook** (outward-facing ocean panorama). The [Canonical Place Dossiers, Volume 8](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_8.md) and [55 Place / 16 Landscape / 22 Route Integration Reconciliation](EMERALD_VALLEY_55_PLACE_16_LANDSCAPE_22_ROUTE_INTEGRATION_RECONCILIATION.md) define their first-pass place/route integration.
 
-The working planning catalogue is now **55 candidate PLA anchors, 16 GEO macro-landscape anchors and 22 proposed RTE corridors**. The original 50 places, school, hospital, mall, beach and harbour remain intact. The beach, working harbour, existing PLA-049 headland trail viewpoint and new Ocean Crown overlook are distinct.
+The working planning catalogue at that historical checkpoint was **55 candidate PLA anchors, 16 GEO macro-landscape anchors and 22 proposed RTE corridors**. This count is superseded by section 93: 56/16/23. The original 50 places, school, hospital, mall, beach and harbour remain intact. The beach, working harbour, existing PLA-049 headland trail viewpoint and new Ocean Crown overlook are distinct.
 
 The two new viewpoints are intentionally non-learning destinations: no lessons, quizzes, language prompts, rewards, chores, collections, attendance or progression gates. Learners can sit, enjoy the view and leave. They may invite Cassidy or any eligible resident; acceptance is voluntary, schedule-aware, route-aware and absence-safe. These are design proposals, not implementation approval.
 
 
 ## 77. All-place physical object coverage
 
-The [Object and Physical Environment Coverage Matrix](EMERALD_VALLEY_OBJECT_AND_PHYSICAL_ENVIRONMENT_COVERAGE_MATRIX.md) now applies the shared interaction/object rules to all **55 candidate PLA anchors**. Each row identifies candidate object families, interaction focus, environmental state response and access/safety boundaries. It is a first-pass coverage matrix; detailed object inventories, exact transforms, collision proxies, asset provenance, animation/audio, LOD and QA remain to be authored and validated.
+The [Object and Physical Environment Coverage Matrix](EMERALD_VALLEY_OBJECT_AND_PHYSICAL_ENVIRONMENT_COVERAGE_MATRIX.md) now applies the shared interaction/object rules to all **55 candidate PLA anchors at that historical checkpoint**. Each row identifies candidate object families, interaction focus, environmental state response and access/safety boundaries. It is a first-pass coverage matrix; detailed object inventories, exact transforms, collision proxies, asset provenance, animation/audio, LOD and QA remain to be authored and validated.
 
 
 ## 78. Scenic viewpoint anchors and companion interaction
@@ -999,9 +999,9 @@ Both are explicitly leisure-only. PLA-054 frames the valley inward; PLA-055 fram
 **Readiness:** these are design proposals, not surveyed or certified scenic assets. Terrain/edge safety, RTE-21/RTE-22, viewshed, accessible alternatives, seating transforms, companion offsets, weather/audio, lighting, asset licences, Android profiling and owner approval remain open.
 
 
-## 91. All-place detailed object inventory coverage — 55/55
+## 91. Historical all-place detailed object inventory coverage — 55/55 (superseded)
 
-Twelve detailed object inventory batch files now cover the full candidate place register. All 12 files were fetched again from GitHub and scanned for place-prefixed semantic object IDs. The scan found **55 unique parent place IDs, PLA-001 through PLA-055, with zero missing place IDs**.
+At this historical checkpoint, twelve detailed object inventory batch files covered the then-current candidate register. A later 13-batch scan, recorded in section 93 and the object coverage matrix, extends coverage to PLA-001 through PLA-056.
 
 This is a verified documentation coverage milestone: each candidate place has at least one proposed object ID in the detailed inventory set. It does **not** mean every final object instance, transform, dimension, collision proxy, interaction, animation, asset, accessibility behavior or acceptance test is complete. The inventories remain proposals.
 
@@ -1010,7 +1010,7 @@ This is a verified documentation coverage milestone: each candidate place has at
 
 ## 92. Semantic object identifier uniqueness — 624 IDs
 
-A second fetch of all 12 detailed inventory batch files produced **624 unique semantic object IDs** matching the current PLA###-FAMILY-## naming pattern, with **zero duplicate identifiers**. The earlier parent-place scan found 55/55 candidate PLA anchors represented.
+At this historical checkpoint, 624 unique IDs were reported across 12 batches. The current strict 13-batch scan records 651 unique semantic IDs and 56/56 parent-place coverage in section 93.
 
 These checks establish current document-level identifier coverage and uniqueness only. They do not prove each object is necessary, correctly placed, technically implementable, accessible, safe, licensed or tested. A later schema-level audit must validate family naming, required metadata, state ownership and cross-register references.
 
