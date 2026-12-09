@@ -969,3 +969,16 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Assign transforms/collision, source/licence assets and profile Android performance.
 
 **Specification:** [Detailed Object Inventory Batch 05 — Riverside and Riverwalk](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_05_RIVERSIDE_AND_RIVERWALK.md). Three additional place inventories are drafted, not implemented or validated.
+
+
+## Detailed physical object inventory — Batch 06
+
+- [x] Draft semantic object IDs and place-specific contracts for PLA-037 Bus/Road Interchange, PLA-038 Transport Service Yard, PLA-039 Harbour Public Quay, PLA-040 Passenger Terminal, PLA-041 Working Docks/Cargo Zone and PLA-042 Harbour Workshop/Stores.
+- [x] Separate public passenger, controlled passenger, public waterfront and restricted staff/cargo/service zones.
+- [x] Define canonical timetable/service state, ship journey lifecycle, cargo perimeter, staff-only equipment, public bypass and Android presentation safeguards.
+- [ ] Approve transport routes, fleet, timetable model, ship destinations and any fare/ticket policy.
+- [ ] Obtain road, boarding, maritime, gangway, tidal, egress and environmental reviews.
+- [ ] Reconcile staffing/shifts, operational scopes, routes and public/cargo crossings.
+- [ ] Assign final transforms/collision, source/licence assets and profile Android performance.
+
+**Specification:** [Detailed Object Inventory Batch 06 — Transport and Harbour Operations](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_06_TRANSPORT_AND_HARBOUR_OPERATIONS.md). Six additional place inventories are drafted, not implemented or validated.
