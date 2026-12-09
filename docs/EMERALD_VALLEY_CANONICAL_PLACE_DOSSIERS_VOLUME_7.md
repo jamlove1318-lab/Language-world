@@ -1,6 +1,10 @@
 # Emerald Valley — Canonical Place Dossiers, Volume 7
 ## School, Hospital and Shopping Mall
 
+
+
+> **Spatial-dimension authority (9 Dec 2026):** Metric placement, site envelopes, building footprints/heights, landscape extents/elevations, water dimensions and route widths/lengths are governed by the [Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md). This dossier remains authoritative for place behavior and interaction design; older statements that exact physical dimensions/scale are still wholly open are superseded. Dimensions are authored design values, not survey or tested runtime geometry.
+
 **Status:** Three additional candidate place dossiers; owner approval and validation pending  
 **Scope:** Add a school, hospital and mall to the existing Emerald Valley village plan as substantive places with distinct identities, operations, interiors, access and daily activity.  
 **Place IDs:** PLA-051, PLA-052, PLA-053  
