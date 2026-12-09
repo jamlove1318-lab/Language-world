@@ -447,3 +447,6 @@ Four places now have proposed object-level inventories: PLA-023 Garden/Orchard L
 
 
 - **Detailed object inventory coverage:** 12 batches cover PLA-001–PLA-055. All 12 files were re-fetched and scanned; 55/55 candidate place IDs have semantic object IDs. This is documentation coverage, not implementation or safety approval.
+
+
+- **Semantic object ID scan:** 624 unique IDs across the 12 detailed inventory batches; zero duplicate IDs under the current PLA###-FAMILY-## pattern. Documentation-only check, not runtime validation.
