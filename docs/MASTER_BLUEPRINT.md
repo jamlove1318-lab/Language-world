@@ -925,3 +925,12 @@ The [Detailed Object Inventory Batch 04 — Culture and Creative Quarter](EMERAL
 The batch covers the Museum/Local Archive, Theatre, Art/Music/Creative Studio and Makers' Workshop. It defines exhibit provenance and privacy, performance lifecycle and creative rights, private-by-default learner work, and supervised versus restricted workshop interactions. It preserves the Library's distinct role and avoids treating attendance, art quality or passive observation as language mastery.
 
 **Readiness:** these are design proposals, not implemented venues or objects. Founding collections, consent, event catalogue, script/music/voice rights, creative media scope, workshop service and safety scope, resident assignments, building geometry, accessible egress, licensed assets and Android performance remain open.
+
+
+## 83. Detailed object inventory — Riverside and Riverwalk
+
+The [Detailed Object Inventory Batch 05 — Riverside and Riverwalk](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_05_RIVERSIDE_AND_RIVERWALK.md) expands PLA-032, PLA-033 and PLA-034 into proposed semantic object IDs, interaction tiers, access boundaries, collision expectations, state ownership and acceptance checks.
+
+The batch keeps the Riverwalk Main Landing as a public rest/arrival place, the Riverwalk Bridge as pedestrian-only route infrastructure, and the Riverside Activity Lawn as flexible active/quiet recreation. It defines water-edge and barrier contracts, closure signage and accessible alternate-route expectations, optional gathering, habitat-sensitive lighting and Android water presentation. No boat boarding, swimming, potable-water point or water-contact activity is assumed.
+
+**Readiness:** these are design proposals, not surveyed or engineered assets. Hydrology/floodplain, structural safety, route grades, accessible bypasses, planting, lighting, maintenance, final transforms, collision, asset licences, Android profiling and owner approval remain open.
