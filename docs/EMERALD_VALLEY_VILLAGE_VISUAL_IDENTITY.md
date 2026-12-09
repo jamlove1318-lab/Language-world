@@ -271,3 +271,19 @@ This is a working design specification. It does not approve implementation or as
 ## 15. Character identity framework and learner-facing name labels
 
 The [Emerald Valley Character Design and Personality Bible](EMERALD_VALLEY_CHARACTER_DESIGN_AND_PERSONALITY_BIBLE.md) expands resident differentiation beyond visual recolouring to include silhouette, face, clothing, posture, movement, personality, voice, interests and social behaviour. The canonical design dossier remains the source for resident appearance; learner-customized names are presentation labels only and must not be baked into permanent character art, model assets or shared world canon. Models and animation must preserve recognizable identity across close, medium, distant and reduced-detail presentation. Cassidy's existing character bible and user-designated design remain authoritative.
+
+
+
+
+## 16. Cinema architecture identity — PLA-056
+
+The cinema should read as a recognizable village cultural venue, not as a generic mall unit or a duplicate theatre. Give it a distinct street frontage, marquee/poster display, warm foyer lighting, acoustic transition, screening-room entrance and carefully composed auditorium interior. Its scale should feel plausible for Emerald Valley's settlement and population rather than an oversized multiplex.
+
+Keep visual differences clear:
+- PLA-029 Theatre is stage-led, expressive and performance-oriented.
+- PLA-056 Cinema is screen-led, acoustically enclosed and film-oriented.
+- PLA-028 Museum is collection/exhibit-led.
+- PLA-030 Creative Studio is a making space.
+- PLA-053 Mall is a larger mixed-use retail destination.
+
+The exterior should remain interesting when the venue is closed; poster/programme content must be rights-cleared and authored. Inside, house-light transitions may create atmosphere but must preserve aisle and exit visibility. Do not render a learner's private video on public-facing screens or allow residents to observe it. Final architectural references, materials, massing, signage and interior palette remain open for art-direction approval.
