@@ -313,3 +313,12 @@ A coordinate comparison was run between the route atlas and the segment register
 - RTE-19 and RTE-20: the public pedestrian segment rows match their atlas start/end waypoints. Their separate emergency/ambulance and mall service-vehicle approaches intentionally have no numeric route geometry yet.
 
 This verifies coordinate-string consistency only. It does not prove the routes connect safely in physical terrain, that route crossings/junctions exist, that accessible grades or widths are achievable, or that the unanchored RTE-19-S02 and RTE-20-S02 vehicle approaches are feasible. Those service/emergency alignments require a separate spatial and expert review.
+
+
+
+
+## 18. Final route segment and register count check — 9 December 2026
+
+A strict table-row scan confirms **61 explicit route segment rows** across all 23 corridor IDs. RTE-01–RTE-17 contribute 49 segment rows; RTE-18–RTE-23 contribute 12 supplemental rows. Every corridor has at least two segment rows. The 56-place canonical, crosswalk, object coverage and resident assignment registers each contain 56 unique place rows; the integration crosswalk contains 16 GEO and 23 RTE rows; all 13 object inventories contain 651 unique semantic object IDs spanning all 56 parent-place prefixes.
+
+This is the current identifier and table-row baseline. It does not validate semantic completeness, route physical geometry, emergency/service vehicle access, terrain, safety, accessibility or production object metadata.
