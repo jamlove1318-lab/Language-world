@@ -20,6 +20,7 @@ var hud_label: Label
 func _ready() -> void:
 	_build_environment()
 	_build_ground()
+	_build_waterways_and_coast()
 	_build_village_core()
 	_build_routes()
 	_build_greenery()
@@ -121,9 +122,82 @@ func _build_ground() -> void:
 	terrain_body.add_child(terrain_collision)
 	add_child(terrain_body)
 
-	# The prototype water is deliberately simple; shore/bank meshes and safe boundaries follow.
-	_box(self, "Coastal_Water_Reserve", Vector3(0, -0.18, 880), Vector3(2000, 0.25, 240), _mat(Color(0.12, 0.39, 0.55), 0.32))
-	_box(self, "Stream_Water_Reserve", Vector3(-390, -0.12, -30), Vector3(34, 0.18, 780), _mat(Color(0.18, 0.48, 0.59), 0.28))
+
+
+func _build_waterways_and_coast() -> void:
+	var water := _mat(Color(0.10, 0.39, 0.53), 0.24)
+	var shallow := _mat(Color(0.25, 0.56, 0.62), 0.3)
+	var sand := _mat(Color(0.78, 0.68, 0.49), 0.95)
+	var river_points := [
+		Vector2(-180, -660), Vector2(-300, -470), Vector2(-430, -160),
+		Vector2(-260, 40), Vector2(-80, 170), Vector2(160, 300),
+		Vector2(280, 430), Vector2(120, 570), Vector2(-140, 700), Vector2(-400, 720)
+	]
+	for i in river_points.size() - 1:
+		_water_segment("Freshwater_%02d" % i, river_points[i], river_points[i + 1], 16.0 if i < 3 else 24.0, water)
+	# A widened lower estuary and protected harbour basin sit west of the separate public bay.
+	_box(self, "Estuary_Basin", Vector3(-285, -0.05, 650), Vector3(190, 0.22, 115), water)
+	_box(self, "Harbour_Basin", Vector3(-405, -0.08, 735), Vector3(180, 0.24, 125), water)
+	_box(self, "Harbour_Inner_Shallows", Vector3(-360, 0.02, 690), Vector3(105, 0.12, 52), shallow)
+	# The sheltered public bay and beach are east of the harbour; no beach lies in the ship channel.
+	_box(self, "Sheltered_Bay", Vector3(690, -0.12, 930), Vector3(560, 0.22, 145), water)
+	_box(self, "Beach_Shallow_Water", Vector3(700, -0.015, 855), Vector3(410, 0.12, 35), shallow)
+	_box(self, "Main_Public_Beach", Vector3(700, 0.02, 825), Vector3(390, 0.22, 48), sand)
+	_box(self, "Quiet_Shoreline", Vector3(900, 0.015, 865), Vector3(185, 0.18, 28), sand)
+	_box(self, "Coastal_Headland", Vector3(930, 15, 745), Vector3(95, 30, 130), _mat(Color(0.28, 0.39, 0.27)))
+	# A simple public promenade follows the coast, separate from the harbour working area.
+	_box(self, "RTE-14_Coastal_Approach", Vector3(520, 0.08, 770), Vector3(300, 0.16, 5.0), _mat(Color(0.68, 0.60, 0.46)))
+	_box(self, "RTE-15_Beach_Walk", Vector3(790, 0.08, 850), Vector3(300, 0.16, 4.0), _mat(Color(0.68, 0.60, 0.46)))
+
+func _water_segment(label: String, a: Vector2, b: Vector2, width: float, material: Material) -> void:
+	var delta := b - a
+	var length := delta.length()
+	var mid := (a + b) * 0.5
+	var mesh := BoxMesh.new()
+	mesh.size = Vector3(width, 0.22, length + 1.0)
+	var node := MeshInstance3D.new()
+	node.name = label
+	node.mesh = mesh
+	node.position = Vector3(mid.x, -0.12, mid.y)
+	node.rotation.y = atan2(delta.x, delta.y)
+	node.material_override = material
+	add_child(node)
+
+func _build_cafe_shell_wall(parent: Node3D, name: String, pos: Vector3, size: Vector3, material: Material) -> void:
+	_box(parent, name, pos, size, material, true)
+
+func _build_cafe(wall: Material, roof_mat: Material, wood: Material, glass: Material) -> void:
+	var root := Node3D.new()
+	root.name = "PLA-002_Cafe_Walkable_Interior"
+	root.position = Vector3(-90, 0, -60)
+	add_child(root)
+	var floor_mat := _mat(Color(0.61, 0.52, 0.40))
+	var inside_wall := _mat(Color(0.91, 0.84, 0.72))
+	var dark_wood := _mat(Color(0.28, 0.19, 0.13))
+	# Blueprint scale: 20 m × 15 m shell, 3.4 m clear interior height.
+	_box(root, "Cafe_Floor_Collision", Vector3(0, 0.12, 0), Vector3(20, 0.24, 15), floor_mat, true)
+	_build_cafe_shell_wall(root, "North_Wall", Vector3(0, 1.8, -7.35), Vector3(20, 3.6, 0.3), wall)
+	_build_cafe_shell_wall(root, "West_Wall", Vector3(-9.85, 1.8, 0), Vector3(0.3, 3.6, 15), wall)
+	_build_cafe_shell_wall(root, "East_Wall", Vector3(9.85, 1.8, 0), Vector3(0.3, 3.6, 15), wall)
+	# South/front wall split around a 1.4 m clear public entrance.
+	_build_cafe_shell_wall(root, "South_Wall_Left", Vector3(-5.35, 1.8, 7.35), Vector3(9.3, 3.6, 0.3), wall)
+	_build_cafe_shell_wall(root, "South_Wall_Right", Vector3(5.35, 1.8, 7.35), Vector3(9.3, 3.6, 0.3), wall)
+	_box(root, "South_Entry_Lintel", Vector3(0, 3.25, 7.35), Vector3(1.4, 0.3, 0.3), wall, true)
+	# Roof is a separate render group so an interior camera can hide it later.
+	_box(root, "Cafe_Roof_RenderOnly", Vector3(0, 3.85, 0), Vector3(21.2, 0.55, 16.2), roof_mat)
+	_box(root, "Entry_Canopy", Vector3(0, 3.05, 8.6), Vector3(5.5, 0.35, 2.2), wood)
+	# Window openings are real gaps in the wall shell, with glazed panes set into the openings.
+	_box(root, "Front_Window_Left_Glass", Vector3(-5.0, 2.0, 7.18), Vector3(3.0, 1.45, 0.08), glass)
+	_box(root, "Front_Window_Right_Glass", Vector3(5.0, 2.0, 7.18), Vector3(3.0, 1.45, 0.08), glass)
+	# Interior counter, service hatch, seating and lighting props.
+	_box(root, "Service_Counter", Vector3(0, 0.72, -4.2), Vector3(7.0, 1.2, 1.1), dark_wood, true)
+	_box(root, "Back_Counter", Vector3(0, 0.55, -6.0), Vector3(8.0, 0.9, 0.6), inside_wall)
+	for x in [-5.0, 5.0]:
+		for z in [-1.0, 3.5]:
+			_box(root, "Cafe_Table", Vector3(x, 0.85, z), Vector3(2.0, 0.16, 1.5), dark_wood, true)
+			for dx in [-0.8, 0.8]:
+				_box(root, "Cafe_Chair", Vector3(x + dx, 0.45, z + 1.15), Vector3(0.65, 0.9, 0.65), wood, true)
+	_box(root, "Menu_Board", Vector3(-7.0, 2.4, -7.12), Vector3(3.2, 1.3, 0.12), dark_wood)
 
 func _build_village_core() -> void:
 	var stone := _mat(Color(0.70, 0.65, 0.54))
@@ -141,7 +215,7 @@ func _build_village_core() -> void:
 	_box(self, "Square_Noticeboard", Vector3(-22, 2.1, -24), Vector3(4.2, 2.8, 0.35), timber, true)
 
 	# PLA-002 — café, approach anchor (910,940); building offset into its site.
-	_building("PLA-002_Cafe", Vector2(910, 940), Vector2(20, 15), 7.2, warm_plaster, roof, timber, glass, true)
+	_build_cafe(warm_plaster, roof, timber, glass)
 	# PLA-003 — market court / street frontage.
 	_building("PLA-003_Market_Hall", Vector2(1130, 920), Vector2(26, 18), 8.5, pale_plaster, roof, timber, glass, false)
 	# PLA-004 — bakery, intimate shop-home scale.
