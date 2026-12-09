@@ -1304,7 +1304,8 @@ Do not move the target-language question into onboarding or the opening cinemati
 - [x] Align the journey and assignment register with the user's requirement to choose which eligible core resident is associated with supported places.
 - [x] Define general social-presence/optional-companion slots as accepting any core resident by default unless a specific authored conflict applies.
 - [x] Preserve canonical home, occupation, specialist skill, identity, memories, relationships and permissions; Cassidy and protected roles remain fixed.
-- [ ] Complete the per-place selectable slot inventory and validate schedules, routes, privacy and simultaneous-presence conflicts.
+- [x] Draft the per-place selectable slot inventory for PLA-001–PLA-056 (see `EMERALD_VALLEY_LEARNER_SELECTABLE_RESIDENT_PLACE_SLOT_INVENTORY.md`).
+- [ ] Validate every slot against schedules, routes, privacy, access boundaries and simultaneous-presence conflicts.
 
 
 
@@ -1317,6 +1318,7 @@ Do not move the target-language question into onboarding or the opening cinemati
 - [ ] Assign an explicit canonical home/household to every proposed core resident or document an approved shared-household arrangement; do not invent relationships.
 - [ ] Validate home/work/place route feasibility and schedule overlaps.
 - [ ] Define support staffing and service shift coverage without over-assigning core residents.
-- [ ] Complete per-place learner-selectable social/companion slot inventory and conflict tests.
+- [x] Create first-pass per-place learner-selectable social/companion slot inventory for all 56 places.
+- [ ] Validate slot availability, travel, access, privacy and simultaneous-location conflicts.
 
 Current routine patterns are broad day phases, not a validated minute-by-minute timetable.
