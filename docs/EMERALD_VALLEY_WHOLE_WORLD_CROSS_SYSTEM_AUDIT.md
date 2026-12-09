@@ -155,3 +155,18 @@ Emerald Valley is ready to move forward only when:
 10. The product owner explicitly approves the blueprint.
 
 **Final audit conclusion:** Emerald Valley is extensive and substantially specified, but not perfect or complete. This audit is a control document for closing the remaining gaps. It does not authorize implementation or certify real-world safety, legal compliance, accessibility or device performance.
+
+
+## 8. Follow-up reconciliation and inventory scan — 9 December 2026
+
+The cinema addition has now been connected to the canonical place register, object coverage matrix, relative coordinate atlas, route segment register, complete place masterplan, complete world integration masterplan, resident/place assignment obligations, Master Blueprint, Work Register and README. A new [56 Place / 16 Landscape / 23 Route Integration Reconciliation](EMERALD_VALLEY_56_PLACE_16_LANDSCAPE_23_ROUTE_INTEGRATION_RECONCILIATION.md) supersedes the older 55/16/22 crosswalk.
+
+A strict re-fetch scan of all 13 detailed object inventory batch files found:
+- **651 unique semantic object IDs** matching the documented `PLA###-FAMILY-##` pattern.
+- **Zero duplicate IDs** across the 13 files.
+- Previous 55-place inventory coverage plus the new PLA-056 batch gives a 56-place documentation coverage baseline.
+- Batch 13 contributes 27 unique PLA056 IDs.
+
+This scan validates identifier presence and uniqueness only. It does not prove all object records have required metadata, correct access classes, coherent state ownership, valid collision, safe geometry, assets, accessibility or runtime behavior.
+
+**Remaining high-priority blockers:** reconcile route topology and unresolved route issues; extend and validate resident/place obligations; schema-check all 651 object IDs and references; validate all 56 place records and 23 route corridors; review ecology, safety, accessibility, rights and Android performance; and obtain explicit product-owner approval.
