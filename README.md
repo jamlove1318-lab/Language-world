@@ -189,10 +189,10 @@ The product direction also includes a fixed but varied learning progression (cha
 
 - [Emerald Valley — Interactive Objects and Physical Environment Blueprint](docs/EMERALD_VALLEY_INTERACTIVE_OBJECTS_AND_PHYSICAL_ENVIRONMENT_BLUEPRINT.md) — object taxonomy, interaction tiers, collision, environment, asset replacement, scenic seating/camera anchors, accessibility and Android performance.
 - [Emerald Valley — Canonical Place Dossiers, Volume 8](docs/EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_8.md) — Highridge Valley Overlook (PLA-054) and Ocean Crown Overlook (PLA-055), both non-learning scenic destinations.
-- [Emerald Valley — 55 Place / 16 Landscape / 22 Route Integration Reconciliation](docs/EMERALD_VALLEY_55_PLACE_16_LANDSCAPE_22_ROUTE_INTEGRATION_RECONCILIATION.md) — expanded place/landscape/route traceability including both new viewpoints.
+- [Emerald Valley — 55 Place / 16 Landscape / 22 Route Integration Reconciliation](docs/EMERALD_VALLEY_55_PLACE_16_LANDSCAPE_22_ROUTE_INTEGRATION_RECONCILIATION.md) — historical checkpoint, superseded by the current 56/16/23 reconciliation.
 
 
-- [Emerald Valley — Object and Physical Environment Coverage Matrix](docs/EMERALD_VALLEY_OBJECT_AND_PHYSICAL_ENVIRONMENT_COVERAGE_MATRIX.md) — first-pass object families, interaction focus, environmental response and access/safety coverage for all 55 candidate places.
+- [Emerald Valley — Object and Physical Environment Coverage Matrix](docs/EMERALD_VALLEY_OBJECT_AND_PHYSICAL_ENVIRONMENT_COVERAGE_MATRIX.md) — first-pass object families, interaction focus, environmental response and access/safety coverage for all 56 candidate places.
 
 
 - [Emerald Valley — Scenic Seat, Camera, Companion and Viewpoint Anchor Register](docs/EMERALD_VALLEY_SCENIC_SEAT_CAMERA_COMPANION_AND_VIEWPOINT_ANCHOR_REGISTER.md) — stable logical anchors and detailed camera, seating, accessibility-candidate, companion-autonomy, quiet-mode, route/weather and Android behaviour for PLA-054/055; not surveyed or implementation-approved.
@@ -217,3 +217,6 @@ undefinedundefinedundefinedundefinedundefinedundefinedundefinedundefinedundefine
 - [Emerald Valley — Detailed Object Inventory, Batch 13](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_13_CINEMA_AND_PERSONAL_THEATRE.md) — proposed semantic object IDs and interaction/access/privacy contracts for PLA-056.
 
 **Current working planning baseline:** 56 candidate PLA anchors, 16 GEO macro-landscape anchors and 23 proposed RTE corridors. These are design records, not final terrain, engineering, implementation or approval.
+
+
+- [Emerald Valley — 56 Place / 16 Landscape / 23 Route Integration Reconciliation](docs/EMERALD_VALLEY_56_PLACE_16_LANDSCAPE_23_ROUTE_INTEGRATION_RECONCILIATION.md) — current candidate place/landscape/route crosswalk, including PLA-056 cinema and RTE-23.
