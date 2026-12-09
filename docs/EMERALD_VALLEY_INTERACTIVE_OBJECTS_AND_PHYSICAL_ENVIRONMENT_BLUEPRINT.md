@@ -247,4 +247,4 @@ These are provisional routes. Seat anchors, camera framing and companion positio
 
 ## 16. Place-by-place coverage matrix
 
-The [Object and Physical Environment Coverage Matrix](EMERALD_VALLEY_OBJECT_AND_PHYSICAL_ENVIRONMENT_COVERAGE_MATRIX.md) applies this shared contract to all 55 candidate PLA anchors. Use it as the first-pass coverage index, then reconcile each place against its detailed dossier before authoring exact object instances.
+The [Object and Physical Environment Coverage Matrix](EMERALD_VALLEY_OBJECT_AND_PHYSICAL_ENVIRONMENT_COVERAGE_MATRIX.md) applies this shared contract to all 56 candidate PLA anchors. Use it as the first-pass coverage index, then reconcile each place against its detailed dossier before authoring exact object instances.
