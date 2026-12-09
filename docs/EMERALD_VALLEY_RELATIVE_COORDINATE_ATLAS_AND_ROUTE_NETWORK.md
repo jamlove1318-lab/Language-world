@@ -235,3 +235,20 @@ These are provisional relative anchors, not surveyed terrain or final footprints
 The new viewpoints have no lessons, quizzes, language objectives, assessment, rewards, chores or progression requirements. Learners may sit, look, listen and leave. Cassidy or any eligible resident may be invited; invitations are optional and governed by each character's autonomy, schedule and route availability.
 
 **Expanded working atlas:** 55 candidate PLA anchors, 16 GEO macro-landscape anchors and 22 proposed RTE corridors. The original 50/16/17 baseline and the school/hospital/mall additions remain intact.
+
+
+## 12. Supplemental cultural destination and route — PLA-056 / RTE-23
+
+The candidate place portfolio now extends to **56 PLA anchors**. PLA-056 is proposed for the Learning and Culture Quarter at provisional relative anchor **(755,480)**, near the culture/performance cluster but distinct from PLA-029 Theatre. This is a planning point only; test the actual footprint, sightlines, street frontage, pedestrian flows, resident homes, mall adjacency and route topology before retaining it.
+
+| Place ID | Candidate place | X | Y | Neighbourhood / landscape relationship | Access intent |
+|---|---|---:|---:|---|---|
+| PLA-056 | Emerald Valley Cinema and Personal Theatre | 755 | 480 | Learning and Culture Quarter; separate cinema identity near the performance/culture cluster | Public foyer and screening rooms; restricted staff/projection spaces |
+
+| Route ID | Corridor | Candidate waypoint sequence (X,Y) | Character |
+|---|---|---|---|
+| RTE-23 | Culture-quarter public street ↔ PLA-056 Cinema | Existing culture-quarter public network → (755,480) | Public pedestrian route; continuous accessible approach to be tested; no staff/service shortcut |
+
+RTE-23 must connect to the public street network without crossing private interiors, the theatre's backstage, museum restricted archive, creative studio work areas, or mall loading/back-of-house. Route width, grades, crossings, lighting, egress and accessible alternatives remain unvalidated.
+
+**Expanded working atlas:** 56 candidate PLA anchors, 16 GEO macro-landscape anchors and 23 proposed RTE corridors. Coordinates are relative planning anchors, not metres or final terrain.
