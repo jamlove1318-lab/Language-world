@@ -988,3 +988,12 @@ The [Detailed Object Inventory Batch 11 — Local Services, Library and Learner 
 The batch distinguishes bakery craft/takeaway, everyday convenience retail and civic community coordination; defines library collection provenance, optional reading/listening and private learner notes; and specifies owner-controlled plot boundaries, buildable envelopes, preview/confirmation, undo and persistence. It explicitly does not promise that learners own all three plot pockets or that property is needed for curriculum, relationships or services.
 
 **Readiness:** these are design proposals, not implemented places or economy features. Menu/stock/price policies, notice moderation, library collection/rights/retention, plot portfolio/allocation/economy, building catalogue, geometry, accessibility, transforms, collision, licensed assets, Android profiling and owner approval remain open.
+
+
+## 90. Detailed object inventory — Scenic Overlooks
+
+The [Detailed Object Inventory Batch 12 — Scenic Overlooks](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_12_SCENIC_OVERLOOKS.md) expands PLA-054 Highridge Valley Overlook and PLA-055 Ocean Crown Overlook into proposed semantic object IDs, interaction tiers, access boundaries, collision expectations, camera/seating/companion anchors and environment-state contracts.
+
+Both are explicitly leisure-only. PLA-054 frames the valley inward; PLA-055 frames the ocean outward. The batch preserves solo solitude as the default, voluntary schedule-aware companion invitations, no-penalty refusal, valid travel routes and no teleportation. It does not introduce learning, rewards, chores or attendance requirements.
+
+**Readiness:** these are design proposals, not surveyed or certified scenic assets. Terrain/edge safety, RTE-21/RTE-22, viewshed, accessible alternatives, seating transforms, companion offsets, weather/audio, lighting, asset licences, Android profiling and owner approval remain open.
