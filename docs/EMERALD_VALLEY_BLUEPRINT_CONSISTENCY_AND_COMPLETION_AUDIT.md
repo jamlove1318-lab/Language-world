@@ -429,3 +429,6 @@ Four places now have proposed object-level inventories: PLA-023 Garden/Orchard L
 
 
 - [Emerald Valley — Detailed Object Inventory, Batch 07: Coastal Landscapes and Rest Points](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_07_COASTAL_LANDSCAPES_AND_REST_POINTS.md) — proposed semantic object IDs and access/interaction/collision/state contracts for PLA-047–050, with habitat, shoreline, viewpoint, closure and truthful facility safeguards; not implemented or approved.
+
+
+- [Emerald Valley — Detailed Object Inventory, Batch 08: School, Hospital and Mall](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_08_SCHOOL_HOSPITAL_AND_MALL.md) — proposed semantic object IDs and access/interaction/collision/state contracts for PLA-051–053, with safeguarding, patient privacy, ambulance separation, tenant licensing and no-purchase-gate safeguards; not implemented or approved.
