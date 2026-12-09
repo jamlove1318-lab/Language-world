@@ -1020,3 +1020,16 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Assign final transforms/collision, source/licence assets and profile Android performance.
 
 **Specification:** [Detailed Object Inventory Batch 09 — Estuary and Public Beach Access](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_09_ESTUARY_AND_PUBLIC_BEACH_ACCESS.md). Four additional place inventories are drafted, not implemented or validated.
+
+
+## Detailed physical object inventory — Batch 10
+
+- [x] Draft semantic object IDs and contracts for PLA-035 Station Forecourt and PLA-036 Railway Station.
+- [x] Separate outdoor forecourt, public concourse, controlled platform, restricted track/operations and PLA-037 bus interchange.
+- [x] Define authoritative service information, durable journey lifecycle, cancellation/interruption recovery and accessible information safeguards.
+- [ ] Approve transport destinations, fleet, timetable model and any fare/ticketing policy.
+- [ ] Obtain qualified track/platform/boarding/egress engineering and accessibility review.
+- [ ] Reconcile station/interchange routes and supporting staff schedules.
+- [ ] Assign transforms/collision, source/licence assets and profile Android performance.
+
+**Specification:** [Detailed Object Inventory Batch 10 — Rail Station and Forecourt](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_10_RAIL_STATION_AND_FORECOURT.md). Two additional place inventories are drafted, not implemented or validated.
