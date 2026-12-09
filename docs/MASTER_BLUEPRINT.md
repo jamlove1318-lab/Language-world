@@ -934,3 +934,12 @@ The [Detailed Object Inventory Batch 05 — Riverside and Riverwalk](EMERALD_VAL
 The batch keeps the Riverwalk Main Landing as a public rest/arrival place, the Riverwalk Bridge as pedestrian-only route infrastructure, and the Riverside Activity Lawn as flexible active/quiet recreation. It defines water-edge and barrier contracts, closure signage and accessible alternate-route expectations, optional gathering, habitat-sensitive lighting and Android water presentation. No boat boarding, swimming, potable-water point or water-contact activity is assumed.
 
 **Readiness:** these are design proposals, not surveyed or engineered assets. Hydrology/floodplain, structural safety, route grades, accessible bypasses, planting, lighting, maintenance, final transforms, collision, asset licences, Android profiling and owner approval remain open.
+
+
+## 84. Detailed object inventory — Transport and Harbour Operations
+
+The [Detailed Object Inventory Batch 06 — Transport and Harbour Operations](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_06_TRANSPORT_AND_HARBOUR_OPERATIONS.md) expands PLA-037 through PLA-042 into proposed semantic object IDs, interaction tiers, access boundaries, collision expectations, state ownership and acceptance checks.
+
+The batch covers the Bus/Road Interchange, restricted Transport Service Yard, Harbour Public Quay, controlled Passenger Terminal/Ship Boarding, restricted Working Docks/Cargo Zone and Harbour Workshop/Stores. It explicitly separates passenger movement from cargo and staff operations, defines a canonical service/timetable state, and avoids invented destinations, fares, vessel details, cargo manifests or service claims.
+
+**Readiness:** these are design proposals, not staffed or implemented transport services. Vehicle/fleet and schedule decisions, ship destinations, operational scopes, road/maritime/boarding safety, tidal/egress/environmental review, route geometry, resident shifts, assets/licences, collision and Android profiling remain open.
