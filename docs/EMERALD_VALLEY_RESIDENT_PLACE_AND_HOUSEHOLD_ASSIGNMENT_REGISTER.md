@@ -205,7 +205,7 @@ Use the Route Segment and Access-Class Register as the movement permission autho
 - Cassidy and learner-owned plots remain outside the general resident-assignment system.
 - Essential learning and public services do not depend on optional property, social slots or resident availability.
 
-**Current conclusion:** all 53 candidate place anchors (the original 50 plus PLA-051–053) now have a first-pass resident/household assignment obligation. Zero named resident or household assignments are approved by this register. This is deliberate: the cast must be designed as a believable community rather than generated to fill a staffing spreadsheet.
+**Historical conclusion at this checkpoint:** all 53 candidate place anchors (the original 50 plus PLA-051–053) had a first-pass resident/household assignment obligation. This was extended to 56 candidate anchors in section 12. Zero named resident or household assignments are approved by this register. This is deliberate: the cast must be designed as a believable community rather than generated to fill a staffing spreadsheet.
 
 ## 13. Related documents
 
@@ -236,7 +236,7 @@ New route dependencies:
 - RTE-19: hospital public access and dedicated ambulance/service access.
 - RTE-20: mall public pedestrian/transit frontage and separate loading/service access.
 
-The assignment register now covers **53 candidate place anchors** (the original 50 plus three additions). The supporting-role portfolio, resident count, exact staffing, operating hours, service scope and schedules remain open. This is an assignment obligation, not a staffing roster or approval.
+At this historical checkpoint, the assignment register covered **53 candidate place anchors** (the original 50 plus three additions). Section 12 adds the later PLA-054–056 obligations. The supporting-role portfolio, resident count, exact staffing, operating hours, service scope and schedules remain open. This is an assignment obligation, not a staffing roster or approval.
 
 
 
