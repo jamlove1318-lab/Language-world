@@ -157,7 +157,8 @@ Segment labels below are stable proposed IDs derived from the existing RTE corri
 |---|---|---|---|
 | RTE-11-S1 | (500,500) → (500,600) | PUB-WALK / PUB-ROLL candidate | Main public route south from village centre. |
 | RTE-11-S2 | (500,600) → (500,690) | PUB-WALK with PUB-VEH crossings as needed | Mixed transport approach; pedestrian continuity and crossing priority must be explicit. |
-| RTE-11-S3 | (500,690) → (490,745) | PUB-WALK / PASSENGER approach | Station forecourt approach; keep vehicle drop-off and pedestrian arrival distinct. |\n| RTE-11-S4 | (490,745) → (590,755) | PUB-WALK / PUB-ROLL candidate | Public pedestrian connector from PLA-035 Station Forecourt to PLA-037 Bus/Road Interchange; any road crossing/vehicle movement is separately controlled and must be mapped. |
+| RTE-11-S3 | (500,690) → (490,745) | PUB-WALK / PASSENGER approach | Station forecourt approach; keep vehicle drop-off and pedestrian arrival distinct. |
+| RTE-11-S4 | (490,745) → (590,755) | PUB-WALK / PUB-ROLL candidate | Public pedestrian connector from PLA-035 Station Forecourt to PLA-037 Bus/Road Interchange; any road crossing/vehicle movement is separately controlled and must be mapped. |
 
 **Required checks:** Treat RTE-11 as a public pedestrian/passenger approach by default. No general vehicle permission is implied; any bus, taxi, drop-off or service lane must be separately mapped, access-classified and crossed safely. The new S4 closes the conceptual connection to PLA-037, but junction geometry and crossing priority remain unvalidated.
 
@@ -290,7 +291,7 @@ These are not reasons to abandon the current layout. They are explicit design qu
 ## 9. Acceptance criteria for the next route gate
 
 The route/access layer can advance to geometry review when:
-- All 17 RTE corridors have stable segment identities and proposed access classes.
+- All 23 RTE corridors have stable segment identities and proposed access classes.
 - Every public-to-private or public-to-restricted transition is explicit.
 - Passenger and cargo routes are separated.
 - Cassidy's enclave and learner plots remain protected.
