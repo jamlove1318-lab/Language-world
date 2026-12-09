@@ -377,14 +377,14 @@ The required design direction is horizontal/landscape-oriented mobile locations 
 The valley overview is a two-axis panning map. Individual locations use a separate horizontal/landscape-oriented mobile scene presentation with horizontal movement where needed. The spatial proposal includes recognizable route nodes, district landmarks, map orientation, accessible navigation alternatives, a central social hub, residential lanes, public facilities, river/nature corridors, station and harbour. Device orientation remains open for real-device testing. See [Emerald Valley — Spatial World Layout Plan](EMERALD_VALLEY_WORLD_LAYOUT.md).
 
 
-## 20. Whole-village navigation and wayfinding
+## 21. Whole-village navigation and wayfinding
 
 The two-axis map represents a complete village rather than a compact destination hub. Navigation includes multiple residential streets, mixed-use areas, everyday paths, public spaces, village edges and countryside transitions, not just shortcuts between named buildings. Wayfinding should preserve orientation across neighbourhoods and make ordinary routes discoverable. Use a deliberate mix of explorable interiors and meaningful exterior spaces; communicate which doors can be entered. The entire settlement should be coherent at baseline while interaction depth may vary by location. See [Emerald Valley — Spatial World Layout Plan](EMERALD_VALLEY_WORLD_LAYOUT.md), section 15.
 
 
 
 
-## 21. Cinema and personal-video user journey
+## 22. Cinema and personal-video user journey
 
 The learner may enter PLA-056, browse the authored programme or choose a private personal-theatre room. The local-video flow starts only after an explicit learner action and opens the Android system picker. The learner chooses a single video, sees a clear preview/confirmation state, and starts playback intentionally. No autoplay with sound, gallery scanning, public display or upload occurs.
 
