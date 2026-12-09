@@ -1007,3 +1007,16 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Survey footprints, accessibility/egress, assign transforms/collision, source licensed assets and profile Android.
 
 **Specification:** [Detailed Object Inventory Batch 08 — School, Hospital and Mall](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_08_SCHOOL_HOSPITAL_AND_MALL.md). Three additional place inventories are drafted, not implemented or validated.
+
+
+## Detailed physical object inventory — Batch 09
+
+- [x] Draft semantic object IDs and contracts for PLA-043 Estuary Public Viewpoint, PLA-044 Coastal Approach Trailhead, PLA-045 Beach Arrival/Orientation and PLA-046 Main Public Beach.
+- [x] Preserve the river-to-estuary-to-sea relationship and distinguish trailhead, beach arrival and beach itself.
+- [x] Define water-edge/habitat boundaries, route-state/closure authority, accessible alternatives and truthful safety/facility claims.
+- [x] Exclude swimming/water-entry and unverified lifeguard, water-quality, emergency and amenity claims pending separate approval.
+- [ ] Validate hydrology, tidal/shoreline ecology, erosion, access grades and coastal safety.
+- [ ] Decide any water-entry policy with qualified review; confirm actual services/maintenance.
+- [ ] Assign final transforms/collision, source/licence assets and profile Android performance.
+
+**Specification:** [Detailed Object Inventory Batch 09 — Estuary and Public Beach Access](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_09_ESTUARY_AND_PUBLIC_BEACH_ACCESS.md). Four additional place inventories are drafted, not implemented or validated.
