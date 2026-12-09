@@ -5,6 +5,9 @@
 **Authority:** Canonical Place Register; Relative Coordinate Atlas and Route Network; Complete World Integration and Spatial Masterplan; Natural World and Ecology; Residential and Housing Masterplan; Services, Occupations and Daily Activity Matrix; Living Calendar and Place Operations; Resident Roster and Household Masterplan; Place Activity and Interaction; Learning Design; UX and Accessibility.  
 **Boundary:** Documentation only. No implementation, engine selection, final footprint, final resident assignment, species selection, exact calendar, economy values, venue capacity, safety certification or asset production is authorized.
 
+
+> **Spatial-dimension authority (9 Dec 2026):** Metric placement, site envelopes, building footprints/heights, landscape extents/elevations, water dimensions and route widths/lengths are governed by the [Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md). This file remains authoritative for its own domain (place behavior, geography narrative, household logic or dossier interactions), but older statements that exact physical dimensions/scale are still wholly open are superseded by that specification. Dimensions are authored design values, not a real-world survey or tested runtime geometry.
+
 ---
 
 ## 1. Portfolio logic
