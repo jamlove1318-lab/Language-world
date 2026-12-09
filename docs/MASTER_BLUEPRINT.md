@@ -889,3 +889,12 @@ The [Scenic Seat, Camera, Companion and Viewpoint Anchor Register](EMERALD_VALLE
 Companion invitations use an explicit voluntary lifecycle: available, invited, accepted, travelling, present, declined, unavailable, departing or interrupted. Cassidy and residents retain autonomy; declines carry no penalty, repeated prompts, guilt or relationship loss. Companions travel through valid routes and do not teleport. Solitude remains the complete default experience.
 
 These are logical design anchors, not final transforms. Terrain survey, route grades, edge protection, accessibility review, final camera/seat geometry, audio/assets, weather/night policy, Android profiling and owner approval remain open. The two viewpoints remain non-learning leisure spaces.
+
+
+## 79. Detailed object inventory — village core and Brookside
+
+The [Detailed Object Inventory Batch 01 — Village Core and Brookside](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_01_VILLAGE_CORE_AND_BROOKSIDE.md) expands seven places (PLA-001, PLA-002, PLA-003, PLA-007, PLA-008, PLA-009 and PLA-010) from broad object-family coverage into proposed semantic object IDs, interaction tiers, access boundaries, collision expectations, state ownership and acceptance checks.
+
+The batch explicitly distinguishes public/customer and staff zones, shared courtyard and private home thresholds, bridge and non-walkable stream edges, and public green circulation. It also defines shared contracts for doors, seating, signs, water, events, persistence and privacy. The coverage matrix links to this detailed batch.
+
+This is authored design data, not proof of final object count, asset availability, physical placement, collision correctness, accessibility or Android performance. Exact transforms, dimensions, route clearance, asset provenance, state integration and product-owner approval remain open.
