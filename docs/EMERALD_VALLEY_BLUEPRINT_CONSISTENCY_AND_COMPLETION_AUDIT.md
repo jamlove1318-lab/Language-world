@@ -399,3 +399,12 @@ Seven places now have proposed object-level inventories: PLA-001 Village Green, 
 **Cross-domain safeguards:** public/customer vs staff access, private home thresholds, water-edge/bridge boundaries, accessible circulation, optional seating and non-compulsory leisure are explicit. No object may invent operational data or silently count as language mastery.
 
 **Readiness:** this is a seven-place semantic inventory proposal. Exact transforms, dimensions, collision proxies, accessible route geometry, asset licensing, animation/audio, backend state ownership, Android profiling and owner approval are not complete. Continue with remaining places; do not describe the 55-place physical environment as implemented.
+
+
+## 35. Detailed object inventory — Batch 02
+
+Nine place anchors, PLA-011–019, now have proposed object-level inventories. The register specifies semantic IDs, object families, interaction tiers, access/collision expectations, state contracts and place-specific acceptance checks.
+
+**Important boundaries:** stream and bank are not walkable; trail closure state must agree with route authority; Lower Woodland Lookout remains distinct from PLA-054/055; ordinary homes and Cassidy's home/garden retain private/invited access; learner plots remain outside this batch.
+
+**Readiness:** nine additional place inventories are documented, not implemented. Final transforms, dimensions, route/terrain surveys, edge protection, accessible alternatives, asset provenance, audio/animation, state ownership, Android profiling and owner approval remain open. Do not claim physical environment completion from these proposals.
