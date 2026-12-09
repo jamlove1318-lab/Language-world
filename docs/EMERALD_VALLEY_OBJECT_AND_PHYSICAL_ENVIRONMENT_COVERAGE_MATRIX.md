@@ -204,3 +204,8 @@ The [Detailed Object Inventory Batch 12 — Scenic Overlooks](EMERALD_VALLEY_DET
 All 12 detailed object inventory batch files were re-fetched from the repository and scanned for place-prefixed semantic object IDs. The scan found object-ID coverage for **55 of 55 candidate PLA anchors (PLA-001–PLA-055)** and no missing place IDs. This verifies that every candidate place has at least one detailed inventory object identifier in the batch set; it does not verify final object count, physical transforms, geometry, collision correctness, accessibility, asset licences, performance or implementation.
 
 **Next:** review cross-batch naming/state consistency, reconcile objects with final place/route/resident/operations authority, then proceed to transforms, asset provenance and validation.
+
+
+## 17. Semantic object ID uniqueness scan
+
+A second repository re-fetch and scan of all 12 inventory batches found **624 unique semantic object IDs** and **zero duplicate IDs** under the documented PLA###-FAMILY-## pattern. Together with the 55/55 parent-place coverage scan, this confirms unique identifier presence in the current inventory documents. It does not validate object semantics, final counts, transforms or implementation.
