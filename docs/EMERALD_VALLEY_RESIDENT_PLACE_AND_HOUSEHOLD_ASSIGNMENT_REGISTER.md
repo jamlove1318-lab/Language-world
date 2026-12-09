@@ -50,7 +50,7 @@ The learner-selected slot is an overlay on an existing resident identity. It can
 
 These states describe the authoring task, not a judgment that a place is empty in the final world.
 
-## 4. The 50-place assignment-readiness matrix
+## 4. Initial 50-place assignment-readiness matrix (PLA-001–050)
 
 | Place ID | Canonical place | Candidate relationship obligations | Current assignment state | Main unresolved check |
 |---|---|---|---|---|
@@ -146,16 +146,19 @@ Every approved recurring resident assignment must include:
 
 A schedule is a set of plausible routine windows, not a minute-by-minute surveillance record. Off-screen simulation should use bounded state transitions.
 
-## 8. Learner-selected social-presence slots
+## 8. Learner-selected core resident place assignments and social-presence slots
 
-The placement system must remain separate from job/household authoring:
-- Only core residents are candidates by default, as defined by the Character Design and Personality Bible.
-- Each place exposes a slot only when its access class, authored purpose and resident compatibility allow it.
-- A resident may be shown as unavailable due to work, rest, story, travel or privacy; the interface must not guilt the learner.
-- A slot never overrides fixed work, specialist access, household duties, story continuity or another committed presence.
-- A resident's selection does not promise that they will be physically present at all times.
-- The exact number of simultaneous slots remains open until the place portfolio and cast are reconciled.
-- Resetting a slot restores authored scheduling; it does not alter the resident's relationships or identity.
+The learner should be able to choose which eligible core resident is associated with each explicitly supported, learner-selectable place slot, and change that choice later. This is broader than inviting a companion to follow the learner: a resident may be selected to visit, spend time or appear socially at a supported place. The Character Design and Personality Bible owns the detailed slot taxonomy and compatibility contract.
+
+The placement system must remain separate from permanent job, home and canon authoring:
+- Only core residents are candidates by default; Cassidy remains fixed and outside the freely assignable pool.
+- Each place exposes only explicitly marked learner-selectable slots. Slot types may include general social presence, optional companion, regular visitor or activity partner; specialist, operational, story-critical and curriculum-critical roles remain protected.
+- **Default freedom rule:** a general social-presence or optional-companion slot should accept any core resident unless a specific authored conflict makes the pairing impossible. Do not impose specialist-job compatibility on a purely social slot.
+- A selected resident does not inherit the place's previous occupant's job, skills, memories, relationships or authority. Their canonical occupation, home, personality, relationships and history remain unchanged.
+- A resident may be unavailable due to work, rest, story, travel, privacy or another commitment; the interface must not guilt the learner.
+- Selection respects feasible travel, place access, privacy, safety, schedule and simultaneous-location conflicts. It never teleports a character through restricted areas or overrides protected commitments.
+- The exact number and types of selectable slots remain open until the place portfolio and cast are reconciled.
+- Choices are reversible; resetting a slot restores its authored default without changing the resident's identity or relationships.
 
 ## 9. Route and access dependencies
 
