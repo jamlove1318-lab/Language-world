@@ -237,3 +237,23 @@ New route dependencies:
 - RTE-20: mall public pedestrian/transit frontage and separate loading/service access.
 
 The assignment register now covers **53 candidate place anchors** (the original 50 plus three additions). The supporting-role portfolio, resident count, exact staffing, operating hours, service scope and schedules remain open. This is an assignment obligation, not a staffing roster or approval.
+
+
+
+
+## 12. Supplemental assignment obligation — PLA-051–056
+
+The working place portfolio now includes PLA-051 Community School, PLA-052 General Hospital, PLA-053 Mall, PLA-054 Highridge Valley Overlook, PLA-055 Ocean Crown Overlook and PLA-056 Cinema and Personal Theatre. The earlier 53-place coverage statement is a historical checkpoint and is superseded by this six-place supplemental obligation.
+
+| Place | Assignment obligation | Staffing / autonomy boundary |
+|---|---|---|
+| PLA-051 Community School | School operations, safeguarding and public-event coverage | Qualified school roles require review; no student identities or named teacher canon assumed |
+| PLA-052 General Hospital | Public reception/wayfinding and clinical/service coverage | Clinical roles require expert review; no simulated patient records or invented care |
+| PLA-053 Mall | Management, tenant/service and public-area coverage | Tenant roles are not automatically core residents; loading/security remains restricted |
+| PLA-054 Highridge Valley Overlook | No permanent named attendant required | Ambient visitors optional; companions only by voluntary invitation |
+| PLA-055 Ocean Crown Overlook | No permanent named attendant required | Quiet solitude is baseline; no crowd or scheduled companion requirement |
+| PLA-056 Cinema and Personal Theatre | Venue operation/programme coverage only if authored screening service is active | No permanent core resident assignment required; personal playback is private and must not be observed or remembered by residents |
+
+Do not create extra named residents merely to fill every service shift. Supporting staff may remain background/non-core roles until cast and release scope are approved. PLA-054/055 remain leisure-only. PLA-056 personal media remains private local session data, outside resident knowledge and memory.
+
+**Current assignment coverage target:** 56 candidate PLA anchors, each with an explicit assignment obligation or justified no-named-resident state. This is not an approved staffing roster.
