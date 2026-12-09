@@ -229,3 +229,8 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Object Production Metadata Schema and Audit](docs/EMERALD_VALLEY_OBJECT_PRODUCTION_METADATA_SCHEMA_AND_AUDIT.md) — canonical object record fields, validation rules, promotion gates and the gap between 651 semantic proposals and production-ready records.
+
+
+
+
+- [Emerald Valley — Owner Requirement Traceability](docs/EMERALD_VALLEY_OWNER_REQUIREMENT_TRACEABILITY.md) — maps the established experience and world requirements to design evidence, status, open decisions and validation tasks.
