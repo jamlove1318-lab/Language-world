@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Emerald Valley — playable world preview</title>
+<style>
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#b9d5d5;font-family:system-ui,sans-serif}
+#view{display:block;width:100%;height:100%;touch-action:none}
+#hud{position:fixed;left:14px;top:12px;color:#fff;text-shadow:0 2px 8px #263c36;font-size:13px;pointer-events:none}
+#title{font-size:19px;font-weight:800;letter-spacing:.12em}
+#hint{margin-top:5px;opacity:.92}
+#pill{position:fixed;right:12px;top:12px;padding:8px 12px;border-radius:30px;background:#183d35bb;color:#fff;font-size:12px}
+#pad{position:fixed;bottom:18px;left:18px;display:grid;grid-template-columns:52px 52px 52px;grid-template-rows:52px 52px;gap:6px}
+#pad button{border:1px solid #ffffff88;background:#183d35aa;color:white;border-radius:14px;font-size:20px;touch-action:none}
+#pad .up{grid-column:2;grid-row:1}#pad .left{grid-column:1;grid-row:2}#pad .down{grid-column:2;grid-row:2}#pad .right{grid-column:3;grid-row:2}
+#look{position:fixed;right:18px;bottom:24px;color:#fff;background:#183d35aa;border-radius:18px;padding:12px 14px;font-size:12px;pointer-events:none}
+#loading{position:fixed;inset:0;display:grid;place-items:center;background:linear-gradient(#b7d8d6,#e4d8b6);color:#24483d;font-weight:700;z-index:4}
+</style>
+</head>
+<body>
+<div id="loading">Preparing Emerald Valley…</div><canvas id="view"></canvas>
+<div id="hud"><div id="title">EMERALD VALLEY</div><div>Coastal village · free exploration preview</div><div id="hint">Drag to look · WASD / arrow keys to move</div></div>
+<div id="pill">PROTOTYPE · 3D WEB PREVIEW</div>
+<div id="pad"><button class="up" data-key="w">▲</button><button class="left" data-key="a">◀</button><button class="down" data-key="s">▼</button><button class="right" data-key="d">▶</button></div>
+<div id="look">Drag anywhere to look around</div>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+const canvas=document.querySelector('#view'),scene=new THREE.Scene();scene.background=new THREE.Color(0xb9d5d5);scene.fog=new THREE.Fog(0xb9d5d5,420,1500);
+const camera=new THREE.PerspectiveCamera(62,innerWidth/innerHeight,.1,2400);camera.position.set(30,95,230);camera.lookAt(0,0,0);
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.6));renderer.setSize(innerWidth,innerHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.12;
+scene.add(new THREE.HemisphereLight(0xe5f5ed,0x63724f,2.0));const sun=new THREE.DirectionalLight(0xffe4b5,3.0);sun.position.set(-180,280,130);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);scene.add(sun);
+const mat=(c,r=.9)=>new THREE.MeshStandardMaterial({color:c,roughness:r});
+const grass=mat(0x64875a),meadow=mat(0x829b67),sand=mat(0xd9c69a),water=mat(0x347e91,.28),stone=mat(0xb9ad91),road=mat(0xb9a982),plaster=[mat(0xe6d7b8),mat(0xd9c6a4),mat(0xcdbb9c)],roof=[mat(0x765449),mat(0x9a6650),mat(0x59665a)],wood=mat(0x694a35),glass=mat(0x8bb8b5,.25),leaf=[mat(0x47744a),mat(0x5e8850),mat(0x78965a)];
+function box(name,x,y,z,w,h,d,m,cast=true){const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);o.name=name;o.position.set(x,y,z);o.castShadow=cast;o.receiveShadow=true;scene.add(o);return o}
+function ground(x,z,w,d,m){return box('ground',x,-2,z,w,4,d,m,false)}
+ground(0,0,2000,2000,grass);
+// Sculpted, layered distant highlands.
+for(let i=0;i<15;i++){let x=-850+i*120,z=-820-(i%3)*70,h=130+(i%5)*35;let m=new THREE.Mesh(new THREE.ConeGeometry(100+(i%4)*24,h,7),mat([0x526f55,0x66815d,0x82936c][i%3]));m.position.set(x,h/2-8,z);m.scale.z=1.5;m.castShadow=true;scene.add(m)}
+// coast and water
+const sea=box('open sea',450,-4,920,1450,3,700,water,false);const bay=box('sheltered bay',420,-1,650,640,2,250,mat(0x4a98a1,.25),false);ground(420,535,650,95,sand);
+box('estuary',-300,-1,520,210,2,110,water,false);box('harbour basin',-420,-1,620,230,2,150,water,false);
+// winding river as connected broad segments
+const riverPts=[[-220,-760],[-310,-520],[-400,-260],[-340,-40],[-190,130],[40,280],[230,410],[180,540],[-80,610],[-300,600]];
+for(let i=0;i<riverPts.length-1;i++){let a=riverPts[i],b=riverPts[i+1],dx=b[0]-a[0],dz=b[1]-a[1],len=Math.hypot(dx,dz),o=box('river', (a[0]+b[0])/2,-.3,(a[1]+b[1])/2,22,1,len+8,water,false);o.rotation.y=Math.atan2(dx,dz)}
+// village square + streets
+ground(0,0,330,290,road);box('square paving',0,.1,0,110,.4,92,stone,false);
+for(const [x,z,w,d] of [[-110,-5,220,8],[105,-55,190,7],[0,165,8,250],[-90,90,170,7],[210,20,170,7],[300,340,8,250]])box('village lane',x,.15,z,w,.35,d,road,false);
+function tree(x,z,s=1){box('tree trunk',x,4*s,z,2*s,8*s,2*s,wood);for(let k=0;k<3;k++){let o=new THREE.Mesh(new THREE.IcosahedronGeometry((7-k)*s,1),leaf[(Math.random()*leaf.length)|0]);o.position.set(x+(Math.random()-.5)*3*s,9*s+k*3.5*s,z+(Math.random()-.5)*3*s);o.castShadow=true;scene.add(o)}}
+function house(name,x,z,w=22,d=18,h=14,idx=0){const wall=plaster[idx%3],rm=roof[idx%3];box(name+' walls',x,h/2,z,w,h,d,wall);let r=box(name+' roof',x,h+3,z,w+5,6,d+5,rm);r.rotation.z=.04;box('front door',x,3,z+d/2+.15,3,6,.5,wood);for(let side of [-1,1])box('window',x+side*w*.28, h*.52,z+d/2+.22,4,3,.35,glass);box('chimney',x+w*.25,h+7,z-d*.2,2.5,7,2.5,wood)}
+// central buildings with varied roof heights and footprints
+house('Cafe',-95,-60,30,24,15,0);house('Market hall',125,-80,38,26,19,1);house('Bakery',-160,85,20,18,11,1);house('General shop',115,95,22,19,12,0);house('Community hall',245,15,30,22,14,2);
+for(const p of [[-270,-160,18,16,11],[ -220,190,18,20,13],[20,-210,20,17,12],[210,-210,20,18,13],[330,-120,22,18,14],[340,170,22,20,13],[-320,180,18,18,12],[-50,270,20,18,12],[140,280,22,18,14],[420,40,24,20,14],[480,210,22,19,13]])house('village home',...p,((p[0]+p[1]+500)%3+3)%3);
+// roofs, porches, courtyards; small clustered homes extend into green lanes.
+for(let i=0;i<65;i++){let a=i*2.399,rad=250+(i%7)*42,x=Math.cos(a)*rad,z=Math.sin(a)*rad;if(z>410||z< -450)continue;house('cottage',x,z,13+(i%3)*3,12+(i%4)*2,8+(i%5),i%3)}
+// trees, orchards and coastal planting
+for(let i=0;i<180;i++){let x=(Math.sin(i*91.7)*.5+.5)*1500-750,z=(Math.cos(i*47.3)*.5+.5)*1400-700;if(Math.abs(x)<240&&Math.abs(z)<250)continue;if(z>470&&z<760&&x>-600&&x<600)continue;tree(x,z,.65+(i%4)*.18)}
+// harbour piers and passenger terminal
+box('public quay',-260,2,580,110,4,16,wood);box('passenger terminal',-370,8,650,44,16,28,plaster[0]);box('terminal roof',-370,17,650,50,3,33,roof[1]);box('cargo dock',-520,2,660,80,4,14,wood);box('boat hull',-405,3,610,40,6,12,mat(0x293e43));box('boat cabin',-410,8,610,13,6,9,plaster[0]);box('mast',-390,18,610,1,22,1,wood);
+// bridge
+let bridge=box('brookside bridge',-370,3,-220,44,4,12,wood);bridge.rotation.y=.35;
+// beach dunes and palms
+for(let i=0;i<20;i++){let x=120+i*28;tree(x,470+(i%3)*18,.75)}
+// fountain and noticeboard
+const fountain=new THREE.Mesh(new THREE.CylinderGeometry(8,9,2,24),stone);fountain.position.set(0,2,0);scene.add(fountain);const fwater=new THREE.Mesh(new THREE.CylinderGeometry(6,6,.25,24),mat(0x72b8b9,.25));fwater.position.set(0,3.2,0);scene.add(fwater);
+box('noticeboard',-48,7,-42,8,10,1,wood);
+// mountain/forest horizon framing
+for(let i=0;i<45;i++){let x=-1000+i*45,z=-980-(i%5)*30;tree(x,z,1.5+(i%3)*.2)}
+// free camera controls
+let keys={},drag=false,last={x:0,y:0},yaw=0,pitch=-.34,speed=55;
+addEventListener('keydown',e=>keys[e.key.toLowerCase()]=true);addEventListener('keyup',e=>keys[e.key.toLowerCase()]=false);
+canvas.addEventListener('pointerdown',e=>{drag=true;last={x:e.clientX,y:e.clientY};canvas.setPointerCapture(e.pointerId)});
+canvas.addEventListener('pointerup',()=>drag=false);canvas.addEventListener('pointermove',e=>{if(!drag)return;yaw-=(e.clientX-last.x)*.004;pitch=Math.max(-1.25,Math.min(-.08,pitch-(e.clientY-last.y)*.003));last={x:e.clientX,y:e.clientY}});
+for(const b of document.querySelectorAll('#pad button')){const k=b.dataset.key;b.addEventListener('pointerdown',e=>{e.preventDefault();keys[k]=true});for(const ev of ['pointerup','pointerleave','pointercancel'])b.addEventListener(ev,()=>keys[k]=false)}
+function animate(){requestAnimationFrame(animate);let forward=new THREE.Vector3(-Math.sin(yaw),0,-Math.cos(yaw)),right=new THREE.Vector3(Math.cos(yaw),0,-Math.sin(yaw));let move=new THREE.Vector3();if(keys.w||keys.arrowup)move.add(forward);if(keys.s||keys.arrowdown)move.sub(forward);if(keys.d||keys.arrowright)move.add(right);if(keys.a||keys.arrowleft)move.sub(right);if(keys.q)camera.position.y-=speed/60;if(keys.e)camera.position.y+=speed/60;if(move.lengthSq())camera.position.addScaledVector(move.normalize(),speed/60);camera.rotation.order='YXZ';camera.rotation.set(pitch,yaw,0);renderer.render(scene,camera)}
+animate();document.querySelector('#loading').style.display='none';addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
+</script></body></html>
