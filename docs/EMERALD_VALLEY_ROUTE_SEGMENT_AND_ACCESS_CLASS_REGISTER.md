@@ -323,7 +323,7 @@ Three new place anchors require three additional route corridors. These are conc
 
 | Route | Segment proposal | From → to | Proposed access class | Key controls |
 |---|---|---|---|---|
-| RTE-18 | RTE-18-S01 | Village heart / public street → PLA-051 school forecourt | Public pedestrian; controlled school threshold | Step-free approach, safe crossing, supervised arrival and pickup/drop-off separation |
+| RTE-18 | RTE-18-S01 | Village heart (500,500) → civic transition node (555,445) | Public pedestrian; candidate accessible | Keep a clear through-route, safe crossing and readable school direction; no student/staff access implied. |\n| RTE-18 | RTE-18-S02 | Civic transition node (555,445) → PLA-051 school forecourt (610,355) | Public pedestrian up to controlled school threshold | Step-free approach, safe crossing, supervised arrival; any pickup/drop-off lane is separately mapped and must not cross the pedestrian clear route. |
 | RTE-19 | RTE-19-S01 | Village heart / station-road network → PLA-052 hospital public entrance | Public pedestrian / candidate accessible | Clear wayfinding, drop-off, accessible approach and emergency egress |
 | RTE-19 | RTE-19-S02 | Approved vehicle network → PLA-052 ambulance entrance | Emergency/service vehicle; controlled | Dedicated turning/clearance envelope; no public pedestrian conflict; never used as a shortcut |
 | RTE-20 | RTE-20-S01 | Village heart / public street → PLA-053 mall entrance | Public pedestrian / candidate accessible | Capacity, crossings, accessible circulation and public transport connection |
@@ -346,8 +346,8 @@ Two additional public scenic routes serve the new relaxation destinations. Both 
 
 | Route | Segment proposal | From → to | Proposed access class | Key controls |
 |---|---|---|---|---|
-| RTE-21 | RTE-21-S01 | Highland Edge trail network → PLA-054 Highridge Valley Overlook | Public managed trail; grade/difficulty labelled | Safe edge/setback, weather closure, clear return route, rest points and lower/accessible alternative if feasible |
-| RTE-22 | RTE-22-S01 | Coastal approach/headland trail network → PLA-055 Ocean Crown Overlook | Public managed coastal trail; controlled lookout | Wind/weather exposure, edge protection, habitat limits, safe return and no harbour cargo access |
+| RTE-21 | RTE-21-S01 | PLA-013 Highland Edge Trailhead (390,245) → upper trail transition (430,190) | Public managed trail; grade/difficulty labelled | Trail difficulty, drainage, habitat boundary, safe passing/rest locations and weather closure. |\n| RTE-21 | RTE-21-S02 | Upper trail transition (430,190) → PLA-054 Highridge Valley Overlook (500,105) | Public managed trail; controlled viewpoint arrival | Safe edge/setback, clear return route, rest points and lower/accessible alternative if feasible. |
+| RTE-22 | RTE-22-S01 | PLA-044 Coastal Approach Trailhead (690,785) → coastal upland transition (790,760) | Public managed coastal trail; controlled | Wind/weather exposure, habitat boundary, safe passing and no harbour cargo access. |\n| RTE-22 | RTE-22-S02 | Coastal upland transition (790,760) → PLA-055 Ocean Crown Overlook (900,735) | Public managed coastal trail; controlled lookout | Edge protection, safe return, weather closure and no unsafe headland shortcut. |
 
 ### 12.1 Scenic route rules
 - Neither route may be represented as universally accessible until slope, surface, turning space, rest intervals and destination access are validated.
@@ -364,7 +364,7 @@ Two additional public scenic routes serve the new relaxation destinations. Both 
 
 | Route | Segment proposal | From → to | Proposed access class | Key controls |
 |---|---|---|---|---|
-| RTE-23 | RTE-23-S01 | Learning and Culture Quarter public street network → PLA-056 Cinema and Personal Theatre | Public pedestrian; candidate accessible route | Clear public approach, measured width/grade/turning space, lighting and safe return; no backstage, archive, studio workroom, mall loading or staff-only shortcut |
+| RTE-23 | RTE-23-S01 | RTE-07 culture-quarter public street / PLA-027 Library approach (715,430) → culture-quarter junction (735,455) | Public pedestrian; candidate accessible | Maintain continuity from the public cultural street; no library back-of-house or staff-only crossing. |\n| RTE-23 | RTE-23-S02 | Culture-quarter junction (735,455) → PLA-056 Cinema and Personal Theatre (755,480) | Public pedestrian; candidate accessible route | Clear public foyer approach, measured width/grade/turning space, lighting and safe return; no backstage, archive, studio workroom, mall loading or staff-only shortcut. |
 
 ### 13.1 Cinema access and egress rules
 - The route serves the public foyer, not the projection booth, staff room, storage or service entrance.
@@ -372,4 +372,4 @@ Two additional public scenic routes serve the new relaxation destinations. Both 
 - Cinema darkness and house-light states must never conceal route edges, aisle clearance or exit signs.
 - No route or access state implies fire/egress certification; specialist review and measured design are mandatory.
 
-**Current route proposal:** 23 corridors (RTE-01–17 base network + RTE-18–20 civic additions + RTE-21–22 scenic routes + RTE-23 cinema). RTE-13, RTE-14 and RTE-16 naming/topology have been clarified; remaining route validation issues are listed in Section 8.
+**Current route proposal:** 23 corridors (RTE-01–17 base network + RTE-18–20 civic additions + RTE-21–22 scenic routes + RTE-23 cinema). Supplemental RTE-18, RTE-21, RTE-22 and RTE-23 now have two conceptual segment rows each; all remain unvalidated. RTE-13, RTE-14 and RTE-16 naming/topology have been clarified; remaining route validation issues are listed in Section 8.
