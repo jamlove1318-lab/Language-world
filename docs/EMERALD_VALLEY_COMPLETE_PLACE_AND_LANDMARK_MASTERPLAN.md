@@ -604,3 +604,15 @@ These are not buildings-first attractions. Their identity comes from landform, v
 The learner may simply sit, enjoy the view, listen to wind/water ambience and leave. No lesson, quiz, language objective, assessment, reward, chore or progression requirement belongs here. Learners can invite Cassidy or any eligible resident, but each character retains the right to decline or be unavailable without penalty.
 
 Detailed requirements are in [Canonical Place Dossiers, Volume 8](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_8.md), [Interactive Objects and Physical Environment Blueprint](EMERALD_VALLEY_INTERACTIVE_OBJECTS_AND_PHYSICAL_ENVIRONMENT_BLUEPRINT.md) and the [55/16/22 integration crosswalk](EMERALD_VALLEY_55_PLACE_16_LANDSCAPE_22_ROUTE_INTEGRATION_RECONCILIATION.md).
+
+
+
+## 24. Cinema and Personal Theatre — PLA-056
+
+A dedicated cinema is proposed in the Learning and Culture Quarter at provisional relative anchor (755,480), served by candidate route RTE-23. It is separate from PLA-029 Theatre (live performance), PLA-028 Museum/Archive, PLA-030 Creative Studio and PLA-053 Mall.
+
+The candidate venue includes a public foyer, authored programme display, optional concessions, screening rooms, accessible seating, quiet waiting, controlled projection/staff spaces and safe egress. A private personal-theatre mode may let a learner select a video from their own device and play it locally in a cinema-style room.
+
+Private playback is not a public screening, upload, share, resident memory, AI analysis or learning assessment. No broad media-library scan or permission is required for the core selection path. Shared watch parties remain out of scope pending separate consent, rights, moderation and privacy review.
+
+The cinema is optional leisure and culture. It must not require tickets, purchases, points, property, attendance or lesson completion. Its programme, rights, age/suitability, captions, accessibility, architecture, egress and Android playback remain open for validation. See [Cinema and Personal Theatre Blueprint](EMERALD_VALLEY_CINEMA_AND_PERSONAL_THEATRE_BLUEPRINT.md), [Canonical Place Dossiers Volume 9](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_9.md) and [Detailed Object Inventory Batch 13](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_13_CINEMA_AND_PERSONAL_THEATRE.md).
