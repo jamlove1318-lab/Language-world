@@ -292,11 +292,11 @@ These are selected-source observations, not a full audit of every narrative, que
 **Current status:** Narrative scales, story canon, authored structure, mysteries/clues, choices/consequences, resident autonomy, Cassidy boundaries, quests, journal/re-entry, learning integration, durable events, quality review, and open decisions documented as a working specification. Initial story portfolio and canon remain to be authored and approved. No implementation is authorized.
 
 
-## 17. AI-supported resident conversation
+## 16. AI-supported resident conversation
 
 The narrative system supports flexible resident-to-resident and learner-to-resident dialogue grounded in canon, character knowledge, location, schedules, world events and approved memory. AI generates dialogue within those constraints; it does not own authoritative story state or silently rewrite canon. Background social activity is bounded, and only meaningful consequences become durable narrative events. Learners can observe, join, ask, request language support, practise deliberately or leave. Conversation is not a replacement for authored story arcs or the fixed curriculum. See [Living Conversations and Resident Social Life](LIVING_CONVERSATIONS_AND_RESIDENT_SOCIAL_LIFE.md).
 
 
-## 16. Learner-customized resident names and place presence
+## 17. Learner-customized resident names and place presence
 
 Core resident custom names and eligible place assignments are presentation/personalization state, not narrative canon. The [Emerald Valley Character Design and Personality Bible](EMERALD_VALLEY_CHARACTER_DESIGN_AND_PERSONALITY_BIBLE.md) defines the rules: stable resident IDs, canonical names and biographies remain intact beneath learner-facing labels; story dialogue may display a learner's chosen label where it does not break comprehension or authored facts. A selected resident retains only their own history, knowledge, relationships and voice. Learner-selected place assignments cannot replace mandatory story characters or silently rewrite a scene's cast. Any story that depends on a fixed character or location must declare that dependency explicitly.
