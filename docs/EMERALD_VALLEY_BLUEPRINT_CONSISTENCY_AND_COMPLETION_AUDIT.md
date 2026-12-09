@@ -435,3 +435,6 @@ Four places now have proposed object-level inventories: PLA-023 Garden/Orchard L
 
 
 - [Emerald Valley — Detailed Object Inventory, Batch 09: Estuary and Public Beach Access](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_09_ESTUARY_AND_PUBLIC_BEACH_ACCESS.md) — proposed semantic object IDs and access/interaction/collision/state contracts for PLA-043–046, with habitat, route, water-edge, closure and truthful safety/facility safeguards; water entry is excluded pending approval.
+
+
+- [Emerald Valley — Detailed Object Inventory, Batch 10: Rail Station and Forecourt](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_10_RAIL_STATION_AND_FORECOURT.md) — proposed semantic object IDs and access/interaction/collision/state contracts for PLA-035–036, including journey recovery, passenger/track separation and accessible travel information; not implemented or approved.
