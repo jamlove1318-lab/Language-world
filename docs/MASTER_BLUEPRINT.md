@@ -880,3 +880,12 @@ The two new viewpoints are intentionally non-learning destinations: no lessons, 
 ## 77. All-place physical object coverage
 
 The [Object and Physical Environment Coverage Matrix](EMERALD_VALLEY_OBJECT_AND_PHYSICAL_ENVIRONMENT_COVERAGE_MATRIX.md) now applies the shared interaction/object rules to all **55 candidate PLA anchors**. Each row identifies candidate object families, interaction focus, environmental state response and access/safety boundaries. It is a first-pass coverage matrix; detailed object inventories, exact transforms, collision proxies, asset provenance, animation/audio, LOD and QA remain to be authored and validated.
+
+
+## 78. Scenic viewpoint anchors and companion interaction
+
+The [Scenic Seat, Camera, Companion and Viewpoint Anchor Register](EMERALD_VALLEY_SCENIC_SEAT_CAMERA_COMPANION_AND_VIEWPOINT_ANCHOR_REGISTER.md) now defines stable logical anchors for PLA-054 Highridge Valley Overlook and PLA-055 Ocean Crown Overlook. Each has primary/secondary view anchors, solo seating, accessible-rest candidates, optional companion positions and quiet zones. The register also defines bounded camera behaviour, seat occupancy/personal-space rules, route and weather closure handling, sound/quiet mode, absence-safe state and Android LOD constraints.
+
+Companion invitations use an explicit voluntary lifecycle: available, invited, accepted, travelling, present, declined, unavailable, departing or interrupted. Cassidy and residents retain autonomy; declines carry no penalty, repeated prompts, guilt or relationship loss. Companions travel through valid routes and do not teleport. Solitude remains the complete default experience.
+
+These are logical design anchors, not final transforms. Terrain survey, route grades, edge protection, accessibility review, final camera/seat geometry, audio/assets, weather/night policy, Android profiling and owner approval remain open. The two viewpoints remain non-learning leisure spaces.
