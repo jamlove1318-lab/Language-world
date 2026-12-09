@@ -527,3 +527,10 @@ RTE-18, RTE-21, RTE-22 and RTE-23 now have two provisional segment rows each. RT
 All 23 route corridors now have at least two provisional segment rows. RTE-18, RTE-21, RTE-22 and RTE-23 were expanded from one to two conceptual segments; RTE-23 now has a candidate connection from the RTE-07 cultural street network to PLA-056 cinema. The route register remains unvalidated: no survey, grade/width measurement, crossing, accessible continuity, weather closure, safety or egress certification is claimed.
 
 **Current completion verdict:** Emerald Valley has a broad and increasingly traceable blueprint, but the product-owner approval, semantic cross-system validation, full production object metadata, route/terrain/accessibility review, resident schedule feasibility, ecological/cultural review, content authoring, Android evidence and rights/safety gates remain open.
+
+
+
+
+## 101. Route atlas endpoint alignment — 9 December 2026
+
+The segment-chain endpoints for RTE-01–RTE-17 match the atlas endpoints for all 17 routes. The two-segment chains for RTE-18, RTE-21, RTE-22 and RTE-23 match their atlas start/end waypoints and connect through matching intermediate nodes. The public pedestrian approaches for RTE-19 and RTE-20 also match. Separate emergency/ambulance and mall service approaches (RTE-19-S02 and RTE-20-S02) remain without numeric geometry. This is coordinate-string consistency, not physical route or safety validation.
