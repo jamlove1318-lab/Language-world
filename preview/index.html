@@ -65,7 +65,7 @@ function heightAt(x,z){
  // Northern ridge: one long spine with three distinct rounded summits, not a row of cones.
  const ridgeLine=Math.exp(-((z+885)/170)**2);
  const summit=1.0+.32*Math.exp(-((x+365)/145)**2)+.68*Math.exp(-(x/175)**2)+.42*Math.exp(-((x-365)/165)**2);
- h+=ridgeLine*250*summit;
+ h+=ridgeLine*(84+170*Math.exp(-((x+365)/145)**2)+240*Math.exp(-(x/175)**2)+200*Math.exp(-((x-365)/165)**2));
  h+=g(-560,-520,310,270,190)+g(580,-500,330,280,155);
  h+=g(-180,-660,170,140,195)+g(180,-540,230,170,80);
  // garden terraces and village shelf
@@ -176,6 +176,8 @@ function siteMarker(key,name,desc){const p=pos(key),base=cylinder(name,p.x,heigh
 siteMarker('square','Village Green / Community Square','The village’s meeting point: fountain, shade tree, public events and the lanes that branch into the neighbourhoods.');
 siteMarker('bridge','Brookside Bridge','A stone-and-timber crossing over the freshwater stream, with a small landing and waterside path.');
 siteMarker('cassidy','Cassidy’s Home','Cassidy’s private home sits quietly among the western gardens. It is invitation-only.');
+// Cassidy's authored home and private garden: correct 19 × 15 m footprint, not a generic scatter house.
+{const p=pos('cassidy');gabledBuilding('Cassidy private home',p.x,p.z,19,15,9,2,-.18);for(let i=0;i<9;i++){const x=p.x-30+i*7;tree(x,p.z+28,.55+(i%3)*.12,i%4)}box('Cassidy garden wall',p.x,p.y??heightAt(p.x,p.z)+.8,p.z+34,62,1.6,1.2,mats.stone);}
 siteMarker('orchard','Community Orchard','Seasonal fruit trees, meadow paths and a small harvest shed.');
 siteMarker('sanctuary','Garden Sanctuary','A quiet garden with winding paths, a pergola and a water basin.');
 siteMarker('beach','Main Public Beach','A broad sheltered beach with dunes, accessible arrival and gentle shallows.');
@@ -193,7 +195,9 @@ for(let i=0;i<8;i++){const x=-650+(i%4)*18,z=-360+Math.floor(i/4)*22;gabledBuild
 for(const [cx,cz] of [[-810,300],[-500,420],[-350,200]])for(let i=0;i<3;i++){const x=cx+i*23;box('empty learner building plot',x,heightAt(x,cz)+.2,cz,17,.35,21,M(0xb6a47d));for(let k=-1;k<=1;k++)box('plot boundary hedge',x+k*7,heightAt(x,cz)+1,cz+11,1.1,1.6,1,M(0x668052))}
 orchard(460,-370,7,8,19);
 for(let i=0;i<12;i++){const x=560+(i%4)*22,z=-350+Math.floor(i/4)*20;gabledBuilding('greenhouse / nursery',x,z,18,9,5.5,3,0)}
-// Village square and furniture
+// Cassidy's temporary stand-in character for the first meeting. Replaceable independently from the world layout.
+function makeCassidy(x,z){const g=new THREE.Group();g.name='Cassidy — temporary character stand-in';const skin=M(0xe0b995),hair=M(0x49382d),coat=M(0x4e8276),trim=M(0xe7c98d);const body=new THREE.Mesh(new THREE.CylinderGeometry(.28,.38,.9,10),coat);body.position.y=.78;g.add(body);const head=new THREE.Mesh(new THREE.SphereGeometry(.22,12,10),skin);head.position.y=1.42;g.add(head);const hairCap=new THREE.Mesh(new THREE.SphereGeometry(.235,12,8),hair);hairCap.position.set(0,1.54,-.035);hairCap.scale.set(1, .72, 1);g.add(hairCap);for(const side of [-1,1]){const arm=new THREE.Mesh(new THREE.CylinderGeometry(.075,.09,.62,8),coat);arm.position.set(side*.34,.86,0);arm.rotation.z=side*.2;g.add(arm);const leg=new THREE.Mesh(new THREE.CylinderGeometry(.085,.1,.52,8),M(0x394c49));leg.position.set(side*.13,.25,0);g.add(leg)}const pin=new THREE.Mesh(new THREE.SphereGeometry(.08,8,8),trim);pin.position.set(.18,1.02,.24);g.add(pin);g.position.set(x,heightAt(x,z),z);g.userData={kind:'place',key:'cassidyMeeting',name:'Cassidy',description:'Cassidy is your first companion in Emerald Valley. Talk with her, then explore the village together.'};add(g);return g}
+const cassidyAvatar=makeCassidy(-3,16);cassidyAvatar.rotation.y=Math.PI;
 const sq=pos('square');cylinder('village fountain',sq.x,heightAt(sq.x,sq.z)+1,sq.z,7,8,2,mats.stone);cylinder('fountain water',sq.x,heightAt(sq.x,sq.z)+2.1,sq.z,5.5,5.5,.25,riverMat);
 tree(sq.x+22,sq.z+12,2.2,2);
 for(const [x,z,rot] of [[-28,26,0],[28,26,Math.PI],[-35,-24,Math.PI/2],[35,-24,-Math.PI/2]]){const b=box('square stone bench',x,heightAt(x,z)+1,z,8,1,2,mats.wood);b.rotation.y=rot}
@@ -232,7 +236,7 @@ ui.action.onclick=()=>{if(!activePlace)return;if(activePlace.key==='cassidy'){sh
 function enterInterior(place){ui.panel.style.display='none';world.visible=false;interior.visible=true;player.inside=true;player.x=0;player.z=5;player.yaw=Math.PI;camera.position.set(0,1.7,5);showToast(place.name+' · interior preview');document.querySelector('#area').textContent=place.name+' · interior';}
 function exitInterior(){interior.visible=false;world.visible=true;player.inside=false;player.x=-5;player.z=10;camera.position.set(player.x,heightAt(player.x,player.z)+1.7,player.z);document.querySelector('#area').textContent='Old Village · free exploration';}
 function nearestPlace(){let best=null,dist=Infinity;for(const o of world.children){if(o.userData?.kind==='place'){const p=o.position,d=Math.hypot(player.x-p.x,player.z-p.z);if(d<dist){best=o.userData;dist=d}}}return dist<18?best:null}
-function interact(){if(player.inside){exitInterior();return}const p=nearestPlace();if(p)showPlace(p);else showToast('Explore the lanes and walk closer to a landmark to interact.')}
+function interact(){if(player.inside){exitInterior();return}const p=nearestPlace();if(p){if(p.key==='cassidyMeeting'){showPlace({key:'cassidyMeeting',name:'Cassidy',description:'“I’m glad you made it. The village is full of little places and people worth meeting. Where shall we wander first?”'});ui.action.textContent='Let’s explore';ui.action.onclick=()=>{ui.panel.style.display='none';showToast('Cassidy: The square is just ahead. Follow the stream whenever you like.')};}else showPlace(p)}else showToast('Explore the lanes and walk closer to a landmark to interact.')}
 addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=true;if(e.key.toLowerCase()==='e')interact();if(e.key.toLowerCase()==='m')toggleMap()});addEventListener('keyup',e=>keys[e.key.toLowerCase()]=false);
 for(const b of document.querySelectorAll('#controls button')){const k=b.dataset.key;b.addEventListener('pointerdown',e=>{e.preventDefault();keys[k]=true});for(const ev of ['pointerup','pointerleave','pointercancel'])b.addEventListener(ev,()=>keys[k]=false)}
 canvas.addEventListener('pointerdown',e=>{drag=true;last={x:e.clientX,y:e.clientY};canvas.setPointerCapture(e.pointerId)});canvas.addEventListener('pointerup',e=>{drag=false});canvas.addEventListener('pointermove',e=>{if(!drag)return;player.yaw-=(e.clientX-last.x)*.004;player.pitch=Math.max(-.75,Math.min(.25,player.pitch-(e.clientY-last.y)*.0025));last={x:e.clientX,y:e.clientY}});
