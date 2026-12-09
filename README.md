@@ -234,3 +234,8 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Owner Requirement Traceability](docs/EMERALD_VALLEY_OWNER_REQUIREMENT_TRACEABILITY.md) — maps the established experience and world requirements to design evidence, status, open decisions and validation tasks.
+
+
+
+
+**Latest Emerald Valley inventory checkpoint (9 December 2026):** 56 candidate places, 16 landscape anchors, 23 route corridors and 658 unique semantic object proposals across 13 inventory batches. These are blueprint coverage counts, not production approval or implementation status.
