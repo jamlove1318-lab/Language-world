@@ -137,3 +137,8 @@ Temporary assets are replaceable through semantic keys. Do not bind place identi
 This is the first all-place object coverage pass. Next work is to reconcile each row with its individual dossier, produce detailed object inventories for priority places, define seat/camera/companion transforms, author collision proxies, source/licence assets, and profile Android performance. Numerical budgets, final engine and production tooling remain open.
 
 **Conclusion:** all 55 candidate places now have a first-pass physical-object coverage obligation. This is not proof that every object is authored, sourced, animated, tested or implemented. Emerald Valley remains in blueprint completion.
+
+
+## 4. Detailed object inventory linkage — Batch 01
+
+The [Detailed Object Inventory Batch 01 — Village Core and Brookside](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_01_VILLAGE_CORE_AND_BROOKSIDE.md) expands seven coverage rows into semantic object IDs and proposed interaction/access/collision/state contracts: PLA-001, PLA-002, PLA-003, PLA-007, PLA-008, PLA-009 and PLA-010. It remains a design inventory, not a placed or validated scene.
