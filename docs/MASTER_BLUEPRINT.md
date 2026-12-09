@@ -1096,3 +1096,10 @@ The first-run experience uses one onboarding language choice for Emerald Valley'
 ## 101. Final register scan checkpoint
 
 Latest strict scans confirm 56 unique place rows in the canonical, integration, object-coverage and resident-assignment registers; 16 GEO rows; 23 RTE rows; 61 route segment rows across 23 corridors; and 651 unique semantic object IDs across 13 inventory batches, covering all 56 parent-place prefixes. These remain documentation-level checks, not evidence of physical, accessibility, safety, production or runtime readiness.
+
+
+
+
+## 101. Latest object inventory count — 9 December 2026
+
+A fresh structured table-row scan of all 13 object inventory batches finds **658 unique semantic object IDs**, up from the earlier 651-ID checkpoint. Batch counts are 62, 72, 52, 55, 37, 68, 44, 56, 47, 32, 77, 29 and 27. All 56 parent-place prefixes are represented; no duplicate IDs were found. This supersedes earlier 651 totals as the current count. All 658 remain semantic proposals, not production-ready records. See the Object Production Metadata Schema and Audit and Whole-World Cross-System Audit.
