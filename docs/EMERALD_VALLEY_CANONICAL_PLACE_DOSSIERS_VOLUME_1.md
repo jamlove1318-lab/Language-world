@@ -6,6 +6,9 @@
 **Authority:** Stable IDs and relative anchors remain governed by the [Canonical Place Register](EMERALD_VALLEY_CANONICAL_PLACE_REGISTER.md) and [Relative Coordinate Atlas](EMERALD_VALLEY_RELATIVE_COORDINATE_ATLAS_AND_ROUTE_NETWORK.md). Operating principles remain governed by the [Place Activity and Interaction Blueprint](EMERALD_VALLEY_PLACE_ACTIVITY_AND_INTERACTION_BLUEPRINT.md) and [Living Calendar and Place Operations Masterplan](EMERALD_VALLEY_LIVING_CALENDAR_AND_PLACE_OPERATIONS_MASTERPLAN.md).  
 **Important:** These dossiers turn selected anchors into detailed design contracts. They do not approve final names, exact architecture, named cast, clock hours, climate values, release scope, asset production or implementation. Unresolved items are deliberately visible.
 
+
+> **Spatial-dimension authority (9 Dec 2026):** Metric placement, site envelopes, building footprints/heights, landscape extents/elevations, water dimensions and route widths/lengths are governed by the [Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md). This file remains authoritative for its own domain (place behavior, geography narrative, household logic or dossier interactions), but older statements that exact physical dimensions/scale are still wholly open are superseded by that specification. Dimensions are authored design values, not a real-world survey or tested runtime geometry.
+
 ---
 
 ## 1. How to read this volume
