@@ -355,3 +355,16 @@ A fresh re-fetch and structured table-row scan of all 13 detailed object invento
 | **Total** | **658** |
 
 All 658 IDs are unique under the current scan, follow the PLA parent-prefix pattern, and collectively cover PLA-001–PLA-056. This count is based on structured inventory rows, not inferred object IDs from prose. It is a coverage/uniqueness result only. All 658 remain semantic proposals, not production-ready records; full metadata, geometry, assets/licences, accessibility, safety, Android performance and approval remain open.
+
+
+
+
+## 18. Route waypoint and segment topology reconciliation — 9 December 2026
+
+A coordinate-sequence comparison was run between the Relative Coordinate Atlas and the Route Segment and Access-Class Register:
+- RTE-01–RTE-17: all 17 segmented paths reproduce their atlas waypoint sequences exactly.
+- RTE-18–RTE-23: all six supplemental spatial paths reproduce their atlas waypoint sequences exactly.
+- The current register contains 61 segment rows across all 23 corridors; every corridor has at least two segment rows.
+- 59 segment rows have explicit numeric waypoint spans. RTE-19-S02 (hospital ambulance/service access) and RTE-20-S02 (mall loading/service access) intentionally remain unanchored as "approved vehicle network" legs pending separate engineering/site planning.
+
+This is a documentation-level topology check: the segment paths and atlas agree. It does not validate that the routes connect to surveyed terrain, that the intermediate nodes are physically buildable, or that vehicle approaches, crossings, widths, gradients, drainage, accessibility, emergency operations, closures or safety are adequate. RTE-02's lower-gradient alternative and RTE-11/RTE-17 boundary questions remain open.
