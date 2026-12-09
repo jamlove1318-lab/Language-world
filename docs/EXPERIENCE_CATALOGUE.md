@@ -230,3 +230,10 @@ The [Emerald Valley — Place Activity and Interaction Blueprint](EMERALD_VALLEY
 ## 21. Cinema as optional culture and leisure
 
 PLA-056 Cinema and Personal Theatre adds a film-going experience to Emerald Valley's culture quarter. It supports optional authored screenings with rights/suitability/caption records and private local playback of a learner-selected personal video. Personal playback is leisure only: it is not analysed, assessed, remembered by residents or uploaded. A separately authored film discussion or language activity may carry explicit learning objectives, but merely attending or watching does not count as mastery. See the Cinema and Personal Theatre Blueprint.
+
+
+
+
+## 22. Three cinema experiences within PLA-056
+
+The cinema destination offers three distinct public room experiences: Classic Screen (community cinema), Grand Screen (original large-format auditorium) and Premiere Lounge (boutique comfort auditorium). A separate Private Personal Theatre mode supports private local playback of learner-selected videos. These are room/mode variants within one place, not three separate place anchors. No branded cinema-chain imitation or unsupported format certification is implied. Room selection is optional leisure and never a learning or payment gate.
