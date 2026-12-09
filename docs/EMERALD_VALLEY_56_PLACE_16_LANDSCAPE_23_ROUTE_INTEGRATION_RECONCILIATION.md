@@ -9,7 +9,7 @@
 
 - Original baseline: 50 PLA place anchors, 16 GEO macro-landscape anchors and 17 RTE route corridors.
 - Additions: PLA-051 Community School, PLA-052 General Hospital, PLA-053 Mall, PLA-054 Highridge Valley Overlook, PLA-055 Ocean Crown Overlook and PLA-056 Cinema and Personal Theatre.
-- New corridors: RTE-18 school access, RTE-19 hospital public/emergency access, RTE-20 mall public/service access, RTE-21 Highridge Valley Overlook access and RTE-22 Ocean Crown Overlook access.
+- New corridors: RTE-18 school access, RTE-19 hospital public/emergency access, RTE-20 mall public/service access, RTE-21 Highridge Valley Overlook access, RTE-22 Ocean Crown Overlook access and RTE-23 cinema access.
 - Expanded working inventory: **56 candidate PLA anchors, 16 GEO anchors and 23 proposed route corridors**.
 
 The original 50 place IDs and 17 route IDs remain unchanged. The three civic institutions and two scenic destinations are additive and must not cause silent deletion, merging or relocation of existing places.
@@ -94,7 +94,8 @@ The original 50 place IDs and 17 route IDs remain unchanged. The three civic ins
 | PLA-053 | Emerald Valley Mall | GEO-08; GEO-09 | RTE-20; RTE-07; RTE-11 | Tenant operations, public capacity, accessible circulation and separate loading/waste access |
 
 | PLA-054 | Highridge Valley Overlook | GEO-01; GEO-02 | RTE-21; RTE-04 | Inward-facing valley panorama; safe ridge approach, view anchors, edge/weather review and non-learning leisure only |
-| PLA-055 | Ocean Crown Overlook | GEO-16; GEO-15 | RTE-22; RTE-16 | Dedicated ocean-facing rest destination; distinguish from PLA-049, beach and harbour; safe coastal access and viewshed |\n| PLA-056 | Emerald Valley Cinema and Personal Theatre | GEO-09 | RTE-23; RTE-07 | Distinct from PLA-029 performance theatre; private local playback, public/staff separation, accessible egress and privacy controls |
+| PLA-055 | Ocean Crown Overlook | GEO-16; GEO-15 | RTE-22; RTE-16 | Dedicated ocean-facing rest destination; distinguish from PLA-049, beach and harbour; safe coastal access and viewshed |
+| PLA-056 | Emerald Valley Cinema and Personal Theatre | GEO-09 | RTE-23; RTE-07 | Distinct from PLA-029 performance theatre; private local playback, public/staff separation, accessible egress and privacy controls |
 
 ## 4. Route corridor checks
 
@@ -125,11 +126,12 @@ The original 50 place IDs and 17 route IDs remain unchanged. The three civic ins
 
 | RTE-21 | Highland Edge/highland trail network ↔ Highridge Valley Overlook | PLA-013/014/054; GEO-01/02/07 | Trail grade, safe edge/setback, weather closure, return route and accessible alternative open |
 | RTE-22 | Coastal approach/headland trail network ↔ Ocean Crown Overlook | PLA-044/049/055; GEO-14/16/15 | Ocean-facing viewshed, wind/weather exposure, edge protection, habitat and separation from harbour cargo open |
+| RTE-23 | Culture-quarter public street ↔ Cinema and Personal Theatre | PLA-028/029/030/056; GEO-09 | Public pedestrian approach, accessible circulation and separate staff/projection/egress routes open |
 
 ## 5. Shared cross-domain reconciliation gates
 
 ### 5.1 Geography, terrain and water
-- Place all 53 candidate anchors on one coherent terrain surface; normalized coordinates are not metres.
+- Place all 56 candidate anchors on one coherent terrain surface; normalized coordinates are not metres.
 - Confirm all five supplemental places (school, hospital, mall and two viewpoints) do not displace existing buildings, learner plots, Cassidy's enclave, floodplain setbacks or protected habitat.
 - Validate PLA-054 on the northern highland ridge and PLA-055 on the eastern coastal shoulder; check actual sightlines and avoid overlap with PLA-014/049.
 - Validate hospital drainage/flood exposure and emergency approach; validate school campus grading and safe access; validate mall frontage, pedestrian capacity and servicing.
