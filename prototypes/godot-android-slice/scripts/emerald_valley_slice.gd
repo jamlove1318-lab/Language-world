@@ -94,7 +94,7 @@ func _build_ground() -> void:
 		for x_index in divisions + 1:
 			var x := -WORLD_SIZE * 0.5 + WORLD_SIZE * float(x_index) / float(divisions)
 			var z := -WORLD_SIZE * 0.5 + WORLD_SIZE * float(z_index) / float(divisions)
-			vertices.append(Vector3(x, _terrain_height(x, z) - 0.9, z))
+			vertices.append(Vector3(x, _terrain_height(x, z) - 3.0, z))
 	for z_index in divisions:
 		for x_index in divisions:
 			var a := z_index * (divisions + 1) + x_index
@@ -176,7 +176,9 @@ func _build_cafe(wall: Material, roof_mat: Material, wood: Material, glass: Mate
 	var dark_wood := _mat(Color(0.28, 0.19, 0.13))
 	# Blueprint scale: 20 m × 15 m shell, 3.4 m clear interior height.
 	_box(root, "Cafe_Floor_Collision", Vector3(0, 0.12, 0), Vector3(20, 0.24, 15), floor_mat, true)
-	_build_cafe_shell_wall(root, "North_Wall", Vector3(0, 1.8, -7.35), Vector3(20, 3.6, 0.3), wall)
+	# North wall is split around a broad glazed opening; the gap is physically open.
+	_build_cafe_shell_wall(root, "North_Wall_Left", Vector3(-6.5, 1.8, -7.35), Vector3(7.0, 3.6, 0.3), wall)
+	_build_cafe_shell_wall(root, "North_Wall_Right", Vector3(6.5, 1.8, -7.35), Vector3(7.0, 3.6, 0.3), wall)
 	_build_cafe_shell_wall(root, "West_Wall", Vector3(-9.85, 1.8, 0), Vector3(0.3, 3.6, 15), wall)
 	_build_cafe_shell_wall(root, "East_Wall", Vector3(9.85, 1.8, 0), Vector3(0.3, 3.6, 15), wall)
 	# South/front wall split around a 1.4 m clear public entrance.
@@ -186,9 +188,8 @@ func _build_cafe(wall: Material, roof_mat: Material, wood: Material, glass: Mate
 	# Roof is a separate render group so an interior camera can hide it later.
 	_box(root, "Cafe_Roof_RenderOnly", Vector3(0, 3.85, 0), Vector3(21.2, 0.55, 16.2), roof_mat)
 	_box(root, "Entry_Canopy", Vector3(0, 3.05, 8.6), Vector3(5.5, 0.35, 2.2), wood)
-	# Window openings are real gaps in the wall shell, with glazed panes set into the openings.
-	_box(root, "Front_Window_Left_Glass", Vector3(-5.0, 2.0, 7.18), Vector3(3.0, 1.45, 0.08), glass)
-	_box(root, "Front_Window_Right_Glass", Vector3(5.0, 2.0, 7.18), Vector3(3.0, 1.45, 0.08), glass)
+	# Glazing sits inside the north-wall aperture; the entrance remains a clear 1.4 m opening.
+	_box(root, "North_Window_Glass", Vector3(0, 2.0, -7.18), Vector3(3.8, 1.55, 0.08), glass)
 	# Interior counter, service hatch, seating and lighting props.
 	_box(root, "Service_Counter", Vector3(0, 0.72, -4.2), Vector3(7.0, 1.2, 1.1), dark_wood, true)
 	_box(root, "Back_Counter", Vector3(0, 0.55, -6.0), Vector3(8.0, 0.9, 0.6), inside_wall)
