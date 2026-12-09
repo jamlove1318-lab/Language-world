@@ -298,4 +298,27 @@ Two additional candidate places extend the working register to **55 PLA anchors*
 - PLA-055 requires a validated RTE-22 coastal upland approach, safe weather/edge controls, ocean-facing viewshed, seating/camera anchors and strict separation from harbour operations and beach access.
 - Both require non-learning leisure classification, sensory controls, resident autonomy, Android LOD, collision, animation/audio and maintenance/closure states.
 
-**Expanded register count:** 55 candidate PLA anchors; original 16 GEO anchors unchanged. No claim of final terrain, accessibility or production readiness is made.
+**Expanded register count:** 56 candidate PLA anchors; original 16 GEO anchors unchanged. No claim of final terrain, accessibility or production readiness is made. No claim of final terrain, accessibility or production readiness is made.
+
+
+## 11. Supplemental cultural destination — PLA-056 Cinema and Personal Theatre
+
+| Place ID | Canonical candidate place | Candidate relative anchor | Neighbourhood / landscape | Access intent | Primary identity | Experience | Depth | Dossier |
+|---|---|---|---|---|---|---|---|---|
+| PLA-056 | Emerald Valley Cinema and Personal Theatre | (755, 480), provisional | Learning and Culture Quarter; near but distinct from PLA-029 | Public foyer and approved screening rooms; staff/projection areas restricted | Cinema / private personal-media venue | Authored screenings and private local video playback | A/B | Dossier drafted — Volume 9 |
+
+### 11.1 Identity and separation rules
+- PLA-056 is a cinema, not a live-performance venue. PLA-029 remains the Theatre / Community Performance Venue with stage, rehearsal, audience and backstage functions.
+- PLA-056 is also distinct from PLA-028 Museum / Local Archive, PLA-030 Art/Music/Creative Studio and PLA-053 Mall.
+- The cinema's personal-theatre mode is private single-device playback of a video explicitly selected by the learner. It is not public display, broadcast, watch-party or a resident conversation topic.
+- Personal playback is leisure, not learning evidence; no upload, AI analysis, content telemetry, resident memory, sharing or progression gate by default.
+- Optional authored cinema programming requires rights, suitability, caption and localization records.
+- Entry and basic private playback must not require spending, concession purchase, property ownership, attendance or lesson completion.
+
+### 11.2 Required integration links
+- PLA-056 requires a public culture-quarter pedestrian connection via proposed RTE-23, with no route through staff-only or private building areas.
+- Public foyer/screening circulation must be distinct from projection booth, staff, storage and service areas.
+- Cinema objects, room state, player state, captions, audio, privacy, URI lifecycle, accessibility, egress and Android performance are governed by the Cinema and Personal Theatre Blueprint and Batch 13 inventory.
+- Final siting, room count, operating hours, authored programme, playback engine, codec support, fire/egress, accessible seating and device tests remain open.
+
+**Expanded working register:** 56 candidate PLA anchors, 16 GEO macro-landscape anchors and 23 proposed route corridors after RTE-23 is added. All remain planning proposals, not final canon or production approval.
