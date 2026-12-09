@@ -1033,3 +1033,16 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Assign transforms/collision, source/licence assets and profile Android performance.
 
 **Specification:** [Detailed Object Inventory Batch 10 — Rail Station and Forecourt](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_10_RAIL_STATION_AND_FORECOURT.md). Two additional place inventories are drafted, not implemented or validated.
+
+
+## Detailed physical object inventory — Batch 11
+
+- [x] Draft semantic object IDs and contracts for PLA-004 Bakery, PLA-005 General Shop, PLA-006 Community Room/Notice Point, PLA-020–022 Learner Plot Pockets A/B/C and PLA-027 Library.
+- [x] Define staff/customer/civic boundaries, sourced notice lifecycle, library content provenance and private learner notes.
+- [x] Define plot ownership/buildable envelopes, preview/confirm/undo/persistence and no-absence-penalty safeguards.
+- [ ] Approve food/menu and shop catalogue/economy policies, including verified safety information.
+- [ ] Approve notice moderation and library collection/rights/personal archive retention.
+- [ ] Decide whether A/B/C are alternative, multiple, later or merged/deferred plot anchors; approve economy/build catalogue.
+- [ ] Survey access/geometry, assign transforms/collision, source/licence assets and profile Android performance.
+
+**Specification:** [Detailed Object Inventory Batch 11 — Local Services, Library and Learner Plots](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_11_LOCAL_SERVICES_LIBRARY_AND_LEARNER_PLOTS.md). Seven additional place inventories are drafted, not implemented or validated.
