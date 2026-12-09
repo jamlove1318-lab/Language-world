@@ -199,7 +199,13 @@ The same place must read well at multiple distances:
 - Location view: clear entrances, interactions, faces, props and activity.
 - Interior/close view: facial expression, hands, object use, material details and spatial storytelling.
 
-Use appropriate 2D, 2.5D and 3D representations. Distant spaces can use optimized layered presentation; close, walkable spaces need coherent geometry, collision and interaction. Avoid a visual jump that makes the same building appear to change identity between map and location views.
+Use the requested hybrid representation deliberately by distance and interaction depth:
+- **Far distance / valley panorama:** high-quality 2D and layered 2.5D representations for mountain ranges, sea/horizon, distant tree masses, far settlement silhouettes and atmospheric depth. Use parallax and depth layering where it improves the 360-degree landscape read; do not rely on a wall of flat repeated billboards.
+- **Semi-distant / neighbourhood view:** 2.5D and optimized 3D for street blocks, rooflines, trees, façades and background activity. Preserve distinctive silhouettes, building identity, lighting and believable depth as the camera pans.
+- **Near / explorable spaces:** premium stylized 3D for walkable streets, interactive objects, characters, buildings and interiors. Geometry, materials, collision, lighting, doors, furniture and movement must agree with what the learner sees and touches.
+- **Transition rule:** the same building, character or landmark must retain its identity across map, panorama, neighbourhood and close views. LOD/representation changes must not cause obvious popping, scale jumps, missing landmarks or interaction/collision mismatches.
+
+This is a design requirement, not an engine or rendering-pipeline selection. Validate representative 360-degree scenes and near/far transitions on target Android devices.
 
 ## 10. Asset families and replaceability
 
