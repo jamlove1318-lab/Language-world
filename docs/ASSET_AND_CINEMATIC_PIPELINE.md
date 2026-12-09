@@ -9,18 +9,18 @@ We will not wait for high-quality art before making the product. Early developme
 
 The application must be designed so the graphics designer can later deliver final characters, environments, props, vehicles, materials, effects, and animation without requiring gameplay or story logic to be rewritten.
 
-The quality of the temporary art may be modest. The quality of the asset contracts, scene architecture, cinematic direction, and replacement workflow must not be.
+Internal blockout quality may be primitive because it is not learner-facing. Any visible prototype, review build, screenshot, vertical slice or user test must already respect the approved premium stylized art direction: attractive silhouettes, deliberate material response, coherent lighting, authored colour, readable detail and a consistent world identity. A generic low-poly look is not an acceptable substitute for the intended art direction. The quality of asset contracts, scene architecture, cinematic direction and replacement workflow must not be modest.
 
 ## 2. Asset tiers
 
 Every asset has an explicit tier and provenance:
 
 - **Blockout:** primitive geometry, proxy characters, camera marks, temporary UI, and timing-only animation. Used to test scale, flow, and mechanics.
-- **Prototype:** attractive, lightweight, coherent art suitable for early user testing. May come from properly licensed packs or new low-poly work. Not assumed to be final canon.
+- **Prototype:** attractive, lightweight, coherent art suitable for early user testing and visually compatible with the approved premium stylized direction. It may be a temporary, properly licensed candidate asset, but generic low-poly visuals are not accepted as the target look or as a user-facing substitute. Not assumed to be final canon.
 - **Production:** designer-approved final assets with complete source files, optimized runtime exports, materials, rig/animation support, LODs, collision, and documentation.
 - **Variant/platform:** optional lower-cost or higher-quality versions for different Android capability tiers.
 
-Do not mix prototype and production content silently. The asset manifest must state the current tier and replacement status.
+Do not mix prototype and production content silently. The asset manifest must state the current tier and replacement status. Internal greybox/proxy content must be clearly marked and must not be presented as the intended Emerald Valley visual quality.
 
 ## 3. Stable asset contract
 
@@ -212,3 +212,17 @@ The new pipeline must be designed and implemented from first principles. It must
 - No pipeline step may overwrite the only editable source copy.
 
 These requirements remain engine-neutral until the engine and importer are selected.
+
+
+
+
+## 15. Emerald Valley visual-quality guardrail
+
+Emerald Valley's target is premium stylized visual quality on Android, not generic low-poly art. Mobile optimization is achieved through measured budgets, LODs, texture/mesh variants, streaming, occlusion, material discipline and selective scene detail—not by flattening the entire art direction into visibly cheap assets.
+
+- The currently retained Blender-origin character candidates remain review candidates, not final approved character assets. Keep them in the candidate pool while checking source files, exact licence/redistribution rights, rig/animation compatibility, visual consistency and Android performance.
+- Do not replace those candidates with generic low-poly characters merely to complete a roster or fill a scene.
+- Internal blockout primitives/proxies are acceptable only as clearly marked development scaffolding; they are not acceptable as the visible art target or a user-facing demo substitute.
+- External assets must be both visually strong enough for the approved style and legally usable in the shipped app. "Free download" or "hosted on GitHub" is not sufficient proof of redistribution or commercial-use rights.
+- Reject assets that are technically free but visibly inconsistent, low-quality, unrigged where a rig is required, incomplete, or incompatible with the world scale and animation contracts.
+- Preserve a deliberate quality hierarchy: hero characters and close interactables receive the strongest authored detail; near buildings/interiors retain material and silhouette richness; distant scenery may use optimized 2D/2.5D/3D representations without looking like unrelated asset packs.
