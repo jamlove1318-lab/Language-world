@@ -236,7 +236,7 @@ A whole-journey integration specification has been added: [Emerald Valley — Co
 
 ### 12.2 Critical unresolved product decisions
 
-1. **Language-choice order:** distinguish Emerald Valley's authored language identity, interface/support language, and target language. The exact first-run sequence and default are not yet approved.
+1. **Language identity and target-language catalogue:** first-run order is established as one onboarding choice for Emerald Valley's language identity (current desired direction: French), followed by Cassidy's separate target-language question during the welcome cinematic. The target-language catalogue, proficiency placement and interface/support-language default remain open.
 2. **Audience and age policy:** this changes safeguarding, content suitability, accounts, AI, media, social features and privacy.
 3. **First target language and curriculum:** language variety, proficiency placement, reviewed content volume, assessment evidence and review spacing remain to be frozen.
 4. **First-release scope:** the complete long-term vision is broader than one initial release. A coherent first release must be selected without deleting or misrepresenting later pillars.
