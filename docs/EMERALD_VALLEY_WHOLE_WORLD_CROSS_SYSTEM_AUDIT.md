@@ -274,7 +274,7 @@ A core-resident ID scan compared the proposed core cast with the daily-routine r
 - EV-CORE-01 through EV-CORE-10 appear in both.
 - All 10 proposed core resident IDs have at least one authored schedule/presence entry.
 
-The route segment register contains at least one segment row for every RTE-01–RTE-23 corridor. However, this is not uniform detail: supplemental corridors RTE-18, RTE-21, RTE-22 and RTE-23 currently have only one segment row each; RTE-19 and RTE-20 have two. These are still conceptual proposals, and the single-row routes need junction, intermediate node, access transition and closure/alternative detail before route-level approval.
+The route segment register contains at least one segment row for every RTE-01–RTE-23 corridor. However, this is not uniform detail: supplemental corridors RTE-18, RTE-21, RTE-22 and RTE-23 currently have only one segment row each; RTE-19 and RTE-20 have two. At the time of this scan, these were single-row conceptual proposals; section 16 records their later expansion to two provisional segment rows each. Junction, intermediate node, access transition and closure/alternative geometry still require validation.
 
 **Interpretation:** dossier and proposed schedule coverage are present. This does not establish that place dossiers contain complete, non-conflicting design decisions, that schedules are physically feasible, or that routes are navigable, accessible or safe.
 
