@@ -223,3 +223,10 @@ The [Emerald Valley — Complete Place and Landmark Masterplan](EMERALD_VALLEY_C
 ## 20. Place activity and interaction context
 
 The [Emerald Valley — Place Activity and Interaction Blueprint](EMERALD_VALLEY_PLACE_ACTIVITY_AND_INTERACTION_BLUEPRINT.md) provides candidate place-specific activity contexts for experiences. Use it to distinguish operational activity, learner service interactions, authored experiences, embedded language, ambient exposure and non-learning leisure. Activities need a real world purpose, clear participation and exit rules, evidence limits and repeat-visit logic; a place must not become a lesson kiosk.
+
+
+
+
+## 21. Cinema as optional culture and leisure
+
+PLA-056 Cinema and Personal Theatre adds a film-going experience to Emerald Valley's culture quarter. It supports optional authored screenings with rights/suitability/caption records and private local playback of a learner-selected personal video. Personal playback is leisure only: it is not analysed, assessed, remembered by residents or uploaded. A separately authored film discussion or language activity may carry explicit learning objectives, but merely attending or watching does not count as mastery. See the Cinema and Personal Theatre Blueprint.
