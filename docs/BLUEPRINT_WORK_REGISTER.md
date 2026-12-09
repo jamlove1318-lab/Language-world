@@ -1349,12 +1349,13 @@ Current routine patterns are broad day phases, not a validated minute-by-minute 
 - [x] Specify extent, elevation band and visual treatment for all 16 GEO landscape anchors.
 - [x] Specify stream, river, estuary, harbour, sea bay and beach design dimensions.
 - [x] Specify approximate length, clear width, surface and grade class for all 23 route corridors.
-- [x] Specify residential home modules and learner plot pocket dimensions.
+- [x] Specify residential home modules, learner plot pocket dimensions and room programmes for principal indoor venues/home types.
 - [x] Adopt the premium stylized cinematic / handcrafted storybook-warmth visual direction and material language.
 - [x] Update the coordinate atlas and audit to point to the dimensioned specification.
 - [ ] Create polygon terrain, building footprints, route splines and collision geometry in the chosen runtime.
 - [ ] Produce approved representative 360-degree visual renders and character/building concept sheets.
-- [ ] Complete room-by-room interior plans for all selected Tier A/B places.
+- [x] Complete room programmes, target usable areas and adjacency rules for principal indoor venues and reusable home types.
+- [ ] Produce detailed wall/door/window drawings, furniture coordinates and collision-ready floor plans.
 - [ ] Validate collision, accessibility, memory, thermal behavior and frame rate on the actual Android device.
 - [ ] Build and test a playable Emerald Valley vertical slice.
 
