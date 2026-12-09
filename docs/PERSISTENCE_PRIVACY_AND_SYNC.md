@@ -408,3 +408,19 @@ These decisions require product-owner input, technical evaluation, and where rel
 ## 20. Resident and household data boundaries
 
 Resident biographies, household links, addresses, work assignments, social relationships, schedules and canon are versioned world-content or validated world-state—not learner-private memory. Learner disclosures and personal memories remain separately scoped to the learner and must not leak into resident social knowledge. Resident-to-resident event summaries require provenance and an explicit knowledge scope; a relationship edge alone does not authorize disclosure. Stable IDs and content versions are required for residents, households, places, social links and scheduled events. See [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md).
+
+
+
+## 21. Local personal-video playback privacy boundary
+
+The proposed PLA-056 Cinema and Personal Theatre may open a video that the learner explicitly selects from their device. This is not a personal creation upload workflow and must not inherit the upload, cloud-sync, thumbnail, analytics or AI-processing behaviour of other media features.
+
+- Use an Android system media picker or Storage Access Framework selection flow; request access only to the chosen item. Do not scan the media library or request broad video access for the basic feature.
+- Treat the selected content URI as a scoped capability. Session-only access is the default; persistent permission requires a separate, understandable opt-in and revocation path.
+- Playback is local-only. Do not upload, cloud-copy, stream to another user, expose on public world screens, transcribe, summarize, classify, analyse, train on or use the video as model context.
+- Do not send file names, paths, duration, codec, thumbnails, subtitles, content hashes or other media metadata to routine analytics. Diagnostics may record only non-content technical error categories after minimization.
+- Do not store personal video content or its metadata in resident memory, learner memory, story canon, learning records, search indexes or social feeds.
+- Any temporary buffer must be bounded, app-private and cleared when the session ends. Never silently create a durable copy or derivative.
+- If future sharing, cloud sync, watch parties or remote display are proposed, require a separate data inventory, threat model, explicit consent, rights review, recipient controls, retention/deletion design and product-owner approval.
+
+See [Cinema and Personal Theatre Blueprint](EMERALD_VALLEY_CINEMA_AND_PERSONAL_THEATRE_BLUEPRINT.md). Private personal playback is not learning evidence.
