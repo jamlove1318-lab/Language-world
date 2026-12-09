@@ -384,7 +384,7 @@ The working spatial proposal defines district adjacency, path connections, publi
 
 The world-object catalogue must cover more than named attractions. It includes residential façades and homes, streets, paths, courtyards, gardens, public furniture, service and work spaces, shopfronts, community facilities, recreation, nature corridors and village-edge/countryside objects. Not every building requires an explorable interior, but enterability and interaction affordances must be truthful. Resident homes are distinct from learner-owned plots; the village must visibly contain homes for its population. The complete village geography is present at baseline while interaction depth can be prioritized. See [Emerald Valley — Spatial World Layout Plan](EMERALD_VALLEY_WORLD_LAYOUT.md), section 15.
 
-## 18. Village architecture and visual richness
+## 20. Village architecture and visual richness
 
 Building and space authoring must follow a coherent village-scale art direction. The target is a rich, lived-in village—not a luxury bungalow colony, generic suburb, sparse mobile hub or theme park. Use human-scale homes, attached and semi-attached forms, varied rooflines, balconies, porches, shutters, shop-homes, workshops, courtyards, shared greens, planted lanes and distinctive but restrained civic landmarks.
 
@@ -392,6 +392,6 @@ Street props and architectural detail must support use and storytelling: signs, 
 
 See [Village Visual Identity and Art Direction](EMERALD_VALLEY_VILLAGE_VISUAL_IDENTITY.md) for full architectural vocabulary, resident appearance, animation coverage, asset families, camera-distance strategy and mobile performance gates.
 
-## 20. Emerald Valley complete place portfolio
+## 21. Emerald Valley complete place portfolio
 
 The [Emerald Valley — Complete Place and Landmark Masterplan](EMERALD_VALLEY_COMPLETE_PLACE_AND_LANDMARK_MASTERPLAN.md) defines candidate anchors, neighbourhood places, public-space landmarks, nature destinations, transport/logistics places and special discoveries. It complements this object/space specification: the masterplan establishes why a place exists and how it fits the village, while this document governs object/space identity, lifecycle, interaction, ownership, upgrades, placement and replaceable presentation. Final counts, coordinates and production scope remain open.
