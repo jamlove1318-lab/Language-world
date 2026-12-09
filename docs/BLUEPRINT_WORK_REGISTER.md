@@ -29,7 +29,7 @@
 | [World Simulation Specification](WORLD_SIMULATION_SPEC.md) | Canonical time, climate/weather, residents, ecology, plants, events, offline and performance | Working draft v0.1; clock model and world profiles remain open |
 | [World Objects and Spaces](WORLD_OBJECTS_AND_SPACES.md) | Spatial hierarchy, buildings/interiors, objects, interactions, navigation, inventory and personal spaces | Working draft v0.1; launch scope and technical contracts remain open |
 | [Emerald Valley Natural World and Ecology](EMERALD_VALLEY_NATURAL_WORLD_AND_ECOLOGY.md) | Emerald Valley terrain, watershed, habitats, plants, wildlife, climate dependencies, environmental discoveries and mobile ecology | Working draft; geography, climate and species canon remain open |
-| [Emerald Valley Complete Geographic Masterplan](EMERALD_VALLEY_COMPLETE_GEOGRAPHIC_MASTERPLAN.md) | Integrated valley landform, neighbourhood adjacency, water/transport corridors, settlement grain, resident distribution and mapping workflow | Working baseline adopted; detailed terrain, ecology and building footprints remain under review |
+| [Emerald Valley Complete Geographic Masterplan](EMERALD_VALLEY_COMPLETE_GEOGRAPHIC_MASTERPLAN.md) | Integrated valley landform, neighbourhood adjacency, water/transport corridors, settlement grain, resident distribution and mapping workflow | Macro geography retained; metric extents/elevations and place dimensions now governed by the dimensioned placement specification |
 | [Travel Experience Specification](TRAVEL_EXPERIENCE_SPEC.md) | Route graph, transport, journey state, cinematic staging, arrival and recovery | Working draft v0.1; first route remains to be authored |
 | [Audio, Voice, and Soundscape](AUDIO_VOICE_AND_SOUNDSCAPE_SPEC.md) | World sound identity, cue/mix contracts, character voice, learning audio, captions and accessibility | Working draft v0.1; engine, voice scope and production plan remain open |
 | [Narrative and Story Continuity](NARRATIVE_AND_STORY_CONTINUITY_SPEC.md) | Story canon, mysteries, clues, choices, resident autonomy, quests, journal and re-entry | Working draft v0.1; initial story portfolio and canon remain open |
@@ -1339,3 +1339,22 @@ Current routine patterns are broad day phases, not a validated minute-by-minute 
 - [ ] Build and test a representative Android vertical slice before selecting/locking the production engine and scaling implementation.
 
 **Documentation stop line:** do not add more broad Emerald Valley place, object or feature documents by default. Update the existing authoritative domain document when a specific gap is found. Preserve the 56-place long-term world. The next major design activity after owner review is the focused visual-design package, not another general blueprint expansion. No implementation or asset production is authorized yet.
+
+
+## Emerald Valley — dimensioned world closure (9 December 2026)
+
+- [x] Adopt a 2,000 m × 2,000 m metric world envelope; retain normalized atlas IDs with 2 m/unit conversion.
+- [x] Specify metric placement anchors, site envelopes, building footprints, heights/floors and visual treatment for all 56 PLA places.
+- [x] Specify extent, elevation band and visual treatment for all 16 GEO landscape anchors.
+- [x] Specify stream, river, estuary, harbour, sea bay and beach design dimensions.
+- [x] Specify approximate length, clear width, surface and grade class for all 23 route corridors.
+- [x] Specify residential home modules and learner plot pocket dimensions.
+- [x] Adopt the premium stylized cinematic / handcrafted storybook-warmth visual direction and material language.
+- [x] Update the coordinate atlas and audit to point to the dimensioned specification.
+- [ ] Create polygon terrain, building footprints, route splines and collision geometry in the chosen runtime.
+- [ ] Produce approved representative 360-degree visual renders and character/building concept sheets.
+- [ ] Complete room-by-room interior plans for all selected Tier A/B places.
+- [ ] Validate collision, accessibility, memory, thermal behavior and frame rate on the actual Android device.
+- [ ] Build and test a playable Emerald Valley vertical slice.
+
+**Stop line:** Do not create more general Emerald Valley planning documents. Use the dimensioned specification as the current world-layout authority and proceed to visual blockout/production evidence. Do not call the playable world complete until the unchecked runtime and validation gates pass.
