@@ -93,7 +93,7 @@ func _build_ground() -> void:
 		for x_index in divisions + 1:
 			var x := -WORLD_SIZE * 0.5 + WORLD_SIZE * float(x_index) / float(divisions)
 			var z := -WORLD_SIZE * 0.5 + WORLD_SIZE * float(z_index) / float(divisions)
-			vertices.append(Vector3(x, _terrain_height(x, z), z))
+			vertices.append(Vector3(x, _terrain_height(x, z) - 0.9, z))
 	for z_index in divisions:
 		for x_index in divisions:
 			var a := z_index * (divisions + 1) + x_index
