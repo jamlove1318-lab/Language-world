@@ -177,3 +177,8 @@ The [Detailed Object Inventory Batch 07 — Coastal Landscapes and Rest Points](
 ## 11. Detailed object inventory linkage — Batch 08
 
 The [Detailed Object Inventory Batch 08 — School, Hospital and Mall](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_08_SCHOOL_HOSPITAL_AND_MALL.md) expands PLA-051–053 into semantic object IDs and access/interaction/collision/state contracts. It defines school safeguarding and student/staff boundaries, hospital patient/clinical privacy and separate ambulance access, and mall tenant/public vs loading/back-of-house boundaries. Medical, education, commerce, egress and Android validation remain open.
+
+
+## 12. Detailed object inventory linkage — Batch 09
+
+The [Detailed Object Inventory Batch 09 — Estuary and Public Beach Access](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_09_ESTUARY_AND_PUBLIC_BEACH_ACCESS.md) expands PLA-043–046 into semantic object IDs and access/interaction/collision/state contracts. It defines the estuary viewpoint, coastal trailhead, beach arrival/orientation and main public beach as separate connected places, with habitat, route, water-edge, closure and truthful safety/facility boundaries. Water-entry/swimming and unverified services remain excluded pending approval.
