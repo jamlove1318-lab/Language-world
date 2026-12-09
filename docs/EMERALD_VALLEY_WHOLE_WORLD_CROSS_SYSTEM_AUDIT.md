@@ -329,3 +329,29 @@ This is the current identifier and table-row baseline. It does not validate sema
 ## 19. Core-document local link integrity — 9 December 2026
 
 A local Markdown-link existence scan was run against the repository root and `docs/` directory for eight core entry documents: root README, Master Blueprint, Work Register, Whole-World Audit, Complete Learner Journey, Owner Requirement Traceability, Object Production Metadata Schema/Audit and the 56/16/23 integration crosswalk. **Zero broken local file links** were detected in that set. This check does not validate external links, anchors within documents, semantic authority or completeness of the linked content.
+
+
+
+
+## 17. Latest complete object-inventory recount — 9 December 2026
+
+A fresh re-fetch and structured table-row scan of all 13 detailed object inventory batches now finds **658 unique semantic object IDs**, not the previously reported 651. The difference is seven additional current rows relative to the earlier strict scan; this audit records the latest repository state and supersedes older totals without rewriting historical checkpoints.
+
+| Batch | Current unique object rows |
+|---|---:|
+| 01 — Village core and Brookside | 62 |
+| 02 — Highland, woodland and residential lanes | 72 |
+| 03 — Garden, orchard and sanctuary | 52 |
+| 04 — Culture and creative quarter | 55 |
+| 05 — Riverside and riverwalk | 37 |
+| 06 — Transport and harbour operations | 68 |
+| 07 — Coastal landscapes and rest points | 44 |
+| 08 — School, hospital and mall | 56 |
+| 09 — Estuary and public beach access | 47 |
+| 10 — Rail station and forecourt | 32 |
+| 11 — Local services, library and learner plots | 77 |
+| 12 — Scenic overlooks | 29 |
+| 13 — Cinema and personal theatre | 27 |
+| **Total** | **658** |
+
+All 658 IDs are unique under the current scan, follow the PLA parent-prefix pattern, and collectively cover PLA-001–PLA-056. This count is based on structured inventory rows, not inferred object IDs from prose. It is a coverage/uniqueness result only. All 658 remain semantic proposals, not production-ready records; full metadata, geometry, assets/licences, accessibility, safety, Android performance and approval remain open.
