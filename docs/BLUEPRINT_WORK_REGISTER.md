@@ -1390,3 +1390,25 @@ Current routine patterns are broad day phases, not a validated minute-by-minute 
 - [ ] Validate the entire public seating network, route clearances, edge protection and accessible approaches in the 3D blockout.
 
 These additions supplement the six initial plans; they do not mean all 56 places are fully detailed or built.
+
+
+### Additional place-specific 3D construction plans — 9 December 2026
+
+- [x] Add modular outdoor market court and stall construction/collision plan for PLA-003.
+- [x] Add retail floor, stock/service separation and optional residence plan for PLA-005 General Shop.
+- [x] Add flexible hall, foyer, kitchenette, storage and access-state plan for PLA-006 Community Room.
+- [x] Add reusable residential construction family and cluster-specific rules for PLA-010, 012, 017, 018 and 023.
+- [x] Add learner plot buildable-polygon, placement validation and shared-access rules for PLA-020–022.
+- [x] Add greenhouse, potting room, service-yard and visitor/staff navigation plan for PLA-025.
+- [x] Add public-gallery/restricted-archive plan for PLA-028 Museum.
+- [x] Add separated creative, music and quiet-room plan for PLA-030 Studio.
+- [x] Add safe demonstration, staff-only powered-tool and loading plan for PLA-031 Workshop.
+- [x] Add deck, landing, rail and water collision plans for PLA-008 and PLA-033 bridges.
+- [x] Add forecourt, concourse, platform and rail-boundary plan for PLA-035–036.
+- [x] Add bus berth, passenger-island and staff-yard separation for PLA-037–038.
+- [x] Add passenger terminal, controlled gangway, cargo apron and harbour workshop plans for PLA-040–042.
+- [ ] Complete remaining place-specific landscape/edge/route drawings for PLA-007, 009, 011, 016, 019, 024, 026, 032, 034, 039, 043–050 and 054–055.
+- [ ] Produce elevations, opening schedules, furniture coordinates, utility routing, terrain joins and collision/navigation exports.
+- [ ] Validate all plans in a connected blockout on the target Android device.
+
+The new plans are first-pass authored spatial layouts, not surveyed/code-compliant drawings or built/tested geometry. See [3D Geometry, Collision, Navigation and Building Construction Specification](EMERALD_VALLEY_3D_GEOMETRY_COLLISION_AND_BUILDING_CONSTRUCTION_SPEC.md).
