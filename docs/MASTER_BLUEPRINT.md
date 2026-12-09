@@ -1089,3 +1089,10 @@ The first-run experience uses one onboarding language choice for Emerald Valley'
 ## 100. Owner-requirement traceability
 
 [Emerald Valley Owner Requirement Traceability](EMERALD_VALLEY_OWNER_REQUIREMENT_TRACEABILITY.md) maps the major product-owner requirements to current design evidence and open validation. The coordinate spot-check found no duplicate/out-of-range place anchors, but two close pairs require footprint/circulation review: PLA-006/PLA-053 (20 atlas units) and PLA-036/PLA-043 (25 atlas units). This does not validate physical geometry.
+
+
+
+
+## 101. Final register scan checkpoint
+
+Latest strict scans confirm 56 unique place rows in the canonical, integration, object-coverage and resident-assignment registers; 16 GEO rows; 23 RTE rows; 61 route segment rows across 23 corridors; and 651 unique semantic object IDs across 13 inventory batches, covering all 56 parent-place prefixes. These remain documentation-level checks, not evidence of physical, accessibility, safety, production or runtime readiness.
