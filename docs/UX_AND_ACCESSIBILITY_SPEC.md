@@ -391,3 +391,10 @@ The learner may enter PLA-056, browse the authored programme or choose a private
 Playback controls remain visible and understandable: pause/resume, seek where supported, volume/mute, captions/subtitles where supported, screen fit, stop and exit. The learner can leave at any time and returns to the cinema room/foyer with world navigation safely restored. Unsupported formats, missing/revoked files and interruptions receive plain recovery messages.
 
 Accessibility requirements include captions, readable control labels, large touch targets, screen-reader semantics, high-contrast controls, reduced motion, no strobe effects, safe audio defaults, visible aisle/exit cues and an alternative quiet waiting experience. The cinema is optional leisure and must not require a purchase, ticket, points, property, attendance or lesson completion. Personal videos are private and never treated as learning evidence.
+
+
+
+
+## 23. Established language-choice sequence
+
+Keep first-run onboarding to one language choice: the language identity used in Emerald Valley. The current desired starting direction is French with a broad Francophone scope, not France-only representation. After onboarding, Cassidy's authored first-open welcome separately asks which language the learner wants to learn. Interface/support language is distinct and should have a sensible default and later settings control rather than becoming a second mandatory onboarding selector. Never infer nationality from language choice.
