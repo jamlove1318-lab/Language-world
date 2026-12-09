@@ -1,15 +1,15 @@
 # Emerald Valley — Relative Coordinate Atlas and Route Network
 
-**Status:** Integrated planning atlas; relative anchors adopted for blueprint coordination  
-**Coordinate system:** Normalized 0–1000 map plane; origin north-west; X east, Y south  
-**Relationship:** Implements the world-level geography in [Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md).  
-**Important:** Coordinates are relative design anchors, not metres, engine units, final terrain heights or building footprints. The atlas makes the world mappable and internally consistent; detailed geometry remains a later authoring task.
+**Status:** Integrated spatial atlas with adopted metric conversion; 56-place / 16-landscape / 23-route baseline  
+**Coordinate system:** Normalized 0–1000 map plane, origin north-west; **1 atlas unit = 2 metres** for the authored 2,000 m × 2,000 m world envelope  
+**Relationship:** Implements [Complete World Integration and Spatial Masterplan](EMERALD_VALLEY_COMPLETE_WORLD_INTEGRATION_AND_SPATIAL_MASTERPLAN.md). Detailed metric footprints, terrain extents, building heights, route widths and visual treatment are governed by [Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md).  
+**Important:** Atlas coordinates now convert to metric planning anchors; they are not survey coordinates or engine transforms. Use the dimensioned specification for the approved authored site envelopes and built-form dimensions.
 
 ---
 
 ## 1. How to use this atlas
 
-- Treat each coordinate as a district, landmark or place-cluster anchor.
+- Treat each coordinate as a district, landmark or place-cluster anchor. Convert to metres by multiplying X and Y by 2; the world envelope is 2,000 m × 2,000 m.
 - A building footprint may shift within its cluster to fit terrain, street frontage, sightlines, drainage and access.
 - Routes are corridors with intermediate bends, not straight lines between pins.
 - Public, private, staff-only, passenger and restricted areas must remain distinct.
@@ -186,7 +186,7 @@ A coordinate change must include a reason, impacted IDs, route checks, resident 
 - Resident homes, workplaces and schedules can be placed without impossible travel.
 - The coordinate system remains stable through asset and engine changes.
 
-**This atlas establishes relative planning anchors for the Emerald Valley blueprint. It is not a survey, final terrain mesh, building footprint plan or implementation authorization.**
+**This atlas establishes the stable placement anchors.** The [Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md) now supplies the authored metric design dimensions for all 56 places, 16 landscape envelopes and 23 route corridors. These are creative production dimensions, not a real-world survey, engineering certification, final engine mesh or implementation proof.
 
 
 ## 10. Supplemental civic, health and retail anchors — PLA-051–053
