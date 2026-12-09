@@ -5,6 +5,9 @@
 **Purpose:** Turn the atlas into a traceable inventory so every location can be reconciled against geography, routes, people, operations, learning, leisure, upgrades, accessibility and production depth.  
 **Important:** This is not a claim that all 50 anchors are separate buildings, all have been fully authored, or all belong in the first release. A cluster may resolve into multiple canonical places or a single compound after duplicate/identity review.
 
+
+> **Spatial-dimension authority (9 Dec 2026):** Metric placement, site envelopes, building footprints/heights, landscape extents/elevations, water dimensions and route widths/lengths are governed by the [Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md). This file remains authoritative for its own domain (place behavior, geography narrative, household logic or dossier interactions), but older statements that exact physical dimensions/scale are still wholly open are superseded by that specification. Dimensions are authored design values, not a real-world survey or tested runtime geometry.
+
 ---
 
 ## 1. Register rules
