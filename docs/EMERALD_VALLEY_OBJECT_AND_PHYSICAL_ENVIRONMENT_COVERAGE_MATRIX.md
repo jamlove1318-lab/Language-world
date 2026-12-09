@@ -162,3 +162,8 @@ The [Detailed Object Inventory Batch 04 — Culture and Creative Quarter](EMERAL
 ## 8. Detailed object inventory linkage — Batch 05
 
 The [Detailed Object Inventory Batch 05 — Riverside and Riverwalk](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_05_RIVERSIDE_AND_RIVERWALK.md) expands PLA-032 Riverwalk Main Landing, PLA-033 Riverwalk Bridge and PLA-034 Riverside Outdoor Activity Lawn into semantic object IDs and access/interaction/collision/state contracts. It separates landing, crossing and recreation identities; defines water-edge, barrier, closure and alternate-route safeguards; and keeps all water-contact and potable-water features unapproved pending review.
+
+
+## 9. Detailed object inventory linkage — Batch 06
+
+The [Detailed Object Inventory Batch 06 — Transport and Harbour Operations](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_06_TRANSPORT_AND_HARBOUR_OPERATIONS.md) expands PLA-037–042 into semantic object IDs and access/interaction/collision/state contracts. It separates the public bus interchange, restricted transport service yard, public harbour quay, controlled passenger terminal, restricted cargo zone and harbour workshop/stores. Canonical service-state, passenger/cargo separation, maritime/road safety and Android validation remain open.
