@@ -831,3 +831,19 @@ At either place the learner may walk to a safe seat, sit, look around, listen to
 The learner may invite Cassidy or any eligible resident. Invitation is voluntary: the character may accept, decline, be unavailable or suggest another time based on authored schedule, personality, current activity, boundaries, story commitments and route availability. No guilt, penalty, relationship loss or repeated nagging follows refusal. Companions travel through valid routes and use compatible seat anchors; no teleporting or duplicate presence. Cassidy may occasionally visit independently when consistent with her own life. The experience must be complete when the learner is alone.
 
 See [Canonical Place Dossiers, Volume 8](EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_8.md) and [Interactive Objects and Physical Environment Blueprint](EMERALD_VALLEY_INTERACTIVE_OBJECTS_AND_PHYSICAL_ENVIRONMENT_BLUEPRINT.md).
+
+
+
+
+## 24. Cinema activity and private personal theatre — PLA-056
+
+PLA-056 adds optional film culture and private personal-video leisure. Keep it distinct from PLA-029 live performance. Candidate activity families:
+- Foyer arrival, programme browsing and poster observation.
+- Optional authored, rights-cleared screening with a published fictional programme state.
+- Private single-user screening-room session where the learner selects a local video from their own device.
+- Quiet foyer waiting/rest without attending a screening.
+- Occasional authored film/culture event with clear entry, exit, accessibility and schedule rules.
+
+Personal playback is private local session content. Residents and other learners cannot see, comment on, summarize, remember or react to the selected video. No upload, public display, AI analysis, transcript, learning assessment, social broadcast or analytics of content/metadata. Watching a personal video is leisure, not learning evidence. Optional discussion or study after an authored screening is a separate activity with explicit objectives and evidence boundaries.
+
+No mandatory ticket, concession purchase, points, property, attendance or lesson completion. See Cinema and Personal Theatre Blueprint and Batch 13 inventory.
