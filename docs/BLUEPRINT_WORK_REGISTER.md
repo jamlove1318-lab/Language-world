@@ -945,3 +945,15 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Survey geometry/accessibility, assign transforms/collision, source/licence assets and profile on Android.
 
 **Specification:** [Detailed Object Inventory Batch 03 — Garden, Orchard and Sanctuary](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_03_GARDEN_ORCHARD_AND_SANCTUARY.md). Four additional place inventories are drafted, not implemented or validated.
+
+
+## Detailed physical object inventory — Batch 04
+
+- [x] Draft semantic object IDs and place-specific access/interaction/collision/state contracts for PLA-028 Museum/Local Archive, PLA-029 Theatre, PLA-030 Creative Studio and PLA-031 Makers' Workshop.
+- [x] Define museum provenance/canon controls, theatre event/rights lifecycle, private creative-work ownership and workshop safety boundaries.
+- [x] Preserve distinction from PLA-027 Library and between audience/backstage, public/staff, private/display and supervised/restricted zones.
+- [ ] Approve museum collection/consent, theatre catalogue/rights, creative-media scope and workshop safety/service scope.
+- [ ] Reconcile resident specialist assignments, venue calendar, access routes, building geometry and accessibility/egress.
+- [ ] Assign transforms/collision, source/licence assets, test content alternatives and profile Android performance.
+
+**Specification:** [Detailed Object Inventory Batch 04 — Culture and Creative Quarter](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_04_CULTURE_AND_CREATIVE_QUARTER.md). Four additional place inventories are drafted, not implemented or validated.
