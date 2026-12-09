@@ -357,7 +357,7 @@ Two additional public scenic routes serve the new relaxation destinations. Both 
 - Seat/view anchors, companion positions and camera framing must not obstruct route clearance.
 - These routes lead to leisure destinations only; they do not carry learning or progression obligations.
 
-**Expanded route proposal:** 22 corridors (original 17 + school/hospital/mall RTE-18–20 + scenic RTE-21–22). Existing route contradictions remain open.
+**Historical route proposal at this checkpoint:** 22 corridors (original 17 + school/hospital/mall RTE-18–20 + scenic RTE-21–22). The current 23-corridor baseline is in section 13; some earlier topology ambiguities have since been clarified.
 
 
 ## 13. Supplemental cinema route proposal — RTE-23
