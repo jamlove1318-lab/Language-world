@@ -1034,3 +1034,289 @@ The following places now have first-pass place-specific construction plans in th
 This is not a claim that every place is a fully drawn, modelled or tested asset. Remaining place-specific construction detail includes, at minimum, PLA-007, 009, 011, 016, 019, 024, 026, 032, 034, 039, 043–050 and 054–055, plus final opening schedules, furniture coordinates, elevations, terrain joins, utility routing and collision/nav exports for all places. Several of those are intentionally open-air places and need landscape/edge/route drawings rather than indoor floor plans.
 
 **Production truth:** room areas and layouts above are first-pass spatial allocations constrained by the canonical footprints and programmes. They are not code-compliant architectural drawings, surveyed site plans, exported meshes, collision files, a selected engine implementation or Android validation.
+
+
+---
+
+## 7. Remaining outdoor-place construction drawings — site geometry, levels and navigation
+
+### 7.1 Local drawing convention for outdoor sites
+
+The following are first-pass buildable scene instructions for the remaining outdoor places. They retain every canonical anchor and site envelope from the Dimensioned World Layout specification. They do not silently change the world atlas.
+
+- For each rectangular site envelope, define a local site origin at its south-west corner; local X increases east, local Y increases north, and local Z is height above the authored local ground datum. Curved shorelines, paths and stream edges use splines constrained to the same local frame.
+- A place's public approach anchor is not assumed to be the geometric centre of its site. Preserve the documented offsets, especially PLA-043.
+- Build terrain as a continuous surface extending beyond each place boundary; do not create a flat isolated tile with a visible seam at the site edge.
+- Use a ground surface, visible surface dressing and collision surface as separate logical layers. Decorative pebbles, leaves, grass cards, water ripples and small roots must not become individual collision obstacles.
+- Every path has a walkable centreline spline, authored clear width, crossfall, longitudinal grade and junction tie-in. The spline is the navigation authority; decorative path edges are not.
+- The 1.8 m accessible clear path is the default target on principal public routes. Where the canonical place specifically sets a narrower path (for example PLA-011's 2.5 m corridor path), preserve that width and do not let props reduce it.
+- For outdoor places, room plans are not applicable. Their completeness is judged by terrain form, surface transitions, path/edge geometry, access, seating, environmental anchors and collision/navigation behaviour.
+
+### 7.2 PLA-007 — Old Lane Courtyard
+
+**Envelope:** 34 × 28 m. **Character:** enclosed-but-public shared court embedded between older homes.
+
+- Shape the court as an irregular four-sided space, not a perfect rectangle. Use a 2.0–2.8 m principal stone-paved route entering from the public lane and continuing to the opposite shared passage.
+- Keep the centre open for resident encounters. Place the shared well/planter off-centre as a low visual anchor; target 2.5–3.5 m diameter and 0.45–0.65 m height. Water in the well is decorative and not a traversable surface.
+- Use varied paving bands and shallow drainage channels that cross the paving flush; no raised channel lip may catch the learner capsule.
+- Plant climbing greenery on selected house walls and trellises. Planting beds are bounded by visible low stone/metal edges; vegetation does not protrude into the clear route.
+- Place one shared table and 2–3 small seat groups along the edges. Maintain 1.8 m approach/turning space at the main seat group.
+- Home doors that face the courtyard remain private thresholds; the public court does not grant automatic entry.
+- Collision: COL-WALK on paved court and passage; COL-SOLID on walls, well body, fixed planter and furniture; COL-TRIGGER at well, shared table, resident gathering and notice point. NAV-PUBLIC covers the court; private door interiors are separate NAV-PRIVATE zones.
+- Night lighting uses wall lamps and warm threshold pools, avoiding a uniformly bright plaza effect.
+
+### 7.3 PLA-009 — Brookside Local Green
+
+**Envelope:** 48 × 38 m. **Character:** intimate neighbourhood green with stream awareness.
+
+- Use a gently crowned central lawn with a shallow 1–2% crossfall toward planted edges; avoid a perfectly level green slab.
+- Keep one compact open play lawn, approx. 20 × 14 m, clear of the stream-side edge. No permanent stadium/playground structure.
+- Put a small play feature such as a low timber balance log or stepping-stump group within a defined 8 × 6 m play pocket, separated from the water-facing seating.
+- A low stone/earth seating edge frames one side; provide two benches facing the play lawn and one quiet bench oriented toward Brookside.
+- Trees sit in protected root/planting islands. The visible root flare and tree pit are excluded from navigation; branches are render-only unless they are low enough to collide with the character/camera.
+- Keep the public path continuous at 2.0–2.5 m clear and connect it to the PLA-011 stream path without a hard corner.
+- Collision: COL-WALK lawn and paths; COL-SOLID benches, low walls and play props; COL-BOUNDARY at any bank hazard; COL-WATER on stream. NAV-PUBLIC includes lawn and paths; play props have interaction anchors but do not create a maze.
+- Ambient anchors: running water, birds, resident conversation, play sounds and a lower-intensity night state.
+
+### 7.4 PLA-011 — Brookside Stream Path
+
+**Corridor:** 260 × 20 m. **Path clear width:** 2.5 m. **Watercourse:** Brookside stream 8–14 m wide, 0.8–1.8 m deep.
+
+- The stream spline follows gentle alternating bends through the corridor; avoid a ruler-straight channel. Bank cross-sections vary between shallow gravel shelves, planted slopes and occasional low stone retaining sections.
+- Maintain a continuous 2.5 m path on the safer bank wherever possible. Where the route changes banks, use PLA-008 bridge or a separately approved crossing; never imply a walkable shallow-water shortcut.
+- Path longitudinal grade target ≤5% in the ordinary route; use contour-following bends rather than abrupt ramps. Crossfall target 1–2% toward planted drainage.
+- Keep a visible vegetation setback between path and water edge. Reeds, rushes and low shrubs form broken clusters, not a continuous opaque wall that hides the water.
+- Add two or three small widened pause bays (approx. 4 × 3 m each) outside the 2.5 m through-route, with a single seat or standing view point.
+- Where the bank is steep or the learner could fall into deep water, use a visible low guard/stone edge with continuous boundary collision. Natural shallow banks use COL-BOUNDARY only where a drop is actually hazardous.
+- Collision: COL-WALK path and pause bays; COL-SOLID retaining stones/large roots; COL-WATER stream; COL-BOUNDARY hazardous banks; COL-TRIGGER stream observation and nature-learning points. NAV-PUBLIC follows the path spline only; water and reed habitat are excluded.
+- Stream audio varies with distance and bend; seasonal water level affects visual shoreline dressing but does not silently move the walkable path.
+
+### 7.5 PLA-016 — Cassidy's Garden and Private Approach
+
+**Envelope:** 72 × 55 m. **Character:** private, quiet garden transition to Cassidy's home.
+
+- The 2 m approach path begins at the private boundary and curves toward the home threshold; it must not form a public shortcut through the enclave.
+- Build the approach as a compacted gravel/stone path with flush edge restraint, gentle grade and a wider 3 × 3 m arrival pad before the door.
+- Arrange layered planting in three bands: lower flowering/perennial edge, mid-height shrubs for privacy, and selected small trees framing the house. Maintain clear sightlines to the entrance and avoid hiding interactive door/character positions.
+- A small garden sitting place (approx. 4 × 3 m) sits off the approach, with two seats and a low table or stone ledge. It should feel personal rather than a public park.
+- Add one small water/bird feature only if it does not compete with the home's approach; no large fountain or public event anchor.
+- Private gate and door access use relationship/story permissions. The visible gate has a real opening state and collision that matches animation; no invisible wall across an open gate.
+- Collision: COL-WALK private path and pad; COL-SOLID boundary wall, closed gate, seats and fixed planters; COL-TRIGGER gate, garden interactions and invitation threshold. NAV-PRIVATE-CASSIDY only after permission; ordinary public navigation excludes the enclave.
+- Garden lighting is warm, sparse and low-level. Environmental ambience is quiet birds, leaves and soft water, not village-square crowd audio.
+
+### 7.6 PLA-019 — Shared Residential Green
+
+**Envelope:** 55 × 42 m. **Character:** shared neighbourhood lawn serving surrounding homes.
+
+- Divide the green into an open central lawn (approx. 25 × 18 m), shaded sitting edge and modest play corner (approx. 9 × 7 m). Keep the central area flexible for small resident events.
+- Provide step-free path links from the surrounding shared lanes; principal internal route 1.8–2.0 m clear.
+- Use low hedges and low walls to distinguish the shared green from private front gardens without creating a fenced enclosure.
+- Place a communal table under shade, two benches at the social edge and one quieter seat facing the planted boundary.
+- Play elements are low and informal: stepping rounds, a small balance beam or chalk/play surface. No tall climbing structure is implied.
+- Keep clear sightlines between the main entry paths and the play corner; trees do not obscure supervision.
+- Collision: COL-WALK lawn and paths; COL-SOLID benches, table, low walls and play objects; COL-BOUNDARY only at actual drops. NAV-PUBLIC covers the shared green; private garden thresholds remain separate.
+- Resident schedule anchors support morning greetings, after-school play, evening conversations and occasional neighbourhood events.
+
+### 7.7 PLA-024 — Community Orchard
+
+**Envelope:** 190 × 150 m. **Tree height range:** approx. 3–7 m. **Character:** productive mixed orchard with seasonal variation.
+
+- Organize orchard planting into irregular small groves rather than a rigid commercial grid. Use at least three tree spacing bands to create clearings and sightline variation; target 5–8 m between trunks depending on species/canopy size.
+- Main accessible orchard loop target 2.0 m clear, with short 1.2–1.5 m informal meadow spurs only where they are optional and do not serve a required destination.
+- Provide a central harvest/learning clearing approx. 18 × 14 m with a produce table, weighing/collection point and seasonal information board.
+- Tool shed remains a small service building; its footprint and position must fit the canonical site and must not block the orchard loop. Rainwater collection tanks sit beside the shed within a contained service pad.
+- Use shallow swales and permeable ground between tree rows; avoid steep ditches across the learner route. Tree pits and irrigation lines are NAV-EXCLUDE and visually marked.
+- Seasonal tree states: blossom, leaf canopy, fruit, autumn colour and dormant structure. Fruit is an interaction target attached to selected branches; do not create dozens of tiny physics objects.
+- Collision: COL-WALK paths and harvest clearing; COL-SOLID trunks, shed and large fixed props; COL-BOUNDARY at any drainage drop; NAV-PUBLIC on the loop and selected spurs; NAV-STAFF at shed/tank maintenance zone.
+- Ambient anchors: bees/insects, birds, leaves, harvest activity and weather-dependent canopy sound.
+
+### 7.8 PLA-026 — Garden Sanctuary
+
+**Envelope:** 145 × 120 m. **Character:** layered quiet garden with a legible accessible loop.
+
+- Build four linked garden rooms: entry garden, flowering garden, water garden and shaded sanctuary grove. Their transitions are framed by planting, low walls and pergolas rather than opaque gates.
+- The principal loop is 1.8–2.0 m clear, with a target grade ≤5% and 1–2% crossfall. Secondary intimate paths may narrow to 1.2 m only where they are optional and terminate in a turning/rest node.
+- Water basin is a shallow decorative feature with a raised/visible coping; it is not a swimming or crossing route. Provide a clear boundary collider at the water edge.
+- Pergola approx. 3.5 m high; posts and any low beams use collision where character/camera contact is possible. Climbing plants are render-only.
+- Seat niches are distributed as single/paired seating and one shaded group rest bay; each has a clear approach and meaningful view.
+- Planting is layered by height and season. Keep flowering sightlines open at path junctions; do not use tall shrubs to hide navigation decisions.
+- Collision: COL-WALK loop and rest pads; COL-SOLID pergola posts, benches, basin coping and low walls; COL-WATER basin; COL-BOUNDARY at water edge and retaining drops; COL-TRIGGER garden story, plant observation and quiet-pause anchors. NAV-PUBLIC follows the loop; planting beds excluded.
+- Ambient state is deliberately calm: water, wind in leaves, distant birds. Avoid dense resident crowds and loud event triggers.
+
+### 7.9 PLA-032 — Riverwalk Main Landing
+
+**Public landing:** 52 × 34 m. **Adjacent river:** 18–28 m wide, 1.5–3 m deep.
+
+- Form a broad riverside terrace with an upper promenade, lower observation/landing shelf and a gently graded connecting route. Any steps are optional scenic access, never the only way to reach the public landing.
+- Main accessible approach and promenade target 2.4 m clear; connect to the wider riverwalk route without narrowing at benches or planted beds.
+- Use stone paving near the public gathering edge and compacted fine gravel/permeable surface on the planted outer edge. Surface transitions are flush.
+- Provide a raised/guarded water-facing edge where the drop is hazardous. The lower landing shelf is a controlled interaction area, not a route into the river.
+- Place seating in bays outside the through-route; a small observation marker and optional mooring/river-study point face the water.
+- River steps, if present, are separated from the accessible sloped route and have clear wet-edge warning and boundary collision.
+- Collision: COL-WALK terrace, promenade and ramp; COL-SOLID benches, walls and fixed planters; COL-BOUNDARY at water/drop edges; COL-WATER river. NAV-PUBLIC covers public terrace; no navmesh enters water or mooring-only surfaces.
+- Add water-level visual variants and river sound; collision remains stable across ordinary visual level changes.
+
+### 7.10 PLA-034 — Riverside Outdoor Activity Lawn
+
+**Envelope:** 110 × 80 m. **Character:** flexible recreation meadow, not a permanent stadium.
+
+- Maintain a broad central grass activity field approx. 55 × 38 m with a gently crowned profile and no fixed obstacles.
+- Add a small hard-surface games pad on one side, approx. 18 × 12 m, with flush edges and optional markings for simple games.
+- A 2 m accessible perimeter path loops around the lawn; connect it to the riverwalk and adjacent public routes without forcing users across the active field.
+- Shade trees, picnic tables and perimeter benches occupy defined bays. Keep a clear buffer between play/activity and the river edge.
+- Temporary event layouts (small gathering, casual sport, festival) use authored spawn sockets and a maximum occupancy footprint; no temporary prop may intersect the loop, accessible turning nodes or river setback.
+- No fixed grandstand, stadium lights or permanent fenced sports field is implied.
+- Collision: COL-WALK lawn, pad and perimeter loop; COL-SOLID trees/trunks, benches, tables and temporary approved equipment; COL-BOUNDARY river hazard; COL-TRIGGER game start, event layout and gathering points. NAV-PUBLIC includes the loop and open field; event state can reserve the field without blocking bypass routes.
+- Grass is a walkable surface with simplified collision; individual blades and small flowers are not colliders.
+
+### 7.11 PLA-039 — Harbour Public Quay
+
+**Promenade:** 150 × 28 m. **Walk clear width:** 6 m. **Quay deck:** approx. +3 m above sea datum.
+
+- Build a continuous 6 m clear public promenade along the water-facing edge, with separate seating bays and a landward movement/service strip.
+- Public quay and working docks are divided by a visible secure boundary; there is no public path through cargo gates.
+- Quay edge uses a continuous boundary collider behind the visible parapet/rail or engineered edge. Mooring bollards and fenders are solid but remain outside the 6 m clear promenade.
+- Provide maritime lamps, mooring views, benches and a low wall seating edge at selected points. Seating faces vessels/water but never blocks a route or emergency access.
+- The public quay is not a boarding gangway. Passenger boarding occurs only at PLA-040 through the controlled terminal/gangway system.
+- Add two or more widened viewing bays outside the 6 m route; optional interpretation signs describe harbour activity without implying public entry into work areas.
+- Collision: COL-WALK promenade; COL-SOLID bollards, benches, lamps and fixed furniture; COL-BOUNDARY quay edge and cargo boundary; COL-WATER basin; NAV-PUBLIC promenade only. Cargo/vehicle zones use separate staff and vehicle navigation.
+- Weather states may close exposed quay segments only if an alternative public route and closure barrier are authored.
+
+### 7.12 PLA-043 — Estuary Public Viewpoint
+
+**Terrace:** 45 × 32 m. **Anchor offset:** terrace centre approx. 20 m west and 50 m south of the canonical approach anchor. **Estuary width:** 45–90 m.
+
+- Preserve the documented offset: do not place the terrace directly on top of the station/service approach anchor.
+- Form a raised planted bank terrace with a broad public approach, one main viewing deck and a secondary quiet bench edge.
+- The deck should frame the widening tidal bend and reed/mud banks; keep the foreground planting low enough for seated and standing views.
+- Add one interpretive marker for freshwater-to-estuary transition and a small map/observation point. Avoid excessive signage.
+- A 2 m clear public path connects the terrace to the coastal/estuary route; the final approach widens to a 3 × 3 m viewing pad.
+- Use a continuous guard/boundary where the bank drops. Wetland and mudflat remain excluded from navigation.
+- Collision: COL-WALK terrace/path; COL-SOLID benches, sign plinths and rail posts; COL-BOUNDARY deck/bank edge; COL-WATER estuary; NAV-PUBLIC on path/deck only. Wetland uses NAV-EXCLUDE.
+- Ambient sound shifts between river, tidal birds and wind; tidal visual states do not change the walkable deck geometry.
+
+### 7.13 PLA-044 — Coastal Approach Trailhead
+
+**Arrival zone:** 36 × 28 m. **Shelter/sign structure:** approx. 3 m high.
+
+- Create a legible trail threshold between inland route and coastal landscape, with a 2.4 m clear approach and a 3 × 4 m orientation pad.
+- Map board faces the incoming route; bike stands, water point and low shelter sit to the sides rather than in the route.
+- Use coastal-tolerant planting and low stone edging to communicate the transition without a hard fence across the trail.
+- Trail difficulty, distance and weather closure states are shown at the map board. A lower-grade alternative is indicated where the trail network supports it.
+- Keep emergency/maintenance access unobstructed and physically distinct from the pedestrian route.
+- Collision: COL-WALK path and pad; COL-SOLID shelter posts, bike stands, sign base and water point; COL-TRIGGER map, route selection and weather notice. NAV-PUBLIC on trail network; service access uses separate vehicle navigation.
+
+### 7.14 PLA-045 — Beach Arrival and Orientation Point
+
+**Arrival plaza:** 50 × 38 m. **Shelter:** approx. 4 m high.
+
+- Form a sheltered arrival plaza at the back of the beach, with a clear view corridor to the sand and sea.
+- Main accessible approach is 2.4 m clear and continues as a firm-surface mat/boardwalk route across the soft-sand transition toward the beach.
+- Place safety/wayfinding board, shaded waiting shelter and seating along the landward side; rinse/footwash point is optional and must be drained without crossing the path.
+- The arrival plaza has a 3 × 3 m orientation pad for group gathering and camera framing. Keep it outside emergency/service access.
+- Dune vegetation is protected and is not a walkable shortcut. Boardwalk or firm-surface route provides the designated access through any dune buffer.
+- Collision: COL-WALK plaza and accessible mat/boardwalk; COL-SOLID shelter posts, seats and rinse fixtures; COL-BOUNDARY at dune protection edges where necessary; COL-TRIGGER safety board, beach orientation and water-safety information. NAV-PUBLIC follows the designated beach access only.
+
+### 7.15 PLA-046 — Main Public Beach
+
+**Envelope:** 280 × 170 m. **Shoreline arc:** approx. 240 m. **Usable width:** 55–75 m. **Ground elevation:** sea level to approx. +5 m.
+
+- Shape the shoreline as a broad sheltered arc, not a straight strip. Use a smooth sand profile with a dry upper beach, active middle foreshore and wet shoreline band.
+- Dune/grass buffer forms the landward edge. Use low rolling dune forms and planted swales; do not make a uniform artificial berm.
+- Provide at least one firm accessible beach route from PLA-045 to a stable viewing/rest platform near the sand. Optional beach matting may extend toward the water but is not a mandatory route.
+- Divide the beach into loose activity zones: family/social area near arrival, open sand for free play, quieter edge toward the transition to PLA-047, and a designated safety/response point if included in the approved world scenario.
+- Do not place cargo structures, permanent commercial rows or dense buildings on the beach. Any temporary shade props use approved sockets and are removed/hidden by storm closure states.
+- Water entry is optional. The wet shoreline and shallow water use clear material/depth cues; never make an underwater or swimming route required for progression.
+- Collision: COL-WALK sand, mat and viewing platform; COL-WATER sea; COL-BOUNDARY at dunes/hazards; COL-SOLID fixed shelters/props. Use broad beach collision and water volumes, not per-grain/per-wave geometry.
+- Tide and wave animation may move the visible wet line within a defined visual band; the underlying safe path and trigger boundaries remain authored and predictable.
+- Ambient anchors: surf, gulls, wind, family activity, distant boats. Night mode reduces activity and closes any authored safety-sensitive zone.
+
+### 7.16 PLA-047 — Quiet Shoreline
+
+**Envelope:** 190 × 85 m. **Shoreline:** approx. 165 m. **Elevation:** sea level to approx. +8 m.
+
+- Transition from the public beach to a quieter rocky/sandy cove through a narrow but clearly marked path; preserve a 1.8 m clear route to the main viewing/rest node.
+- Use natural rock shelves, small sand pockets and low salt-tolerant vegetation. Avoid a continuous promenade, café, play equipment or dense seating.
+- Provide only sparse paired seating or stable sit-stones at robust ground, set back from splash/wave zones.
+- Habitat-sensitive sections use short durable footpath or boardwalk links; no free wandering across fragile vegetation.
+- Rock ledges that are visible but not safely walkable need matching boundary collision; do not rely on visual darkness to signal danger.
+- Collision: COL-WALK approved path and rest pads; COL-SOLID stable rocks and seats; COL-WATER sea; COL-BOUNDARY unsafe shelves; NAV-PUBLIC only on designated durable ground. Habitat is NAV-EXCLUDE.
+- Ambient audio is subdued surf, wind and birds, with no market/event audio bleed.
+
+### 7.17 PLA-048 — Coastal Nature Area
+
+**Reserve:** 200 × 145 m. **Elevation:** +0 to +18 m. **Character:** protected coastal grass, scrub and bird habitat.
+
+- Build habitat as layered coastal grassland, scrub patches, exposed earth/rock and seasonal flowering areas. Avoid repetitive tree rows or a manicured park appearance.
+- A limited boardwalk network connects two or three observation points; boardwalk clear width target 1.8 m and deck height follows the local terrain rather than floating uniformly.
+- Observation hides/decks are small, low-profile and located at durable habitat edges. No large visitor centre or event pavilion is implied.
+- Define habitat exclusion polygons around nesting/fragile zones. Their boundaries should be communicated by planting, low rope/fence or boardwalk routing rather than invisible barriers alone.
+- Add interpretation at one primary observation point and keep secondary points quiet and minimally signed.
+- Collision: COL-WALK boardwalk and observation decks; COL-SOLID posts/rails and fixed structures; COL-BOUNDARY at exposed edges; COL-TRIGGER wildlife observation and interpretation. NAV-PUBLIC on boardwalks only; habitat polygons NAV-EXCLUDE.
+- Wildlife uses distance-based animation/audio and retreat behaviours. Learners cannot physically chase or enter nesting areas. Wind and bird ambience are dominant; loud event states are disabled.
+
+### 7.18 PLA-049 — Headland Viewpoint
+
+**Envelope:** 48 × 36 m. **Elevation:** approx. +35 to +65 m. **Character:** trail-facing coastal lookout, distinct from Ocean Crown.
+
+- Form a compact stone terrace at a natural trail widening, with a framed lateral coastline view rather than a full 360-degree platform.
+- Provide one robust bench and a small standing view edge. A 2 m clear route passes behind the seating and remains continuous along the trail.
+- Use timber/metal rail or low stone parapet at exposed edges, with collision matching the visible geometry. No climbable decorative rail gaps.
+- Keep planting low on the view side and taller/wind-shaped behind the seating.
+- Camera framing anchor faces along the coast; it should not duplicate PLA-055's outward ocean panorama.
+- Collision: COL-WALK terrace and trail; COL-SOLID bench and parapet body; COL-BOUNDARY exposed cliff edge; COL-TRIGGER viewpoint/photo pause. NAV-PUBLIC trail/terrace only.
+- Weather closure state uses a visible gate/barrier and a clearly marked safe bypass.
+
+### 7.19 PLA-050 — Coastal Rest and Shelter Point
+
+**Site:** 22 × 18 m. **Shelter:** 16 × 12 m. **Height:** approx. 5 m, one floor.
+
+- Build an open-sided timber-roof shelter with a durable stone plinth, wind screen on the prevailing-wind side and clear views to the route.
+- Keep a 2.0 m clear through-route across the shelter and a separate seating bay; built-in seat depth approx. 0.45–0.55 m.
+- Provide one wheelchair-adjacent companion position and a 1.8 m turning node without moving furniture.
+- Roof overhang protects the seat zone but must not create low-head clearance; keep underside clearance at least 2.4 m in learner routes.
+- Route marker and weather notice attach to one post or landward wall; no café, shop or service counter.
+- Collision: COL-WALK shelter floor; COL-SOLID posts, seat and wind screen; COL-TRIGGER weather notice/rest interaction. NAV-PUBLIC passes through the shelter; no route terminates at a dead end.
+
+### 7.20 PLA-054 — Highridge Valley Overlook
+
+**Terrace:** 52 × 34 m. **Elevation:** approx. +245 to +275 m. **Character:** inward-facing panorama over village, river, gardens and coast.
+
+- Place the main viewing arc on the inward-facing side of the ridge, with a panorama framing the village valley rather than the open ocean.
+- Use a gently terraced stone/compacted surface with a continuous 2 m clear path from trail arrival to the principal viewing edge.
+- Create a curved group bench, two smaller paired seating points and a low wind shelter on the landward side. Keep the centre open for a small group to gather.
+- Use robust guard/stone edge at all exposed drops; the boundary follows the actual terrain edge, not a rectangle around the whole overlook.
+- Add one orientation marker with subtle directional cues to the village, river, gardens and distant coast. No large visitor building.
+- Collision: COL-WALK terrace and approach; COL-SOLID benches, shelter posts and marker; COL-BOUNDARY ridge drop; COL-TRIGGER panorama/learning pause. NAV-PUBLIC on designated terrace and trail.
+- Wind audio, cloud shadows and distant valley ambience define the location. Severe weather closes the exposed edge with visible barriers and an alternate trail route.
+
+### 7.21 PLA-055 — Ocean Crown Overlook
+
+**Terrace:** 52 × 34 m. **Elevation:** approx. +55 to +85 m. **Character:** outward-facing ocean panorama, distinct from PLA-049 and PLA-054.
+
+- Orient the principal viewing edge toward the open sea; frame horizon, headland and sheltered bay. Do not duplicate the inland valley framing of PLA-054.
+- Use a curved bench, paired seats and a low wind shelter set back from the exposed edge. Keep a 2 m clear bypass path behind seating.
+- Wind-shaped low shrubs and grasses frame the approach but remain below the seated sightline at the principal panorama.
+- Provide a continuous exposed-edge boundary collider with visible guard/stone edge; no gaps at corners or camera-side approach.
+- A weather closure state blocks the exposed terrace access visibly while preserving the coastal trail bypass.
+- Collision: COL-WALK terrace and trail; COL-SOLID seats, shelter and planting barriers; COL-BOUNDARY ocean-facing drop; COL-TRIGGER ocean panorama/photo pause. NAV-PUBLIC on the terrace only when open.
+- Soundscape emphasizes open wind and surf; resident gatherings remain rare and small.
+
+### 7.22 Outdoor terrain, water and path integration checklist
+
+Before any of these places can be called geometry-complete in a blockout, validate:
+
+- [ ] Site terrain blends continuously into adjacent terrain cells with no holes, vertical seams or floating props.
+- [ ] All path splines tie into the canonical 23-route network at the correct endpoints and widths.
+- [ ] Walkable surface, collision surface and navigation surface agree at every bend, bridge landing, boardwalk joint and ramp.
+- [ ] Stream, river, estuary and sea volumes meet without visible gaps or contradictory water-level planes.
+- [ ] Water collision never creates an invisible walkable surface; shallow visual water remains non-walkable unless a specific safe wading interaction is authored.
+- [ ] All exposed edges have visible matching boundaries and continuous collision; safe natural banks are not over-fenced.
+- [ ] Seats, signs, trees, play objects and event props remain outside required route-clearance polygons.
+- [ ] Accessibility routes connect each principal rest/viewpoint node; stairs are optional where an accessible route is required.
+- [ ] Weather, tide, season and event variants do not unexpectedly change collision or required route availability.
+- [ ] NPC navigation remains within public/shared/private/service permissions; protected habitat, private gardens, school/hospital restricted zones and cargo yards remain excluded.
+- [ ] Camera collision and view framing are tested at learner height, seated height and the supported zoom range.
+- [ ] The final scene is profiled on the target Android phone before high-density vegetation, crowds or water effects are enabled.
+
+**Coverage update:** This section supplies first-pass place-specific terrain/path/edge/seating/navigation instructions for PLA-007, 009, 011, 016, 019, 024, 026, 032, 034, 039, 043–050 and 054–055. Combined with Sections 6.1–6.26, every canonical PLA place now has at least a first-pass construction plan or an explicit outdoor/natural-site treatment. This is design coverage only; it is not a completed surveyed model, exported scene, collision/navmesh build or Android-tested environment.
