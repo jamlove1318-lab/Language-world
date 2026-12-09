@@ -122,7 +122,7 @@ Temporary assets are replaceable through semantic keys. Do not bind place identi
 
 ## 6. Validation checklist
 
-- [ ] All 55 rows are reviewed against their canonical place dossiers.
+- [ ] All 56 rows are reviewed against their canonical place dossiers.
 - [ ] Every interactable has an explicit tier, access class, state machine and cancel/failure behavior.
 - [ ] No private/restricted object becomes publicly interactive.
 - [ ] Every seating object has collision, clearance and camera/pose anchors.
