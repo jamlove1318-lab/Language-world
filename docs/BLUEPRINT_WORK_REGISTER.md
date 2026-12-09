@@ -1254,3 +1254,17 @@ See [Owner Requirement Traceability](EMERALD_VALLEY_OWNER_REQUIREMENT_TRACEABILI
 
 - [x] Check local Markdown file links in the eight core entry documents (README, Master Blueprint, Work Register, Whole-World Audit, Complete Learner Journey, Owner Requirement Traceability, Object Production Metadata Schema/Audit and current 56/16/23 crosswalk): zero broken local links detected.
 - [ ] Extend link-integrity scan to all supporting specifications and validate heading anchors.
+
+
+
+
+## Latest object inventory recount — 9 December 2026
+
+- [x] Re-fetch all 13 detailed object inventory batches and recount structured object rows.
+- [x] Confirm 658 unique semantic object IDs (previous strict checkpoint: 651; seven additional rows now present).
+- [x] Confirm all 56 PLA parent prefixes represented and no duplicate IDs.
+- [x] Record batch counts: 62 / 72 / 52 / 55 / 37 / 68 / 44 / 56 / 47 / 32 / 77 / 29 / 27 = 658.
+- [ ] Expand all 658 semantic proposals into complete production records after schema approval.
+- [ ] Run full parent-place, family vocabulary, access, collision, state-owner, persistence, LOD, accessibility, provenance and acceptance-test validation.
+
+The latest count supersedes earlier 651-ID totals. It does not change the production-readiness status.
