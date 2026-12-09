@@ -187,3 +187,8 @@ The [Detailed Object Inventory Batch 09 — Estuary and Public Beach Access](EME
 ## 13. Detailed object inventory linkage — Batch 10
 
 The [Detailed Object Inventory Batch 10 — Rail Station and Forecourt](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_10_RAIL_STATION_AND_FORECOURT.md) expands PLA-035 Station Forecourt and PLA-036 Railway Station into semantic object IDs and access/interaction/collision/state contracts. It defines passenger/public vs rail-staff/track boundaries, authoritative journey lifecycle, accessible boarding information, and interruption/cancellation recovery. Timetables, destinations, fares, rail engineering and safety remain open.
+
+
+## 14. Detailed object inventory linkage — Batch 11
+
+The [Detailed Object Inventory Batch 11 — Local Services, Library and Learner Plots](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_11_LOCAL_SERVICES_LIBRARY_AND_LEARNER_PLOTS.md) expands PLA-004–006, PLA-020–022 and PLA-027 into semantic object IDs and access/interaction/collision/state contracts. It separates bakery, general shop and civic room functions; protects library content/reading privacy; and defines owner-controlled, optional plot boundaries and recoverable customization without committing to three simultaneous properties.
