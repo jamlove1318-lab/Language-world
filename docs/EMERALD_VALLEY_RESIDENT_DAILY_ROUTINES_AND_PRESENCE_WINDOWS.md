@@ -15,7 +15,7 @@ The schedule system must support:
 - Honest service states when a usual operator is absent.
 - Credible coverage for services that need to operate beyond one person's availability.
 - Residents who have no public-facing job and are not forced into constant learner-facing activity.
-- Optional learner-selected social-presence slots that fit, rather than override, authored routines.
+- Learner-selected core-resident place slots and optional social-presence/companion choices that fit, rather than override, authored routines.
 - Bounded off-screen continuity when the learner is away.
 - A clear distinction between world time, schedule windows, story events and real elapsed time.
 
@@ -42,7 +42,7 @@ A phase is not an exact hour. Exact clock values must wait for the world-time mo
 1. No resident is scheduled in two places at once.
 2. A resident's travel must use connected, permitted route segments and later-validated travel bands.
 3. No schedule assumes passage through private homes, Cassidy's enclave, the transport service yard, working docks or harbour workshop/stores without explicit authorized role access.
-4. Work and specialist duties are protected commitments; social-presence preferences cannot override them.
+4. Work and specialist duties are protected commitments; learner-selected social-presence/place preferences cannot override them.
 5. Every core resident receives private/rest time and a life not centered on the learner.
 6. No resident must be available every day or every phase.
 7. Service availability is a property state, not a promise that one named person is always present.
@@ -147,7 +147,7 @@ Each schedule transition must carry:
 
 **No travel minutes are invented in this document.** Relative coordinates do not establish metres, speed, slope or travel duration. If a schedule cannot be proven feasible, use a wider phase window or redesign the routine; do not teleport the character.
 
-## 8. Learner-selected social-presence slots
+## 8. Learner-selected place assignments and social-presence slots
 
 Optional presence is a soft preference, not an override:
 1. Slot eligibility is evaluated after fixed work, household commitments, travel, rest, story state and privacy.
