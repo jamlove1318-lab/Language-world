@@ -21,6 +21,7 @@ func _ready() -> void:
 	_build_environment()
 	_build_ground()
 	_build_waterways_and_coast()
+	_build_harbour_facilities()
 	_build_village_core()
 	_build_routes()
 	_build_greenery()
@@ -199,6 +200,30 @@ func _build_cafe(wall: Material, roof_mat: Material, wood: Material, glass: Mate
 			for dx in [-0.8, 0.8]:
 				_box(root, "Cafe_Chair", Vector3(x + dx, 0.45, z + 1.15), Vector3(0.65, 0.9, 0.65), wood, true)
 	_box(root, "Menu_Board", Vector3(-7.0, 2.4, -7.12), Vector3(3.2, 1.3, 0.12), dark_wood)
+
+
+func _build_harbour_facilities() -> void:
+	var timber := _mat(Color(0.31, 0.22, 0.16))
+	var stone := _mat(Color(0.62, 0.59, 0.51))
+	var hull := _mat(Color(0.13, 0.20, 0.24), 0.42)
+	var sail := _mat(Color(0.83, 0.79, 0.66))
+	# Public quay and passenger terminal are kept apart from the working cargo dock.
+	_box(self, "PLA-039_Public_Quay", Vector3(-235, 0.42, 650), Vector3(82, 0.8, 12), timber, true)
+	_box(self, "PLA-040_Passenger_Terminal", Vector3(-330, 4.0, 735), Vector3(34, 8.0, 22), stone, true)
+	_box(self, "Passenger_Terminal_Roof", Vector3(-330, 8.3, 735), Vector3(37, 0.8, 25), timber)
+	_box(self, "PLA-041_Working_Dock", Vector3(-510, 0.35, 745), Vector3(70, 0.7, 10), timber, true)
+	_box(self, "Cargo_Restricted_Barrier", Vector3(-465, 1.0, 700), Vector3(4, 2.0, 60), stone, true)
+	# Simple readable boat silhouette, replaceable by a licensed glTF vessel later.
+	_box(self, "Harbour_Boat_Hull", Vector3(-390, 1.1, 700), Vector3(28, 2.2, 7), hull)
+	_box(self, "Harbour_Boat_Deck", Vector3(-390, 2.35, 700), Vector3(20, 0.35, 6), timber)
+	_box(self, "Harbour_Boat_Cabin", Vector3(-394, 4.0, 700), Vector3(7, 3.0, 5), sail)
+	_box(self, "Harbour_Boat_Mast", Vector3(-380, 7.0, 700), Vector3(0.35, 9.0, 0.35), timber)
+	_box(self, "Harbour_Boat_Sail", Vector3(-381.5, 7.0, 700), Vector3(0.12, 6.0, 4.0), sail)
+	# Brookside bridge connects the two banks at the atlas bridge/landing anchor.
+	var bridge := _box(self, "PLA-008_Brookside_Bridge", Vector3(-405, 1.1, -155), Vector3(26, 0.65, 5.0), timber, true)
+	bridge.rotation.y = 0.4
+	_box(self, "Bridge_Railing_Left", Vector3(-405, 2.2, -160), Vector3(26, 1.7, 0.25), stone)
+	_box(self, "Bridge_Railing_Right", Vector3(-405, 2.2, -150), Vector3(26, 1.7, 0.25), stone)
 
 func _build_village_core() -> void:
 	var stone := _mat(Color(0.70, 0.65, 0.54))
