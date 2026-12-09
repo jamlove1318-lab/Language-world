@@ -1068,3 +1068,10 @@ This integration is a coherence specification, not an implementation approval. I
 ## 97. Production object metadata gate
 
 The 651 unique semantic object proposals are not yet complete production records. Their compact planning tables do not consistently encode all canonical production fields. The [Object Production Metadata Schema and Audit](EMERALD_VALLEY_OBJECT_PRODUCTION_METADATA_SCHEMA_AND_AUDIT.md) now defines the record contract, validation rules and promotion gates. This is a required audit/authoring task before object production approval; no IDs are to be discarded or guessed into completion.
+
+
+
+
+## 98. Place dossier and resident schedule coverage checkpoint
+
+A heading-level scan across all nine canonical place dossier volumes found 56 unique PLA dossier headings covering PLA-001–PLA-056. A separate ID scan found EV-CORE-01–10 in both the proposed cast and daily-routine register. Every RTE-01–23 corridor has at least one segment row, but RTE-18, RTE-21, RTE-22 and RTE-23 remain single-row conceptual route proposals. Coverage is not proof of semantic consistency, schedule feasibility, accessible route geometry or safety. See the Whole-World Cross-System Audit and Work Register.
