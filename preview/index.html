@@ -63,9 +63,8 @@ function heightAt(x,z){
  let h=16;
  const g=(cx,cz,sx,sz,amp)=>amp*Math.exp(-(((x-cx)/sx)**2+((z-cz)/sz)**2));
  // Northern ridge: one long spine with three distinct rounded summits, not a row of cones.
- const ridgeLine=Math.exp(-((z+885)/170)**2);
- const summit=1.0+.32*Math.exp(-((x+365)/145)**2)+.68*Math.exp(-(x/175)**2)+.42*Math.exp(-((x-365)/165)**2);
- h+=ridgeLine*(84+170*Math.exp(-((x+365)/145)**2)+240*Math.exp(-(x/175)**2)+200*Math.exp(-((x-365)/165)**2));
+ const ridgeLine=Math.exp(-(((z+885)/170)**2));
+ h+=ridgeLine*(84+170*Math.exp(-(((x+365)/145)**2))+240*Math.exp(-((x/175)**2))+200*Math.exp(-(((x-365)/165)**2)));
  h+=g(-560,-520,310,270,190)+g(580,-500,330,280,155);
  h+=g(-180,-660,170,140,195)+g(180,-540,230,170,80);
  // garden terraces and village shelf
