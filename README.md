@@ -199,3 +199,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Detailed Object Inventory, Batch 01: Village Core and Brookside](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_01_VILLAGE_CORE_AND_BROOKSIDE.md) — proposed semantic object IDs, interaction tiers, access/collision/state contracts and acceptance checks for PLA-001–003 and PLA-007–010; not placed or implementation-approved.
+
+
+- [Emerald Valley — Detailed Object Inventory, Batch 02: Highland, Woodland and Residential Lanes](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_02_HIGHLAND_WOODLAND_AND_RESIDENTIAL_LANES.md) — proposed object IDs and access/interaction/collision/state contracts for PLA-011–019, with explicit privacy and route safeguards; not implemented or physically validated.
