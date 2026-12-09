@@ -19,7 +19,8 @@
 | Document | Role | Current state |
 |---|---|---|
 | [Master Blueprint](MASTER_BLUEPRINT.md) | Central product vision and system index | Working draft v0.3+; idea recovery, reconciliation and technical architecture linked; approval pending |
-| [Emerald Valley Final Blueprint Audit and Design-Freeze Gate](EMERALD_VALLEY_FINAL_BLUEPRINT_AUDIT_AND_DESIGN_FREEZE_GATE.md) | Consolidated audit verdict, verified counts, unresolved decisions and handoff to visual design | Completed documentation audit; blueprint owner review and later visual/production gates remain |
+| [Emerald Valley Final Blueprint Audit and Design-Freeze Gate](EMERALD_VALLEY_FINAL_BLUEPRINT_AUDIT_AND_DESIGN_FREEZE_GATE.md) | Consolidated audit verdict, verified counts, unresolved decisions and handoff to visual design | Audit plus dimensioned spatial/visual follow-up recorded; production gates remain |
+| [Emerald Valley Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md) | Metric map scale, 56 place dimensions/looks, 16 landscape extents/elevations, water geometry, 23 route dimensions and architecture direction | Authored design baseline v1.0; suitable for blockout, not surveyed or engine-tested |
 | [Product Systems Audit](PRODUCT_SYSTEMS_AUDIT.md) | Evidence and limitations from selected reference files | Sections 1–57; ongoing |
 | [Archive Gap Audit](GOPAL_ARCHIVE_TO_LANGUAGE_WORLD_GAP_AUDIT.md) | Recovered product concepts and new-product gaps | Working research document |
 | [Cassidy Character Bible](CASSIDY_CHARACTER_BIBLE.md) | Independent Language-world character canon and production direction | Working draft v0.1; review required |
