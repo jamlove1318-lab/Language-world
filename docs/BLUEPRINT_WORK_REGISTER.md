@@ -46,6 +46,7 @@
 | [Cinematic Experience Blueprint](CINEMATIC_EXPERIENCE_BLUEPRINT.md) | First-open, travel, character reveals, sequence lifecycle and cinematic quality gates | Working draft strengthened; runtime and content authoring still require review |
 | [Asset Handoff Standard](ASSET_HANDOFF_STANDARD.md) | Designer delivery, semantic IDs, animation and replacement rules | Working draft strengthened with validation and authoritative boundaries |
 | [Asset and Cinematic Pipeline](ASSET_AND_CINEMATIC_PIPELINE.md) | Replaceable asset contracts and engine-neutral cinematic pipeline | Working draft strengthened with ownership, versioning and independent-pipeline rules |
+| [Android-First 3D Asset Production Pipeline Evaluation](ANDROID_FIRST_3D_ASSET_PRODUCTION_PIPELINE_EVALUATION.md) | Phone-first procedural geometry, visual finishing, runtime assembly and Android validation workflow | Research-backed provisional pipeline; Sculta/Mesh Editor/Godot pilot not yet run on device |
 | [Roadmap](ROADMAP.md) | High-level phases and exit gates | Pre-implementation |
 
 ## Work completed
