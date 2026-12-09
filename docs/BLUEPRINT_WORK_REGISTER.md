@@ -1071,3 +1071,15 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Source and licence assets; profile Android and complete acceptance tests.
 
 **Important:** 55/55 semantic ID presence is a documentation coverage check only. It is not proof of final scene completeness, engineering, safety, implementation or product-owner approval.
+
+
+## Semantic object identifier uniqueness check
+
+- [x] Re-fetch all 12 detailed object inventory files.
+- [x] Scan identifiers matching the documented PLA###-FAMILY-## pattern.
+- [x] Confirm 624 unique semantic object IDs and zero duplicate IDs in the current batch set.
+- [x] Confirm 55/55 candidate place IDs represented.
+- [ ] Review whether every object ID follows final family/numbering semantics and has a corresponding canonical data record.
+- [ ] Validate object-state contracts and cross-system references.
+
+**Scope:** static documentation scan only; no implementation or runtime validation.
