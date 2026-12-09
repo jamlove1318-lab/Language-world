@@ -78,13 +78,9 @@ Proposed beat sequence:
 2. Cassidy appears as the established human character and welcomes the learner naturally.
 3. She explains that Emerald Valley is the learner's home base, while the wider universe contains distinct worlds and languages.
 4. A few clear landmarks are revealed: village heart, natural setting and a glimpse of the routes beyond.
-5. Cassidy welcomes the learner and introduces Emerald Valley; the target-language question is deliberately deferred until after the learner's first discovery/exploration phase.
+5. The target-language question is deliberately deferred; the opening cinematic and welcome are about discovering Emerald Valley, not selecting a learning language.
 6. The learner can continue, pause, skip or replay the sequence; skipping never loses durable state.
 7. The camera/control handoff is clear and the learner enters the world with one optional next step, not a compulsory checklist.
-
-### 6.1 After first discovery — Cassidy's target-language invitation
-
-Once the learner has had an initial opportunity to discover Emerald Valley, Cassidy naturally asks which language they would like to learn. The question is presented in context, not as a forced modal that interrupts exploration. The learner may choose the first intended offering (French in the current starting direction), review supported options when available, or defer the decision if the product's first-release design supports a later choice. The chosen target language then leads into Cassidy's preparation for the first language-world journey. This handoff must not imply that Emerald Valley itself changes language identity.
 
 The first arrival must not imply that Cassidy controls every destination, that the village is the whole universe, or that every location must be visited in order.
 
@@ -98,7 +94,11 @@ The learner enters the connected 360-degree valley through an understandable sta
 - inspect an object or landmark without being forced into a lesson;
 - pause and return to the world safely.
 
-The first exploration route should be short and optional. It can introduce the village green, a nearby everyday service, a view of the wider valley and a route toward Cassidy's home enclave. Do not expose every location, hidden story or system at once. Never use a hidden gesture as the only way to access essential navigation.
+The first exploration route should be short, welcoming and learner-led. It can introduce the village green, a nearby everyday service, a view of the wider valley and a route toward Cassidy's home enclave. Do not expose every location, hidden story or system at once. Never use a hidden gesture as the only way to access essential navigation.
+
+### 6.1 After first discovery — Cassidy's target-language invitation
+
+After the learner has had this first opportunity to discover Emerald Valley, Cassidy naturally asks which language they would like to learn. The question is presented in context, not as a forced modal that interrupts exploration. The learner chooses from the supported target-language offerings; French is the first intended offering in the current starting direction, while the broader catalogue and availability remain open. The chosen target language then leads into Cassidy's preparation for the first language-world journey. This handoff must not imply that Emerald Valley itself changes language identity.
 
 ## 7. The ordinary home screen is the world — not a dashboard
 
