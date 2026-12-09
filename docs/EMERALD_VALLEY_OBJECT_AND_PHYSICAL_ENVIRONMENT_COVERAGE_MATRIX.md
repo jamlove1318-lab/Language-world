@@ -192,3 +192,8 @@ The [Detailed Object Inventory Batch 10 — Rail Station and Forecourt](EMERALD_
 ## 14. Detailed object inventory linkage — Batch 11
 
 The [Detailed Object Inventory Batch 11 — Local Services, Library and Learner Plots](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_11_LOCAL_SERVICES_LIBRARY_AND_LEARNER_PLOTS.md) expands PLA-004–006, PLA-020–022 and PLA-027 into semantic object IDs and access/interaction/collision/state contracts. It separates bakery, general shop and civic room functions; protects library content/reading privacy; and defines owner-controlled, optional plot boundaries and recoverable customization without committing to three simultaneous properties.
+
+
+## 15. Detailed object inventory linkage — Batch 12
+
+The [Detailed Object Inventory Batch 12 — Scenic Overlooks](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_12_SCENIC_OVERLOOKS.md) expands PLA-054 Highridge Valley Overlook and PLA-055 Ocean Crown Overlook into semantic object IDs and seating/camera/companion/environment contracts. Both remain non-learning leisure destinations with safe approach/return, optional autonomous companionship and solitude as the baseline.
