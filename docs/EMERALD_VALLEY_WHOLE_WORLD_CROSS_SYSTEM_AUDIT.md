@@ -404,3 +404,24 @@ The current resident documents contain the following coverage:
 - Learner-selected place assignments are separate from permanent home/work/specialist roles. General social slots can use any core resident by default; protected roles and Cassidy remain fixed.
 
 **Required next checks:** finalize each core resident's home/household mapping without inventing family relationships; test home-to-work/public-place routes and schedule overlaps; define minimum support staffing for services; author the per-place learner-selectable slot inventory; validate availability, travel, access and simultaneous-location conflicts. No schedule or household is approved merely because it appears in a table.
+
+
+
+## 25. Learner-selectable resident place-slot inventory — 9 December 2026
+
+A new [Learner-Selectable Resident Place-Slot Inventory](EMERALD_VALLEY_LEARNER_SELECTABLE_RESIDENT_PLACE_SLOT_INVENTORY.md) now provides a first-pass slot contract for all 56 canonical place IDs (PLA-001–PLA-056).
+
+The inventory distinguishes:
+- open social visits;
+- optional leisure companions;
+- authored activity partners;
+- event guests;
+- invited visits to learner-owned/private-by-invitation spaces;
+- public-zone-only access in larger facilities; and
+- places where no general resident slot is appropriate.
+
+It preserves the established rule that the general candidate pool is EV-CORE-01–10, with Cassidy separately governed. A selected resident is never reassigned from home, work, specialist, story, curriculum, rest or privacy commitments. Visits require schedule, route, access, operating-state and closure checks; residents cannot teleport or occupy two places simultaneously.
+
+The inventory explicitly excludes general slots in Cassidy's private enclave, transport service yard, working cargo docks and harbour workshop/stores. It limits school participation to approved public/community programming, hospital presence to public reception, and other restricted facilities to their designated public zones. Scenic and quiet places remain usable alone and create no learning, points or attendance obligation.
+
+**Milestone interpretation:** the first-pass slot-inventory authoring gap is closed for all 56 place anchors. This is not proof that the proposed slots are all approved, that the cast is final, or that resident schedules/routes are feasible. Remaining work is to validate each slot against final access geometry, day-phase schedules, travel times, service coverage, privacy, event capacity and simultaneous-presence conflicts; resolve the EV-HH-02 home ambiguity without inventing relationships; and obtain product-owner review.
