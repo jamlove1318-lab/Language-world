@@ -216,7 +216,7 @@ The expanded atlas now contains **53 candidate PLA anchors and 20 proposed route
 
 ## 11. Supplemental scenic relaxation anchors — PLA-054–055
 
-The 53-place baseline is preserved. Two dedicated non-learning scenic destinations extend the working atlas to **55 candidate PLA anchors**:
+At this historical checkpoint, the 53-place baseline was preserved and two dedicated non-learning scenic destinations extended the atlas to **55 candidate PLA anchors**. The current 56-place/23-route baseline is in section 12:
 
 | Place ID | Candidate place | X | Y | Neighbourhood / landscape relationship | Access intent |
 |---|---|---:|---:|---|---|
@@ -234,7 +234,7 @@ These are provisional relative anchors, not surveyed terrain or final footprints
 
 The new viewpoints have no lessons, quizzes, language objectives, assessment, rewards, chores or progression requirements. Learners may sit, look, listen and leave. Cassidy or any eligible resident may be invited; invitations are optional and governed by each character's autonomy, schedule and route availability.
 
-**Expanded working atlas:** 55 candidate PLA anchors, 16 GEO macro-landscape anchors and 22 proposed RTE corridors. The original 50/16/17 baseline and the school/hospital/mall additions remain intact.
+**Historical working atlas at this checkpoint:** 55 candidate PLA anchors, 16 GEO macro-landscape anchors and 22 proposed RTE corridors; superseded by the current 56/16/23 baseline in section 12. The original 50/16/17 baseline and the school/hospital/mall additions remain intact.
 
 
 ## 12. Supplemental cultural destination and route — PLA-056 / RTE-23
