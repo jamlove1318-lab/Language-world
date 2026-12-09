@@ -420,3 +420,6 @@ Four places now have proposed object-level inventories: PLA-023 Garden/Orchard L
 
 
 - [Emerald Valley — Detailed Object Inventory, Batch 04: Culture and Creative Quarter](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_04_CULTURE_AND_CREATIVE_QUARTER.md) — proposed semantic object IDs and access/interaction/collision/state contracts for PLA-028–031, including provenance, rights, privacy, workshop safety and event-fairness safeguards; not implemented or approved.
+
+
+- [Emerald Valley — Detailed Object Inventory, Batch 05: Riverside and Riverwalk](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_05_RIVERSIDE_AND_RIVERWALK.md) — proposed semantic object IDs and access/interaction/collision/state contracts for PLA-032–034, including water-edge, bridge closure, accessible alternate-route and optional recreation safeguards; not implemented or approved.
