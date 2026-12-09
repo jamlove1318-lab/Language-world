@@ -281,3 +281,8 @@ It now defines:
 | Production/engine | Not implemented or tested; no claim of build readiness |
 
 **Truthful completion boundary:** The dimensioned design specification is authored and is suitable as the source for a world blockout. It is not a surveyed or engineered site plan, a final polygon/spline/collision dataset, a set of finished 3D assets, a room-by-room plan for every Tier A/B space, a tested Android build or a completed playable world. These production stages remain unproven and must not be described as finished.
+
+
+### Room-program follow-up
+
+The dimensioned specification now also includes room programmes, target usable areas and adjacency rules for the principal indoor venues (café, bakery, general shop, community room, library, museum, theatre, creative studio, makers' workshop, station, passenger terminal, school, hospital, mall and cinema), supporting structures, and reusable residential interior types including Cassidy's home and learner-home modules. This closes the previous *room-programme authoring* gap at blueprint level. Detailed wall/door/window drawings, furniture coordinates, collision meshes and accessible turning-circle validation remain production geometry tasks.
