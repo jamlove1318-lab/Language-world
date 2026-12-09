@@ -241,15 +241,12 @@ At this historical checkpoint, the assignment register covered **53 candidate pl
 
 
 
-## 15. Supplemental assignment obligation — PLA-051–056
+## 15. Supplemental assignment obligation — PLA-054–056
 
-The working place portfolio now includes PLA-051 Community School, PLA-052 General Hospital, PLA-053 Mall, PLA-054 Highridge Valley Overlook, PLA-055 Ocean Crown Overlook and PLA-056 Cinema and Personal Theatre. The earlier 53-place coverage statement is a historical checkpoint and is superseded by this six-place supplemental obligation.
+The working place portfolio's later additions PLA-054 Highridge Valley Overlook, PLA-055 Ocean Crown Overlook and PLA-056 Cinema and Personal Theatre are covered here. PLA-051–053 remain covered in section 14; they are intentionally not duplicated in this supplemental table.
 
 | Place | Assignment obligation | Staffing / autonomy boundary |
 |---|---|---|
-| PLA-051 Community School | School operations, safeguarding and public-event coverage | Qualified school roles require review; no student identities or named teacher canon assumed |
-| PLA-052 General Hospital | Public reception/wayfinding and clinical/service coverage | Clinical roles require expert review; no simulated patient records or invented care |
-| PLA-053 Mall | Management, tenant/service and public-area coverage | Tenant roles are not automatically core residents; loading/security remains restricted |
 | PLA-054 Highridge Valley Overlook | No permanent named attendant required | Ambient visitors optional; companions only by voluntary invitation |
 | PLA-055 Ocean Crown Overlook | No permanent named attendant required | Quiet solitude is baseline; no crowd or scheduled companion requirement |
 | PLA-056 Cinema and Personal Theatre | Venue operation/programme coverage only if authored screening service is active | No permanent core resident assignment required; personal playback is private and must not be observed or remembered by residents |
