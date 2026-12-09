@@ -5,6 +5,9 @@
 **Authority:** Canonical Place Register; Complete Geographic Masterplan; Relative Coordinate Atlas and Route Network; Coastal Region and Beach Masterplan; Natural World and Ecology; Living Calendar and Place Operations; Place Activity and Interaction; UX and Accessibility.  
 **Boundary:** Documentation only. No ecological survey, species list, cliff/coastal engineering, tide/swell safety certification, exact trail grade, real-world emergency service, facility capacity or asset production is authorized.
 
+
+> **Spatial-dimension authority (9 Dec 2026):** Metric placement, site envelopes, building footprints/heights, landscape extents/elevations, water dimensions and route widths/lengths are governed by the [Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md). This dossier remains authoritative for place behavior and interaction design; older statements that exact physical dimensions/scale are still wholly open are superseded. Dimensions are authored design values, not survey or tested runtime geometry.
+
 ---
 
 ## 1. Coastal landscape hierarchy
