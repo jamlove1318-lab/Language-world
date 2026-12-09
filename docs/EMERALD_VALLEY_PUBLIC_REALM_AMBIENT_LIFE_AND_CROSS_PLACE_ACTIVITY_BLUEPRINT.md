@@ -302,3 +302,17 @@ Scenic viewpoints are not crowd attractions. Their baseline state is quiet, with
 | EV-FLOW-24 | Weather/route closure | PLA-054 / PLA-055 | Safe return route preserved; offer another scenic destination without pressure |
 
 No scenic flow creates a learning objective, assessment, reward, attendance record, chore or progression gate. No fake crowd population is required; solitude is a valid authored state.
+
+
+
+
+## 20. Cinema arrival and exit flows — PLA-056
+
+| Flow ID | Activity | Place | Rules |
+|---|---|---|---|
+| EV-FLOW-25 | Casual foyer visit | PLA-056 | Browse programme/posters, sit or leave; no ticket or purchase required |
+| EV-FLOW-26 | Authored screening arrival/exit | PLA-056 via RTE-23 | Only approved programme state; crowd flow respects public route, capacity and exits |
+| EV-FLOW-27 | Private personal-theatre session | PLA-056 | User-selected local media; private single-user playback; no public screen, resident observation, upload or analytics |
+| EV-FLOW-28 | Cinema closed/maintenance | PLA-056 / RTE-23 | Honest closure state and safe return; no missable-content penalty |
+
+Do not stage permanent queues or crowds. The cinema can be quiet, closed or lightly occupied. Private playback is not ambient public activity and must never appear on shared world displays.
