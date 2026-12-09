@@ -108,7 +108,7 @@ A learner may:
 - explore the village, neighbourhoods, homes, paths and natural areas;
 - visit public places and appropriate interiors;
 - talk to Cassidy or residents when they are available;
-- invite an eligible resident to accompany them where the social-presence system permits;
+- choose which eligible core resident is associated with supported social-presence/companion slots at places, and change those choices later; invite a resident to accompany them where that slot permits;
 - sit quietly at a scenic viewpoint, beach, riverwalk or other designated place;
 - use services, games, creative spaces, cinema and other leisure experiences;
 - enter a focused learning activity;
@@ -162,7 +162,7 @@ Residents have:
 - continuity and memory provenance;
 - off-duty and absence-safe states.
 
-Learner-editable display names for eligible recurring residents change presentation only; they do not rewrite canon, relationships or source IDs. Optional companion/social-presence slots choose who may accompany the learner in compatible public settings. They do not change specialist roles, staffing, story assignments or privacy permissions. Refusal or unavailability is normal and creates no penalty, guilt, repeated nagging or relationship loss.
+Learner-editable display names for eligible core residents change presentation only; they do not rewrite canon, relationships or source IDs. Learner-selectable place slots let the learner choose which eligible core resident they want to see at supported places, including general social-presence, visitor, activity-partner or optional-companion slots. General social slots should accept any core resident by default unless a specific authored conflict makes the pairing impossible. These choices do not change a resident's home, occupation, specialist role, skills, memories, story assignments or privacy permissions. Cassidy and protected specialist/story/curriculum roles remain fixed. Choices are reversible and schedule/access-aware; unavailability creates no penalty, guilt, repeated nagging or relationship loss.
 
 ## 11. Places, interiors and the physical world
 
