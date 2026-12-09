@@ -105,7 +105,7 @@ The candidate cinema is not an implementation commitment. Final siting, room cou
 3. The resident/place assignment register's original 50-place coverage has a supplemental obligation for PLA-051–056. Validate all 56 place states without forcing named attendants.
 4. The complete place masterplan, place dossiers, object matrix, route graph, calendar, resident assignments and work register must all use the same latest IDs and names.
 5. The object-ID pattern is consistent at a superficial level, but a full metadata/schema audit is still required.
-6. README has historical duplicate links/formatting artifacts and needs a careful navigation cleanup after authoritative document links are consolidated.
+6. README navigation cleanup is now complete: literal escape artifacts and duplicate link bullets were removed; the current audit/cinema/crosswalk links are present.
 7. Cinema addition increases the candidate place baseline to 56 and the route proposal baseline to 23 only after its cross-register entries are added and verified.
 
 ## 6. Prioritized action plan
