@@ -1110,3 +1110,11 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 
 
 The historical 55-place / 624-ID checks above are superseded by the current 13-batch, 56-place, 651-ID strict scan recorded in the Emerald Valley cinema and whole-world audit section below. The current crosswalk is 56/16/23.
+
+
+
+- [x] Re-fetch and scan all 13 inventory files for strict semantic IDs.
+- [x] Confirm 651 IDs are each represented in structured multi-column inventory rows; zero non-table/short rows detected.
+- [ ] Validate full production metadata schema for every object (semantic asset key, parent place, collision, state owner, persistence, environment, LOD, accessibility, provenance/licence and acceptance tests).
+
+This row-shape scan does not replace the required production metadata/schema validation.
