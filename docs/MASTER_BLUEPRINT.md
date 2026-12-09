@@ -961,3 +961,12 @@ The [Detailed Object Inventory Batch 08 — School, Hospital and Mall](EMERALD_V
 The school inventory protects student/staff areas and public/private information; the hospital inventory separates public wayfinding from patient, clinical, records and ambulance operations; the mall inventory separates public circulation and tenants from loading, stockrooms, security and staff zones. Each place retains a distinct identity and does not replace the existing library, market, general shop or core curriculum.
 
 **Readiness:** these are design proposals, not operational facilities. School safeguarding/age/term model, hospital service scope and expert review, mall tenant/licensing/commerce model, staff rosters, site survey, accessibility/egress, transforms, collision, asset licences, Android profiling and owner approval remain open.
+
+
+## 87. Detailed object inventory — Estuary and Public Beach Access
+
+The [Detailed Object Inventory Batch 09 — Estuary and Public Beach Access](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_09_ESTUARY_AND_PUBLIC_BEACH_ACCESS.md) expands PLA-043 through PLA-046 into proposed semantic object IDs, interaction tiers, access boundaries, collision expectations, state ownership and acceptance checks.
+
+The batch separates the Estuary Public Viewpoint, Coastal Approach Trailhead, Beach Arrival/Orientation Point and Main Public Beach. It defines continuous route and water-system relationships, public/habitat/service boundaries, route closures and accessible alternatives. Swimming and water entry are excluded from the baseline design; lifeguards, water quality, emergency services, tide forecasts and other facilities are not claimed without an approved source and operating model.
+
+**Readiness:** these are design proposals, not surveyed or safety-approved coastal assets. Hydrology/tidal ecology, shore type, erosion, route grades, accessibility, water-entry policy, service availability, transforms, collision, asset licences, Android profiling and owner approval remain open.
