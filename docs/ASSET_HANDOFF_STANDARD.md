@@ -174,7 +174,7 @@ If it cannot satisfy the old contract, introduce a new version/capability profil
 ## 8. Quality tiers and Android variants
 
 A single semantic asset can map to different runtime variants:
-- **Prototype:** lightweight and visually coherent, used while systems are built.
+- **Prototype:** lightweight but still visually compatible with the approved premium stylized direction; generic low-poly or visibly cheap art is not an acceptable learner-facing substitute. Primitive greybox/proxy content is internal-only and must be clearly marked.
 - **Standard:** intended default production quality for supported devices.
 - **High:** enhanced geometry/material/texture detail for stronger devices.
 - **Fallback:** reduced material/geometry/effect cost while preserving silhouette, readability, and interaction.
