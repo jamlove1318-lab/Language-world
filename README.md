@@ -58,7 +58,13 @@ See [Foundation](docs/FOUNDATION.md), [Architecture Decisions](docs/ARCHITECTURE
 
 The new build preserves the valuable product ideas from the original repository while rejecting its old implementation and 3D production pipeline. See the [GoPAL-AI Archive → Language-world Product Gap Audit](docs/GOPAL_ARCHIVE_TO_LANGUAGE_WORLD_GAP_AUDIT.md) for recovered requirements, evidence boundaries, missing systems, cinematic travel, and the placeholder-to-final asset strategy.
 
-\n- [Living Conversations and Resident Social Life](docs/LIVING_CONVERSATIONS_AND_RESIDENT_SOCIAL_LIFE.md) — AI-grounded resident-to-resident and learner conversations, continuity, learning, safety and privacy.\n\n\n- [Emerald Valley — Spatial World Layout Plan](docs/EMERALD_VALLEY_WORLD_LAYOUT.md) — working district map, connections, residential plots, Cassidy's home, nature, transport and release staging.\n\n
+
+- [Living Conversations and Resident Social Life](docs/LIVING_CONVERSATIONS_AND_RESIDENT_SOCIAL_LIFE.md) — AI-grounded resident-to-resident and learner conversations, continuity, learning, safety and privacy.
+
+
+- [Emerald Valley — Spatial World Layout Plan](docs/EMERALD_VALLEY_WORLD_LAYOUT.md) — working district map, connections, residential plots, Cassidy's home, nature, transport and release staging.
+
+
 - [Emerald Valley — Spatial World Layout Plan](docs/EMERALD_VALLEY_WORLD_LAYOUT.md) — includes the whole-village requirement: neighbourhoods, resident homes, streets, everyday spaces, workplaces, nature and countryside, not only featured destinations.
 
 
@@ -103,9 +109,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Resident-to-Place Coverage and Everyday Life Plan](docs/EMERALD_VALLEY_RESIDENT_TO_PLACE_COVERAGE_PLAN.md) — households, resident population tiers, occupations, service coverage, social relationships, daily routines, movement, AI knowledge boundaries and whole-village community life.
-
-
-- [Emerald Valley — Services, Occupations and Daily Activity Matrix](docs/EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md) — language-first design for village services, occupations and everyday activities while preserving free exploration, play, creativity and learner choice.
 
 
 - [Emerald Valley — Services, Occupations and Daily Activity Matrix](docs/EMERALD_VALLEY_SERVICES_OCCUPATIONS_AND_DAILY_ACTIVITY_MATRIX.md) — language-first design for village services, occupations and everyday activities while preserving free exploration, play, creativity and learner choice.
@@ -205,8 +208,6 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 - [Emerald Valley — Detailed Object Inventory, Batch 03: Garden, Orchard and Sanctuary](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_03_GARDEN_ORCHARD_AND_SANCTUARY.md) — proposed semantic object IDs and access/interaction/collision/state contracts for PLA-023–026, with ecology, privacy and no-chore safeguards; not implemented or approved.
-undefinedundefinedundefinedundefinedundefinedundefinedundefinedundefinedundefinedundefinedundefined
-
 
 
 ## Emerald Valley — whole-world audit and cinema addition
