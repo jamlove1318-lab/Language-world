@@ -5,6 +5,9 @@
 **Authority:** Read with the Canonical Place Register, Services, Occupations and Daily Activity Matrix, Living Calendar and Place Operations Masterplan, Place Activity and Interaction Blueprint, Resident Roster and Household Masterplan, Learning Design, Accessibility specification and Relative Coordinate Atlas.  
 **Boundary:** This is blueprint work only. It does not authorize implementation, final architecture, exact opening hours, named staffing assignments, final inventory, pricing, economy values, or asset production.
 
+
+> **Spatial-dimension authority (9 Dec 2026):** Metric placement, site envelopes, building footprints/heights, landscape extents/elevations, water dimensions and route widths/lengths are governed by the [Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md). This file remains authoritative for its own domain (place behavior, geography narrative, household logic or dossier interactions), but older statements that exact physical dimensions/scale are still wholly open are superseded by that specification. Dimensions are authored design values, not a real-world survey or tested runtime geometry.
+
 ---
 
 ## 1. How to use these dossiers
