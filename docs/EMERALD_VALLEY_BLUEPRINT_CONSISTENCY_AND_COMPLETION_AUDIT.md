@@ -492,3 +492,10 @@ These are documentation/topology clarifications, not surveyed route geometry. Re
 ## 87. Structured object inventory row-shape check — 9 December 2026
 
 All 651 strict semantic object IDs across the 13 inventory batches were re-fetched and found in structured multi-column inventory rows. No identifier was found outside a table row or in a short/incomplete row. This is a formatting/record-presence check only. Full production metadata validation (asset key, collision, state owner, persistence, environment, LOD, accessibility, provenance/licence and tests) remains open.
+
+
+
+
+## 95. Cinema design family — 9 December 2026
+
+Three public auditorium concepts are now documented within PLA-056: Classic Screen, Grand Screen and Premiere Lounge. Private Personal Theatre is a separate private local-playback mode. The designs are original and do not claim IMAX certification or imitate INOX/other cinema-chain trade dress. This is a design proposal, not final room count or construction approval. Accessibility, capacity, acoustics, egress, media rights, Android playback and release phasing remain open.
