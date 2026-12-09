@@ -383,3 +383,10 @@ Proposed corridors RTE-21 and RTE-22 connect the new viewpoints to the public tr
 The [Object and Physical Environment Coverage Matrix](EMERALD_VALLEY_OBJECT_AND_PHYSICAL_ENVIRONMENT_COVERAGE_MATRIX.md) now contains **55 place-specific rows**, one for every current candidate PLA anchor. Each row records candidate physical object families, interaction focus, environmental state response and access/safety boundaries. The matrix links to the shared interaction tiers and object contracts.
 
 **Readiness interpretation:** place coverage is now mapped 55/55 at a first-pass level. This does not mean individual object inventories, semantic asset keys, transforms, collision proxies, interaction state machines, asset licensing, animation/audio, LOD or QA are complete. These require detailed dossier reconciliation and Android validation.
+
+
+## 33. Scenic seat, camera, companion and viewpoint anchor register
+
+The [Scenic Seat, Camera, Companion and Viewpoint Anchor Register](EMERALD_VALLEY_SCENIC_SEAT_CAMERA_COMPANION_AND_VIEWPOINT_ANCHOR_REGISTER.md) adds a stable logical anchor set for PLA-054 and PLA-055, covering primary/secondary view compositions, solo seats, accessible-rest candidates, optional companion positions and quiet zones. It specifies camera bounds, personal-space and occupancy rules, invitation lifecycle, route-aware travel, voluntary refusal, weather interruption, quiet audio and absence-safe persistence.
+
+**Documentation status:** logical anchor vocabulary and behavioural contracts are drafted. This is not physical placement or safety certification. Exact transforms, grades, edge protection, accessibility, route round trips, weather/night policy, assets/audio and Android performance remain unvalidated. No learning or progression mechanic is attached to either viewpoint.
