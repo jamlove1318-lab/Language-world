@@ -49,7 +49,7 @@ A document link is traceability, not proof that a feature works or is production
 | Residents have independent schedules, relationships and lives | Daily Routines; Social Network; Living Conversations | Proposed; schedule feasibility and authored content review open |
 | Residents can have dynamic, repeatable conversations, not one-time fixed dialogue | Living Conversations and Resident Social Life | Architecture and authoring contract documented; AI/provider, cost, safety and offline tests open |
 | Learners can rename eligible core residents without changing canonical identity | Character Design/Personality Bible; Residents Bible; Journey | Documented rule; settings/UI and migration tests open |
-| Learners can choose compatible residents for optional social-presence slots | Daily Routines; Character Design; Journey | Proposed; schedule, consent, route and privacy validation open |
+| Learners can choose which eligible core resident is associated with supported place slots, including general social presence and optional companion slots | Character Design/Personality Bible; Resident Assignment Register; Daily Routines; Journey | Documented rule; general social slots default to any core resident unless a specific authored conflict applies; fixed jobs, homes, specialist/story roles and Cassidy remain protected; schedule/route/privacy validation open |
 | Cassidy has her own separate home and private life | Cassidy Character Bible; Place Dossiers PLA-015/016; Journey | Documented; final home interiors and scene permissions open |
 | Learner-owned plots are optional and distinct from Cassidy's home and public buildings | PLA-020–022; Housing Masterplan; Product Scope | Proposed; ownership, allocation, construction limits and first-release scope open |
 
