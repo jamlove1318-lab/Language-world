@@ -331,7 +331,7 @@ The candidate first-release slice should demonstrate at least one short varied l
 Open decisions include the learning path's exact cadence and assessment model; the mobile orientation strategy; map scale and camera model; plot ownership and limits; points/currency and item pricing; whether houses are fully enterable/customizable; and which Cassidy rooms are accessible in the first release.
 
 
-## 12. Language learning is the purpose; world freedom is the way to inhabit it
+## 15. Language learning is the purpose; world freedom is the way to inhabit it
 
 The product is fundamentally a language-learning universe. Emerald Valley, its residents, services, stories, games, creative systems, travel and other worlds must support that purpose by creating meaningful reasons to encounter and use language.
 
