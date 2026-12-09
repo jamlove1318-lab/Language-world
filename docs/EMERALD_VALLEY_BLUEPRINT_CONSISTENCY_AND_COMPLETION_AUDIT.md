@@ -408,3 +408,12 @@ Nine place anchors, PLA-011–019, now have proposed object-level inventories. T
 **Important boundaries:** stream and bank are not walkable; trail closure state must agree with route authority; Lower Woodland Lookout remains distinct from PLA-054/055; ordinary homes and Cassidy's home/garden retain private/invited access; learner plots remain outside this batch.
 
 **Readiness:** nine additional place inventories are documented, not implemented. Final transforms, dimensions, route/terrain surveys, edge protection, accessible alternatives, asset provenance, audio/animation, state ownership, Android profiling and owner approval remain open. Do not claim physical environment completion from these proposals.
+
+
+## 36. Detailed object inventory — Batch 03
+
+Four places now have proposed object-level inventories: PLA-023 Garden/Orchard Lanes, PLA-024 Community Orchard, PLA-025 Nursery/Greenhouse Cluster and PLA-026 Garden Sanctuary. The batch assigns semantic object IDs and records family, interaction tier, access, collision expectations, state ownership and acceptance focus.
+
+**Key distinctions and safeguards:** private household gardens are not community property; the orchard is not a commercial nursery; nursery work zones are staff-restricted; sanctuary leisure is not productivity; plant species/advice and harvest rules require authoritative review. Passive observation is not language mastery, and no maintenance chore or attendance penalty is created.
+
+**Readiness:** four more place inventories are documented, not implemented. Climate/species approval, orchard governance, service operations, route/terrain survey, accessibility, transforms, collision, licensed assets, Android profiling and owner approval remain open.
