@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#132d29">
+<title>Emerald Valley — Spatial Design Test</title>
+<style>
+:root{color-scheme:dark;--ink:#e9e5d6;--muted:#aab9a9;--panel:#172e2a;--line:#49645a;--gold:#d7b879}
+*{box-sizing:border-box}body{margin:0;background:#0c1d1b;color:var(--ink);font:14px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:24px clamp(16px,4vw,48px) 18px;background:linear-gradient(120deg,#1c3d34,#102723 68%,#182d34);border-bottom:1px solid #49645a}
+.eyebrow{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#d7bd86;font-weight:800}
+h1{font:500 clamp(30px,5vw,54px)/1.02 Georgia,serif;margin:8px 0 8px;letter-spacing:-.035em}
+header p{max-width:850px;color:#c5d1c4;margin:0}
+main{padding:18px clamp(10px,2vw,24px) 42px;max-width:1600px;margin:auto}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+button{background:#203b34;border:1px solid #587467;color:#e9e5d6;padding:9px 13px;border-radius:9px;font-weight:650;cursor:pointer}
+button[aria-pressed=true]{background:#d6bd87;color:#1b2b25;border-color:#d6bd87}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px;align-items:start}
+.mapwrap{background:#d4d4b6;border:1px solid #64786a;border-radius:15px;overflow:hidden;box-shadow:0 20px 55px #0006;position:relative}
+svg{display:block;width:100%;height:auto;touch-action:pan-x pan-y}
+aside{background:#152b27;border:1px solid #355248;border-radius:14px;padding:16px;position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto}
+aside h2{font:500 23px Georgia,serif;margin:0 0 8px}aside p{color:#bdcabe}
+.kicker{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#d8bd83;font-weight:800}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+.legend span{display:flex;align-items:center;gap:7px;color:#d2dbd0;font-size:12px}
+.swatch{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
+.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+.stat{background:#203a33;padding:10px;border-radius:9px}.stat b{display:block;font-size:19px;color:#e8d5a9}.stat small{color:#b6c7ba}
+#detail{border-top:1px solid #3a574b;margin-top:14px;padding-top:12px;min-height:115px}
+#detail h3{font:500 19px Georgia,serif;margin:5px 0}#detail p{font-size:13px;margin:4px 0;color:#c0cdbf}
+.note{border-left:3px solid #d6bd87;padding:10px 12px;background:#203a33;border-radius:0 8px 8px 0;font-size:12px;color:#d0d8cc;margin-top:12px}
+footer{color:#9aafa1;font-size:12px;padding:20px 4px}
+.route{fill:none;stroke:#8c694c;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:.82}
+.route.secondary{stroke:#aa8965;stroke-width:2.4;stroke-dasharray:7 6;opacity:.85}
+.route.transport{stroke:#665d54;stroke-width:5;stroke-dasharray:14 5}
+.water{fill:none;stroke:#6eafbd;stroke-width:27;stroke-linecap:round;stroke-linejoin:round}
+.wateredge{fill:none;stroke:#397f8d;stroke-width:33;stroke-linecap:round;stroke-linejoin:round;opacity:.35}
+.stream{fill:none;stroke:#75bdc8;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+.place{cursor:pointer}.place circle{stroke:#fff8e6;stroke-width:2}.place text{font:700 12px system-ui;fill:#263c32;paint-order:stroke;stroke:#e3dfc5;stroke-width:4px;stroke-linejoin:round}.place .id{font-size:9px;fill:#526456;stroke-width:3px}
+.geo-label{font:800 15px system-ui;letter-spacing:2px;fill:#f4f0db;paint-order:stroke;stroke:#42634f;stroke-width:5px;stroke-linejoin:round}
+.zone-label{font:800 16px system-ui;letter-spacing:2px;fill:#294338;opacity:.85;paint-order:stroke;stroke:#e1dfc5;stroke-width:4px}
+.small-label{font:700 11px system-ui;fill:#425c4e;paint-order:stroke;stroke:#e1dfc5;stroke-width:3px}
+.layer-off{display:none}
+@media(max-width:900px){.layout{grid-template-columns:1fr}aside{position:static;max-height:none}.mapwrap{overflow:auto}.mapwrap svg{min-width:720px}}
+</style></head>
+<body>
+<header><div class="eyebrow">Language World · spatial design test · branch emerald-valley-prototype</div><h1>Emerald Valley</h1><p>First real spatial composition pass. This is a north-up, coordinate-faithful planning map of the complete valley—not a finished 3D render. Terrain and water lead; neighbourhoods, streets and landmarks fit around them.</p></header>
+<main>
+<div class="toolbar" aria-label="Map layers">
+<button data-layer="terrain" aria-pressed="true">Terrain</button><button data-layer="water" aria-pressed="true">Water</button><button data-layer="districts" aria-pressed="true">Neighbourhoods</button><button data-layer="routes" aria-pressed="true">Routes</button><button data-layer="places" aria-pressed="true">All places</button><button data-layer="major" aria-pressed="true">Major labels</button><button id="reset">Reset layers</button>
+</div>
+<div class="layout">
+<div class="mapwrap">
+<svg viewBox="0 0 1100 1100" role="img" aria-label="North-up Emerald Valley geographic plan showing northern ridge, village districts, stream, river, estuary, harbour and separate public beach">
+<defs>
+ <linearGradient id="land" x2="0" y2="1"><stop stop-color="#758c70"/><stop offset=".25" stop-color="#a5b18a"/><stop offset=".55" stop-color="#c0bd91"/><stop offset=".8" stop-color="#c4b995"/><stop offset="1" stop-color="#b7ad8d"/></linearGradient>
+ <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#83c2c5"/><stop offset="1" stop-color="#2d778d"/></linearGradient>
+ <linearGradient id="ridge" x2="0" y2="1"><stop stop-color="#536f60"/><stop offset=".55" stop-color="#789074"/><stop offset="1" stop-color="#a4ac84"/></linearGradient>
+ <pattern id="forest" width="34" height="30" patternUnits="userSpaceOnUse"><path d="M17 3l-8 15h16z" fill="#456b50" opacity=".42"/><path d="M17 13l-10 14h20z" fill="#355b46" opacity=".28"/></pattern>
+ <pattern id="orchard" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="5" fill="#6d8a50" opacity=".55"/><circle cx="13" cy="13" r="2" fill="#c3c78e"/></pattern>
+ <pattern id="sand" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="4" cy="5" r="1" fill="#b59e6e" opacity=".5"/><circle cx="13" cy="12" r="1" fill="#b59e6e" opacity=".4"/></pattern>
+</defs>
+<rect width="1100" height="1100" fill="url(#land)"/>
+<g id="terrain">
+ <!-- layered northern mountain system, not repeated cones -->
+ <path d="M0 0H1100V180Q1000 140 925 164T760 150T610 170T440 140T260 165T0 180Z" fill="url(#ridge)"/>
+ <path d="M0 0H1100V112Q1010 85 930 118T760 95T625 126T470 92T300 120T140 90T0 112Z" fill="#496757" opacity=".65"/>
+ <path d="M55 155Q145 86 235 116Q310 55 395 105Q465 44 548 98Q625 62 690 116Q765 63 850 115Q940 65 1040 130" fill="none" stroke="#d6d1b5" stroke-width="8" opacity=".75"/>
+ <path d="M70 175Q170 112 250 145Q340 85 420 139Q500 72 575 135Q660 96 735 147Q825 88 900 142Q990 100 1080 166" fill="none" stroke="#d8d0b1" stroke-width="3" opacity=".8"/>
+ <path d="M0 190Q170 170 280 215T520 205T760 218T1100 195V380Q900 340 770 370T500 350T250 390T0 350Z" fill="url(#forest)" opacity=".75"/>
+ <!-- western wooded shoulder and eastern shoulder -->
+ <path d="M0 170Q100 180 200 220Q250 280 220 390Q160 440 0 430Z" fill="url(#forest)" opacity=".9"/>
+ <path d="M770 170Q900 170 1100 220V420Q990 390 900 420Q830 360 770 300Z" fill="url(#forest)" opacity=".7"/>
+ <!-- contour lines -->
+ <g fill="none" stroke="#526f58" stroke-width="2" opacity=".22">
+ <path d="M20 250Q170 210 300 270T560 250T820 270T1080 245"/><path d="M0 290Q150 250 290 310T560 292T850 310T1100 285"/>
+ <path d="M0 350Q160 315 310 365T600 350T880 370T1100 350"/><path d="M30 430Q180 400 330 445T620 430T900 450T1080 420"/>
+ <path d="M0 520Q180 490 360 535T700 520T1080 530"/><path d="M0 610Q170 585 350 625T700 610T1100 625"/>
+ <path d="M0 700Q190 670 390 710T760 695T1100 715"/><path d="M0 800Q180 770 400 810T780 800T1100 815"/>
+ </g>
+ <!-- forest pockets -->
+ <path d="M130 230Q240 200 330 250L310 400Q220 430 125 370Z" fill="url(#forest)"/>
+ <path d="M600 235Q710 210 790 260L760 395Q670 410 600 350Z" fill="url(#forest)"/>
+ <path d="M870 390Q980 365 1080 420L1050 555Q950 575 875 520Z" fill="url(#forest)"/>
+ <!-- orchard plateau -->
+ <path d="M700 430Q865 390 1000 455L1035 655Q900 700 760 650Z" fill="url(#orchard)" opacity=".9"/>
+ <!-- coastal headland -->
+ <path d="M980 710Q1040 680 1100 705V890Q1040 865 1000 825Z" fill="#8b9875"/>
+ </g>
+<g id="water">
+ <!-- upper spring and stream to Brookside -->
+ <path class="stream" d="M450 178C420 220 470 252 430 290S370 365 320 420S280 465 270 515S300 560 360 580S455 605 520 630"/>
+ <path class="stream" d="M520 630C590 660 660 680 710 720"/>
+ <!-- main lower river / estuary -->
+ <path class="wateredge" d="M710 720C680 765 620 790 560 815S470 850 420 880"/>
+ <path class="water" d="M710 720C680 765 620 790 560 815S470 850 420 880"/>
+ <!-- navigable harbour basin southwest; broad and separate from stream -->
+ <path d="M90 850Q190 805 340 820Q435 830 470 900Q420 1000 260 1030Q130 1010 80 940Z" fill="#5c9eac" stroke="#397f8d" stroke-width="8"/>
+ <path d="M105 885Q210 840 330 850Q400 860 430 910" fill="none" stroke="#b7d9d3" stroke-width="3" opacity=".8"/>
+ <!-- sheltered bay and public beach east/southeast, separate from harbour -->
+ <path d="M730 795Q825 770 920 805Q1015 845 1100 825V1100H700Q760 1000 730 920Z" fill="url(#sea)" stroke="#397f8d" stroke-width="5"/>
+ <path d="M745 835Q830 805 930 845Q1010 875 1100 865L1100 940Q1000 950 910 910Q820 875 735 905Z" fill="#d9c795" stroke="#f0dfb4" stroke-width="7"/>
+ <path d="M745 835Q830 805 930 845Q1010 875 1100 865L1100 940Q1000 950 910 910Q820 875 735 905Z" fill="url(#sand)" opacity=".75"/>
+ <!-- estuary reeds and tidal flats -->
+ <path d="M365 850Q450 800 550 795Q620 800 675 755" fill="none" stroke="#9aab7d" stroke-width="30" opacity=".55"/>
+ <path d="M380 860Q455 820 545 815" fill="none" stroke="#d5c79c" stroke-width="2" stroke-dasharray="7 8"/>
+ </g>
+<g id="districts">
+ <path d="M300 390Q440 360 570 395L650 560Q570 640 420 620Q300 580 270 490Z" fill="#d6a96e" opacity=".2" stroke="#9c7950" stroke-dasharray="7 7" stroke-width="2"/>
+ <path d="M50 450Q180 420 300 465L360 670Q260 735 100 680L30 560Z" fill="#91b8a1" opacity=".25" stroke="#527d69" stroke-dasharray="7 7" stroke-width="2"/>
+ <path d="M650 340Q850 300 1030 410L1040 690Q880 740 690 640Z" fill="#8dbd80" opacity=".22" stroke="#557c55" stroke-dasharray="7 7" stroke-width="2"/>
+ <path d="M0 260Q160 230 310 300L300 475Q170 500 0 450Z" fill="#769c8d" opacity=".2" stroke="#4e6e63" stroke-dasharray="7 7" stroke-width="2"/>
+ <path d="M350 700Q570 650 750 730L650 865Q500 900 350 840Z" fill="#a8a28c" opacity=".22" stroke="#756c5d" stroke-dasharray="7 7" stroke-width="2"/>
+ <text class="zone-label" x="410" y="490">OLD VILLAGE</text>
+ <text class="zone-label" x="105" y="535">BROOKSIDE</text>
+ <text class="zone-label" x="770" y="485">GARDEN &amp; ORCHARD LANES</text>
+ <text class="zone-label" x="65" y="330">HIGHLAND EDGE</text>
+ <text class="zone-label" x="450" y="775">STATION &amp; HARBOUR QUARTER</text>
+ </g>
+<g id="routes">
+ <!-- primary route network: curving, multiple connections -->
+ <path class="route" d="M500 500Q430 470 350 470Q315 440 285 420"/>
+ <path class="route" d="M285 420Q300 340 350 250Q390 200 410 170"/>
+ <path class="route" d="M500 500Q445 420 390 350Q350 320 335 300"/>
+ <path class="route" d="M335 300Q390 245 450 170Q480 100 500 55"/>
+ <path class="route" d="M500 500Q585 445 660 390Q700 350 730 315"/>
+ <path class="route" d="M730 315Q760 270 760 225"/>
+ <path class="route" d="M500 500Q585 500 665 480Q690 450 715 430"/>
+ <path class="route" d="M500 500Q540 610 600 660Q620 690 640 745"/>
+ <path class="route" d="M640 625Q565 680 490 745Q480 770 490 785"/>
+ <path class="route" d="M490 785Q450 810 385 825Q355 845 335 865"/>
+ <path class="route" d="M385 825Q430 820 465 785"/>
+ <path class="route" d="M690 785Q730 810 770 845Q800 870 825 900Q880 925 920 900"/>
+ <path class="route secondary" d="M500 500Q420 560 360 650Q300 710 250 710"/>
+ <path class="route secondary" d="M640 625Q710 690 710 720"/>
+ <path class="route secondary" d="M760 225Q840 270 930 340Q960 450 950 755"/>
+ <path class="route transport" d="M490 745L490 785L590 755L555 820"/>
+ </g>
+<g id="major">
+ <text class="geo-label" x="385" y="80">NORTHERN HIGHLAND RIDGE</text>
+ <text class="small-label" x="75" y="185">WESTERN UPLAND SHOULDER</text>
+ <text class="small-label" x="820" y="190">EASTERN UPLAND SHOULDER</text>
+ <text class="small-label" x="430" y="215">UPPER WATERSHED</text>
+ <text class="small-label" x="590" y="300">WOODLAND CLEARING</text>
+ <text class="small-label" x="780" y="680">COASTAL TRANSITION</text>
+ <text class="geo-label" x="130" y="970">NAVIGABLE HARBOUR</text>
+ <text class="geo-label" x="830" y="1020">SHELTERED SEA BAY</text>
+ <text class="small-label" x="825" y="890">MAIN PUBLIC BEACH</text>
+ <text class="small-label" x="370" y="900">LOWER ESTUARY</text>
+ <text class="small-label" x="870" y="740">EASTERN HEADLAND</text>
+ </g>
+<g id="places"></g>
+<g transform="translate(1020 35)"><path d="M0 48V0M0 0l-9 14M0 0l9 14" stroke="#f5f0d9" stroke-width="4" fill="none"/><text x="0" y="66" text-anchor="middle" font-size="13" font-weight="900" fill="#f5f0d9">N</text></g>
+<g transform="translate(40 1040)"><path d="M0 0H100M0 -6V6M100 -6V6" stroke="#304c40" stroke-width="4"/><text x="50" y="22" text-anchor="middle" font-size="12" font-weight="800" fill="#304c40">200 m</text></g>
+</svg></div>
+<aside>
+<div class="kicker">Spatial baseline · 09 Dec 2026</div><h2>One connected valley.</h2>
+<p>The 2 km × 2 km plan follows the adopted atlas. The river begins in the northern watershed, reaches Brookside, widens through the lower valley and estuary, and enters the southwest harbour. The public beach is a separate sheltered bay on the eastern/southeastern coast.</p>
+<div class="statgrid"><div class="stat"><b>2 × 2 km</b><small>world envelope</small></div><div class="stat"><b>56</b><small>canonical places*</small></div><div class="stat"><b>16</b><small>landscape anchors</small></div><div class="stat"><b>23</b><small>route corridors</small></div></div>
+<div class="kicker">Map key</div><div class="legend">
+<span><i class="swatch" style="background:#536f60"></i>Highlands</span><span><i class="swatch" style="background:#8dbd80"></i>Gardens</span><span><i class="swatch" style="background:#d6a96e"></i>Village core</span><span><i class="swatch" style="background:#91b8a1"></i>Brookside</span><span><i class="swatch" style="background:#6eafbd"></i>Water</span><span><i class="swatch" style="background:#d9c795"></i>Beach</span></div>
+<div id="detail"><div class="kicker">Select a place marker</div><h3>Explore the plan</h3><p>Tap any numbered place to inspect its stable ID and coordinate anchor. Use the layer controls to isolate geography, districts, routes or places.</p></div>
+<div class="note">*The adopted dimensioned layout defines the 56-place / 16-landscape / 23-route design baseline. The 50 mapped PLA anchors shown here are the coordinate-atlas register; the remaining six are not assigned invented coordinates in this map. This is a design-planning view, not a surveyed map or final engine transform.</div>
+</aside></div>
+<footer>Design rules: terrain before buildings · organic settlement grain · no repeated bungalow rows · no landmark pile-up · public beach separate from working harbour · preserve all stable PLA/GEO/RTE IDs. This test page does not modify the main branch.</footer>
+</main>
+<script>
+const places=[
+["PLA-001","Village Green / Community Square",500,500,"Civic heart","70 × 60 m public square; irregular paving, planted edges, central fountain/well, mature shade tree and clear crossing routes."],
+["PLA-002","Village Café",455,470,"Old Village","30 × 24 m site; 18 × 14 m two-storey corner café with warm plaster/stone, timber shopfront, deep awning and terrace."],
+["PLA-003","Market Court / Market Street",565,460,"Old Village","55 × 35 m court with 8–12 modular stalls and a short market street."],
+["PLA-004","Bakery / Food Counter",445,535,"Old Village","Narrow artisan bakery with display window, brick/stone oven wall and upper residence."],
+["PLA-005","General Shop",555,545,"Old Village","Everyday provisions shop with striped awning, display window and upper residence."],
+["PLA-006","Community Room / Notice Point",610,515,"Old Village","Small civic room with covered porch and public notice wall."],
+["PLA-007","Old Lane Courtyard",420,420,"Old Village","Shared stone courtyard between older homes; public route with private thresholds."],
+["PLA-008","Brookside Bridge and Landing",285,420,"Brookside","24 × 4.5 m bridge with stone abutments, timber/stone parapets and widened landing."],
+["PLA-009","Brookside Local Green",250,500,"Brookside","Neighbourhood green with shade trees, seating and modest play lawn."],
+["PLA-010","Brookside Shop-Home Cluster",330,465,"Brookside","Five to seven varied shop-homes on a small lane junction."],
+["PLA-011","Brookside Stream Path",270,555,"Brookside","260 m waterside walking corridor with planted banks."],
+["PLA-012","Highland Edge Homes",335,300,"Highland Edge","Contour-following homes with retaining bases, varied gables and planted terraces."],
+["PLA-013","Highland Edge Trailhead",390,245,"Highland Edge","Timber-and-stone trail shelter and route board."],
+["PLA-014","Lower Woodland Lookout",180,250,"Highland Edge","Timber deck and stone terrace framed by woodland."],
+["PLA-015","Cassidy's Home Enclave",180,330,"Private residential setting","Private home and garden; no public through-route."],
+["PLA-016","Cassidy's Garden / Approach",205,300,"Private residential setting","Curved private approach and planted threshold; invitation-controlled."],
+["PLA-017","West Residential Lane Cluster A",145,540,"West residential lanes","Varied attached and detached homes along a bending lane."],
+["PLA-018","West Residential Lane Cluster B",230,625,"West residential lanes","Courtyard pairs, worker homes, sheds and shared paths."],
+["PLA-019","Shared Residential Green",180,585,"West residential lanes","Shared lawn, shaded seating and small play corner."],
+["PLA-020","Learner Plot Pocket A",95,650,"Residential area","Six configurable plots integrated into existing residential fabric."],
+["PLA-021","Learner Plot Pocket B",250,710,"Residential area","Seven plots following gentle terrain with shared green strip."],
+["PLA-022","Learner Plot Pocket C",325,600,"Residential area","Six plots near residential and riverwalk routes, set back from flood edge."],
+["PLA-023","Garden / Orchard Lanes",680,365,"Garden and Orchard Lanes","Residential lanes gradually interwoven with gardens and productive plots."],
+["PLA-024","Community Orchard",730,315,"Garden and Orchard Lanes","190 × 150 m mixed fruit orchard with informal meadow paths."],
+["PLA-025","Nursery / Greenhouse Cluster",805,295,"Garden and Orchard Lanes","Glass/wood greenhouse cluster, potting shed and rainwater collection."],
+["PLA-026","Garden Sanctuary",760,225,"Garden and Orchard Lanes","Layered quiet garden with water basin, pergola and accessible loop."],
+["PLA-027","Library",715,430,"Learning and Culture Quarter","26 × 20 m two-storey civic library with reading windows and quiet courtyard."],
+["PLA-028","Museum / Local Archive",805,425,"Learning and Culture Quarter","Compact pale-stone cultural building with timber screens and exhibit windows."],
+["PLA-029","Theatre / Community Performance Venue",790,520,"Learning and Culture Quarter","Village-scaled performance hall with foyer glazing and poster wall."],
+["PLA-030","Art / Music / Creative Studio",700,535,"Learning and Culture Quarter","Bright creative studio with large windows and outdoor work court."],
+["PLA-031","Makers' Workshop / Repair Place",755,575,"Learning and Culture Quarter","Robust workshop with stone plinth, timber/metal doors and covered loading edge."],
+["PLA-032","Riverwalk Main Landing",640,625,"Riverwalk","Riverside public landing with seating and accessible approach."],
+["PLA-033","Riverwalk Bridge",565,680,"Riverwalk","Low arch bridge connecting both sides of the river corridor."],
+["PLA-034","Riverside Outdoor Activity Lawn",710,690,"Riverwalk","Open recreation lawn with river planting and walking loops."],
+["PLA-035","Station Forecourt",490,745,"Station and Travel Quarter","Public arrival forecourt connected to village and harbour routes."],
+["PLA-036","Railway Station",490,785,"Station and Travel Quarter","Rail gateway with passenger hall and platform access."],
+["PLA-037","Bus / Road Interchange",590,755,"Station and Travel Quarter","Compact interchange close to station, not a vehicle-dominated plaza."],
+["PLA-038","Transport Service Yard",555,820,"Station and Travel Quarter","Restricted operational yard with separate service access."],
+["PLA-039","Harbour Public Quay",385,825,"Harbour Quarter","Public waterfront promenade distinct from cargo operations."],
+["PLA-040","Passenger Terminal",335,865,"Harbour Quarter","Controlled passenger boarding terminal on navigable basin."],
+["PLA-041","Working Docks / Cargo Zone",235,875,"Harbour Quarter","Restricted working dock edge, separated from public passenger routes."],
+["PLA-042","Harbour Workshop / Stores",280,925,"Harbour Quarter","Restricted workshop and stores behind the working quay."],
+["PLA-043","Estuary Public Viewpoint",465,785,"Lower Estuary","Public observation point overlooking the widening tidal water."],
+["PLA-044","Coastal Approach Trailhead",690,785,"Coastal countryside","Trail gateway through low scrub and meadow."],
+["PLA-045","Beach Arrival / Orientation",770,845,"Coastal region","Arrival shelter, safety orientation and route choice."],
+["PLA-046","Main Public Beach",825,900,"Coastal region","Broad sandy arc with dunes and a separate sheltered bay."],
+["PLA-047","Quiet Shoreline",920,900,"Coastal region","Low-intensity coastal observation and quiet shore."],
+["PLA-048","Coastal Nature Area",900,835,"Coastal region","Protected habitat and observation route."],
+["PLA-049","Headland Viewpoint",950,755,"Coastal region","Safe lookout shelves on weathered rock headland."],
+["PLA-050","Coastal Rest / Shelter Point",735,875,"Coastal region","Small weather shelter on the coast approach."]
+];
+const svgNS="http://www.w3.org/2000/svg",group=document.querySelector("#places");
+const colors={Village:"#9c623e",Brookside:"#477c75","Old Village":"#a66e43","Highland Edge":"#4f745d","Private residential setting":"#866b80","West residential lanes":"#718d76","Residential area":"#8d9c6d","Garden and Orchard Lanes":"#62834f","Learning and Culture Quarter":"#7b7192","Riverwalk":"#4d8991","Station and Travel Quarter":"#716a62","Harbour Quarter":"#4d7788","Lower Estuary":"#548f9b","Coastal countryside":"#6c987d","Coastal region":"#4b91a0"};
+places.forEach((p,i)=>{const [id,name,x,y,district,desc]=p,g=document.createElementNS(svgNS,"g");g.setAttribute("class","place");g.setAttribute("transform",`translate(${x+50} ${y+50})`);g.setAttribute("tabindex","0");g.setAttribute("role","button");g.setAttribute("aria-label",id+" "+name);const c=document.createElementNS(svgNS,"circle");c.setAttribute("r",i<7||[8,9,12,23,26,34,35,38,44,45].includes(i)?9:6);c.setAttribute("fill",colors[district]||"#8c775b");g.appendChild(c);if(i<7||[12,23,26,34,35,38,44,45].includes(i)){const t=document.createElementNS(svgNS,"text");t.setAttribute("x","12");t.setAttribute("y","-8");t.textContent=name;g.appendChild(t)}const title=document.createElementNS(svgNS,"title");title.textContent=id+" · "+name;g.appendChild(title);const select=()=>{document.querySelector("#detail").innerHTML=`<div class="kicker">${id} · ${district}</div><h3>${name}</h3><p><b>Atlas anchor:</b> (${x}, ${y}) · <b>Metric:</b> (${x*2} m E, ${y*2} m S)</p><p>${desc}</p>`;};g.addEventListener("click",select);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();select()}});group.appendChild(g)});
+document.querySelectorAll("[data-layer]").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.layer,el=document.getElementById(id);if(!el)return;el.classList.toggle("layer-off");b.setAttribute("aria-pressed",String(!el.classList.contains("layer-off")))}));
+document.querySelector("#reset").addEventListener("click",()=>{document.querySelectorAll("[data-layer]").forEach(b=>{const el=document.getElementById(b.dataset.layer);el.classList.remove("layer-off");b.setAttribute("aria-pressed","true")})});
+</script></body></html>
