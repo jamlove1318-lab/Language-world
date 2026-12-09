@@ -997,3 +997,12 @@ The [Detailed Object Inventory Batch 12 — Scenic Overlooks](EMERALD_VALLEY_DET
 Both are explicitly leisure-only. PLA-054 frames the valley inward; PLA-055 frames the ocean outward. The batch preserves solo solitude as the default, voluntary schedule-aware companion invitations, no-penalty refusal, valid travel routes and no teleportation. It does not introduce learning, rewards, chores or attendance requirements.
 
 **Readiness:** these are design proposals, not surveyed or certified scenic assets. Terrain/edge safety, RTE-21/RTE-22, viewshed, accessible alternatives, seating transforms, companion offsets, weather/audio, lighting, asset licences, Android profiling and owner approval remain open.
+
+
+## 91. All-place detailed object inventory coverage — 55/55
+
+Twelve detailed object inventory batch files now cover the full candidate place register. All 12 files were fetched again from GitHub and scanned for place-prefixed semantic object IDs. The scan found **55 unique parent place IDs, PLA-001 through PLA-055, with zero missing place IDs**.
+
+This is a verified documentation coverage milestone: each candidate place has at least one proposed object ID in the detailed inventory set. It does **not** mean every final object instance, transform, dimension, collision proxy, interaction, animation, asset, accessibility behavior or acceptance test is complete. The inventories remain proposals.
+
+**Next validation gate:** cross-batch consistency for duplicate IDs, object families, interaction tiers, access classes, state ownership, route/place integration and privacy/safety rules. Then validate geometry/transforms, accessibility, asset provenance/licences, Android performance and owner decisions. Do not mark Emerald Valley implementation-ready from this coverage count alone.
