@@ -445,3 +445,16 @@ These are not blockers to completing product design, but they are blockers to im
 ## 18. Village-scale resident simulation architecture
 
 Resident life uses tiered simulation rather than keeping every character fully active. Near/active residents receive richer movement, interaction and presentation; nearby residents receive lightweight state updates; distant residents use compact schedule/activity state; off-screen residents use bounded event scheduling and deterministic summaries without continuous animation, pathfinding or model dialogue. Promotion and demotion must preserve stable resident identity, location, activity and story continuity, and must prevent duplicate appearances or implausible teleporting. Social-event selection is driven by authored routines, relationships, locations and current events. AI dialogue is generated on demand or through bounded preparation, never as a continuous per-resident loop. See [Emerald Valley — Residents, Neighbourhoods and Community Bible](EMERALD_VALLEY_RESIDENTS_AND_COMMUNITY_BIBLE.md).
+
+
+
+
+## 19. Platform media adapter — local personal playback
+
+PLA-056 personal video playback belongs behind a platform media adapter; domain/world systems must not receive raw media bytes or private file metadata. The presentation layer receives a short-lived playback session handle and coarse state transitions (ready, playing, paused, interrupted, unavailable, failed, stopped). It must not expose content URIs to AI, analytics, resident simulation or general world state.
+
+The Android adapter must use explicit system selection, least-privilege URI access, tested decoder/surface integration, audio focus, captions where supported, orientation handling, interruption recovery and safe cleanup. Do not assume every container/codec/subtitle/HDR profile is supported. Unsupported content must fail safely.
+
+Private playback is on-device by default; no upload, cloud sync, remote relay, public display, recording, AI analysis, learning assessment or resident memory. The platform adapter must not request broad media-library permission for the core flow. Temporary buffering is bounded and cleared. Device tests must cover process death, URI revocation, provider delay, low storage/memory, thermal throttling, backgrounding and app exit.
+
+The feature remains a proposed platform capability, not an engine or playback-library selection. See the Cinema and Personal Theatre Blueprint and Privacy/Synchronization specification.
