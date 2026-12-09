@@ -438,3 +438,6 @@ Four places now have proposed object-level inventories: PLA-023 Garden/Orchard L
 
 
 - [Emerald Valley — Detailed Object Inventory, Batch 10: Rail Station and Forecourt](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_10_RAIL_STATION_AND_FORECOURT.md) — proposed semantic object IDs and access/interaction/collision/state contracts for PLA-035–036, including journey recovery, passenger/track separation and accessible travel information; not implemented or approved.
+
+
+- [Emerald Valley — Detailed Object Inventory, Batch 11: Local Services, Library and Learner Plots](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_11_LOCAL_SERVICES_LIBRARY_AND_LEARNER_PLOTS.md) — proposed semantic object IDs and access/interaction/collision/state contracts for PLA-004–006, PLA-020–022 and PLA-027, including sourced service data, reading privacy and optional recoverable property customization; not implemented or approved.
