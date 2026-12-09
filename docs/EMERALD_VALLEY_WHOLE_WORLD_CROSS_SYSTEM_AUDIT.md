@@ -259,3 +259,21 @@ The 651-object scan establishes unique semantic IDs and complete parent-place co
 A new [Object Production Metadata Schema and Audit](EMERALD_VALLEY_OBJECT_PRODUCTION_METADATA_SCHEMA_AND_AUDIT.md) defines the required canonical fields, controlled consistency rules, promotion gates and batch-by-batch remediation. The missing explicit fields include asset key/provenance/licence, state owner, persistence policy, environment response, LOD profile, accessibility alternative and test evidence. Some concepts appear in freeform prose, but that is not equivalent to validated structured metadata.
 
 **Verdict:** 651 semantic proposals are covered; production metadata completeness is not proven and should be treated as open for all 13 batches. No object is approved for production solely because it has a semantic ID or appears in a table.
+
+
+
+
+## 14. Place dossier and resident schedule coverage audit — 9 December 2026
+
+A separate heading-level scan was run across all nine canonical place dossier volumes:
+- 56 unique place dossier headings were found across Volumes 1–9.
+- Every canonical place ID PLA-001–PLA-056 has at least one dossier heading.
+- No place ID is missing from the 56-place range.
+
+A core-resident ID scan compared the proposed core cast with the daily-routine register:
+- EV-CORE-01 through EV-CORE-10 appear in both.
+- All 10 proposed core resident IDs have at least one authored schedule/presence entry.
+
+The route segment register contains at least one segment row for every RTE-01–RTE-23 corridor. However, this is not uniform detail: supplemental corridors RTE-18, RTE-21, RTE-22 and RTE-23 currently have only one segment row each; RTE-19 and RTE-20 have two. These are still conceptual proposals, and the single-row routes need junction, intermediate node, access transition and closure/alternative detail before route-level approval.
+
+**Interpretation:** dossier and proposed schedule coverage are present. This does not establish that place dossiers contain complete, non-conflicting design decisions, that schedules are physically feasible, or that routes are navigable, accessible or safe.
