@@ -390,3 +390,12 @@ The [Object and Physical Environment Coverage Matrix](EMERALD_VALLEY_OBJECT_AND_
 The [Scenic Seat, Camera, Companion and Viewpoint Anchor Register](EMERALD_VALLEY_SCENIC_SEAT_CAMERA_COMPANION_AND_VIEWPOINT_ANCHOR_REGISTER.md) adds a stable logical anchor set for PLA-054 and PLA-055, covering primary/secondary view compositions, solo seats, accessible-rest candidates, optional companion positions and quiet zones. It specifies camera bounds, personal-space and occupancy rules, invitation lifecycle, route-aware travel, voluntary refusal, weather interruption, quiet audio and absence-safe persistence.
 
 **Documentation status:** logical anchor vocabulary and behavioural contracts are drafted. This is not physical placement or safety certification. Exact transforms, grades, edge protection, accessibility, route round trips, weather/night policy, assets/audio and Android performance remain unvalidated. No learning or progression mechanic is attached to either viewpoint.
+
+
+## 34. Detailed object inventory — Batch 01
+
+Seven places now have proposed object-level inventories: PLA-001 Village Green, PLA-002 Café, PLA-003 Market Court, PLA-007 Old Lane Courtyard, PLA-008 Brookside Bridge, PLA-009 Brookside Local Green and PLA-010 Brookside Shop-Home Cluster. The batch assigns semantic object IDs and records family, interaction tier, access, collision expectation, state/interaction contract and acceptance focus.
+
+**Cross-domain safeguards:** public/customer vs staff access, private home thresholds, water-edge/bridge boundaries, accessible circulation, optional seating and non-compulsory leisure are explicit. No object may invent operational data or silently count as language mastery.
+
+**Readiness:** this is a seven-place semantic inventory proposal. Exact transforms, dimensions, collision proxies, accessible route geometry, asset licensing, animation/audio, backend state ownership, Android profiling and owner approval are not complete. Continue with remaining places; do not describe the 55-place physical environment as implemented.
