@@ -916,3 +916,12 @@ The [Detailed Object Inventory Batch 03 — Garden, Orchard and Sanctuary](EMERA
 The four place identities remain distinct: residential garden/orchard lanes; a community-managed orchard; a working nursery/greenhouse service; and a quiet public garden sanctuary. The inventory covers plant and seasonal states, irrigation/climate systems, staff/customer boundaries, habitat protection, seating, paths, privacy and optional leisure.
 
 No species, horticultural advice, harvest permissions, exact climate parameters, final terrain geometry or accessibility certification is invented. These remain dependent on ecology/governance review, surveyed blockout, asset licensing, Android profiling and owner approval. This is a design proposal, not implemented environment content.
+
+
+## 82. Detailed object inventory — Culture and Creative Quarter
+
+The [Detailed Object Inventory Batch 04 — Culture and Creative Quarter](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_04_CULTURE_AND_CREATIVE_QUARTER.md) expands PLA-028 through PLA-031 into proposed semantic object IDs, interaction tiers, access boundaries, collision expectations, state ownership and acceptance checks.
+
+The batch covers the Museum/Local Archive, Theatre, Art/Music/Creative Studio and Makers' Workshop. It defines exhibit provenance and privacy, performance lifecycle and creative rights, private-by-default learner work, and supervised versus restricted workshop interactions. It preserves the Library's distinct role and avoids treating attendance, art quality or passive observation as language mastery.
+
+**Readiness:** these are design proposals, not implemented venues or objects. Founding collections, consent, event catalogue, script/music/voice rights, creative media scope, workshop service and safety scope, resident assignments, building geometry, accessible egress, licensed assets and Android performance remain open.
