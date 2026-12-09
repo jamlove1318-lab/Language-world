@@ -545,3 +545,223 @@ A Blender-first authoring workflow is a candidate because it supports modelling,
 8. Only then begin detailed architectural modelling, furniture dressing and final materials.
 
 **Truthful status:** This document now supplies the first-pass 3D construction and collision design contract for terrain, routes and six representative places. It does not yet contain detailed drawings for all 56 places, all room furniture coordinates, a complete terrain vertex dataset, exported meshes, a chosen engine, or tested collision/navigation. Those are explicit production tasks, not completed work.
+
+
+---
+
+## 6.7 PLA-029 — Theatre / Community Performance Venue
+
+**World anchor:** (1,580 m E, 1,040 m S).  
+**Site envelope:** 60 × 48 m. **Building footprint:** 32 × 26 m. **Height:** approx. 12 m, two floors.  
+**Identity:** village-scaled live-performance venue, distinct from PLA-056 cinema. The theatre supports live stage performances, rehearsals, audience participation and community events.
+
+**Ground floor spatial arrangement**
+- South-facing public entrance and covered arrival apron; retain a 3 m clear public landing.
+- Foyer/reception approx. 95 m² with ticket/entry point approx. 18 m²; keep the foyer as a clear orientation space rather than a retail lobby.
+- Auditorium approx. 210 m², flexible 120–160 seats; stage approx. 90 m² at the north end.
+- Main audience circulation aisles target 1.5 m clear; cross-aisles target 1.8 m; wheelchair seating/companion positions integrated rather than isolated.
+- Accessible public WC approx. 18 m² and circulation/egress approx. 55 m².
+- Backstage route connects stage to dressing/green room and equipment store without crossing public foyer.
+- At least two clearly legible audience egress routes; exact code-compliant egress sizing remains subject to local technical review before implementation.
+
+**Upper/backstage arrangement**
+- Dressing/backstage approx. 55 m², green room approx. 25 m², equipment store approx. 20 m² and control booth approx. 12 m².
+- Control booth overlooks stage/auditorium without exposing staff-only access to public navigation.
+- Any upper gallery/balcony is optional and must not be required for core activities.
+
+**Collision/navigation**
+- COL-WALK on foyer, auditorium aisles, stage only during authored access, backstage and staff route.
+- Audience seats use grouped low-cost colliders; do not create narrow chair-leg collision.
+- Stage edge has a visible low boundary and controlled access outside performance states.
+- NAV-PUBLIC covers foyer, public WC and audience circulation; NAV-STAFF covers backstage, dressing, store and control booth.
+- Interaction anchors: ticket/entry, programme board, seat groups, stage mark, rehearsal point, backstage door and audience participation point.
+- Curtains, stage lighting and set dressing are render/animation elements unless specifically authored as physical props.
+
+## 6.8 PLA-051 — Emerald Valley Community School
+
+**World anchor:** (1,220 m E, 710 m S).  
+**Campus envelope:** 125 × 95 m. **Main block:** 42 × 30 m. **Height:** approx. 12 m, 2–3 floors.  
+**Identity:** a small community school with a welcoming civic frontage, protected student areas, courtyard, covered walkway and outdoor learning garden. It is not a public shortcut.
+
+**Ground-floor arrangement**
+- Public forecourt leads only to reception; entry vestibule approx. 3 × 3 m and reception approx. 45 m².
+- Four classrooms, each approx. 48 m², arranged along a supervised corridor around a courtyard-facing edge.
+- Shared learning/resource room approx. 65 m².
+- Activity/dining room approx. 100 m² with a separate service/kitchen support route.
+- WC/changing provision approx. 30 m²; accessible WC and turning space are mandatory in final plan.
+- Circulation allowance approx. 120 m² includes corridor, protected entry and stair/lift core.
+- Controlled student courtyard and outdoor learning garden connect to supervised internal circulation, not directly to public roads.
+
+**Upper floor**
+- Two additional classrooms, each approx. 48 m².
+- Staff/meeting room approx. 45 m².
+- Library/resource room approx. 55 m².
+- Storage/services approx. 40 m².
+- A third floor is reserved only for future specialist/administrative rooms if needed; do not fill it with invented facilities.
+
+**Campus geometry**
+- Covered walkway connects the main block, supervised courtyard and outdoor learning garden.
+- Boundary is a visible school fence/hedge with controlled gates; public forecourt remains outside the student-only zone.
+- Service/delivery access is separate from student arrival.
+- Arrival/drop-off must not conflict with pedestrian approach or public route clear widths.
+
+**Collision/navigation**
+- NAV-PUBLIC: forecourt, reception and any explicitly public event room.
+- NAV-SCHOOL-RESTRICTED: classrooms, student courtyard, learning garden and internal corridors.
+- NAV-STAFF: staff room, service/kitchen and storage.
+- Classroom doors and courtyard gates use access-controlled triggers; no invisible barrier across a visible public door.
+- Furniture colliders are simplified; desk/chair layouts preserve a continuous accessible route and a clear teaching area.
+- Interaction anchors: reception, classroom teaching position, student desk groups, library/resource shelves, activity room, courtyard garden and notice board.
+- Safeguarding, supervision, privacy and visitor permissions are runtime rules, not merely door colliders.
+
+## 6.9 PLA-052 — Emerald Valley General Hospital
+
+**World anchor:** (780 m E, 1,110 m S).  
+**Campus envelope:** 115 × 90 m. **Main block:** 40 × 28 m. **Height:** approx. 14 m, three floors.  
+**Identity:** calm, legible fictional general hospital and public service setting. It is not a medical simulator; sensitive clinical spaces remain controlled and non-instructional unless separately reviewed.
+
+**Ground floor — public/outpatient**
+- Public entrance under a sheltered drop-off canopy; ambulance/service approach is physically separate.
+- Reception/waiting approx. 110 m², with clear sightline to reception and wayfinding.
+- Triage approx. 24 m² immediately adjacent to controlled clinical corridor, not inside the public waiting flow.
+- Four consultation rooms, each approx. 16 m².
+- Treatment room approx. 35 m².
+- Diagnostics approx. 45 m².
+- Pharmacy approx. 22 m² with public-facing counter and staff-only storage.
+- Public WC approx. 18 m²; circulation approx. 130 m².
+- Public path terminates at controlled reception/consultation access; it does not expose patient/staff-only zones.
+
+**Upper floors**
+- Six short-stay rooms, each approx. 20 m², distributed along a staff-supervised corridor.
+- Staff base approx. 35 m², staff/support approx. 65 m² and plant/store approx. 55 m².
+- Remaining floor area is reserved for vertical circulation, service risers, accessible lift, protected stair and future validated clinical support—not unreviewed clinical functions.
+
+**External campus**
+- Public entrance plaza and planted quiet court.
+- Separate ambulance bay with direct controlled clinical access.
+- Separate deliveries/waste/service yard.
+- Emergency vehicle route must not use the public forecourt as a turning area.
+- Provide a step-free public approach and protected pedestrian crossing from the public route.
+
+**Collision/navigation**
+- NAV-PUBLIC: forecourt, reception/waiting, public WC and designated outpatient path.
+- NAV-CLINICAL-RESTRICTED: triage, consultation, treatment, diagnostics and short-stay zones.
+- NAV-STAFF: staff base, plant, stores and service yard.
+- Ambulance/service route uses vehicle navigation and dedicated COL-VEHICLE boundaries; it must remain separate from pedestrian navigation.
+- Interaction anchors: public reception, wayfinding, pharmacy counter and designated public service points. No clinical treatment interaction is implied.
+- Privacy screens, doors and controlled thresholds must prevent camera peeking into private patient spaces.
+
+## 6.10 PLA-053 — Emerald Valley Mall
+
+**World anchor/approach:** (1,220 m E, 1,070 m S); building centre offset approx. +100 m east of approach anchor.  
+**Site envelope:** 140 × 105 m. **Building footprint:** 60 × 42 m. **Height:** approx. 14 m, two floors.  
+**Identity:** village-scale covered market/mall with daylight atrium and 12–18 small tenant units; it must not become an oversized metropolitan shopping complex or duplicate the open-air market.
+
+**Ground floor**
+- Main public entrance opens into a daylight atrium/circulation zone approx. 260 m².
+- Six to nine tenant units at ground level, each averaging 45–65 m²; varied shopfronts but a consistent accessible frontage line.
+- Food-court corner approx. 150 m², connected to public seating and waste-return points without crossing tenant back-of-house.
+- Public WC approx. 35 m² and family/quiet room approx. 18 m².
+- Services/circulation allowance approx. 180 m², including stairs/lift and clear public movement.
+- Main public circulation loop target 2.4–3.0 m clear; local shop approaches target 1.8 m clear.
+- A central orientation point makes the exits, floors, amenities and main destinations legible.
+
+**Upper floor**
+- Remaining six to nine tenant/experience units and seating; upper retail/experience/seating allowance approx. 450–600 m².
+- Upper-level route connects to lift and stairs; no required destination is stair-only.
+- Optional balcony overlooks atrium with continuous guardrail collision and camera-safe railing height.
+- No unapproved entertainment tenant or extra major attraction is implied.
+
+**Service geometry**
+- Loading yard, waste handling and staff circulation sit on a separate service edge.
+- Delivery vehicles do not cross the public atrium or pedestrian entry plaza.
+- Service doors, loading dock and waste room are NAV-STAFF / COL-VEHICLE controlled.
+- Public approach route and service approach remain physically separate.
+
+**Collision/navigation**
+- NAV-PUBLIC covers atrium, shopfront loop, food court, public amenities and lift/stair lobbies.
+- NAV-STAFF covers stores, tenant back rooms, loading, waste and management office.
+- Shop display plinths and kiosks use simplified colliders and may not intrude into the clear circulation loop.
+- Interaction anchors: directory, shop counters, selected tenant displays, food counter, seating groups, amenities and event information point.
+- Dynamic crowds and temporary kiosks must not close the main accessible loop.
+
+## 6.11 PLA-056 — Emerald Valley Cinema and Personal Theatre
+
+**World anchor:** (1,510 m E, 960 m S).  
+**Site envelope:** 62 × 48 m. **Building footprint:** 32 × 22 m. **Height:** approx. 11 m, two floors.  
+**Identity:** a village cinema with marquee, poster bays, warm foyer and acoustic transition. It is distinct from PLA-029 live theatre and PLA-028 museum.
+
+**Ground floor**
+- Foyer/ticket zone approx. 85 m²; entry opens into a clear lobby with visible directions to both screening rooms.
+- Main auditorium approx. 190 m², 90–120 seats, stepped/raked floor and accessible seating/companion positions.
+- Small personal theatre approx. 48 m², 12–20 seats, with independent privacy/access state.
+- Public WC approx. 20 m² and circulation approx. 45 m².
+- Acoustic lobby/door transitions prevent the auditorium from opening directly onto the public street.
+- Exit paths are visually legible and remain clear of queues, poster stands and concession props.
+
+**Upper/service floor**
+- Projection/control approx. 18 m², staff/store approx. 25 m² and acoustic/service zones approx. 35 m².
+- Projection/control room is staff-only; equipment is non-interactive unless a specific authored activity requires access.
+- Upper floor is not a required public destination.
+
+**Collision/navigation**
+- NAV-PUBLIC covers foyer, auditorium aisles, accessible seating positions and public WC.
+- NAV-STAFF covers projection/control and stores.
+- Seats are grouped colliders with explicit sit interaction anchors; no individual seat legs should snag the character.
+- Screen, projected image, sound cone and lighting are render/audio systems, not physical collision.
+- Personal playback remains private to the learner's selected device/session; do not expose private media to residents or public screens.
+- Interaction anchors: ticket/entry, poster/programme, concession if included in approved activity, seat groups, captions/audio controls and private-theatre entry.
+
+---
+
+## 6.12 Outdoor sitting, rest and scenic places — shared geometry standard
+
+Emerald Valley is not only a list of buildings. Public and quiet outdoor spaces need deliberate seating, pause points, viewpoints, shade/wind protection, camera framing, route continuity and accessibility. These are authored as part of their parent PLA place, not as random benches scattered across the map.
+
+### Shared seating and rest geometry
+- A seating bay should sit outside the required route's clear width and outside door/bridge/vehicle turning clearances.
+- Provide at least one companion/wheelchair-adjacent position in each major public seating cluster; do not isolate it behind furniture.
+- A 1.8 m turning/approach zone should be maintained at principal accessible seating nodes where site geometry permits.
+- Bench seat target: approx. 0.45 m high; backrest and armrests vary by setting; use robust low-poly collision proxy with the visible bench.
+- Seat interaction trigger is placed at the approach side, not inside the bench collider.
+- Seating should face a meaningful view or social activity, not arbitrarily face a wall.
+- Add optional standing lean rails only where safe and never as a substitute for a seat.
+- Weather response is place-specific: shade in sunny greens, wind shelter at exposed overlooks, rain cover at transit/rest shelters, salt/weather-resistant materials at coast.
+- Avoid repetitive identical bench assets. Use a coherent family of benches, low walls, picnic tables and sheltered seats with distinct place character.
+
+### Place-specific outdoor plans
+
+| Place | Outdoor geometry and seating intent | Collision/navigation requirements |
+|---|---|---|
+| PLA-001 Village Green | Several seating bays around the square perimeter, fountain-facing and social-facing; event seating remains modular | Benches/planters block only their own footprint; preserve four crossing spines and event bypass |
+| PLA-007 Old Lane Courtyard | Small doorstep seats, shared table and one shaded edge bench | Private thresholds remain private; courtyard path stays clear |
+| PLA-009 Brookside Local Green | Family/play edge, quiet stream-facing benches and a picnic table zone | Keep play area away from stream edge; visible low bank boundary |
+| PLA-019 Shared Residential Green | Neighbourhood bench clusters, one small play lawn and shaded communal table | Preserve through-route and sightlines; no public shortcut through private gardens |
+| PLA-024 Community Orchard | A few rest seats at orchard edge and one harvest/picnic table | Tree pits and planting beds are NAV-EXCLUDE; keep maintenance access |
+| PLA-026 Garden Sanctuary | Quiet individual benches, paired contemplative seat and shaded garden pavilion/covered seat | Low-intensity movement; planting beds block movement visibly; protect quiet areas |
+| PLA-032 Riverwalk Main Landing | Broad river-facing promenade seating, steps/terrace only as optional edge access, accessible level landing and covered rest point | Strong COL-BOUNDARY at water edge; no seating blocks riverwalk clear width |
+| PLA-034 Riverside Activity Lawn | Perimeter benches, picnic tables and optional group gathering seating; keep centre open for games/events | Temporary activity equipment updates collision; maintain accessible loop and safe river setback |
+| PLA-039 Harbour Public Quay | Sea/boat-facing benches, low wall seating and sheltered pause points | Continuous quay-edge boundary; public seating outside cargo/service envelope |
+| PLA-043 Estuary Public Viewpoint | Small viewing deck, two or more benches and interpretation point facing the tidal bend | Guarded edge/boardwalk collision; avoid wetland trampling shortcuts |
+| PLA-045 Beach Arrival Point | Orientation/seating node, shaded waiting, rinse/footwash provision only if approved, safety/route board | Keep emergency/service access and beach route unobstructed |
+| PLA-046 Main Public Beach | Dune-backed seating pockets, family picnic areas, accessible beach approach and optional firm-surface viewing/rest deck | Dunes/vegetation are NAV-EXCLUDE; mark safe water entry and tide boundary; no mandatory water crossing |
+| PLA-047 Quiet Shoreline | Sparse paired benches or natural sit-stones at robust ground, facing sea; preserve quietness | Protect fragile shore habitat; no dense paved promenade |
+| PLA-048 Coastal Nature Area | Small observation hides/decks and discreet rest points only at durable habitat edges | Boardwalk is COL-WALK; habitat is NAV-EXCLUDE; no free wandering through sensitive nesting zones |
+| PLA-049 Headland Viewpoint | Trail-facing stone terrace, robust bench and framed coastline view | Continuous guardrail/boundary collider at exposed edge; trail remains clear |
+| PLA-050 Coastal Rest/Shelter | Open-sided 16 × 12 m shelter, built-in stone/timber seating and wind screen | Shelter floor COL-WALK; columns/seat edges COL-SOLID; route clear through shelter |
+| PLA-054 Highridge Valley Overlook | 52 × 34 m scenic terrace, curved bench, group seating and small wind shelter; inward-facing panorama across village/river/gardens | Safe edge boundary, wind-aware closures, no seating in trail approach |
+| PLA-055 Ocean Crown Overlook | 52 × 34 m ocean-facing terrace, curved bench, low wind shelter and optional paired seats | Exposed-edge COL-BOUNDARY; close during unsafe weather; preserve coastal trail bypass |
+
+### Outdoor atmosphere and animation anchors
+Each major outdoor place receives semantic anchors for:
+- ambient sound zone (birds, stream, river, wind, surf, village activity);
+- day/night lighting groups;
+- weather shelter and rain response;
+- seasonal plant state;
+- resident social-gathering points;
+- optional learner pause/photo/camera framing points;
+- event layout variants where relevant.
+
+These are interaction/audio/lighting anchors, not collision objects. Ambient effects never block required movement.
+
+**Important:** PLA-001, 007, 009, 019, 024, 026, 032, 034, 039, 043, 045–050, 054 and 055 are outdoor/public/natural places with designed seating or rest where appropriate. They do not need artificial indoor rooms merely to count as complete places.
