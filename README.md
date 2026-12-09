@@ -206,3 +206,14 @@ The product direction also includes a fixed but varied learning progression (cha
 
 - [Emerald Valley — Detailed Object Inventory, Batch 03: Garden, Orchard and Sanctuary](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_03_GARDEN_ORCHARD_AND_SANCTUARY.md) — proposed semantic object IDs and access/interaction/collision/state contracts for PLA-023–026, with ecology, privacy and no-chore safeguards; not implemented or approved.
 undefinedundefinedundefinedundefinedundefinedundefinedundefinedundefinedundefinedundefinedundefined
+
+
+
+## Emerald Valley — whole-world audit and cinema addition
+
+- [Emerald Valley — Whole-World Cross-System Audit](docs/EMERALD_VALLEY_WHOLE_WORLD_CROSS_SYSTEM_AUDIT.md) — repository-backed audit of geography, 56 candidate places, routes, residents, operations, learning/leisure, ecology, objects, accessibility, privacy and Android readiness; documents remaining blockers.
+- [Emerald Valley — Cinema and Personal Theatre Blueprint](docs/EMERALD_VALLEY_CINEMA_AND_PERSONAL_THEATRE_BLUEPRINT.md) — proposed dedicated cinema and privacy-first local playback of learner-selected videos.
+- [Emerald Valley — Canonical Place Dossiers, Volume 9](docs/EMERALD_VALLEY_CANONICAL_PLACE_DOSSIERS_VOLUME_9.md) — place dossier for PLA-056 Cinema and Personal Theatre.
+- [Emerald Valley — Detailed Object Inventory, Batch 13](docs/EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_13_CINEMA_AND_PERSONAL_THEATRE.md) — proposed semantic object IDs and interaction/access/privacy contracts for PLA-056.
+
+**Current working planning baseline:** 56 candidate PLA anchors, 16 GEO macro-landscape anchors and 23 proposed RTE corridors. These are design records, not final terrain, engineering, implementation or approval.
