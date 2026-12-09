@@ -298,7 +298,7 @@ At this historical checkpoint, two additional candidate places extended the work
 - PLA-055 requires a validated RTE-22 coastal upland approach, safe weather/edge controls, ocean-facing viewshed, seating/camera anchors and strict separation from harbour operations and beach access.
 - Both require non-learning leisure classification, sensory controls, resident autonomy, Android LOD, collision, animation/audio and maintenance/closure states.
 
-**Expanded register count:** 56 candidate PLA anchors; original 16 GEO anchors unchanged. No claim of final terrain, accessibility or production readiness is made. No claim of final terrain, accessibility or production readiness is made.
+**Expanded register count:** 56 candidate PLA anchors; original 16 GEO anchors unchanged. No claim of final terrain, accessibility or production readiness is made.
 
 
 ## 11. Supplemental cultural destination — PLA-056 Cinema and Personal Theatre
