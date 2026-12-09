@@ -302,3 +302,12 @@ All three rooms belong to PLA-056 and should feel like one carefully designed cu
 The **Private Personal Theatre** should feel like a calm private screening suite, not a public auditorium. Its door/threshold and UI state should clearly communicate privacy. The selected personal video must never appear on the exterior marquee, foyer posters, public screen, resident-facing surface or another learner's view.
 
 Do not imitate IMAX, INOX or any other cinema chain's logo, trademark, exact trade dress or certification. Use original Emerald Valley names, signage, material language and room silhouettes. The three rooms must be visually distinguishable even with text labels hidden. Maintain a coherent architectural family across foyer, corridors and auditorium doors.
+
+
+
+
+## 18. Premium stylized quality floor and asset acceptance
+
+The target visual identity is premium stylized, distinctive and richly authored—not generic low-poly. Android performance is a production constraint, not permission to lower the artistic identity. Optimize with LODs, streaming, texture/material budgets, occlusion and carefully chosen 2D/2.5D/3D representations while preserving strong silhouettes, coherent materials, lighting, colour, architectural variation and character expression.
+
+The currently retained Blender-origin character candidates remain provisional review candidates. They are not final-approved until provenance/licence, source completeness, rig/animation compatibility, visual consistency and Android performance are checked. Do not replace them with generic low-poly characters merely to fill the cast. Internal greybox geometry is acceptable for development tests only and must never be mistaken for the target look in user-facing builds or showcases.
