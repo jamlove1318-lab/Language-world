@@ -534,3 +534,10 @@ All 23 route corridors now have at least two provisional segment rows. RTE-18, R
 ## 101. Route atlas endpoint alignment — 9 December 2026
 
 The segment-chain endpoints for RTE-01–RTE-17 match the atlas endpoints for all 17 routes. The two-segment chains for RTE-18, RTE-21, RTE-22 and RTE-23 match their atlas start/end waypoints and connect through matching intermediate nodes. The public pedestrian approaches for RTE-19 and RTE-20 also match. Separate emergency/ambulance and mall service approaches (RTE-19-S02 and RTE-20-S02) remain without numeric geometry. This is coordinate-string consistency, not physical route or safety validation.
+
+
+
+
+## 101. Latest object-inventory recount — 9 December 2026
+
+A new re-fetch/table-row scan across all 13 inventory batches finds 658 unique semantic object IDs, seven more than the prior 651-ID scan. Batch counts: 62, 72, 52, 55, 37, 68, 44, 56, 47, 32, 77, 29 and 27 (total 658). All 56 PLA parent prefixes are represented; no duplicate IDs were found. Older 651 totals remain historical checkpoints and are superseded by this latest count. This does not close production metadata or any physical/runtime validation gate.
