@@ -286,3 +286,20 @@ It now defines:
 ### Room-program follow-up
 
 The dimensioned specification now also includes room programmes, target usable areas and adjacency rules for the principal indoor venues (café, bakery, general shop, community room, library, museum, theatre, creative studio, makers' workshop, station, passenger terminal, school, hospital, mall and cinema), supporting structures, and reusable residential interior types including Cassidy's home and learner-home modules. This closes the previous *room-programme authoring* gap at blueprint level. Detailed wall/door/window drawings, furniture coordinates, collision meshes and accessible turning-circle validation remain production geometry tasks.
+
+
+---
+
+## 8. 3D geometry and collision design follow-up — 9 December 2026
+
+A focused technical design pass has added the [3D Geometry, Collision, Navigation and Building Construction Specification](EMERALD_VALLEY_3D_GEOMETRY_COLLISION_AND_BUILDING_CONSTRUCTION_SPEC.md).
+
+It now establishes:
+- A consistent world/local coordinate, axis, unit and character-scale contract.
+- Independent render, collision, navigation and interaction geometry layers.
+- Collision classes and rules for walls, doors, floors, stairs, furniture, water, cliffs, service boundaries and camera obstruction.
+- Terrain authoring layers and refinement targets, continuous landform/water requirements, route spline and NPC navigation contracts.
+- First-pass dimensioned plans and collision/interaction requirements for PLA-001 Village Green, PLA-002 Café, PLA-004 Bakery, PLA-027 Library, PLA-015 Cassidy's Home and a reusable learner-home module.
+- A connected first blockout scope and explicit geometry/collision/accessibility/Android validation gates.
+
+**Remaining gap:** This is authored construction guidance, not the actual terrain vertex/control-point dataset, detailed wall/opening/furniture drawings for all explorable places, exported collision meshes, route navigation polygons or a running build. Those remain open production tasks. The world is not yet 3D-built or collision-tested.
