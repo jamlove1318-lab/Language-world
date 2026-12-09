@@ -957,3 +957,15 @@ Specification: [Emerald Valley — Relative Coordinate Atlas and Route Network](
 - [ ] Assign transforms/collision, source/licence assets, test content alternatives and profile Android performance.
 
 **Specification:** [Detailed Object Inventory Batch 04 — Culture and Creative Quarter](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_04_CULTURE_AND_CREATIVE_QUARTER.md). Four additional place inventories are drafted, not implemented or validated.
+
+
+## Detailed physical object inventory — Batch 05
+
+- [x] Draft semantic object IDs and place-specific object/access/collision/state contracts for PLA-032 Riverwalk Main Landing, PLA-033 Riverwalk Bridge and PLA-034 Riverside Outdoor Activity Lawn.
+- [x] Distinguish public landing, pedestrian-only bridge and flexible active/quiet recreation lawn.
+- [x] Define river-edge, barrier, flood/closure, alternate-route, habitat, optional gathering and Android water-rendering safeguards.
+- [ ] Validate hydrology, floodplain, bank/bridge geometry, structural edge protection, accessible grades and alternate crossing.
+- [ ] Approve planting, lighting, maintenance, event scope and any water-contact/refill service.
+- [ ] Assign transforms/collision, source/licence assets and profile Android performance.
+
+**Specification:** [Detailed Object Inventory Batch 05 — Riverside and Riverwalk](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_05_RIVERSIDE_AND_RIVERWALK.md). Three additional place inventories are drafted, not implemented or validated.
