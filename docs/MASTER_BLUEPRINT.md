@@ -943,3 +943,12 @@ The [Detailed Object Inventory Batch 06 — Transport and Harbour Operations](EM
 The batch covers the Bus/Road Interchange, restricted Transport Service Yard, Harbour Public Quay, controlled Passenger Terminal/Ship Boarding, restricted Working Docks/Cargo Zone and Harbour Workshop/Stores. It explicitly separates passenger movement from cargo and staff operations, defines a canonical service/timetable state, and avoids invented destinations, fares, vessel details, cargo manifests or service claims.
 
 **Readiness:** these are design proposals, not staffed or implemented transport services. Vehicle/fleet and schedule decisions, ship destinations, operational scopes, road/maritime/boarding safety, tidal/egress/environmental review, route geometry, resident shifts, assets/licences, collision and Android profiling remain open.
+
+
+## 85. Detailed object inventory — Coastal Landscapes and Rest Points
+
+The [Detailed Object Inventory Batch 07 — Coastal Landscapes and Rest Points](EMERALD_VALLEY_DETAILED_OBJECT_INVENTORY_BATCH_07_COASTAL_LANDSCAPES_AND_REST_POINTS.md) expands PLA-047 through PLA-050 into proposed semantic object IDs, interaction tiers, access boundaries, collision expectations, state ownership and acceptance checks.
+
+The batch preserves four distinct identities: a quiet shoreline, a conservation-led coastal nature area, a safe route-linked headland viewpoint and a practical coastal rest/shelter point. It defines habitat/public boundaries, safe shoreline setbacks, viewpoint edge controls, closure and alternate-route behaviour, and truthful facility information. It does not assume swimming, wildlife interaction, potable water, toilets, first aid or emergency services.
+
+**Readiness:** these are design proposals, not surveyed or ecologically validated assets. Habitat/species, erosion/tide/swell, cliff safety, route grades, accessible alternatives, shelter siting, facility/maintenance scope, transforms, collision, licences, Android profiling and owner approval remain open.
