@@ -111,19 +111,19 @@ These route corridors define required connections. Final paths should curve with
 | RTE-08 | Village heart to west homes | (500,500) → (405,535) → (300,575) → (180,585) | Residential lanes and pocket green |
 | RTE-09 | Village heart to riverwalk | (500,500) → (565,550) → (620,595) → (640,625) | Lower village descent |
 | RTE-10 | Riverwalk to lower estuary | (640,625) → (610,700) → (520,755) → (430,790) | Riverside/countryside corridor |
-| RTE-11 | Village heart to station | (500,500) → (500,600) → (500,690) → (490,745) | Main arrival/departure route |
+| RTE-11 | Village heart to station and bus/road interchange | (500,500) → (500,600) → (500,690) → (490,745) → (590,755) | Public pedestrian/passenger spine; S4 links station forecourt to interchange; vehicle access separately controlled |
 | RTE-12 | Station to harbour | (490,785) → (430,820) → (385,845) → (335,865) | Passenger route; separated from cargo |
-| RTE-13 | Harbour to lower estuary viewpoint | (335,865) → (385,825) → (465,785) | Public waterfront promenade |
-| RTE-14 | Village/station to coast | (590,755) → (650,790) → (690,785) → (735,825) → (770,845) | Countryside-to-coast route |
+| RTE-13 | Harbour public quay to lower estuary viewpoint | (385,825) → (425,805) → (465,785) | Public waterfront promenade from PLA-039; bypasses passenger terminal and cargo zones |
+| RTE-14 | Bus/road interchange to coast | (590,755) → (650,790) → (690,785) → (735,825) → (770,845) | Public countryside-to-coast route from PLA-037; connection via RTE-11-S4 |
 | RTE-15 | Beach shoreline walk | (770,845) → (825,900) → (920,900) | Public beach path; route varies with tide/shore form |
-| RTE-16 | Beach to headland | (920,900) → (945,840) → (950,755) | Coastal trail; safe return route |
+| RTE-16 | Quiet shoreline to headland | (920,900) → (945,840) → (950,755) | Coastal trail from PLA-047 to PLA-049; main beach connects via RTE-15 |
 | RTE-17 | Harbour public quay to coast (optional) | (385,825) → (500,850) → (620,850) → (735,825) | Public coastal link; never through restricted docks |
 
 ## 5. Waterway geometry logic
 
 The freshwater corridor begins in the upper watershed near GEO-04, descends past Brookside and continues through the lower village riverwalk. It then curves toward the lower estuary and harbour basin. The channel gradually widens and the banks change as freshwater transitions to tidal/brackish estuary conditions. The navigable harbour occupies the lower protected reach. The sea bay lies beyond the estuary mouth.
 
-The public beach sits on a separate shoreline of the sheltered bay. It is connected to the village by RTE-14 and to the headland by RTE-16. It is not located inside the ship channel, cargo dock or boarding terminal.
+The public beach sits on a separate shoreline of the sheltered bay. It is connected to the village by RTE-14; the main beach connects to quiet shoreline via RTE-15, then to the headland via RTE-16. It is not located inside the ship channel, cargo dock or boarding terminal.
 
 ## 6. Elevation and sightline rules
 
