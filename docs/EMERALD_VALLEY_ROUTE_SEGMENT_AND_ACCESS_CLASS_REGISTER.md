@@ -151,15 +151,15 @@ Segment labels below are stable proposed IDs derived from the existing RTE corri
 
 **Required checks:** Route must not be interpreted as a route through cargo areas. Hydrology, tidal influence, erosion, floodplain and safe high-water bypass remain unresolved.
 
-### RTE-11 — Village/station approach
+### RTE-11 — Village heart to station and bus/road interchange
 
 | Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
 |---|---|---|---|
 | RTE-11-S1 | (500,500) → (500,600) | PUB-WALK / PUB-ROLL candidate | Main public route south from village centre. |
 | RTE-11-S2 | (500,600) → (500,690) | PUB-WALK with PUB-VEH crossings as needed | Mixed transport approach; pedestrian continuity and crossing priority must be explicit. |
-| RTE-11-S3 | (500,690) → (490,745) | PUB-WALK / PASSENGER approach | Station forecourt approach; keep vehicle drop-off and pedestrian arrival distinct. |
+| RTE-11-S3 | (500,690) → (490,745) | PUB-WALK / PASSENGER approach | Station forecourt approach; keep vehicle drop-off and pedestrian arrival distinct. |\n| RTE-11-S4 | (490,745) → (590,755) | PUB-WALK / PUB-ROLL candidate | Public pedestrian connector from PLA-035 Station Forecourt to PLA-037 Bus/Road Interchange; any road crossing/vehicle movement is separately controlled and must be mapped. |
 
-**Required checks:** The atlas calls this the main arrival/departure route but does not yet define road geometry. Do not assume the whole corridor is vehicle-accessible.
+**Required checks:** Treat RTE-11 as a public pedestrian/passenger approach by default. No general vehicle permission is implied; any bus, taxi, drop-off or service lane must be separately mapped, access-classified and crossed safely. The new S4 closes the conceptual connection to PLA-037, but junction geometry and crossing priority remain unvalidated.
 
 ### RTE-12 — Station to harbour passenger link
 
@@ -175,12 +175,12 @@ Segment labels below are stable proposed IDs derived from the existing RTE corri
 
 | Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
 |---|---|---|---|
-| RTE-13-S1 | (335,865) → (385,825) | PASSENGER / PUB-WALK | Public-facing connection back toward quay; do not cross terminal-controlled boarding gates without permission. |
-| RTE-13-S2 | (385,825) → (465,785) | PUB-WALK / WATER-EDGE | Public waterfront promenade to viewpoint; safe edge treatment and clear public boundary. |
+| RTE-13-S1 | (385,825) → (425,805) | PUB-WALK / WATER-EDGE | Begins at PLA-039 Harbour Public Quay; remain on the public waterfront side and bypass PLA-040 terminal gates and all cargo/service zones. |
+| RTE-13-S2 | (425,805) → (465,785) | PUB-WALK / WATER-EDGE | Public waterfront promenade to PLA-043 Estuary Viewpoint; safe edge treatment and clear public boundary. |
 
-**Required checks:** RTE-13 begins at the passenger terminal anchor in the atlas, while its description says harbour public quay to viewpoint. Reconcile the start node with PLA-039 and PLA-040 before geometry lock. This is a recorded atlas ambiguity, not a silently corrected route.
+**Topology clarification:** RTE-13 now begins at PLA-039 Harbour Public Quay, not PLA-040 Passenger Terminal. It is a public promenade and does not enter the controlled passenger terminal, boarding gates, cargo or service areas. Exact alignment, edge protection and accessible continuity remain open for survey/review.
 
-### RTE-14 — Village/station to coast
+### RTE-14 — Bus/road interchange to coast
 
 | Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
 |---|---|---|---|
@@ -189,7 +189,7 @@ Segment labels below are stable proposed IDs derived from the existing RTE corri
 | RTE-14-S3 | (690,785) → (735,825) | TRAIL / PUB-WALK | Coastal approach; wayfinding, weather and safe-return information. |
 | RTE-14-S4 | (735,825) → (770,845) | PUB-WALK | Beach arrival approach; public access ends at designated arrival and managed beach entrances. |
 
-**Required checks:** Current first waypoint is near PLA-037 but the route name says village/station; confirm connection to RTE-11 and avoid an unregistered junction. No private coastal property crossing is implied.
+**Topology clarification:** RTE-14 begins at PLA-037 Bus/Road Interchange. Candidate public pedestrian continuity from PLA-035 Station Forecourt to PLA-037 is now explicit as RTE-11-S4. The exact junction, crossings, road/vehicle separation and coastal access remain unvalidated. No private coastal property crossing is implied.
 
 ### RTE-15 — Beach shoreline walk
 
@@ -200,14 +200,14 @@ Segment labels below are stable proposed IDs derived from the existing RTE corri
 
 **Required checks:** Do not promise continuous beach walking at every tide or weather state. The route must preserve separation between main public beach activity and sensitive coastal habitat.
 
-### RTE-16 — Beach to headland
+### RTE-16 — Quiet shoreline to headland
 
 | Segment | Provisional waypoint span | Proposed class | Access and boundary rule |
 |---|---|---|---|
 | RTE-16-S1 | (920,900) → (945,840) | TRAIL / HABITAT overlay candidate | Coastal trail from quiet-shoreline area; use designated path only. |
 | RTE-16-S2 | (945,840) → (950,755) | TRAIL | Headland ascent; difficulty, exposure, wind/weather and return route must be communicated. |
 
-**Required checks:** This corridor appears to begin at PLA-047 rather than the main beach. If a direct main-beach-to-headland connection is desired, it requires an explicit route branch and safety review, not an assumed shortcut.
+**Topology clarification:** RTE-15 connects PLA-046 Main Public Beach to PLA-047 Quiet Shoreline; RTE-16 then continues from PLA-047 to PLA-049 Headland Viewpoint. No direct main-beach-to-headland shortcut is assumed. Any future direct branch requires a separate route proposal and safety review.
 
 ### RTE-17 — Harbour public quay to coast (optional)
 
@@ -276,12 +276,12 @@ For each segment, reviewers must eventually verify:
 
 The first pass identifies the following concrete issues to resolve before route geometry can be locked:
 
-1. **RTE-13 origin ambiguity:** coordinates begin at PLA-040 passenger terminal, while the route title says public quay. Decide whether it begins at PLA-039 or PLA-040 and document terminal-gate treatment.
-2. **RTE-14 missing junction definition:** first waypoint (590,755) is near the station/road interchange area, but no explicit connection to RTE-11 is defined.
-3. **RTE-16 destination continuity:** route begins at PLA-047 quiet shoreline, not PLA-046 main beach. A direct main-beach branch is not currently represented.
+1. **RTE-13 origin clarified:** RTE-13 now begins at PLA-039 Harbour Public Quay and explicitly bypasses PLA-040 Passenger Terminal. Survey and public/restricted boundary validation remain open.
+2. **RTE-14 junction proposed:** RTE-11-S4 now connects PLA-035 Station Forecourt to PLA-037 Bus/Road Interchange, the origin of RTE-14. Exact junction geometry and crossings remain open.
+3. **RTE-16 naming clarified:** RTE-15 connects the main beach to quiet shoreline; RTE-16 continues from quiet shoreline to headland. A direct beach-headland branch is intentionally not assumed.
 4. **RTE-02 accessible alternative:** the atlas mentions one but does not define its waypoints, length, access or connection.
 5. **RTE-17 public boundary:** the optional coastal link must be confirmed outside terminal, cargo and workshop security boundaries.
-6. **RTE-11 road status:** the corridor's vehicle permissions and crossing locations are not defined; do not label it a public road end-to-end.
+6. **RTE-11 vehicle boundary:** it is a public pedestrian/passenger approach by default. Any vehicle lane, bus/taxi/drop-off or service movement must be separately mapped and approved; no end-to-end road permission is implied.
 7. **PUB-ROLL claims:** candidate accessible routes are not validated; grade, surface, widths, crossings and turning space remain unknown.
 8. **GEO / hydrology dependencies:** water-edge route setbacks, flood bypasses, tidal shoreline changes and habitat buffers require environmental review.
 
