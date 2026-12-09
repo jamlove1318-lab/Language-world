@@ -247,7 +247,7 @@ The candidate place portfolio now extends to **56 PLA anchors**. PLA-056 is prop
 
 | Route ID | Corridor | Candidate waypoint sequence (X,Y) | Character |
 |---|---|---|---|
-| RTE-23 | Culture-quarter public street ↔ PLA-056 Cinema | Existing culture-quarter public network → (755,480) | Public pedestrian route; continuous accessible approach to be tested; no staff/service shortcut |
+| RTE-23 | Culture-quarter public street / PLA-027 Library approach ↔ PLA-056 Cinema | (715,430) → (735,455) → (755,480) | Public pedestrian route from the RTE-07 culture-quarter network; continuous accessible approach to be tested; no staff/service shortcut |
 
 RTE-23 must connect to the public street network without crossing private interiors, the theatre's backstage, museum restricted archive, creative studio work areas, or mall loading/back-of-house. Route width, grades, crossings, lighting, egress and accessible alternatives remain unvalidated.
 
