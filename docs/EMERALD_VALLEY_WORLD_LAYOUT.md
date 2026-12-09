@@ -1,5 +1,9 @@
 # Emerald Valley — Spatial World Layout Plan
 
+
+
+> **Spatial-dimension authority (9 Dec 2026):** Metric placement, site envelopes, building footprints/heights, landscape extents/elevations, water dimensions and route widths/lengths are governed by the [Dimensioned World Layout and Placement Specification](EMERALD_VALLEY_DIMENSIONED_WORLD_LAYOUT_AND_PLACEMENT_SPEC.md). This file remains authoritative for its own domain (place behavior, geography narrative, household logic or dossier interactions), but older statements that exact physical dimensions/scale are still wholly open are superseded by that specification. Dimensions are authored design values, not a real-world survey or tested runtime geometry.
+
 **Status:** Working spatial proposal for product-owner review  
 **Purpose:** Define a coherent, expandable two-axis home-world layout before visual production or engine implementation  
 **Important:** District names, relative distances, exact plot counts, scale and release scope are proposals, not locked canon.
