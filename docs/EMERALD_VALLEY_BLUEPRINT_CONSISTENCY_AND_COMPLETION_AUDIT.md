@@ -485,3 +485,10 @@ The route segment register, relative coordinate atlas and 56/16/23 crosswalk now
 RTE-11 is explicitly pedestrian/passenger by default; no general vehicle permission is implied. Any bus, taxi, drop-off or service lane requires separate mapping and approval.
 
 These are documentation/topology clarifications, not surveyed route geometry. Remaining route blockers include RTE-02's unanchored lower accessible alternative, RTE-11 vehicle/crossing geometry, RTE-17's public/restricted boundary, and physical/accessibility validation for all route corridors.
+
+
+
+
+## 87. Structured object inventory row-shape check — 9 December 2026
+
+All 651 strict semantic object IDs across the 13 inventory batches were re-fetched and found in structured multi-column inventory rows. No identifier was found outside a table row or in a short/incomplete row. This is a formatting/record-presence check only. Full production metadata validation (asset key, collision, state owner, persistence, environment, LOD, accessibility, provenance/licence and tests) remains open.
