@@ -132,7 +132,8 @@ ribbon('RTE-15 Beach shoreline',[[540,690],[650,800],[840,800]],3,mats.path,1.1)
 ribbon('RTE-17 Quay coastal public link',[[-230,650],[0,700],[260,740],[500,760]],3.5,mats.path,1.1);
 ribbon('RTE-21 Highland overlook trail',[[-300,-430],[-150,-610],[0,-790]],1.8,mats.path,1.2);
 ribbon('RTE-22 Ocean Crown trail',[[800,470],[850,550],[820,650]],1.8,mats.path,1.2);
-const treePlacements=[];\nfunction tree(x,z,s=1,kind=0){treePlacements.push([x,z,s,kind])}
+const treePlacements=[];
+function tree(x,z,s=1,kind=0){treePlacements.push([x,z,s,kind])}
 function clusterTrees(cx,cz,rx,rz,count,smin=1,smax=1.5){for(let i=0;i<count;i++){const a=i*2.399,rad=Math.sqrt((i+.5)/count);const x=cx+Math.cos(a)*rx*rad,z=cz+Math.sin(a)*rz*rad;if(Math.abs(x)<45&&Math.abs(z)<45)continue;tree(x,z,smin+(i%7)/6*(smax-smin),i%4)}}
 clusterTrees(0,-890,570,155,95,1.2,2.1);clusterTrees(-560,-520,235,190,55,1,1.8);clusterTrees(580,-500,230,185,52,1,1.8);
 clusterTrees(-180,-660,135,105,22,.8,1.5);clusterTrees(240,-300,100,100,24,.8,1.4);
