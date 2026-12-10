@@ -138,13 +138,25 @@ ribbon('RTE-22 Ocean Crown trail',[[800,470],[850,550],[820,650]],1.8,mats.path,
 const treePlacements=[];
 function tree(x,z,s=1,kind=0){treePlacements.push([x,z,s,kind])}
 function clusterTrees(cx,cz,rx,rz,count,smin=1,smax=1.5){for(let i=0;i<count;i++){const a=i*2.399,rad=Math.sqrt((i+.5)/count);const x=cx+Math.cos(a)*rx*rad,z=cz+Math.sin(a)*rz*rad;if(Math.abs(x)<45&&Math.abs(z)<45)continue;tree(x,z,smin+(i%7)/6*(smax-smin),i%4)}}
-clusterTrees(0,-890,570,155,95,1.2,2.1);clusterTrees(-560,-520,235,190,55,1,1.8);clusterTrees(580,-500,230,185,52,1,1.8);
-clusterTrees(-180,-660,135,105,22,.8,1.5);clusterTrees(240,-300,100,100,24,.8,1.4);
-clusterTrees(440,-20,160,115,28,.7,1.2);clusterTrees(680,-360,140,115,30,.8,1.4);
-clusterTrees(-660,300,125,130,35,.8,1.4);clusterTrees(280,350,130,100,28,.7,1.2);
-clusterTrees(-140,620,95,65,20,.6,1);clusterTrees(870,510,80,100,24,.7,1.3);
+/* GEO-01..GEO-16 planting envelopes: centres are converted from the authored metric anchors (x=east-1000, z=south-1000). */
+clusterTrees(0,-890,520,125,95,1.2,2.1); // GEO-01 Northern Highland Ridge
+clusterTrees(-560,-760,245,195,55,1,1.8); // GEO-02 Western Upland Shoulder
+clusterTrees(580,-740,245,190,52,1,1.8); // GEO-03 Eastern Upland Shoulder
+clusterTrees(-180,-660,125,95,22,.8,1.5); // GEO-04 Upper Watershed Source
+clusterTrees(120,-620,145,125,24,.8,1.4); // GEO-05 woodland pocket; clearing retained as open centre
+clusterTrees(440,-480,150,105,28,.7,1.2); // GEO-06 Garden Plateau edge planting
+clusterTrees(-640,-280,195,150,35,.8,1.4); // GEO-07 Western Lower Slope
+clusterTrees(-210,-70,85,110,12,.7,1.1);clusterTrees(205,-70,85,110,12,.7,1.1); // GEO-08 village terrace margins
+clusterTrees(520,-60,155,110,18,.7,1.2); // GEO-09 eastern culture terrace margins
+clusterTrees(-400,-90,240,22,24,.6,1); // GEO-10 Brookside corridor banks
+clusterTrees(280,300,255,38,22,.6,1); // GEO-11 Riverwalk banks
+clusterTrees(-140,580,205,62,20,.6,1); // GEO-12 Estuary bend margins
+clusterTrees(-600,650,65,100,10,.6,1);clusterTrees(-200,820,55,65,8,.6,1); // GEO-13 harbour perimeter only
+clusterTrees(380,600,155,100,20,.6,1.1); // GEO-14 Coastal Transition
+clusterTrees(640,800,280,130,16,.5,.9); // GEO-15 bay dune-edge planting
+clusterTrees(900,520,120,100,24,.7,1.3); // GEO-16 Eastern Coastal Headland
 function orchard(cx,cz,rows,cols,spacing){for(let r=0;r<rows;r++)for(let c=0;c<cols;c++)tree(cx+(c-(cols-1)/2)*spacing,cz+(r-(rows-1)/2)*spacing,0.65+(r+c)%3*.12,(r+c)%4)}
-orchard(460,-370,6,8,19);
+// Orchard placement is tied to GEO-06 Garden Plateau (1440,520 m).
 function gabledBuilding(name,x,z,w,d,h,style=0,rot=0){
  const group=new THREE.Group();group.name=name;const wall=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mats.plaster[style%4]);wall.position.y=h/2;wall.castShadow=true;wall.receiveShadow=true;group.add(wall);
  const roof=new THREE.Mesh(new THREE.ConeGeometry(Math.max(w,d)*.76,Math.max(3,h*.34),4),mats.roof[style%4]);roof.rotation.y=Math.PI/4;roof.position.y=h+Math.max(2,h*.16);roof.scale.z=d/Math.max(w,d);roof.castShadow=true;group.add(roof);
@@ -196,8 +208,8 @@ houseRow(-780,560,7,24,1);houseRow(-500,450,7,24,2);
 for(let i=0;i<8;i++){const x=-650+(i%4)*18,z=-360+Math.floor(i/4)*22;gabledBuilding('Highland edge home',x,z,9,11,7,i%4,.25)}
 // Learner plot pockets: visible open lots with paths and low stone boundary, ready for future upgrades.
 for(const [cx,cz] of [[-810,300],[-500,420],[-350,200]])for(let i=0;i<3;i++){const x=cx+i*23;box('empty learner building plot',x,heightAt(x,cz)+.2,cz,17,.35,21,M(0xb6a47d));for(let k=-1;k<=1;k++)box('plot boundary hedge',x+k*7,heightAt(x,cz)+1,cz+11,1.1,1.6,1,M(0x668052))}
-orchard(460,-370,7,8,19);
-for(let i=0;i<12;i++){const x=560+(i%4)*22,z=-350+Math.floor(i/4)*20;gabledBuilding('greenhouse / nursery',x,z,18,9,5.5,3,0)}
+orchard(440,-480,7,8,19);
+for(let i=0;i<12;i++){const x=520+(i%4)*22,z=-430+Math.floor(i/4)*20;gabledBuilding('greenhouse / nursery',x,z,18,9,5.5,3,0)}
 // Cassidy's temporary stand-in character for the first meeting. Replaceable independently from the world layout.
 // Cassidy is loaded through the replaceable character registry below; her identity and spawn point are not baked into the model.
 const sq=pos('square');cylinder('village fountain',sq.x,heightAt(sq.x,sq.z)+1,sq.z,7,8,2,mats.stone);cylinder('fountain water',sq.x,heightAt(sq.x,sq.z)+2.1,sq.z,5.5,5.5,.25,riverMat);
