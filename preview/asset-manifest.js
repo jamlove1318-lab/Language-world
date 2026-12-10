@@ -15,7 +15,7 @@ export const ASSETS = {
   residentB: { path: "test/assets/characters/resident-male.glb", height: 1.72, role: "resident male base model", tier: "temporary character stand-in" },
   fishingBoat: { path: "test/assets/transport/fishing-boat.glb", length: 8, fit: "horizontal", role: "working fishing craft", tier: "temporary CC0 production candidate" },
   sailboat: { path: "test/assets/transport/sailboat.glb", length: 13, fit: "horizontal", role: "recreational sailing craft", tier: "temporary CC0 production candidate" },
-  cargoShip: { path: "test/assets/transport/cargo-ship.glb", length: 48, fit: "horizontal", role: "large vessel; only in navigable harbour basin", tier: "temporary CC0 production candidate" }
+  cargoShip: { path: "test/assets/transport/cargo-ship.glb", length: 48, fit: "horizontal", role: "large vessel; only in navigable harbour basin", tier: "temporary CC0 production candidate" },
   quaterniusTreeA: { path: "test/assets/quaternius/nature/CommonTree_1.gltf", height: 16, role: "textured stylized broadleaf tree", tier: "CC0 Quaternius Standard" },
   quaterniusTreeB: { path: "test/assets/quaternius/nature/CommonTree_3.gltf", height: 15, role: "textured stylized broadleaf variation", tier: "CC0 Quaternius Standard" },
   quaterniusPine: { path: "test/assets/quaternius/nature/Pine_1.gltf", height: 17, role: "highland conifer", tier: "CC0 Quaternius Standard" },
