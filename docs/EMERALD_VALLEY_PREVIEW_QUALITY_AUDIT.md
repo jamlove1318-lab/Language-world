@@ -45,3 +45,39 @@ Only the selected model files, their referenced base-colour textures and include
 Before claiming the preview matches the blueprint, review a full-village overview and close-up views of the village centre, residential lanes, Brookside, culture quarter, station/harbour, beach and both scenic overlooks. Confirm real spacing and organic village grain, distinctive building families, continuous landscape, clear water geography, all 23 routes, and readable silhouettes at overview/street/close camera distances. Then test on representative Android devices.
 
 The baseline file is retained for comparison. Do not delete or overwrite source specifications to make the preview appear compliant.
+
+
+## Follow-up GitHub asset research — candidates not yet integrated
+
+The first visual pass should not become an excuse to stop searching. The following sources were inspected after the preview correction:
+
+### Mint CC0 3D model catalog
+- Repository: https://github.com/mintdotgg/free-3d-models
+- Current catalog snapshot: 8,529 CC0 GLB models across 38 categories, including 983 buildings/architecture entries.
+- The catalog exposes each model's style, GLB size, triangle count, material/texture count, dimensions, preview image and direct GLB URL.
+- Many original models are AI-generated. This gives broad coverage and useful measurable metadata, but does **not** guarantee coherent topology, architectural consistency, or a shared art direction.
+- Candidate use: individually selected hero props/buildings, coastal details and distinctive landmarks after preview inspection. Do not bulk-import the catalog.
+
+### OmniMod CC0 3D Asset Library
+- Repository: https://github.com/Mcamento8/omnimod-3d-library
+- 5,952 CC0 models sourced from Kenney and KayKit; 1,554 building models and 4,924 textured models according to its engine-measured catalog.
+- Format is OBJ + MTL + PNG, not GLB. The repository provides measured triangles, dimensions, material/texture presence and preview thumbnails.
+- Candidate use: furniture, street props, modular details, service interiors and small environment pieces. Selected assets would need conversion and a fresh Unity/GLTF material/axis check before use.
+
+### Kayquer Low Poly City Kit
+- Repository: https://github.com/kayquer/kit-cidade-lowpoly
+- 129 CC0 GLB models, flat-colour materials and a stated maximum of 1,500 triangles per model.
+- Candidate use: low-end fallback, service props, road/terrain tiles or secondary prototypes.
+- Not selected for hero buildings because the flat-colour low-poly style is below the current premium visual target and its Brazilian vegetation/urban language is not a direct match for the coastal valley.
+
+### Individual CC0 coastal building candidate
+- Blue Seaside Cottage: https://mint.gg/free-3d-models/blue-seaside-cottage
+- 19,428 triangles, about 2.2 MB, one mesh, one material and three embedded textures; its published style is realistic.
+- Candidate only. It is a static exterior with no furnished interior or animation, and the realistic style must be compared against Emerald Valley's stylized visual identity before use.
+
+### Coastal lighthouse candidate
+- Tevy Lighthouse: https://tevy.dev/models/lighthouse
+- CC0, 19,140 triangles, about 2.7 MB, with three published LODs and separate moving parts.
+- Candidate only; this is a useful coastal-landmark benchmark, but it is not part of the currently integrated GitHub asset pipeline.
+
+**Selection rule:** free + CC0 + high triangle count is not enough. Every chosen asset must be visually inspected, measured against its intended place envelope, checked for interior/collision suitability, and tested for Android memory/draw-call cost. No candidate above has been added to the current preview except the two Quaternius packs documented earlier.
