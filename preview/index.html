@@ -22,10 +22,11 @@
 .primary{background:var(--gold);color:#26382f;border:0;border-radius:22px;padding:12px 18px;font-weight:800}
 #toast{position:fixed;top:68px;left:50%;transform:translateX(-50%);padding:8px 13px;background:#102e29e8;color:white;border-radius:20px;font-size:12px;display:none;z-index:12}
 @media(max-width:520px){#topActions button{padding:8px 10px;font-size:11px}#hint{max-width:120px;bottom:128px}#panel{top:auto;bottom:12px;right:10px;width:min(300px,calc(100vw - 20px));max-height:42vh}#placeList{grid-template-columns:1fr 1fr}}
+@media(orientation:portrait){#rotateNotice{display:flex;position:fixed;inset:0;z-index:60;background:#172b2b;color:#fff4dc;align-items:center;justify-content:center;text-align:center;padding:32px;font:600 20px/1.5 system-ui}#rotateNotice:after{content:'  ↻';font-size:28px}}
 </style>
 </head>
 <body>
-<div id="loading">SHAPING THE VALLEY…</div><canvas id="view"></canvas>
+<div id="loading">SHAPING THE VALLEY…</div><div id="rotateNotice">Turn your device sideways to explore Emerald Valley in landscape.</div><canvas id="view"></canvas>
 <div id="hud"><div id="title">EMERALD VALLEY</div><div id="area">A living coastal village · free exploration</div></div>
 <div id="topActions"><button id="mapBtn">World map</button><button id="moodBtn">Day / night</button><button id="helpBtn">How to explore</button></div>
 <div id="controls"><button class="up" data-key="w">▲</button><button class="left" data-key="a">◀</button><button class="down" data-key="s">▼</button><button class="right" data-key="d">▶</button></div>
@@ -33,7 +34,7 @@
 <div id="prompt"></div><div id="toast"></div>
 <div id="panel"><button class="close" id="closePanel">×</button><h2 id="panelTitle"></h2><p id="panelText"></p><button class="primary" id="panelAction">Explore inside</button></div>
 <div id="mapPanel"><button class="close" id="closeMap">×</button><h2>Explore Emerald Valley</h2><p>Choose a discovered landmark to travel there. The map is a navigation aid, not a separate level.</p><div id="placeList"></div></div>
-<div id="intro"><div id="introCard"><div id="eyebrow">YOUR FIRST DAY IN THE VALLEY</div><h1 id="introTitle">A place to return to.</h1><p id="introText">Beyond the high green ridge, a village follows the river down to a sheltered coast. Take your time. The lanes, homes, gardens and shoreline are yours to discover.</p><div id="languageRow"><span>Language of Emerald Valley</span><strong>Français</strong></div><button class="primary" id="begin">Meet Cassidy</button></div></div>
+<div id="intro"><div id="introCard"><div id="eyebrow">YOUR FIRST DAY IN THE VALLEY</div><h1 id="introTitle">A place to return to.</h1><p id="introText">Before meeting Cassidy, choose the language you would like to use in Emerald Valley. Your learning language will be chosen later, together with Cassidy.</p><div id="languageRow"><label for="homeLanguage">Your preferred language in Emerald Valley</label><select id="homeLanguage"><option value="">Choose your language</option><option value="en">English</option><option value="hi">Hindi</option><option value="gu">Gujarati</option><option value="bn">Bengali</option><option value="mr">Marathi</option><option value="ta">Tamil</option><option value="te">Telugu</option><option value="fr">French</option><option value="es">Spanish</option><option value="de">German</option><option value="it">Italian</option><option value="pt">Portuguese</option><option value="ja">Japanese</option><option value="ar">Arabic</option><option value="zh">Chinese</option><option value="other">Another language</option></select></div><button class="primary" id="begin">Meet Cassidy</button></div></div>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
 <script type="module">
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
@@ -42,6 +43,7 @@ import {ASSET_BASE,ASSETS} from './asset-manifest.js';
 import {PLACE_ANCHORS} from './test/data/place-anchors.js';
 import {LANDSCAPE_ANCHORS} from './test/data/landscape-anchors.js';
 import {CHARACTER_SPAWNS} from './test/data/character-spawn-slots.js';
+import {ROUTE_NETWORK,ROUTE_ATLAS_SCALE_METRES} from './test/data/route-network.js';
 const canvas=document.querySelector('#view'),scene=new THREE.Scene();scene.background=new THREE.Color(0xb8d2d0);scene.fog=new THREE.Fog(0xb8d2d0,520,1900);
 const camera=new THREE.PerspectiveCamera(68,innerWidth/innerHeight,.1,2600);
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.08;
@@ -171,24 +173,14 @@ for(let i=0;i<3;i++){const x=[-365,0,365][i],z=-900,h=[278,340,305][i];const roc
 // Rocky shoulders and a stepped waterfall at the upper watershed.
 for(let i=0;i<18;i++){const x=-250+(i%6)*26,z=-625+Math.floor(i/6)*25;const r=sphere('watershed boulder',x,heightAt(x,z)+2,z,5+(i%3)*2,mats.rock);r.scale.set(1,.55,1.3)}
 for(let i=0;i<3;i++){box('waterfall stone lip',-178,heightAt(-178,-640)+5-i*2,-640+i*8,18,2,5,mats.rock)}
-// roads and lanes follow the actual metric anchors rather than random circular scatter
+// Render the complete canonical 23-route network from the authored atlas.
 const roadMat=new THREE.MeshStandardMaterial({color:0xb7a985,roughness:1});
-ribbon('RTE-01 Village to Brookside',[[-60,0],[-180,-20],[-320,-60],[-430,-160]],5,roadMat,1.1);
-ribbon('RTE-02 Brookside to upper watershed',[[-430,-160],[-400,-300],[-300,-500],[-180,-660]],2.5,mats.path,1.1);
-ribbon('RTE-03 Village to Highland Edge',[[0,0],[-160,-80],[-260,-250],[-330,-430]],4,roadMat,1.1);
-ribbon('RTE-04 Highland upland trail',[[-330,-430],[-390,-570],[-270,-730],[0,-890]],2,mats.path,1.2);
-ribbon('RTE-05 Village to Garden Lanes',[[0,0],[160,-30],[330,-100],[440,-270]],4,roadMat,1.1);
-ribbon('RTE-07 Village to Culture Quarter',[[0,0],[180,20],[350,0],[430,-140]],5,roadMat,1.1);
-ribbon('RTE-08 Village to West Homes',[[0,0],[-180,130],[-430,160],[-620,300]],4,roadMat,1.1);
-ribbon('RTE-09 Village to Riverwalk',[[0,0],[100,130],[260,250],[280,300]],4,roadMat,1.1);
-ribbon('RTE-10 Riverwalk to Estuary',[[280,300],[250,420],[50,530],[-140,580]],3.5,mats.path,1.1);
-ribbon('RTE-11 Village to Station',[[0,0],[40,180],[20,360],[-20,490],[ -20,570]],5,roadMat,1.1);
-ribbon('RTE-12 Station to Harbour',[[-20,570],[-120,630],[-230,650],[-330,730]],4.5,roadMat,1.1);
-ribbon('RTE-14 Interchange to Beach',[[180,510],[330,600],[500,650],[540,690]],3.2,mats.path,1.1);
-ribbon('RTE-15 Beach shoreline',[[540,690],[650,800],[840,800]],3,mats.path,1.1);
-ribbon('RTE-17 Quay coastal public link',[[-230,650],[0,700],[260,740],[500,760]],3.5,mats.path,1.1);
-ribbon('RTE-21 Highland overlook trail',[[-300,-430],[-150,-610],[0,-790]],1.8,mats.path,1.2);
-ribbon('RTE-22 Ocean Crown trail',[[800,470],[850,550],[820,650]],1.8,mats.path,1.2);
+const trailMat=new THREE.MeshStandardMaterial({color:0xc5b38e,roughness:1});
+const trailRoutes=new Set(['RTE-02','RTE-04','RTE-06','RTE-15','RTE-16','RTE-21','RTE-22']);
+for(const route of ROUTE_NETWORK){
+ const points=route.waypointsAtlas.map(([east,south])=>[east*ROUTE_ATLAS_SCALE_METRES-1000,south*ROUTE_ATLAS_SCALE_METRES-1000]);
+ ribbon(route.id+' · '+route.name,points,route.widthM,trailRoutes.has(route.id)?trailMat:roadMat,1.05);
+}
 const treePlacements=[];
 function tree(x,z,s=1,kind=0){treePlacements.push([x,z,s,kind])}
 function clusterTrees(cx,cz,rx,rz,count,smin=1,smax=1.5){for(let i=0;i<count;i++){const a=i*2.399,rad=Math.sqrt((i+.5)/count);const x=cx+Math.cos(a)*rx*rad,z=cz+Math.sin(a)*rz*rad;if(Math.abs(x)<45&&Math.abs(z)<45)continue;if(Math.abs(x-g05.x)<56&&Math.abs(z-g05.z)<44)continue;tree(x,z,smin+(i%7)/6*(smax-smin),i%4)}}
@@ -212,16 +204,20 @@ clusterTrees(g15.x,g15.z,280,130,16,.5,.9); // GEO-15 bay dune-edge planting
 clusterTrees(g16.x,g16.z,120,100,24,.7,1.3); // GEO-16 Eastern Coastal Headland
 function orchard(cx,cz,rows,cols,spacing){for(let r=0;r<rows;r++)for(let c=0;c<cols;c++)tree(cx+(c-(cols-1)/2)*spacing,cz+(r-(rows-1)/2)*spacing,0.65+(r+c)%3*.12,(r+c)%4)}
 // Orchard placement is tied to GEO-06 Garden Plateau (1440,520 m).
-function gabledBuilding(name,x,z,w,d,h,style=0,rot=0){
+const buildingRecords=[],worldColliders=[];
+function gabledBuilding(name,x,z,w,d,h,style=0,rot=0,detailTier='background'){
  const group=new THREE.Group();group.name=name;const wall=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mats.plaster[style%4]);wall.position.y=h/2;wall.castShadow=true;wall.receiveShadow=true;group.add(wall);
  const roof=new THREE.Mesh(new THREE.ConeGeometry(Math.max(w,d)*.76,Math.max(3,h*.34),4),mats.roof[style%4]);roof.rotation.y=Math.PI/4;roof.position.y=h+Math.max(2,h*.16);roof.scale.z=d/Math.max(w,d);roof.castShadow=true;group.add(roof);
  const door=new THREE.Mesh(new THREE.BoxGeometry(Math.min(2.1,w*.12),Math.min(4.2,h*.62),.35),mats.wood);door.position.set(0,Math.min(2.1,h*.28),d/2+.18);group.add(door);
  for(const side of [-1,1]){const win=new THREE.Mesh(new THREE.BoxGeometry(Math.min(3,w*.18),Math.min(2.8,h*.24),.3),mats.glass);win.position.set(side*w*.28,h*.58,d/2+.2);group.add(win)}
  const base=new THREE.Mesh(new THREE.BoxGeometry(w+1,.7,d+1),mats.rock);base.position.y=.35;group.add(base);
- group.position.set(x,heightAt(x,z),z);group.rotation.y=rot;group.traverse(o=>{if(o.isMesh)o.receiveShadow=true});add(group);return group;
+ group.position.set(x,heightAt(x,z),z);group.rotation.y=rot;group.traverse(o=>{if(o.isMesh)o.receiveShadow=true});
+ worldColliders.push({x,z,halfW:w/2+1.1,halfD:d/2+1.1});
+ buildingRecords.push({group,name,x,z,w,d,h,style,rot,detailTier});
+ add(group);return group;
 }
 function houseRow(cx,cz,count,spacing,style=0){for(let i=0;i<count;i++){const side=i%2?1:-1,along=Math.floor(i/2);const x=cx+along*spacing*.8,z=cz+side*spacing*.55;gabledBuilding('Home — residential lane',x,z,9+(i%3)*1.5,8+(i%2)*1.5,6.5+(i%3)*.6,(style+i)%4,side*.1)}}
-function landmark(key,name,description,w,d,h,style=0,rot=0){const p=pos(key),obj=gabledBuilding(name,p.x,p.z,w,d,h,style,rot);obj.userData={kind:'place',key,name,description};const marker=sphere('interaction marker',p.x,heightAt(p.x,p.z)+h+7,p.z,1.6,M(0xe6c77f));marker.userData={kind:'place',key,name,description};return obj}
+function landmark(key,name,description,w,d,h,style=0,rot=0){const p=pos(key),obj=gabledBuilding(name,p.x,p.z,w,d,h,style,rot,'landmark');obj.userData={kind:'place',key,name,description,width:w,depth:d,height:h};const marker=sphere('interaction marker',p.x,heightAt(p.x,p.z)+h+7,p.z,1.6,M(0xe6c77f));marker.userData={kind:'place',key,name,description};return obj}
 function addLabel(text,x,z){const c=document.createElement('canvas');c.width=512;c.height=96;const ctx=c.getContext('2d');ctx.fillStyle='#18352ddd';ctx.beginPath();ctx.roundRect(8,8,496,80,22);ctx.fill();ctx.fillStyle='#fff5dc';ctx.font='bold 34px system-ui';ctx.textAlign='center';ctx.fillText(text,256,61);const tex=new THREE.CanvasTexture(c),sprite=new THREE.Sprite(new THREE.SpriteMaterial({map:tex,transparent:true,depthTest:false}));sprite.position.set(x,heightAt(x,z)+18,z);sprite.scale.set(48,9,1);add(sprite)}
 const places=[
  ['cafe','The Corner Café','Warm drinks, familiar faces and everyday conversations. The terrace opens onto the old village lanes.',18,14,8.5,0],
@@ -247,7 +243,7 @@ siteMarker('square','Village Green / Community Square','The village’s meeting 
 siteMarker('bridge','Brookside Bridge','A stone-and-timber crossing over the freshwater stream, with a small landing and waterside path.');
 siteMarker('cassidy','Cassidy’s Home','Cassidy’s private home sits quietly among the western gardens. It is invitation-only.');
 // Cassidy's authored home and private garden: correct 19 × 15 m footprint, not a generic scatter house.
-{const p=pos('cassidy');gabledBuilding('Cassidy private home',p.x,p.z,19,15,9,2,-.18);for(let i=0;i<9;i++){const x=p.x-30+i*7;tree(x,p.z+28,.55+(i%3)*.12,i%4)}box('Cassidy garden wall',p.x,p.y??heightAt(p.x,p.z)+.8,p.z+34,62,1.6,1.2,mats.stone);}
+{const p=pos('cassidy');gabledBuilding('Cassidy private home',p.x,p.z,19,15,9,2,-.18,'landmark');for(let i=0;i<9;i++){const x=p.x-30+i*7;tree(x,p.z+28,.55+(i%3)*.12,i%4)}box('Cassidy garden wall',p.x,p.y??heightAt(p.x,p.z)+.8,p.z+34,62,1.6,1.2,mats.stone);}
 siteMarker('orchard','Community Orchard','Seasonal fruit trees, meadow paths and a small harvest shed.');
 siteMarker('sanctuary','Garden Sanctuary','A quiet garden with winding paths, a pergola and a water basin.');
 siteMarker('beach','Main Public Beach','A broad sheltered beach with dunes, accessible arrival and gentle shallows.');
@@ -281,16 +277,57 @@ for(let i=0;i<24;i++){const x=510+i*12,z=740+(i%4)*18;tree(x,z,.55+(i%3)*.1,i%4)
 for(const [key,label] of [['square','OLD VILLAGE'],['bridge','BROOKSIDE'],['orchard','GARDEN & ORCHARD LANES'],['station','STATION QUARTER'],['quay','HARBOUR'],['beach','SHELTERED BAY'],['highridge','NORTHERN HIGHLANDS']]){const p=pos(key);addLabel(label,p.x,p.z)}
 // Temporary CC0 model layer, placed only in authored habitat/site zones. All files can be swapped in asset-manifest.js.
 const loader=new GLTFLoader();
-function loadModel(key,placeFn){const cfg=ASSETS[key];if(!cfg)return;loader.load(ASSET_BASE+cfg.path,gltf=>{const model=gltf.scene;model.updateMatrixWorld(true);const bounds=new THREE.Box3().setFromObject(model),size=bounds.getSize(new THREE.Vector3()),center=bounds.getCenter(new THREE.Vector3());let scale;if(cfg.fit==='horizontal'){scale=cfg.length/Math.max(size.x,size.z,.001)}else scale=cfg.height/Math.max(size.y,.001);model.scale.setScalar(scale);model.position.set(-center.x*scale,-bounds.min.y*scale,-center.z*scale);model.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});const slotRoot=new THREE.Group();slotRoot.name='asset-slot:'+key;slotRoot.add(model);placeFn(slotRoot)},undefined,e=>console.warn('Temporary asset fallback used:',key,e))}
+function loadModel(key,placeFn,fallbackKey=null){const cfg=ASSETS[key];if(!cfg)return;loader.load(ASSET_BASE+cfg.path,gltf=>{const model=gltf.scene;model.updateMatrixWorld(true);const bounds=new THREE.Box3().setFromObject(model),size=bounds.getSize(new THREE.Vector3()),center=bounds.getCenter(new THREE.Vector3());let scale;if(cfg.fit==='horizontal'){scale=cfg.length/Math.max(size.x,size.z,.001)}else scale=cfg.height/Math.max(size.y,.001);model.scale.setScalar(scale);model.position.set(-center.x*scale,-bounds.min.y*scale,-center.z*scale);model.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});const slotRoot=new THREE.Group();slotRoot.name='asset-slot:'+key;slotRoot.add(model);placeFn(slotRoot)},undefined,e=>{console.warn('Asset load failed:',key,e);if(fallbackKey)loadModel(fallbackKey,placeFn)})}
+
+function loadSceneTemplate(key){return new Promise((resolve,reject)=>{const cfg=ASSETS[key];if(!cfg)return reject(new Error('Missing asset config: '+key));loader.load(ASSET_BASE+cfg.path,gltf=>resolve(gltf.scene),undefined,reject)})}
+async function upgradeLandmarkArchitecture(){
+ try{
+  const [wall,windowWall,doorWall,roof]=await Promise.all([loadSceneTemplate('architectureWall'),loadSceneTemplate('architectureWindow'),loadSceneTemplate('architectureDoor'),loadSceneTemplate('architectureRoof')]);
+  const kit={wall,window:windowWall,door:doorWall,roof};
+  for(const record of buildingRecords.filter(r=>r.detailTier==='landmark')){
+   const width=Math.max(4,Math.ceil(record.w/2)*2),depth=Math.max(4,Math.ceil(record.d/2)*2);
+   const nx=Math.max(2,Math.round(width/2)),nz=Math.max(2,Math.round(depth/2)),floors=Math.max(1,Math.ceil(record.h/3));
+   const segW=width/nx,segD=depth/nz,g=new THREE.Group();
+   const addWall=(template,x,y,z,rotation,segmentLength)=>{
+    const m=template.clone(true);m.position.set(x,y,z);m.rotation.y=rotation;m.scale.set(segmentLength/2,1,1);
+    m.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});g.add(m);
+   };
+   for(let floor=0;floor<floors;floor++){
+    for(let i=0;i<nx;i++){
+     const frontTemplate=floor===0&&i===Math.floor(nx/2)?kit.door:((i+floor)%3===1?kit.window:kit.wall);
+     const backTemplate=(i+floor)%3===1?kit.window:kit.wall;
+     const x=-width/2+segW*(i+.5),y=floor*3;
+     addWall(frontTemplate,x,y,depth/2,0,segW);
+     addWall(backTemplate,x,y,-depth/2,Math.PI,segW);
+    }
+    for(let i=0;i<nz;i++){
+     const template=(i+floor)%3===1?kit.window:kit.wall,z=-depth/2+segD*(i+.5),y=floor*3;
+     addWall(template,width/2,y,z,-Math.PI/2,segD);
+     addWall(template,-width/2,y,z,Math.PI/2,segD);
+    }
+   }
+   const roofModel=kit.roof.clone(true);roofModel.scale.set(width/5.1,1,depth/7.5);roofModel.position.y=floors*3+.45;
+   roofModel.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});g.add(roofModel);
+   const foundation=new THREE.Mesh(new THREE.BoxGeometry(width+.5,.55,depth+.5),mats.rock);foundation.position.y=.275;foundation.receiveShadow=true;g.add(foundation);
+   g.position.set(record.x,heightAt(record.x,record.z),record.z);g.rotation.y=record.rot;g.name=record.name+' · modular CC0 building';
+   g.userData={...record.group.userData};add(g);record.group.visible=false;
+  }
+  console.info('Upgraded landmark architecture:',buildingRecords.filter(r=>r.detailTier==='landmark').length);
+ }catch(error){console.warn('Modular architecture kit unavailable; keeping visible fallback buildings.',error)}
+}
+upgradeLandmarkArchitecture();
+
 function placeCopies(src,points){for(const [x,z,s=1,r=0] of points){const o=src.clone(true);o.position.set(x,heightAt(x,z),z);o.scale.multiplyScalar(s);o.rotation.y=r;add(o)}}
 // Local, replaceable CC0 assets. The authored world placement remains independent of each model file.
-const treeSet=(kind)=>treePlacements.filter((p,i)=>p[3]%3===kind && i%2===0).map(([x,z,scale])=>[x,z,scale,0]);
-loadModel('treeCommon',src=>placeCopies(src,treeSet(0)));
-loadModel('treeBirch',src=>placeCopies(src,treeSet(1)));
-loadModel('treePine',src=>placeCopies(src,treeSet(2)));
-loadModel('rocks',src=>placeCopies(src,[[-250,-680,1],[-120,-700,.8],[-210,-620,1.2],[-580,-560,1],[-500,-470,.9],[550,-500,1.1],[-180,-640,.9]]));
-loadModel('berryBush',src=>placeCopies(src,[[-760,300,.9],[-735,325,.8],[-690,350,1],[430,-350,.9],[460,-330,.8],[500,-370,1],[540,-340,.9],[-120,570,.8]]));
-loadModel('wildflowers',src=>placeCopies(src,[[400,-350,1],[440,-390,.8],[500,-330,1.1],[540,-370,.9],[450,-420,.8],[360,80,.9],[390,100,.8],[650,760,1]]));
+const treeSet=(kind,slot=0,slots=1)=>treePlacements.filter((p,i)=>p[3]%3===kind && i%slots===slot).map(([x,z,scale])=>[x,z,scale,0]);
+loadModel('quaterniusTreeA',src=>placeCopies(src,treeSet(0,0,2)),'treeCommon');
+loadModel('quaterniusTreeB',src=>placeCopies(src,treeSet(0,1,2)),'treeCommon');
+loadModel('quaterniusPine',src=>placeCopies(src,treeSet(2)),'treePine');
+loadModel('quaterniusTwistedTree',src=>placeCopies(src,treeSet(1)),'treeBirch');
+loadModel('quaterniusRock',src=>placeCopies(src,[[-250,-680,1],[-120,-700,.8],[-210,-620,1.2],[-580,-560,1],[-500,-470,.9],[550,-500,1.1],[-180,-640,.9]]),'rocks');
+loadModel('quaterniusBush',src=>placeCopies(src,[[-760,300,.9],[-735,325,.8],[-690,350,1],[430,-350,.9],[460,-330,.8],[500,-370,1],[540,-340,.9],[-120,570,.8]]),'berryBush');
+loadModel('quaterniusFlowers',src=>placeCopies(src,[[400,-350,1],[440,-390,.8],[500,-330,1.1],[540,-370,.9],[450,-420,.8],[360,80,.9],[390,100,.8],[650,760,1]]),'wildflowers');
+loadModel('quaterniusGrass',src=>placeCopies(src,[[420,760,1],[470,780,.8],[520,800,1],[600,820,.9],[660,790,1],[720,830,.8]]));
 loadModel('bench',src=>placeCopies(src,[[-450,-130,1,0],[-180,590,1,Math.PI/2],[0,0,1,0],[640,790,1,0],[200,-280,1,.3]]));
 loadModel('residentA',src=>placeCopies(src,CHARACTER_SPAWNS.femaleResidents.map(spawnWorld)));
 loadModel('residentB',src=>placeCopies(src,CHARACTER_SPAWNS.maleResidents.map(spawnWorld)));
@@ -315,6 +352,7 @@ addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=true;if(e.key.toLowerCa
 for(const b of document.querySelectorAll('#controls button')){const k=b.dataset.key;b.addEventListener('pointerdown',e=>{e.preventDefault();keys[k]=true});for(const ev of ['pointerup','pointerleave','pointercancel'])b.addEventListener(ev,()=>keys[k]=false)}
 canvas.addEventListener('pointerdown',e=>{drag=true;last={x:e.clientX,y:e.clientY};canvas.setPointerCapture(e.pointerId)});canvas.addEventListener('pointerup',e=>{drag=false});canvas.addEventListener('pointermove',e=>{if(!drag)return;player.yaw-=(e.clientX-last.x)*.004;player.pitch=Math.max(-.75,Math.min(.25,player.pitch-(e.clientY-last.y)*.0025));last={x:e.clientX,y:e.clientY}});
 canvas.addEventListener('click',e=>{if(drag)return;const r=canvas.getBoundingClientRect(),mouse=new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),ray=new THREE.Raycaster();ray.setFromCamera(mouse,camera);const hits=ray.intersectObjects(world.children,true);for(const hit of hits){let o=hit.object;while(o&& !o.userData?.kind)o=o.parent;if(o?.userData?.kind==='place'){showPlace(o.userData);return}}});
+function blocked(x,z){return worldColliders.some(c=>Math.abs(x-c.x)<c.halfW+.45&&Math.abs(z-c.z)<c.halfD+.45)}
 function toggleMap(){const el=document.querySelector('#mapPanel');el.style.display=el.style.display==='block'?'none':'block'}
 document.querySelector('#mapBtn').onclick=toggleMap;document.querySelector('#closeMap').onclick=toggleMap;
 const mapPlaces=[['Village Green','square'],['Corner Café','cafe'],['Market Court','market'],['Brookside Bridge','bridge'],['Cassidy’s Home','cassidy'],['Community Orchard','orchard'],['Garden Sanctuary','sanctuary'],['Village Library','library'],['Community School','school'],['Railway Station','station'],['Public Harbour Quay','quay'],['Passenger Terminal','terminal'],['Estuary Viewpoint','estuary'],['Main Public Beach','beach'],['Quiet Shoreline','quietShore'],['Highridge Overlook','highridge'],['Ocean Crown Overlook','oceanOverlook'],['Village Cinema','cinema']];
@@ -328,8 +366,8 @@ const moods=[
 ];let moodIndex=0;const rainGeo=new THREE.BufferGeometry(),rainPositions=new Float32Array(900*3);for(let i=0;i<900;i++){rainPositions[i*3]=(Math.random()-.5)*1100;rainPositions[i*3+1]=Math.random()*260;rainPositions[i*3+2]=(Math.random()-.5)*1100}rainGeo.setAttribute('position',new THREE.BufferAttribute(rainPositions,3));const rain=new THREE.Points(rainGeo,new THREE.PointsMaterial({color:0xd8e5e8,size:1.15,transparent:true,opacity:.5}));rain.visible=false;scene.add(rain);
 document.querySelector('#moodBtn').onclick=()=>{moodIndex=(moodIndex+1)%moods.length;const m=moods[moodIndex];scene.background.setHex(m.bg);scene.fog.color.setHex(m.fog);sun.intensity=m.sun;scene.children.find(o=>o.isHemisphereLight).intensity=m.hemi;rain.visible=moodIndex===3;document.querySelector('#moodBtn').textContent=m.name;showToast('World atmosphere: '+m.name)};
 document.querySelector('#helpBtn').onclick=()=>{document.querySelector('#panelTitle').textContent='How to explore';document.querySelector('#panelText').textContent='Move with WASD or the direction pad. Drag the world to look around. Walk close to a landmark and press E, or tap it. Use World map to jump to major places. In an interior, press E to step back outside.';document.querySelector('#panelAction').style.display='none';document.querySelector('#panel').style.display='block'};
-const intro=document.querySelector('#intro');document.querySelector('#begin').onclick=()=>{document.querySelector('#introTitle').textContent='Bonjour! I’m Cassidy.';document.querySelector('#introText').textContent='Welcome to my home valley. We speak French here. Before we set off, what language would you like to learn together?';document.querySelector('#languageRow').innerHTML='<label for="learnLanguage">Which language would you like to learn?</label><select id="learnLanguage"><option value="en" selected>English</option><option value="es">Spanish</option><option value="de">German</option><option value="it">Italian</option><option value="ja">Japanese</option></select>';document.querySelector('#begin').textContent='Enter the valley';document.querySelector('#begin').onclick=()=>{const chosen=document.querySelector('#learnLanguage')?.value||'en';intro.style.display='none';player.x=-12;player.z=25;player.yaw=0;camera.position.set(player.x,heightAt(player.x,player.z)+1.7,player.z);document.querySelector('#area').textContent='Village Green · first visit';showToast('Cassidy: Great! We’ll learn '+({en:'English',es:'Spanish',de:'German',it:'Italian',ja:'Japanese'}[chosen]||'English')+' as we explore. Take your time.')};};
-function animate(){requestAnimationFrame(animate);const dt=Math.min(clock.getDelta(),.05);if(rain.visible){const a=rain.geometry.attributes.position;for(let i=0;i<a.count;i++){let y=a.getY(i)-42*dt;if(y<0)y=220;a.setY(i,y)}a.needsUpdate=true;}if(!player.inside){const f=new THREE.Vector3(-Math.sin(player.yaw),0,-Math.cos(player.yaw)),r=new THREE.Vector3(Math.cos(player.yaw),0,-Math.sin(player.yaw)),v=new THREE.Vector3();if(keys.w||keys.arrowup)v.add(f);if(keys.s||keys.arrowdown)v.sub(f);if(keys.d||keys.arrowright)v.add(r);if(keys.a||keys.arrowleft)v.sub(r);if(v.lengthSq()){v.normalize().multiplyScalar(player.speed*dt);player.x=Math.max(-985,Math.min(985,player.x+v.x));player.z=Math.max(-985,Math.min(985,player.z+v.z))}camera.position.set(player.x,heightAt(player.x,player.z)+1.7,player.z);camera.rotation.order='YXZ';camera.rotation.set(player.pitch,player.yaw,0);const near=nearestPlace();ui.prompt.style.display=near?'block':'none';if(near)ui.prompt.textContent='E / tap · '+near.name}else{if(keys.w||keys.arrowup)player.z-=player.speed*dt;if(keys.s||keys.arrowdown)player.z+=player.speed*dt;if(keys.a||keys.arrowleft)player.x-=player.speed*dt;if(keys.d||keys.arrowright)player.x+=player.speed*dt;camera.position.set(player.x,1.7,player.z);camera.rotation.order='YXZ';camera.rotation.set(player.pitch,player.yaw,0);ui.prompt.style.display='block';ui.prompt.textContent='E · Leave interior'}renderer.render(scene,camera)}
+const intro=document.querySelector('#intro');let homeLanguageCode=null;document.querySelector('#begin').onclick=()=>{const homeSelect=document.querySelector('#homeLanguage'),home=homeSelect?.value;if(!home){showToast('Choose the language you would like to use in Emerald Valley first.');return}homeLanguageCode=home;const homeNames={en:'English',hi:'Hindi',gu:'Gujarati',bn:'Bengali',mr:'Marathi',ta:'Tamil',te:'Telugu',fr:'French',es:'Spanish',de:'German',it:'Italian',pt:'Portuguese',ja:'Japanese',ar:'Arabic',zh:'Chinese',other:'your chosen language'};document.querySelector('#introTitle').textContent='Bonjour! I’m Cassidy.';document.querySelector('#introText').textContent='Welcome to my home valley. We’ll use '+(homeNames[home]||'your chosen language')+' here. Now, what language would you like to learn together?';document.querySelector('#languageRow').innerHTML='<label for="learnLanguage">Which language would you like to learn?</label><select id="learnLanguage"><option value="fr" selected>French</option><option value="en">English</option><option value="es">Spanish</option><option value="de">German</option><option value="it">Italian</option><option value="pt">Portuguese</option><option value="ja">Japanese</option><option value="ar">Arabic</option><option value="zh">Chinese</option></select>';document.querySelector('#begin').textContent='Enter the valley';document.querySelector('#begin').onclick=()=>{const chosen=document.querySelector('#learnLanguage')?.value||'fr',learnNames={fr:'French',en:'English',es:'Spanish',de:'German',it:'Italian',pt:'Portuguese',ja:'Japanese',ar:'Arabic',zh:'Chinese'};intro.style.display='none';player.x=-12;player.z=25;player.yaw=0;camera.position.set(player.x,heightAt(player.x,player.z)+1.7,player.z);document.querySelector('#area').textContent='Village Green · first visit';showToast('Cassidy: Great! We’ll learn '+(learnNames[chosen]||'French')+' together. I’ll use '+(homeNames[homeLanguageCode]||'your chosen language')+' in the valley. Take your time.')};};
+function animate(){requestAnimationFrame(animate);const dt=Math.min(clock.getDelta(),.05);if(rain.visible){const a=rain.geometry.attributes.position;for(let i=0;i<a.count;i++){let y=a.getY(i)-42*dt;if(y<0)y=220;a.setY(i,y)}a.needsUpdate=true;}if(!player.inside){const f=new THREE.Vector3(-Math.sin(player.yaw),0,-Math.cos(player.yaw)),r=new THREE.Vector3(Math.cos(player.yaw),0,-Math.sin(player.yaw)),v=new THREE.Vector3();if(keys.w||keys.arrowup)v.add(f);if(keys.s||keys.arrowdown)v.sub(f);if(keys.d||keys.arrowright)v.add(r);if(keys.a||keys.arrowleft)v.sub(r);if(v.lengthSq()){v.normalize().multiplyScalar(player.speed*dt);const nx=Math.max(-985,Math.min(985,player.x+v.x)),nz=Math.max(-985,Math.min(985,player.z+v.z));if(!blocked(nx,player.z))player.x=nx;if(!blocked(player.x,nz))player.z=nz}camera.position.set(player.x,heightAt(player.x,player.z)+1.7,player.z);camera.rotation.order='YXZ';camera.rotation.set(player.pitch,player.yaw,0);const near=nearestPlace();ui.prompt.style.display=near?'block':'none';if(near)ui.prompt.textContent='E / tap · '+near.name}else{if(keys.w||keys.arrowup)player.z-=player.speed*dt;if(keys.s||keys.arrowdown)player.z+=player.speed*dt;if(keys.a||keys.arrowleft)player.x-=player.speed*dt;if(keys.d||keys.arrowright)player.x+=player.speed*dt;camera.position.set(player.x,1.7,player.z);camera.rotation.order='YXZ';camera.rotation.set(player.pitch,player.yaw,0);ui.prompt.style.display='block';ui.prompt.textContent='E · Leave interior'}renderer.render(scene,camera)}
 const clock=new THREE.Clock();animate();document.querySelector('#loading').style.display='none';
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
 </script>
