@@ -36,9 +36,27 @@ jobs:
           cp -R preview/. _site/
           mkdir -p _site/test
           cp -R test/. _site/test/
+      - name: Validate preview JavaScript syntax
+        run: |
+          python3 - <<'PY'
+          import pathlib, re
+          html = pathlib.Path("preview/index.html").read_text(encoding="utf-8")
+          match = re.search(r'<script type="module">(.*?)</script>', html, re.S)
+          if not match:
+              raise SystemExit("Preview module script not found")
+          pathlib.Path("/tmp/emerald-preview.mjs").write_text(match.group(1), encoding="utf-8")
+          for source, target in [
+              ("preview/asset-manifest.js", "/tmp/asset-manifest.mjs"),
+              ("test/data/route-network.js", "/tmp/route-network.mjs"),
+          ]:
+              pathlib.Path(target).write_text(pathlib.Path(source).read_text(encoding="utf-8"), encoding="utf-8")
+          PY
+          node --check /tmp/emerald-preview.mjs
+          node --check /tmp/asset-manifest.mjs
+          node --check /tmp/route-network.mjs
       - name: Prepare pinned CC0 Quaternius assets
         run: |
-          python3 -m pip install --quiet Pillow
+          python3 -m pip install --user --quiet Pillow
           bash tools/fetch-preview-assets.sh _site/test/assets/quaternius
       - name: Upload browser preview
         uses: actions/upload-pages-artifact@v3
