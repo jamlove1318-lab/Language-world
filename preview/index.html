@@ -39,6 +39,8 @@
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 import {GLTFLoader} from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/loaders/GLTFLoader.js';
 import {ASSET_BASE,ASSETS} from './asset-manifest.js';
+import {PLACE_ANCHORS} from './test/data/place-anchors.js';
+import {CHARACTER_SPAWNS} from './test/data/character-spawn-slots.js';
 const canvas=document.querySelector('#view'),scene=new THREE.Scene();scene.background=new THREE.Color(0xb8d2d0);scene.fog=new THREE.Fog(0xb8d2d0,520,1900);
 const camera=new THREE.PerspectiveCamera(68,innerWidth/innerHeight,.1,2600);
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.08;
@@ -59,6 +61,7 @@ const P={
  riverLanding:[1280,1250],riverBridge:[1130,1360],activity:[1420,1380],stationForecourt:[980,1490],station:[980,1570],interchange:[1180,1510],service:[1110,1640],quay:[770,1650],terminal:[670,1730],docks:[470,1750],harbourShop:[560,1850],estuary:[930,1570],coastTrail:[1380,1570],beachArrival:[1540,1690],beach:[1650,1800],quietShore:[1840,1800],nature:[1800,1670],headland:[1900,1510],shelter:[1470,1750],school:[1220,710],hospital:[780,1110],mall:[1220,1070],highridge:[1000,210],oceanOverlook:[1800,1470],cinema:[1510,960]
 };
 function pos(key){return toWorld(...P[key])}
+function spawnWorld(slot){const anchor=PLACE_ANCHORS[slot.anchor];if(!anchor)throw new Error('Unknown canonical spawn anchor: '+slot.anchor);const o=slot.offsetEastSouth||[0,0];return [anchor.metric.east+o[0]-1000,anchor.metric.south+o[1]-1000,slot.scale??1,slot.rotation??0]}
 function heightAt(x,z){
  let h=16;
  const g=(cx,cz,sx,sz,amp)=>amp*Math.exp(-(((x-cx)/sx)**2+((z-cz)/sz)**2));
@@ -222,9 +225,9 @@ loadModel('rocks',src=>placeCopies(src,[[-250,-680,1],[-120,-700,.8],[-210,-620,
 loadModel('berryBush',src=>placeCopies(src,[[-760,300,.9],[-735,325,.8],[-690,350,1],[430,-350,.9],[460,-330,.8],[500,-370,1],[540,-340,.9],[-120,570,.8]]));
 loadModel('wildflowers',src=>placeCopies(src,[[400,-350,1],[440,-390,.8],[500,-330,1.1],[540,-370,.9],[450,-420,.8],[360,80,.9],[390,100,.8],[650,760,1]]));
 loadModel('bench',src=>placeCopies(src,[[-450,-130,1,0],[-180,590,1,Math.PI/2],[0,0,1,0],[640,790,1,0],[200,-280,1,.3]]));
-loadModel('residentA',src=>placeCopies(src,[[12,10,1,0],[-78,-48,1,1.1],[138,-68,1,2.4],[230,-275,1,.4],[650,820,1,2],[-220,665,1,Math.PI/2]]));
-loadModel('residentB',src=>placeCopies(src,[[22,-12,1,2],[-65,-72,1,.2],[125,-95,1,1.6],[-205,110,1,.7],[-330,745,1,Math.PI/2],[ -15,580,1,0]]));
-loadModel('cassidy',src=>{src.name='Cassidy — replaceable character slot';src.position.set(-3,heightAt(-3,16),16);src.rotation.y=Math.PI;src.userData={kind:'place',key:'cassidyMeeting',name:'Cassidy',description:'Cassidy is your first companion in Emerald Valley. Talk with her, then explore the village together.'};add(src)});
+loadModel('residentA',src=>placeCopies(src,CHARACTER_SPAWNS.femaleResidents.map(spawnWorld)));
+loadModel('residentB',src=>placeCopies(src,CHARACTER_SPAWNS.maleResidents.map(spawnWorld)));
+loadModel('cassidy',src=>{const [x,z,scale,rotation]=spawnWorld(CHARACTER_SPAWNS.cassidy);src.name='Cassidy — replaceable character slot';src.position.set(x,heightAt(x,z),z);src.scale.multiplyScalar(scale);src.rotation.y=rotation;src.userData={kind:'place',key:'cassidyMeeting',name:'Cassidy',description:'Cassidy is your first companion in Emerald Valley. Talk with her, then explore the village together.'};add(src)});
 loadModel('fishingBoat',src=>placeCopies(src,[[-390,690,1,Math.PI/2],[-500,730,.9,Math.PI/2]]));
 loadModel('sailboat',src=>placeCopies(src,[[650,920,1,-.5]]));
 loadModel('cargoShip',src=>placeCopies(src,[[-430,700,1,Math.PI/2]]));
