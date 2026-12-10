@@ -4,15 +4,15 @@ These are **real binary GLB files vendored into this test branch**, not hotlinke
 
 ## Sources and licensing
 
-- Source repository: https://github.com/Touhid-HZ/shooter-asset-library
+- Starter source repository: https://github.com/Touhid-HZ/shooter-asset-library
 - Exact per-pack provenance and CC0 statement: https://github.com/Touhid-HZ/shooter-asset-library/blob/main/ATTRIBUTION.md
 - Source tree checked: `1009454e3be1490de7e25a14191a3f3248b06a6d` (2026-12-10)
 - Quaternius nature and character models: CC0 1.0 per upstream attribution register.
 - Kenney watercraft and bench models: CC0 1.0 per upstream attribution register.
 
-CC0 permits modification and commercial use. Attribution is not required, but the source/author records are retained here for traceability. Re-check source terms before final release.
+CC0 permits modification and commercial use. Attribution is not required, but source/author records are retained for traceability. Re-check source terms before final release.
 
-## Included and assigned slots
+## Included and assigned starter slots
 
 | Slot | Local file | Current role |
 |---|---|---|
@@ -31,14 +31,20 @@ CC0 permits modification and commercial use. Attribution is not required, but th
 
 Machine-readable source, file and role metadata: `asset-catalog.json`.
 
+## Additional preview-only models
+
+The GitHub Pages workflow fetches selected Quaternius Standard CC0 assets from the pinned `agentkaerf/FreeModels` commit `db3df04d1e4714298a09510b26fb6de6645138a2`. The fetch script downloads only the selected GLTF/BIN files and referenced base-colour textures, optimizes those textures to max 1024 px, and copies each pack's license text. See `preview/ASSET_CREDITS.md` and `test/assets/ASSET_RESEARCH.md`.
+
+These build-time assets are generated into the Pages artifact and are not part of this tracked starter folder.
+
 ## Quality and production status
 
-These are a **temporary coherent stylized starter set**, selected because they are open-licensed, downloadable, GLB-ready and lightweight enough to test in a mobile browser. They are not being labelled as the final highest-fidelity art set. In particular:
+The starter models are a **temporary coherent stylized set**, selected because they are open-licensed, downloadable, GLB-ready and lightweight enough to test. They are not the final highest-fidelity art set.
 
 - Character models are visual stand-ins; Cassidy's name, memories, dialogue, relationship and canonical home remain in app data, never in the mesh.
-- Nature models are modular species variants. The forest layout and tree transforms remain separate from the model.
+- Nature models are modular species variants. Forest layout and transforms remain separate from the model.
 - Boat/ship models are visual meshes only; harbour placement, navigation clearance, collision and interactions remain separate.
-- The current set does not yet solve final village architecture, interiors, high-detail terrain materials, animated residents, facial expressions or premium bespoke props. Those require separate asset reviews and will remain swappable.
+- The current set does not yet solve final village architecture, unique interiors, high-detail terrain materials, animated residents, facial expressions or premium bespoke props.
 
 ## Replacement contract
 
