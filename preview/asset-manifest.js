@@ -1,17 +1,19 @@
-// Emerald Valley temporary asset manifest.
-// Keep asset identity here so licensed models can be replaced without changing world placement.
-// Current sources: Kenney CC0 model collection mirrored by Touhid-HZ/shooter-asset-library.
-// Replace only the URL/path and optional target size; do not change canonical place IDs.
-export const ASSET_BASE = "https://raw.githubusercontent.com/Touhid-HZ/shooter-asset-library/main/assets/";
+// Emerald Valley asset registry — every model is an independently replaceable slot.
+// Paths are project-local so the preview does not rely on a third-party hotlink.
+// World coordinates, place IDs, site footprints and collision contracts live elsewhere.
+export const ASSET_BASE = "./";
 export const ASSETS = {
-  tree: { path: "nature/k-mini-forest-tree-high.glb", height: 15 },
-  rocks: { path: "nature/k-mini-forest-rocks-high.glb", height: 8 },
-  flowerPurple: { path: "nature/k-nature-flower-purplea.glb", height: 1.2 },
-  flowerYellow: { path: "nature/k-nature-flower-yellowa.glb", height: 1.2 },
-  plant: { path: "nature/k-mini-forest-plant.glb", height: 2.2 },
-  bench: { path: "props/k-furniture-bench.glb", height: 1.1 },
-  residentA: { path: "characters/k-mini-characters-character-female-a.glb", height: 1.7 },
-  residentB: { path: "characters/k-mini-characters-character-male-a.glb", height: 1.7 },
-  fishingBoat: { path: "vehicles/k-watercraft-boat-fishing-small.glb", length: 9, fit: "horizontal" },
-  sailboat: { path: "vehicles/k-watercraft-boat-sail-a.glb", length: 13, fit: "horizontal" }
+  treeCommon: { path: "test/assets/environment/common-tree.glb", height: 14, role: "temperate broadleaf canopy", tier: "temporary CC0 production candidate" },
+  treeBirch: { path: "test/assets/environment/birch-tree.glb", height: 13, role: "birch woodland variation", tier: "temporary CC0 production candidate" },
+  treePine: { path: "test/assets/environment/pine-tree.glb", height: 16, role: "highland conifer variation", tier: "temporary CC0 production candidate" },
+  rocks: { path: "test/assets/environment/moss-rock.glb", height: 4, role: "mossy boulder scatter", tier: "temporary CC0 production candidate" },
+  berryBush: { path: "test/assets/environment/berry-bush.glb", height: 2, role: "hedgerow and garden understory", tier: "temporary CC0 production candidate" },
+  wildflowers: { path: "test/assets/environment/wildflower-cluster.glb", height: 1.2, role: "meadow and garden flower cluster", tier: "temporary CC0 production candidate" },
+  bench: { path: "test/assets/props/bench.glb", height: 1.1, role: "public seating", tier: "temporary CC0 production candidate" },
+  cassidy: { path: "test/assets/characters/resident-female.glb", height: 1.72, role: "Cassidy visual stand-in; character identity and home placement remain separate", tier: "temporary character stand-in" },
+  residentA: { path: "test/assets/characters/resident-female.glb", height: 1.72, role: "resident female base model", tier: "temporary character stand-in" },
+  residentB: { path: "test/assets/characters/resident-male.glb", height: 1.72, role: "resident male base model", tier: "temporary character stand-in" },
+  fishingBoat: { path: "test/assets/transport/fishing-boat.glb", length: 8, fit: "horizontal", role: "working fishing craft", tier: "temporary CC0 production candidate" },
+  sailboat: { path: "test/assets/transport/sailboat.glb", length: 13, fit: "horizontal", role: "recreational sailing craft", tier: "temporary CC0 production candidate" },
+  cargoShip: { path: "test/assets/transport/cargo-ship.glb", length: 48, fit: "horizontal", role: "large vessel; only in navigable harbour basin", tier: "temporary CC0 production candidate" }
 };
