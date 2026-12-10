@@ -32,6 +32,15 @@ Her canonical design and character details are maintained in the GoPAL-AI refere
 
 GoPAL-AI is a **read-only idea reference**. Transfer product ideas, experience patterns, and lessons only. Do not transfer its code, images, models, audio, media, other assets, or production pipeline. Do not modify GoPAL-AI. Reimagine and improve selected ideas here; do not copy its implementation.
 
+
+
+## Current Emerald Valley browser prototype
+
+- [Open the live browser preview](https://jamlove1318-lab.github.io/Language-world/) — use landscape orientation for exploration.
+- [Preview visual quality audit](docs/EMERALD_VALLEY_PREVIEW_QUALITY_AUDIT.md) — records the first correction pass and remaining gaps.
+- [Preserved pre-correction preview](preview/baseline-2026-12-10.html) — retained for direct comparison.
+- [Canonical 23-route preview data](test/data/route-network.js) — generated from the authored route atlas.
+
 ## Project status
 
 The project is in blueprint consolidation and product-definition stage. Emerald Valley now has integrated world geography, normalized planning anchors, a complete candidate place portfolio, resident/community systems, coastal region, learner personalization rules and cross-domain specifications. The blueprint still requires final content/quality review and explicit product-owner approval before implementation. No engine has been selected; the eventual first implementation milestone should be a measured Android vertical slice, not a large speculative scaffold.
