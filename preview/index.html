@@ -44,6 +44,7 @@ import {PLACE_ANCHORS} from './test/data/place-anchors.js';
 import {LANDSCAPE_ANCHORS} from './test/data/landscape-anchors.js';
 import {CHARACTER_SPAWNS} from './test/data/character-spawn-slots.js';
 import {ROUTE_NETWORK,ROUTE_ATLAS_SCALE_METRES} from './test/data/route-network.js';
+import {isBuildingCollision,isInteriorCollision} from './world-collision.mjs';
 const canvas=document.querySelector('#view'),scene=new THREE.Scene();scene.background=new THREE.Color(0xb8d2d0);scene.fog=new THREE.Fog(0xb8d2d0,520,1900);
 const camera=new THREE.PerspectiveCamera(68,innerWidth/innerHeight,.1,2600);
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.08;
@@ -352,27 +353,9 @@ addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=true;if(e.key.toLowerCa
 for(const b of document.querySelectorAll('#controls button')){const k=b.dataset.key;b.addEventListener('pointerdown',e=>{e.preventDefault();keys[k]=true});for(const ev of ['pointerup','pointerleave','pointercancel'])b.addEventListener(ev,()=>keys[k]=false)}
 canvas.addEventListener('pointerdown',e=>{drag=true;last={x:e.clientX,y:e.clientY};canvas.setPointerCapture(e.pointerId)});canvas.addEventListener('pointerup',e=>{drag=false});canvas.addEventListener('pointermove',e=>{if(!drag)return;player.yaw-=(e.clientX-last.x)*.004;player.pitch=Math.max(-.75,Math.min(.25,player.pitch-(e.clientY-last.y)*.0025));last={x:e.clientX,y:e.clientY}});
 canvas.addEventListener('click',e=>{if(drag)return;const r=canvas.getBoundingClientRect(),mouse=new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),ray=new THREE.Raycaster();ray.setFromCamera(mouse,camera);const hits=ray.intersectObjects(world.children,true);for(const hit of hits){let o=hit.object;while(o&& !o.userData?.kind)o=o.parent;if(o?.userData?.kind==='place'){showPlace(o.userData);return}}});
-// Collision tests use each building's authored rotation, so angled homes and landmarks
-// occupy the same footprint the player sees instead of an oversized axis-aligned box.
-function blocked(x,z){
- return worldColliders.some(c=>{
-  const dx=x-c.x,dz=z-c.z,cos=Math.cos(c.rot||0),sin=Math.sin(c.rot||0);
-  const localX=dx*cos-dz*sin,localZ=dx*sin+dz*cos;
-  return Math.abs(localX)<c.halfW+.45&&Math.abs(localZ)<c.halfD+.45;
- });
-}
-// The shared interior preview has its own physical limits and furniture footprints.
-// The front doorway remains open; the player can approach it and press E to leave.
-function blockedInterior(x,z){
- const insideRoom=Math.abs(x)>8.15||z<-6.15||z>6.15;
- const doorway=Math.abs(x)<1.55&&z>6.15&&z<7.4;
- if(insideRoom&&!doorway)return true;
- const obstacles=[
-  {x:0,z:-3,halfW:4.35,halfD:1.05},
-  ...[-5,-2,1,4].map(px=>({x:px,z:-.5,halfW:.85,halfD:.85}))
- ];
- return obstacles.some(o=>Math.abs(x-o.x)<o.halfW+.35&&Math.abs(z-o.z)<o.halfD+.35);
-}
+// Collision predicates are shared with the Node regression tests.
+function blocked(x,z){return isBuildingCollision(x,z,worldColliders,.45)}
+function blockedInterior(x,z){return isInteriorCollision(x,z,.35)}
 function toggleMap(){const el=document.querySelector('#mapPanel');el.style.display=el.style.display==='block'?'none':'block'}
 document.querySelector('#mapBtn').onclick=toggleMap;document.querySelector('#closeMap').onclick=toggleMap;
 const mapPlaces=[['Village Green','square'],['Corner Café','cafe'],['Market Court','market'],['Brookside Bridge','bridge'],['Cassidy’s Home','cassidy'],['Community Orchard','orchard'],['Garden Sanctuary','sanctuary'],['Village Library','library'],['Community School','school'],['Railway Station','station'],['Public Harbour Quay','quay'],['Passenger Terminal','terminal'],['Estuary Viewpoint','estuary'],['Main Public Beach','beach'],['Quiet Shoreline','quietShore'],['Highridge Overlook','highridge'],['Ocean Crown Overlook','oceanOverlook'],['Village Cinema','cinema']];
