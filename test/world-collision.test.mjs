@@ -11,8 +11,8 @@ test('building collision respects unrotated footprints', () => {
 
 test('building collision rotates the footprint with the building', () => {
   const buildings = [{ x: 0, z: 0, halfW: 2, halfD: 1, rot: Math.PI / 4 }];
-  assert.equal(isBuildingCollision(1.2, 1.2, buildings), true);
-  assert.equal(isBuildingCollision(1.8, 1.8, buildings), false);
+  assert.equal(isBuildingCollision(1.2, -1.2, buildings), true);
+  assert.equal(isBuildingCollision(1.8, -1.8, buildings), false);
 });
 
 test('empty building collider list never blocks movement', () => {
