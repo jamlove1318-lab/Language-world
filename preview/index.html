@@ -137,7 +137,7 @@ ribbon('RTE-21 Highland overlook trail',[[-300,-430],[-150,-610],[0,-790]],1.8,m
 ribbon('RTE-22 Ocean Crown trail',[[800,470],[850,550],[820,650]],1.8,mats.path,1.2);
 const treePlacements=[];
 function tree(x,z,s=1,kind=0){treePlacements.push([x,z,s,kind])}
-function clusterTrees(cx,cz,rx,rz,count,smin=1,smax=1.5){for(let i=0;i<count;i++){const a=i*2.399,rad=Math.sqrt((i+.5)/count);const x=cx+Math.cos(a)*rx*rad,z=cz+Math.sin(a)*rz*rad;if(Math.abs(x)<45&&Math.abs(z)<45)continue;tree(x,z,smin+(i%7)/6*(smax-smin),i%4)}}
+function clusterTrees(cx,cz,rx,rz,count,smin=1,smax=1.5){for(let i=0;i<count;i++){const a=i*2.399,rad=Math.sqrt((i+.5)/count);const x=cx+Math.cos(a)*rx*rad,z=cz+Math.sin(a)*rz*rad;if(Math.abs(x)<45&&Math.abs(z)<45)continue;if(Math.abs(x-120)<56&&Math.abs(z+620)<44)continue;tree(x,z,smin+(i%7)/6*(smax-smin),i%4)}}
 /* GEO-01..GEO-16 planting envelopes: centres are converted from the authored metric anchors (x=east-1000, z=south-1000). */
 clusterTrees(0,-890,520,125,95,1.2,2.1); // GEO-01 Northern Highland Ridge
 clusterTrees(-560,-760,245,195,55,1,1.8); // GEO-02 Western Upland Shoulder
