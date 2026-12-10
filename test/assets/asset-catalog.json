@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "policy": "All assets are independently replaceable. World identity, canonical place IDs, metric placement, collision and interaction data must never be stored only inside a model file.",
+  "sourceRepository": "https://github.com/Touhid-HZ/shooter-asset-library",
+  "sourceRevision": "main; Git tree 1009454e3be1490de7e25a14191a3f3248b06a6d checked 2026-12-10",
+  "sourceLicenseEvidence": "https://github.com/Touhid-HZ/shooter-asset-library/blob/main/ATTRIBUTION.md",
+  "license": "CC0 1.0 Universal per upstream asset attribution register; no attribution required. Keep this provenance record with every asset.",
+  "assets": [
+    {
+      "id": "tree.common",
+      "file": "environment/common-tree.glb",
+      "source": "assets/nature/q-nature150-commontree-1.glb",
+      "author": "Quaternius",
+      "pack": "150 Lowpoly Nature Models",
+      "license": "CC0-1.0",
+      "role": "temperate broadleaf canopy",
+      "replaceable": true
+    },
+    {
+      "id": "tree.birch",
+      "file": "environment/birch-tree.glb",
+      "source": "assets/nature/q-nature150-birchtree-1.glb",
+      "author": "Quaternius",
+      "pack": "150 Lowpoly Nature Models",
+      "license": "CC0-1.0",
+      "role": "birch woodland variation",
+      "replaceable": true
+    },
+    {
+      "id": "tree.pine",
+      "file": "environment/pine-tree.glb",
+      "source": "assets/nature/q-nature150-pinetree-1.glb",
+      "author": "Quaternius",
+      "pack": "150 Lowpoly Nature Models",
+      "license": "CC0-1.0",
+      "role": "highland conifer variation",
+      "replaceable": true
+    },
+    {
+      "id": "rock.moss",
+      "file": "environment/moss-rock.glb",
+      "source": "assets/nature/q-nature150-rock-moss-1.glb",
+      "author": "Quaternius",
+      "pack": "150 Lowpoly Nature Models",
+      "license": "CC0-1.0",
+      "role": "mossy rock clusters",
+      "replaceable": true
+    },
+    {
+      "id": "bush.berry",
+      "file": "environment/berry-bush.glb",
+      "source": "assets/nature/q-nature150-bushberries-1.glb",
+      "author": "Quaternius",
+      "pack": "150 Lowpoly Nature Models",
+      "license": "CC0-1.0",
+      "role": "hedgerow and garden understory",
+      "replaceable": true
+    },
+    {
+      "id": "flower.wild",
+      "file": "environment/wildflower-cluster.glb",
+      "source": "assets/nature/q-nature150-flowers.glb",
+      "author": "Quaternius",
+      "pack": "150 Lowpoly Nature Models",
+      "license": "CC0-1.0",
+      "role": "meadow and garden flowers",
+      "replaceable": true
+    },
+    {
+      "id": "character.female",
+      "file": "characters/resident-female.glb",
+      "source": "assets/characters/q-toonshooter-runner-casual-female.glb",
+      "author": "Quaternius",
+      "pack": "Toon Shooter Game Kit",
+      "license": "CC0-1.0",
+      "role": "female resident and Cassidy stand-in",
+      "replaceable": true
+    },
+    {
+      "id": "character.male",
+      "file": "characters/resident-male.glb",
+      "source": "assets/characters/q-toonshooter-runner-casual-male.glb",
+      "author": "Quaternius",
+      "pack": "Toon Shooter Game Kit",
+      "license": "CC0-1.0",
+      "role": "male resident stand-in",
+      "replaceable": true
+    },
+    {
+      "id": "boat.fishing",
+      "file": "transport/fishing-boat.glb",
+      "source": "assets/vehicles/k-watercraft-boat-fishing-small.glb",
+      "author": "Kenney",
+      "pack": "Watercraft",
+      "license": "CC0-1.0",
+      "role": "working fishing craft",
+      "replaceable": true
+    },
+    {
+      "id": "boat.sail",
+      "file": "transport/sailboat.glb",
+      "source": "assets/vehicles/k-watercraft-boat-sail-a.glb",
+      "author": "Kenney",
+      "pack": "Watercraft",
+      "license": "CC0-1.0",
+      "role": "recreational sailing craft",
+      "replaceable": true
+    },
+    {
+      "id": "ship.cargo",
+      "file": "transport/cargo-ship.glb",
+      "source": "assets/vehicles/k-watercraft-ship-cargo-a.glb",
+      "author": "Kenney",
+      "pack": "Watercraft",
+      "license": "CC0-1.0",
+      "role": "cargo ship for navigable harbour basin only",
+      "replaceable": true
+    },
+    {
+      "id": "prop.bench",
+      "file": "props/bench.glb",
+      "source": "assets/props/k-furniture-bench.glb",
+      "author": "Kenney",
+      "pack": "Furniture",
+      "license": "CC0-1.0",
+      "role": "public seating",
+      "replaceable": true
+    }
+  ]
+}
