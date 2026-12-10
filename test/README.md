@@ -15,6 +15,8 @@ The existing design documents remain authoritative. This workspace must implemen
 
 ## Current test deliverables
 
+- **`assets/`** — 12 locally vendored CC0 GLB models for environment, characters, transport and props. They are loaded through `preview/asset-manifest.js`, not hardwired into place definitions. See `assets/README.md` and `assets/asset-catalog.json` for provenance and replacement rules.
+
 - **`dimensioned-site-plan.html`** — dimensioned 2 km × 2 km site plan generated from the existing metric schedule. It displays all 56 PLA anchors with their authored site envelopes and all 16 GEO anchors. Select a place to inspect its stable ID, metric anchor, source dimensions and design brief.
 - **`emerald-valley-blueprint.html`** — earlier overview map retained for comparison; it is not the authoritative dimensioned implementation.
 
