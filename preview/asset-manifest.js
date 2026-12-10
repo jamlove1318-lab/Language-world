@@ -16,4 +16,16 @@ export const ASSETS = {
   fishingBoat: { path: "test/assets/transport/fishing-boat.glb", length: 8, fit: "horizontal", role: "working fishing craft", tier: "temporary CC0 production candidate" },
   sailboat: { path: "test/assets/transport/sailboat.glb", length: 13, fit: "horizontal", role: "recreational sailing craft", tier: "temporary CC0 production candidate" },
   cargoShip: { path: "test/assets/transport/cargo-ship.glb", length: 48, fit: "horizontal", role: "large vessel; only in navigable harbour basin", tier: "temporary CC0 production candidate" }
+  quaterniusTreeA: { path: "test/assets/quaternius/nature/CommonTree_1.gltf", height: 16, role: "textured stylized broadleaf tree", tier: "CC0 Quaternius Standard" },
+  quaterniusTreeB: { path: "test/assets/quaternius/nature/CommonTree_3.gltf", height: 15, role: "textured stylized broadleaf variation", tier: "CC0 Quaternius Standard" },
+  quaterniusPine: { path: "test/assets/quaternius/nature/Pine_1.gltf", height: 17, role: "highland conifer", tier: "CC0 Quaternius Standard" },
+  quaterniusTwistedTree: { path: "test/assets/quaternius/nature/TwistedTree_1.gltf", height: 16, role: "distinctive woodland tree", tier: "CC0 Quaternius Standard" },
+  quaterniusBush: { path: "test/assets/quaternius/nature/Bush_Common_Flowers.gltf", height: 2.4, role: "flowering understory bush", tier: "CC0 Quaternius Standard" },
+  quaterniusFlowers: { path: "test/assets/quaternius/nature/Flower_3_Group.gltf", height: 1.4, role: "meadow flower cluster", tier: "CC0 Quaternius Standard" },
+  quaterniusRock: { path: "test/assets/quaternius/nature/Rock_Medium_1.gltf", height: 3.2, role: "natural rock variation", tier: "CC0 Quaternius Standard" },
+  quaterniusGrass: { path: "test/assets/quaternius/nature/Grass_Common_Tall.gltf", height: 1.1, role: "tall meadow grass", tier: "CC0 Quaternius Standard" },
+  architectureWall: { path: "test/assets/quaternius/architecture/Wall_Plaster_Straight.gltf", height: 3, role: "modular plaster wall with timber trim", tier: "CC0 Quaternius Standard" },
+  architectureWindow: { path: "test/assets/quaternius/architecture/Wall_Plaster_Window_Wide_Flat.gltf", height: 3, role: "modular plaster window wall", tier: "CC0 Quaternius Standard" },
+  architectureDoor: { path: "test/assets/quaternius/architecture/Wall_Plaster_Door_Flat.gltf", height: 3, role: "modular plaster entrance wall", tier: "CC0 Quaternius Standard" },
+  architectureRoof: { path: "test/assets/quaternius/architecture/Roof_RoundTiles_4x6.gltf", height: 3.8, role: "textured tiled pitched roof module", tier: "CC0 Quaternius Standard" }
 };
