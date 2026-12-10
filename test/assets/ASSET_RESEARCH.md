@@ -1,6 +1,6 @@
 # Emerald Valley — Free asset research and quality gate
 
-This file separates **assets already downloaded** from **candidate sources not yet approved**. A free download is not automatically a good fit for Emerald Valley.
+This file separates **assets already integrated into the preview** from **candidate sources still awaiting art-direction approval**. A free download is not automatically a good fit for Emerald Valley.
 
 ## Quality gate
 
@@ -14,48 +14,56 @@ An asset is accepted into the production library only when it passes:
 
 ## Installed starter set
 
-See `README.md` and `asset-catalog.json`. The 12 local GLBs are from Quaternius and Kenney, under CC0 according to the source repository's per-pack attribution record. They are intentionally temporary and are not the final high-fidelity architecture or character set.
+See `README.md` and `asset-catalog.json`. The 12 local GLBs are from Quaternius and Kenney under CC0 according to the source repository's per-pack attribution record. They remain temporary and are not the final high-fidelity architecture or character set.
 
-## Strong free candidates still under review
+## Preview-integrated asset candidates
 
-### 1. Quaternius Medieval Village MegaKit — modular architecture
-- Source: https://quaternius.itch.io/medieval-village-megakit
-- GitHub Standard-format mirror: https://github.com/J-Ponzo/gltf-medieval-village-megakit
-- CC0 1.0; 300+ modular pieces in the full pack, including exterior/interior wall modules, doors, windows, floors, roofs and stairs; glTF/FBX/OBJ.
-- Why it matters: modular walls and interior/exterior construction can support replaceable building shells and walkable interiors rather than one-piece house props.
-- Caution: it is a medieval/fantasy-flavoured kit and the GitHub mirror contains only a subset. Use only components that fit the authored warm plaster/stone/timber village language. It must not redefine any building footprint or place anchor. Standard pack is large, so inspect and optimize before importing to Android.
+### 1. Quaternius Medieval Village MegaKit Standard — modular architecture
+- Original source: https://quaternius.itch.io/medieval-village-megakit
+- GitHub Standard mirror: https://github.com/J-Ponzo/gltf-medieval-village-megakit
+- Pinned fetch mirror: https://github.com/agentkaerf/FreeModels/tree/db3df04d1e4714298a09510b26fb6de6645138a2/Medieval%20Village%20MegaKit%5BStandard%5D
+- License: CC0 1.0; Standard pack has a subset of the 300+ modular pieces, including exterior/interior wall modules, doors, windows, floors, roofs and stairs.
+- Preview integration: four modular pieces are assembled into landmark exterior shells. The preview build fetches GLTF/BIN and referenced base-colour maps, then removes unused normal/roughness maps for a lighter browser prototype.
+- Why it matters: replaces the repeated box-and-cone building silhouette with textured modular plaster, timber, window, door and tiled-roof construction.
+- Caution: it is medieval/fantasy-flavoured. The current use is a **candidate visual language test**, not final approval. Do not let it redefine the documented village architecture, site footprints or building dimensions.
 
-### 2. Mint CC0 GLB architecture — individual detailed buildings
+### 2. Quaternius Stylized Nature MegaKit Standard — richer foliage
+- Original source: https://quaternius.itch.io/stylized-nature-megakit
+- Pinned fetch mirror: https://github.com/agentkaerf/FreeModels/tree/db3df04d1e4714298a09510b26fb6de6645138a2/Stylized%20Nature%20MegaKit%5BStandard%5D
+- License: CC0 1.0; Standard pack contains a subset of the 116 textured nature models.
+- Preview integration: four tree variants, flowering bush, flower cluster, rock and tall grass. Base-colour maps are optimized to max 1024 px for the browser preview.
+- Why it matters: more varied, textured foliage than the small starter set; supports the woodland, orchard, meadow and coastal transition.
+- Caution: measure draw calls, overdraw, texture memory and LOD on actual Android devices before production approval.
+
+## Other candidates still under review
+
+### 3. Mint CC0 GLB architecture — individual detailed buildings
 - Blue Seaside Cottage: https://mint.gg/free-3d-models/blue-seaside-cottage
 - Thatched Roof Cottage: https://mint.gg/free-3d-models/thatched-roof-cottage
 - CC0 1.0, self-contained GLB with embedded textures. Blue Seaside Cottage is listed at 19,428 triangles and 2.2 MB; Thatched Roof Cottage at 19,264 triangles and 3.4 MB.
 - Why it matters: higher-detail single-piece exteriors for visual comparison and replaceable house shells.
-- Caution: these are static exteriors, not furnished/walkable interiors. They are candidates, not installed assets. Scale to documented footprints and keep collision/interior geometry separate.
+- Caution: static exteriors, not furnished/walkable interiors. Candidates only; scale to documented footprints and keep collision/interior geometry separate.
 
-### 3. Poly Haven — high-fidelity environment surfaces and scanned props
+### 4. Poly Haven — environment surfaces and scanned props
 - Source: https://polyhaven.com/
-- CC0, no paywall or signup; photoreal 3D models, HDRIs and high-resolution scanned PBR materials.
-- Why it matters: strong candidates for terrain rock, stone, timber, cliff, sand and ground materials when a realistic-stylized surface treatment is needed.
-- Caution: source textures can be very large (8K+). Use optimized 1K/2K mobile variants, mipmaps and material atlases; do not stream desktop-resolution assets into the Android scene.
+- CC0, no paywall or signup; models, HDRIs and high-resolution scanned PBR materials.
+- Why it matters: terrain rock, stone, timber, cliff, sand and ground materials.
+- Caution: source textures can be 8K+. Use optimized 1K/2K mobile variants, mipmaps and material atlases.
 
-### 4. Quaternius character pipeline — rigged human characters and motion
+### 5. Quaternius character pipeline — rigged human characters and motion
 - Universal Base Characters: https://quaternius.com/packs/universalbasecharacters.html
 - Universal Animation Library: https://quaternius.com/packs/universalanimationlibrary.html
-- CC0 per pack; humanoid base rigs plus a retarget-friendly animation library.
-- Why it matters: a consistent human skeleton and shared animation pipeline is preferable to many unrelated NPC rigs.
-- Caution: confirm that each selected base model/outfit is suitable for ordinary village residents, and verify retargeting before replacing the current stand-ins.
-
-### 5. Free animation research
-- KayKit Character Animations archive: https://github.com/MightyBubble/Ludots-Assets
-- Quaternius animation tooling: https://github.com/NafisRayan/Animate-Rigged-Humanoid-No-Blender
-- These are pipeline candidates only. Check the exact pack/rig license and skeleton compatibility before use.
+- CC0 per pack; humanoid base rigs plus retarget-friendly animation.
+- Why it matters: a consistent human skeleton and shared animation pipeline.
+- Caution: inspect actual base/outfit quality and verify retargeting before replacing current stand-ins. Preserve the previously accepted character direction until a better candidate passes review.
 
 ## Current decision
 
-- Downloaded: 12 CC0 GLBs listed in the local asset catalog.
-- Integrated in the browser preview: trees, rocks, bushes, flowers, benches, human stand-ins, fishing boat, sailboat and cargo ship.
-- Character spawn positions: stored separately in `test/data/character-spawn-slots.js` and anchored to canonical PLA IDs.
-- Canonical metric place anchors: generated from the existing dimensioned specification in `test/data/place-anchors.js`.
-- Not yet approved: final village architecture, final Cassidy/resident character models, facial expressions, animation set, premium terrain material library and final collision meshes.
+- Downloaded and vendored: 12 starter GLBs in `test/assets/`.
+- Preview build-time additions: 4 modular architecture models and 8 stylized nature models from the pinned Quaternius Standard packs.
+- Character spawn positions remain separate in `test/data/character-spawn-slots.js`.
+- Canonical metric place anchors remain separate in `test/data/place-anchors.js`.
+- Canonical route waypoints now load from `test/data/route-network.js` (23 routes).
+- Not approved as final: all village architecture, final Cassidy/resident character models, facial expressions, animation set, premium terrain materials, bespoke props, collision meshes and Android performance budgets.
 
-Do not label the current starter models as final or highest-fidelity. Continue searching until the architecture and character assets meet the visual bar. Do not spend paid credits or add assets with unclear licensing.
+Do not label the current preview assets as final or highest-fidelity. Continue searching and comparing until the architecture, environment and character assets meet the visual bar. Do not spend paid credits or add assets with unclear licensing.
