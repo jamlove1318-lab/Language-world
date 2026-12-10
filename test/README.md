@@ -15,22 +15,24 @@ The existing design documents remain authoritative. This workspace must implemen
 
 ## Current test deliverables
 
-- **`assets/`** — 12 locally vendored CC0 GLB models for environment, characters, transport and props. They are loaded through `preview/asset-manifest.js`, not hardwired into place definitions. See `assets/README.md`, `assets/asset-catalog.json` and `assets/ASSET_RESEARCH.md` for provenance, replacement rules and the free-asset quality gate.
-
-- **`data/place-anchors.js`** — all 56 canonical place IDs and their exact metric anchors generated from the dimensioned specification.
+- **`assets/`** — 12 locally vendored CC0 GLB starter models for environment, characters, transport and props. See `assets/README.md`, `assets/asset-catalog.json` and `assets/ASSET_RESEARCH.md`.
+- **Build-time Quaternius asset set** — selected modular architecture and stylized nature GLTF assets are fetched from a pinned CC0 GitHub source by `tools/fetch-preview-assets.sh`. The Pages workflow places them under the deployed `test/assets/quaternius/` path. They are not runtime hotlinks and are not committed as large binary files.
+- **`data/place-anchors.js`** — all 56 canonical place IDs and exact metric anchors generated from the dimensioned specification.
 - **`data/landscape-anchors.js`** — all 16 GEO anchors and their documented metric extents.
+- **`data/route-network.js`** — all 23 route corridors and their canonical atlas waypoints, generated from the route atlas and dimensioned route schedule.
 - **`data/character-spawn-slots.js`** — temporary Cassidy/resident spawns referenced to canonical place IDs, with offsets separate from character models.
-- **`dimensioned-site-plan.html`** — dimensioned 2 km × 2 km site plan generated from the existing metric schedule. It displays all 56 PLA anchors with their authored site envelopes and all 16 GEO anchors. Select a place to inspect its stable ID, metric anchor, source dimensions and design brief.
+- **`dimensioned-site-plan.html`** — dimensioned 2 km × 2 km site plan generated from the existing metric schedule.
 - **`emerald-valley-blueprint.html`** — earlier overview map retained for comparison; it is not the authoritative dimensioned implementation.
 
 ## Coordinate contract
 
 - Authored world envelope: 2,000 m east–west × 2,000 m north–south.
 - Metric origin: north-west; X increases east and Y increases south.
-- The dimensioned specification's table already gives metric anchor coordinates in metres. Do not multiply those metric values by two again.
-- Site envelope dimensions are distinct from building footprints. Where the source specifies an offset building centre (for example PLA-053), preserve that offset in detailed building placement.
+- Metric place anchors are already in metres. Do not multiply them by two again.
+- The route atlas uses normalized 0–1000 coordinates; `ROUTE_ATLAS_SCALE_METRES = 2` converts those route waypoints to metres before translating to the preview's centered world origin.
+- Site envelope dimensions are distinct from building footprints. Preserve documented building offsets.
 - Natural GEO extents and elevations must follow the dimensioned specification.
-- Route corridors must follow the 23-route waypoint schedule; do not draw straight lines between place pins.
+- Route corridors are curved waypoint paths, not straight lines between place pins.
 
 ## Production rules
 
@@ -44,10 +46,13 @@ The existing design documents remain authoritative. This workspace must implemen
 
 ## Remaining implementation work
 
-The dimensioned site plan is a placement inspection tool, not the finished visual world. Next passes must use the existing route waypoint schedule and detailed geometry contracts to build:
-- terrain and water geometry from the 16 GEO envelopes and documented drainage sequence;
-- all 23 route corridors;
-- block/street-level residential grain and individual building footprints;
-- district visual boards and then a coherent Android-first 3D world.
+The browser preview is still a visual prototype, not the finished Unity/Godot world. It now uses the canonical 23-route waypoint network, modular CC0 landmark shells, richer CC0 foliage, a first collision pass and the intended home-language/target-language sequence. It still needs:
+
+- exact terrain construction from the 16 GEO envelopes, elevation bands, watershed and coast sections;
+- all 56 places represented with authored footprints, access classes, entrances and distinctive identities;
+- all building interiors authored per place, with wall/door/furniture collision and accessibility;
+- route surface classes, grade profiles, safe alternatives, water-edge protection and complete access validation;
+- navigation mesh/pathfinding, physical obstacle collision beyond building footprints, streaming/LOD and Android profiling;
+- a production-quality architecture/character/prop review against the visual identity, not merely free-license acceptance.
 
 No coordinate or design ambiguity should be resolved by inventing a new layout. Flag the exact source conflict and preserve the documented version until reconciled.
