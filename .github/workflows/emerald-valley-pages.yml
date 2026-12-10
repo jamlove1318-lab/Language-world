@@ -7,6 +7,7 @@ on:
     paths:
       - "preview/**"
       - "test/**"
+      - "tools/fetch-preview-assets.sh"
       - ".github/workflows/emerald-valley-pages.yml"
   workflow_dispatch:
 
@@ -35,6 +36,10 @@ jobs:
           cp -R preview/. _site/
           mkdir -p _site/test
           cp -R test/. _site/test/
+      - name: Prepare pinned CC0 Quaternius assets
+        run: |
+          python3 -m pip install --quiet Pillow
+          bash tools/fetch-preview-assets.sh _site/test/assets/quaternius
       - name: Upload browser preview
         uses: actions/upload-pages-artifact@v3
         with:
