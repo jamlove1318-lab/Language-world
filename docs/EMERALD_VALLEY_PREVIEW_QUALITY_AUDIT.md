@@ -81,3 +81,12 @@ The first visual pass should not become an excuse to stop searching. The followi
 - Candidate only; this is a useful coastal-landmark benchmark, but it is not part of the currently integrated GitHub asset pipeline.
 
 **Selection rule:** free + CC0 + high triangle count is not enough. Every chosen asset must be visually inspected, measured against its intended place envelope, checked for interior/collision suitability, and tested for Android memory/draw-call cost. No candidate above has been added to the current preview except the two Quaternius packs documented earlier.
+
+
+## Validation record
+
+- Preview module JavaScript syntax check: passed.
+- Asset fetch/optimization step: passed.
+- GitHub Pages artifact upload and deployment: passed in [workflow run 56](https://github.com/jamlove1318-lab/Language-world/actions/runs/48526745560).
+- Main branch: unchanged.
+- Android device rendering, frame time, memory, thermal behaviour and visual acceptance: not yet tested.
