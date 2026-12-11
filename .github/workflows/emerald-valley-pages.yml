@@ -9,6 +9,7 @@ on:
       - "test/**"
       - "tools/fetch-preview-assets.sh"
       - "tools/fetch-verified-world-assets.sh"
+      - "tools/fetch-grab3d-world-assets.sh"
       - ".github/workflows/emerald-valley-pages.yml"
   workflow_dispatch:
 
@@ -68,24 +69,24 @@ jobs:
         run: |
           python3 -m pip install --user --quiet Pillow
           bash tools/fetch-preview-assets.sh _site/test/assets/quaternius
-      - name: Prepare verified external world assets
-        run: bash tools/fetch-verified-world-assets.sh _site/test/assets/external
-      - name: Validate downloaded external assets
+      - name: Download verified Grab3D CC0 world assets
+        run: bash tools/fetch-grab3d-world-assets.sh _site/test/assets/grab3d
+      - name: Validate Grab3D models and licence provenance
         run: |
           python3 - <<'PY'
           import json, pathlib
-          root = pathlib.Path("_site/test/assets/external")
-          manifest = json.loads((root / "asset-download-manifest.json").read_text())
-          assert len(manifest["kenney"]) == 39
-          assert len(manifest["mint"]) == 9
-          assert len(manifest["water"]) == 8
-          assert len(list(root.rglob("*.glb"))) == 30
-          print("External assets validated:", len(manifest["kenney"]), "Kenney,", len(manifest["mint"]), "Mint,", len(manifest["water"]), "water source files")
+          root = pathlib.Path("_site/test/assets/grab3d")
+          manifest = json.loads((root / "asset-manifest.json").read_text())
+          assert len(manifest["models"]) == 64
+          assert sum(bool(x["light"]) for x in manifest["models"]) == 29
+          assert len(list((root / "models").rglob("*.glb"))) == 93
+          assert all(x["license"] == "CC0-1.0" for x in manifest["models"])
+          print("Grab3D assets validated:", len(manifest["models"]), "models;", sum(bool(x["light"]) for x in manifest["models"]), "mobile LOD variants")
           PY
       - name: Bundle external stylized water shader
         run: |
-          npx --yes esbuild@0.24.2 _site/test/assets/external/water/stylized/WaterPlane.ts --bundle --format=esm --platform=browser --external:three --outfile=_site/test/assets/external/water/stylized/water-plane.js
-          node --check _site/test/assets/external/water/stylized/water-plane.js
+          npx --yes esbuild@0.24.2 _site/test/assets/grab3d/water-source/WaterPlane.ts --bundle --format=esm --platform=browser --external:three --outfile=_site/test/assets/grab3d/water-source/water-plane.js
+          node --check _site/test/assets/grab3d/water-source/water-plane.js
       - name: Upload browser preview
         uses: actions/upload-pages-artifact@v3
         with:
