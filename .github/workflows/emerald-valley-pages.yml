@@ -36,25 +36,24 @@ jobs:
           cp -R preview/. _site/
           mkdir -p _site/test
           cp -R test/. _site/test/
-      - name: Validate preview JavaScript syntax
+      - name: Validate preview JavaScript and terrain
         run: |
           python3 - <<'PY'
           import pathlib, re
-          html = pathlib.Path("preview/index.html").read_text(encoding="utf-8")
-          match = re.search(r'<script type="module">(.*?)</script>', html, re.S)
-          if not match:
-              raise SystemExit("Preview module script not found")
-          pathlib.Path("/tmp/emerald-preview.mjs").write_text(match.group(1), encoding="utf-8")
+          for source, target in [
+              ("preview/index.html", "/tmp/emerald-preview.mjs"),
+              ("preview/rebuild/index.html", "/tmp/emerald-rebuild.mjs"),
+          ]:
+              html = pathlib.Path(source).read_text(encoding="utf-8")
+              match = re.search(r'<script type="module">(.*?)</script>', html, re.S)
+              if not match:
+                  raise SystemExit(f"Preview module script not found: {source}")
+              pathlib.Path(target).write_text(match.group(1), encoding="utf-8")
           for source, target in [
               ("preview/asset-manifest.js", "/tmp/asset-manifest.mjs"),
               ("test/data/route-network.js", "/tmp/route-network.mjs"),
           ]:
               pathlib.Path(target).write_text(pathlib.Path(source).read_text(encoding="utf-8"), encoding="utf-8")
-          PY
-          pathlib.Path("/tmp/emerald-rebuild.mjs").write_text(
-              re.search(r'<script type="module">(.*?)</script>', pathlib.Path("preview/rebuild/index.html").read_text(encoding="utf-8"), re.S).group(1),
-              encoding="utf-8"
-          )
           PY
           node --check /tmp/emerald-preview.mjs
           node --check /tmp/emerald-rebuild.mjs
