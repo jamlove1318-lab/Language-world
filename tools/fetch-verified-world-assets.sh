@@ -51,13 +51,20 @@ for name,(artifact,page,role) in mint.items():
     rec.update({'file':str(dst.relative_to(D)),'name':name,'sourcePage':page,'artifactId':artifact,'license':'CC0-1.0 (per model source page)','role':role})
     records.append(rec)
 water=[]
-for name,url in [
- ('water.js','https://raw.githubusercontent.com/mrdoob/three.js/r160/examples/jsm/objects/Water.js'),
- ('waternormals.jpg','https://threejs.org/examples/textures/waternormals.jpg')
+for name,url,license_name,role in [
+ ('three-water.js','https://raw.githubusercontent.com/mrdoob/three.js/r160/examples/jsm/objects/Water.js','MIT (Three.js)','official reflective ocean water alternative'),
+ ('waternormals.jpg','https://threejs.org/examples/textures/waternormals.jpg','MIT (Three.js examples)','normal map for official Water.js'),
 ]:
     rec=fetch(url,D/'water'/name)
-    rec.update({'file':'water/'+name,'license':'MIT (Three.js)','role':'official animated reflective water implementation / normal map'})
+    rec.update({'file':'water/'+name,'license':license_name,'role':role})
     water.append(rec)
-(D/'asset-download-manifest.json').write_text(json.dumps({'sourceRevision':REV,'kenney':kenney,'mint':records,'water':water},indent=2)+'\n')
+WATER_REV='97fb7ea3135362dbb1ba80cdfa8fb27ec8d0b159'
+WATER_BASE=f'https://raw.githubusercontent.com/boona13/threejs-grass-water-shaders/{WATER_REV}/'
+for name in ['WaterPlane.ts','WaterMask.ts','WaterNoiseLUT.ts','waterShader.glsl.ts','index.ts','LICENSE']:
+    url=WATER_BASE+'src/water/'+name if name!='LICENSE' else WATER_BASE+'LICENSE'
+    rec=fetch(url,D/'water'/'stylized'/name)
+    rec.update({'file':'water/stylized/'+name,'license':'MIT (boona13)','role':'external stylized animated water shader source'})
+    water.append(rec)
+(D/'asset-download-manifest.json').write_text(json.dumps({'sourceRevision':REV,'kenney':kenney,'mint':records,'water':water,'stylizedWaterRevision':WATER_REV},indent=2)+'\\n')
 print(json.dumps({'kenneyModels':len(kenney),'mintModels':len(records),'waterFiles':len(water),'totalBytes':sum(x['bytes'] for x in kenney+records+water)},indent=2))
 PY
