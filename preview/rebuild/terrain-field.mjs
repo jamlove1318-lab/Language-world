@@ -1,5 +1,6 @@
-// Deterministic, anchor-aligned Emerald Valley terrain field.
-// Coordinate contract: x = east - 1000; z = south - 1000 (metres).
+// Deterministic terrain field expanded from the authored survey anchors.
+// World coordinates: x = (east - 1000) * WORLD_SCALE; z = (south - 1000) * WORLD_SCALE (metres).
+import {WORLD_SCALE,scaleLocalPoint,surveyToWorld} from './world-transform.mjs';
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const smooth=(a,b,x)=>{const t=clamp((x-a)/(b-a),0,1);return t*t*(3-2*t)};
 const fract=x=>x-Math.floor(x);
@@ -19,11 +20,12 @@ function gauss(x,z,cx,cz,sx,sz){
   const a=(x-cx)/sx,b=(z-cz)/sz;
   return Math.exp(-.5*(a*a+b*b));
 }
-export const WATERWAYS={
+const BASE_WATERWAYS={
   brook:[[-180,-660],[-300,-500],[-400,-320],[-430,-160],[-400,-90]],
   river:[[280,250],[220,400],[40,510],[-140,580]],
   harbour:[[-140,580],[-260,630],[-390,700],[-480,760],[-610,800],[-690,790]]
 };
+export const WATERWAYS=Object.fromEntries(Object.entries(BASE_WATERWAYS).map(([name,path])=>[name,path.map(scaleLocalPoint)]));
 function distanceToPath(x,z,path){
   let best=Infinity;
   for(let i=0;i<path.length-1;i++){
@@ -35,21 +37,23 @@ function distanceToPath(x,z,path){
 }
 // Eastern shoreline bows around a broad bay; the harbour/estuary remain a separate
 // western inlet system. Positive side of this boundary is open sea.
-export function coastline(z){
+function baseCoastline(z){
   return 1000
     - 1.10*(z-520)
     - 80*Math.exp(-Math.pow((z-800)/260,2))
     + 34*Math.sin((z+120)/310)
     + 16*Math.sin(z/105);
 }
-export function westernCoastline(z){
+function baseWesternCoastline(z){
   return -1000
     + 360*Math.exp(-Math.pow((z-720)/280,2))
     + 38*Math.sin(z/125);
 }
-export function landHeight(x,z){
-  const shore=coastline(z);
-  const westShore=westernCoastline(z);
+export function coastline(z){return baseCoastline(z/WORLD_SCALE)*WORLD_SCALE}
+export function westernCoastline(z){return baseWesternCoastline(z/WORLD_SCALE)*WORLD_SCALE}
+function baseLandHeight(x,z){
+  const shore=baseCoastline(z);
+  const westShore=baseWesternCoastline(z);
   const inland=shore-x;
   const eastBlend=smooth(-75,45,inland);
   const westBlend=smooth(-75,45,x-westShore);
@@ -87,9 +91,9 @@ export function landHeight(x,z){
     westWall+eastWall+southernUplands+gardenRise+macro+meso+micro+ridged;
 
   // Carve connected waterways along the canonical route geometry.
-  const brookDist=distanceToPath(x,z,WATERWAYS.brook);
-  const riverDist=distanceToPath(x,z,WATERWAYS.river);
-  const harbourDist=distanceToPath(x,z,WATERWAYS.harbour);
+  const brookDist=distanceToPath(x,z,BASE_WATERWAYS.brook);
+  const riverDist=distanceToPath(x,z,BASE_WATERWAYS.river);
+  const harbourDist=distanceToPath(x,z,BASE_WATERWAYS.harbour);
   const brookCut=13*Math.exp(-Math.pow(brookDist/10,2));
   const riverCut=24*Math.exp(-Math.pow(riverDist/22,2));
   const harbourCut=42*Math.exp(-Math.pow(harbourDist/58,2));
@@ -104,15 +108,19 @@ export function landHeight(x,z){
   const finalLand=Math.max(-8,elevation);
   return shelf*(1-coastalBlend)+finalLand*coastalBlend;
 }
+export function landHeight(x,z){return baseLandHeight(x/WORLD_SCALE,z/WORLD_SCALE)}
 export const TERRAIN_CONTRACT={
-  coordinateSystem:"x=east-1000; z=south-1000",
-  northRidge:{east:1000,south:110},
-  westShoulder:{east:440,south:240},
-  eastShoulder:{east:1580,south:260},
-  villageTerrace:{east:1000,south:960},
-  brookside:{east:600,south:910},
-  riverwalk:{east:1280,south:1300},
-  estuary:{east:860,south:1580},
-  harbour:{east:600,south:1700},
-  publicBay:{east:1640,south:1800}
+  coordinateSystem:"x=(east-1000)*WORLD_SCALE; z=(south-1000)*WORLD_SCALE",
+  worldScale:WORLD_SCALE,
+  surveySizeM:{width:2000,depth:2000},
+  worldSizeM:{width:4000,depth:4000},
+  northRidge:surveyToWorld(1000,110),
+  westShoulder:surveyToWorld(440,240),
+  eastShoulder:surveyToWorld(1580,260),
+  villageTerrace:surveyToWorld(1000,960),
+  brookside:surveyToWorld(600,910),
+  riverwalk:surveyToWorld(1280,1300),
+  estuary:surveyToWorld(860,1580),
+  harbour:surveyToWorld(600,1700),
+  publicBay:surveyToWorld(1640,1800)
 };

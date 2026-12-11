@@ -17,21 +17,22 @@
 </head>
 <body>
 <div id="loading">FORMING THE LANDSCAPE</div><div id="rotate">Turn your device sideways to explore the valley.</div>
-<div id="hud"><strong>EMERALD VALLEY</strong><span>Anchor-aligned landscape · natural geography</span></div><a id="assetLink" href="./assets.html">EXTERNAL ASSET LIBRARY ↗</a>
+<div id="hud"><strong>EMERALD VALLEY</strong><span>4 km × 4 km region · anchor-aligned geography</span></div><a id="assetLink" href="./assets.html">EXTERNAL ASSET LIBRARY ↗</a>
 <div id="status">DRAG TO ORBIT · PINCH / SCROLL TO ZOOM</div>
-<div id="note">Terrain review build: sculpted highlands, valley basin, waterways and coast. Geography is still under visual refinement; no buildings or decorative props yet.</div>
+<div id="note">Expanded 4 km region. Original survey anchors are preserved and spaced 2× farther apart; downloaded buildings, roads, nature and harbor assets are being integrated next.</div>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
 <script type="module">
 import * as THREE from 'three';
 import {OrbitControls} from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js';
 import {fbm,landHeight,WATERWAYS} from './terrain-field.mjs';
+import {WORLD_SCALE,WORLD_EXTENT_M,scaleLocalPoint} from './world-transform.mjs';
 
 const scene=new THREE.Scene();
 const sky=new THREE.Color(0xa9c9c8);
 scene.background=sky;
-scene.fog=new THREE.FogExp2(0xa9c9c8,.00013);
-const camera=new THREE.PerspectiveCamera(42,innerWidth/innerHeight,1,6500);
-camera.position.set(1550,1900,1750);
+scene.fog=new THREE.FogExp2(0xa9c9c8,.000065);
+const camera=new THREE.PerspectiveCamera(42,innerWidth/innerHeight,1,14000);
+camera.position.set(2500,2900,2400);
 const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
 renderer.setPixelRatio(Math.min(devicePixelRatio,1.6));
 renderer.setSize(innerWidth,innerHeight);
@@ -42,12 +43,12 @@ renderer.toneMappingExposure=1.12;
 document.body.appendChild(renderer.domElement);
 const controls=new OrbitControls(camera,renderer.domElement);
 controls.target.set(0,65,35);controls.enableDamping=true;controls.dampingFactor=.055;
-controls.minDistance=300;controls.maxDistance=3600;controls.maxPolarAngle=Math.PI*.46;
+controls.minDistance=400;controls.maxDistance=8500;controls.maxPolarAngle=Math.PI*.46;
 scene.add(new THREE.HemisphereLight(0xe8f5ee,0x3c4938,1.9));
 const sun=new THREE.DirectionalLight(0xffe7c8,3.1);
-sun.position.set(-900,1500,-1050);sun.castShadow=true;
+sun.position.set(-1800,3000,-2100);sun.castShadow=true;
 sun.shadow.mapSize.set(2048,2048);
-sun.shadow.camera.left=-1500;sun.shadow.camera.right=1500;sun.shadow.camera.top=1500;sun.shadow.camera.bottom=-1500;
+sun.shadow.camera.left=-3000;sun.shadow.camera.right=3000;sun.shadow.camera.top=3000;sun.shadow.camera.bottom=-3000;
 scene.add(sun);
 
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
@@ -62,11 +63,11 @@ function terrainColor(h,slope,x,z){
  c.lerp(rock,smooth(.28,.78,slope)*smooth(95,250,h));
  c.lerp(deepRock,smooth(230,370,h)*.7);
  c.lerp(sand,(1-smooth(-9,16,h))*.8);
- const variation=(fbm(x*.018,z*.018)*.035);
+ const variation=(fbm((x/WORLD_SCALE)*.018,(z/WORLD_SCALE)*.018)*.035);
  c.offsetHSL(0,0,variation);
  return c;
 }
-const N=360,extent=2200,segments=N;
+const N=540,extent=WORLD_EXTENT_M,segments=N;
 const geo=new THREE.PlaneGeometry(extent,extent,segments,segments);
 geo.rotateX(-Math.PI/2);
 const p=geo.attributes.position,colors=[];
@@ -84,8 +85,8 @@ ground.name='continuous valley landform and submerged coastal shelf';
 ground.receiveShadow=true;ground.castShadow=true;scene.add(ground);
 
 // A vast, uninterrupted ocean plane. Its horizon and shoreline are determined by the sculpted land, not a rectangular beach prop.
-const sea=new THREE.Mesh(new THREE.PlaneGeometry(9000,9000),new THREE.MeshStandardMaterial({color:0x397f8b,roughness:.24,metalness:.08}));
-sea.rotation.x=-Math.PI/2;sea.position.set(1700,-3,0);sea.receiveShadow=true;scene.add(sea);
+const sea=new THREE.Mesh(new THREE.PlaneGeometry(12000,12000),new THREE.MeshStandardMaterial({color:0x397f8b,roughness:.24,metalness:.08}));
+sea.rotation.x=-Math.PI/2;sea.position.set(0,-3,0);sea.receiveShadow=true;scene.add(sea);
 
 // The main heightfield itself carries the distant ridge profile. Avoid detached
 // ribbon meshes and scattered primitive "cliffs": both break the landform silhouette.
@@ -123,14 +124,16 @@ function addWaterBasin(cx,cz,rx,rz){
  g.setIndex(indices);g.computeVertexNormals();
  const mesh=new THREE.Mesh(g,waterMaterial);mesh.receiveShadow=true;scene.add(mesh);
 }
-addWaterRibbon(WATERWAYS.brook,6);
-addWaterRibbon(WATERWAYS.river,16);
-addWaterRibbon(WATERWAYS.harbour,24);
-addWaterBasin(-145,580,112,72);
-addWaterBasin(-400,700,145,105);
+addWaterRibbon(WATERWAYS.brook,12);
+addWaterRibbon(WATERWAYS.river,32);
+addWaterRibbon(WATERWAYS.harbour,48);
+const [estuaryX,estuaryZ]=scaleLocalPoint([-145,580]);
+const [harbourX,harbourZ]=scaleLocalPoint([-400,700]);
+addWaterBasin(estuaryX,estuaryZ,224,144);
+addWaterBasin(harbourX,harbourZ,290,210);
 
 // Atmospheric sky dome gives the land a distant horizon without a hard world edge.
-const skyGeo=new THREE.SphereGeometry(5200,32,20);
+const skyGeo=new THREE.SphereGeometry(11000,32,20);
 const skyMat=new THREE.MeshBasicMaterial({color:0xa9c9c8,side:THREE.BackSide});
 const skyDome=new THREE.Mesh(skyGeo,skyMat);scene.add(skyDome);
 

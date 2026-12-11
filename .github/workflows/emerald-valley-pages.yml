@@ -8,7 +8,6 @@ on:
       - "preview/**"
       - "test/**"
       - "tools/fetch-preview-assets.sh"
-      - "tools/fetch-verified-world-assets.sh"
       - "tools/fetch-grab3d-world-assets.sh"
       - ".github/workflows/emerald-valley-pages.yml"
   workflow_dispatch:
@@ -62,9 +61,10 @@ jobs:
           node --check /tmp/emerald-rebuild.mjs
           node --check /tmp/emerald-assets.mjs
           node --check preview/rebuild/terrain-field.mjs
+          node --check preview/rebuild/world-transform.mjs
           node --check /tmp/asset-manifest.mjs
           node --check /tmp/route-network.mjs
-          node --test test/terrain-field.test.mjs
+          node --test test/terrain-field.test.mjs test/world-transform.test.mjs
       - name: Prepare pinned CC0 Quaternius assets
         run: |
           python3 -m pip install --user --quiet Pillow
