@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {landHeight,coastline,WATERWAYS} from '../preview/rebuild/terrain-field.mjs';
+import {landHeight,coastline,westernCoastline,WATERWAYS} from '../preview/rebuild/terrain-field.mjs';
 
 const xyz=(east,south)=>[east-1000,south-1000];
 
@@ -34,7 +34,9 @@ test('waterway geometry connects the surveyed brook, river and harbour anchors',
   assert.deepEqual(WATERWAYS.brook.at(-1),[-400,-90]);
   assert.deepEqual(WATERWAYS.river[0],[280,250]);
   assert.deepEqual(WATERWAYS.river.at(-1),[-140,580]);
-  assert.ok(Math.hypot(WATERWAYS.harbour.at(-1)[0]+400,WATERWAYS.harbour.at(-1)[1]-700)<130);
+  assert.ok(WATERWAYS.harbour.some(([x,z])=>Math.hypot(x+400,z-700)<20));
+  const [seaX,seaZ]=WATERWAYS.harbour.at(-1);
+  assert.ok(seaX<westernCoastline(seaZ)-10,'harbour channel should reach the western sea');
 });
 
 test('waterway channels are carved below their adjacent banks',()=>{
@@ -47,4 +49,10 @@ test('waterway channels are carved below their adjacent banks',()=>{
   assert.ok(brook<brookBank,'brook channel should sit below its bank');
   assert.ok(river<riverBank,'river channel should sit below its bank');
   assert.ok(harbour<harbourBank,'harbour channel should sit below its bank');
+});
+
+test('western harbour coast opens to the sea while retaining an inland harbour basin',()=>{
+  const west=westernCoastline(720);
+  assert.ok(west>-760 && west<-560);
+  assert.ok(landHeight(west-100,720)<landHeight(-400,700));
 });
