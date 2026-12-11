@@ -11,13 +11,13 @@
 #hud strong{display:block;font:500 clamp(20px,3vw,34px)/1 Georgia,serif;letter-spacing:.07em}
 #hud span{display:block;margin-top:7px;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
 #note{position:fixed;right:16px;bottom:14px;max-width:270px;padding:10px 13px;border:1px solid #ffffff40;border-radius:14px;background:#183a35a8;color:#f5f1df;font-size:11px;line-height:1.5;backdrop-filter:blur(10px)}
-#status{position:fixed;left:18px;bottom:16px;color:#fff;text-shadow:0 2px 8px #193b35;font-size:10px;letter-spacing:.12em}
+#assetLink{position:fixed;right:16px;top:16px;z-index:4;padding:9px 12px;border:1px solid #ffffff70;border-radius:999px;background:#183a35b8;color:#f5f1df;text-decoration:none;font-size:11px;letter-spacing:.08em;backdrop-filter:blur(10px)}\n#status{position:fixed;left:18px;bottom:16px;color:#fff;text-shadow:0 2px 8px #193b35;font-size:10px;letter-spacing:.12em}
 @media(orientation:portrait){#rotate{display:flex}}#rotate{display:none;position:fixed;inset:0;z-index:9;align-items:center;justify-content:center;text-align:center;padding:32px;background:#193a35;color:#f5f1df;font-size:18px}
 </style>
 </head>
 <body>
 <div id="loading">FORMING THE LANDSCAPE</div><div id="rotate">Turn your device sideways to explore the valley.</div>
-<div id="hud"><strong>EMERALD VALLEY</strong><span>Anchor-aligned landscape · natural geography</span></div>
+<div id="hud"><strong>EMERALD VALLEY</strong><span>Anchor-aligned landscape · natural geography</span></div><a id="assetLink" href="./assets.html">EXTERNAL ASSET LIBRARY ↗</a>
 <div id="status">DRAG TO ORBIT · PINCH / SCROLL TO ZOOM</div>
 <div id="note">Terrain review build: sculpted highlands, valley basin, waterways and coast. Geography is still under visual refinement; no buildings or decorative props yet.</div>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
