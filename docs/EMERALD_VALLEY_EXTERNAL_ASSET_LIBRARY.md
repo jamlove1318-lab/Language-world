@@ -1,38 +1,49 @@
 # Emerald Valley — External Asset-First Library
 
 **Branch:** emerald-valley-prototype  
-**Status:** Download pipeline implemented; models are candidates pending rendered visual review.  
-**Policy:** Prefer complete externally authored assets. Do not substitute primitive placeholders or hand-modelled buildings, roads, trees or water effects.
+**Primary source:** Grab3D's cohesive stylized CC0 library  
+**Status:** 64 model families downloaded; 29 lightweight LOD variants downloaded; water shader source pinned and bundled. Actual in-world visual quality is still pending review.  
+**Policy:** Prefer complete externally authored assets. Do not hand-model placeholder houses, roads, trees, harbor props, beach props or water shaders.
 
-## Current downloaded set
+## Primary downloaded library
 
-| Source | Downloaded | Purpose | License |
-|---|---:|---|---|
-| Kenney City Kit Suburban | 21 complete building GLBs | Houses and low-rise buildings | CC0 1.0 |
-| Kenney City Kit Roads | 18 road GLBs | Road straights, curves, junctions, crossings, bridge, roundabout and access pieces | CC0 1.0 |
-| Mint | 9 complete static building GLBs | Coastal houses, homes, hospital, school, cinema, cafe and supermarket | CC0 1.0 per model page |
-| Three.js r160 | Water.js + waternormals.jpg | Reflective ocean-water fallback | MIT |
-| boona13 stylized water | WaterPlane + WaterMask + noise LUT + shader | Animated stylized water, shore foam, ripples and river/pond masks | MIT |
+The selected assets come from one coherent stylized art family, avoiding the earlier mismatch between Kenney's simpler low-poly assets and Mint's more realistic generated buildings.
 
-The downloader pins Kenney source revision 1dd8e932402deb82422920df2e7fd079391e55d3 and each Mint artifact ID. It records SHA-256 hashes, byte sizes and source URLs in asset-download-manifest.json at build time. Original Kenney pack license files are copied into their respective asset folders.
+| Category | Models | Purpose |
+|---|---:|---|
+| Buildings | 20 | Houses, hospital, school, cinema, supermarket, mall, library, station, cafe, museum, church, watermill, bakery, flower shop, restaurant and lighthouse |
+| Roads | 9 | Tileable road segment, straight tile, 90-degree curve, four-way intersection, T-junction, crosswalk, dead end, curb/sidewalk and curb ramp |
+| Nature | 7 | Birch grove, spruce, autumn tree, birch tree, rock set, bush and cherry blossom |
+| Terrain | 6 | Mountain range, cliff face, hill segment, cave entrance, ocean wave tile and lake plane |
+| Harbor | 10 | Fishing pier, boathouse, dock bollard, fish-market stall, fishing hut, warehouse, rowboat, fishing cutter, crane and fish-drying rack |
+| Beach | 6 | Sandcastle, beach chair, towel, lifeguard tower, beach bag and seashells |
+| Characters | 6 | Baker, doctor, farmer, fisherman, teacher and shopkeeper static display models |
+| **Total** | **64** | **93 GLB files including available LODs** |
 
-## Model details
+### Mobile LOD and technical checks
 
-- Kenney houses: approximately 770–2,062 triangles each; one primitive and one material.
-- Kenney roads: approximately 36–1,636 triangles each; one primitive and one material.
-- Mint buildings: approximately 18,934–19,884 triangles each; one primitive, one material and embedded textures; approximately 1.8–2.4 MB each.
-- Water candidates include the upstream Three.js reflective water implementation and the boona13 stylized WaterPlane shader. The latter includes animated normals, reflections, shoreline foam and ripple support. Both are downloaded from pinned upstream sources; neither shader is written by GoPAL.
+- 64 full-quality GLBs plus 29 available lightweight GLB variants.
+- Full-quality source models total approximately 136.9 MB; lightweight variants add approximately 32.4 MB. These are source-library candidates for region streaming, not a single initial mobile download.
+- The downloaded model set contains approximately 1.78 million triangles across all 93 files, including duplicate full/light LOD variants. This is an asset-library count, not the number of triangles to render at once.
+- Each model is checked against its per-model CC0-1.0 metadata and original LICENSE.txt. The downloader stores the original manifest, license, source URL, file size and SHA-256 hash.
+- Roads are actual modular assets with curbs and sidewalks, not flat strips drawn by GoPAL. The Road Segment is 10.0 × 11.8 m, tileable, with a dashed centre line, granite curbs and concrete sidewalks.
+- The water effect is the external MIT-licensed boona13 WaterPlane shader, pinned to revision 97fb7ea3135362dbb1ba80cdfa8fb27ec8d0b159. It is bundled from upstream TypeScript with esbuild; GoPAL does not author the shader. The downloaded Ocean Wave Tile is a separate shoreline-detail model.
 
-## Important production cautions
+## Important limits
 
-1. The Mint GLBs are static exterior meshes; do not assume they contain walkable interiors, functional doors, stairs or collision.
-2. Kenney and Mint have different art directions. Do not mix them casually. Compare actual rendered results and select a coherent visual language for the whole region.
-3. No asset is marked accepted just because it downloaded or passes a polygon-count check.
-4. Preserve the canonical 56 place anchors, 16 landscape anchors and 23 routes. Asset selection must not rewrite the world plan.
-5. Do not add buildings to the scene until region scale, geography and road hierarchy are planned.
+1. Most downloaded building models are closed static exteriors. Do not assume walkable/furnished interiors, collision meshes or working doors unless the individual source manifest/notes identify movable parts. Interior scenes and collision must be handled separately using suitable downloaded modular interior assets and the app's interaction system.
+2. The six Cozy Villager GLBs in this batch are static meshes, not rigged/animated characters. They are not approved for moving residents. The project keeps its separately sourced rigged character assets for animated NPC work; Cassidy will need her own accepted character.
+3. The source library has a cohesive stylized look, but the actual models must still be reviewed in the Emerald Valley scene at overview, street and close-up distances. A successful download or a good polygon budget does not equal visual acceptance.
+4. The 64 assets are candidates for the world, not an instruction to place all of them. Select assets by the canonical 56 place anchors, 16 landscape anchors and 23 routes. Keep the harbor separate from the beach.
+5. Do not use the old Kenney/Mint candidate mixture in the world by default. Its downloader and research are preserved for comparison, but the current build uses Grab3D as the primary coherent family.
 
-## Run
+## Reproduction
 
-bash tools/fetch-verified-world-assets.sh _site/test/assets/external
+Run:
 
-The Pages workflow runs this downloader automatically for preview builds, then bundles the upstream WaterPlane TypeScript into a browser-ready ES module with esbuild.
+```bash
+bash tools/fetch-grab3d-world-assets.sh _site/test/assets/grab3d
+npx --yes esbuild@0.24.2 _site/test/assets/grab3d/water-source/WaterPlane.ts --bundle --format=esm --platform=browser --external:three --outfile=_site/test/assets/grab3d/water-source/water-plane.js
+```
+
+The Pages workflow performs both steps automatically. The generated asset-manifest.json contains per-model CC0 provenance, file hashes, full/light LOD sizes, triangle counts, texture resolutions and model metadata.
