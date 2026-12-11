@@ -19,18 +19,19 @@
 <div id="loading">FORMING THE LANDSCAPE</div><div id="rotate">Turn your device sideways to explore the valley.</div>
 <div id="hud"><strong>EMERALD VALLEY</strong><span>Landscape study · natural geography only</span></div>
 <div id="status">DRAG TO ORBIT · PINCH / SCROLL TO ZOOM</div>
-<div id="note">Stage 1 review: landform, mountain silhouettes, valley depth and coastal geography. Buildings, trees and props are intentionally absent.</div>
+<div id="note">Stage 1 review: anchor-aligned highlands, valley basin, carved water corridors and coastal shelf. No buildings or decorative props yet.</div>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
 <script type="module">
 import * as THREE from 'three';
 import {OrbitControls} from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js';
+import {fbm,landHeight,coastline} from './terrain-field.mjs';
 
 const scene=new THREE.Scene();
 const sky=new THREE.Color(0xa9c9c8);
 scene.background=sky;
 scene.fog=new THREE.FogExp2(0xa9c9c8,.00043);
 const camera=new THREE.PerspectiveCamera(42,innerWidth/innerHeight,1,6500);
-camera.position.set(1420,1120,1580);
+camera.position.set(1480,1120,1660);
 const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
 renderer.setPixelRatio(Math.min(devicePixelRatio,1.6));
 renderer.setSize(innerWidth,innerHeight);
@@ -40,7 +41,7 @@ renderer.toneMapping=THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure=1.12;
 document.body.appendChild(renderer.domElement);
 const controls=new OrbitControls(camera,renderer.domElement);
-controls.target.set(40,95,80);controls.enableDamping=true;controls.dampingFactor=.055;
+controls.target.set(0,90,40);controls.enableDamping=true;controls.dampingFactor=.055;
 controls.minDistance=360;controls.maxDistance=3300;controls.maxPolarAngle=Math.PI*.485;
 scene.add(new THREE.HemisphereLight(0xe8f5ee,0x53604c,1.55));
 const sun=new THREE.DirectionalLight(0xffe5c4,2.6);
@@ -53,35 +54,7 @@ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const smooth=(a,b,x)=>{const t=clamp((x-a)/(b-a),0,1);return t*t*(3-2*t)};
 const fract=x=>x-Math.floor(x);
 function hash(x,z){return fract(Math.sin(x*127.1+z*311.7+19.19)*43758.5453123)}
-function noise(x,z){
- const ix=Math.floor(x),iz=Math.floor(z),fx=x-ix,fz=z-iz;
- const ux=fx*fx*(3-2*fx),uz=fz*fz*(3-2*fz);
- const a=hash(ix,iz),b=hash(ix+1,iz),c=hash(ix,iz+1),d=hash(ix+1,iz+1);
- return (a+(b-a)*ux)+((c+(d-c)*ux)-(a+(b-a)*ux))*uz;
-}
-function fbm(x,z){let v=0,amp=.5,norm=0;for(let i=0;i<5;i++){v+=(noise(x,z)*2-1)*amp;norm+=amp;x*=2.03;z*=2.03;amp*=.5}return v/norm}
-function ridge(x,z){let n=fbm(x,z);return 1-Math.abs(n)}
-function gauss(x,z,cx,cz,sx,sz){const a=(x-cx)/sx,b=(z-cz)/sz;return Math.exp(-.5*(a*a+b*b))}
-function coastline(z){
- return 515+Math.sin((z+180)/245)*76+Math.sin(z/91)*18+Math.max(0,z-1450)*.09;
-}
-function landHeight(x,z){
- // Broad valley basin: a sheltered, low central shelf enclosed by highland systems.
- const inland=coastline(z)-x;
- const coastalRise=smooth(-230,280,inland);
- const northRange=Math.exp(-Math.pow((z+900)/255,2))*(150+210*gauss(x,z,-430,-870,300,210)+270*gauss(x,z,10,-925,230,190)+225*gauss(x,z,420,-850,300,230));
- const westShoulder=185*gauss(x,z,-850,-300,310,560)+110*gauss(x,z,-950,500,260,430);
- const eastHeadland=205*gauss(x,z,820,430,260,420)+125*gauss(x,z,930,1120,260,360);
- const southernRidge=105*gauss(x,z,-180,1180,520,220);
- const innerHills=70*gauss(x,z,430,80,280,250)+45*gauss(x,z,-420,360,360,330);
- const valleyFloor=20+28*gauss(x,z,0,180,620,620);
- const detail=fbm(x*.0028,z*.0028)*24+fbm(x*.009,z*.009)*7;
- const ridgeDetail=(ridge(x*.0034,z*.0034)-.48)*30;
- const elevation=(valleyFloor+northRange+westShoulder+eastHeadland+southernRidge+innerHills+detail+ridgeDetail)*coastalRise;
- const shoreShelf=-18+12*fbm(x*.002,z*.002);
- const oceanFloor=-34-32*smooth(0,420,x-coastline(z));
- return inland>0?Math.max(-5,elevation):shoreShelf+oceanFloor;
-}
+function ridge(x,z){return 1-Math.abs(fbm(x,z))}
 function terrainColor(h,slope,x,z){
  const meadow=new THREE.Color(0x78936a),highMeadow=new THREE.Color(0x9a9a72),rock=new THREE.Color(0x777c78),deepRock=new THREE.Color(0x596762),sand=new THREE.Color(0xc8b58e);
  let c=meadow.clone();
@@ -93,7 +66,7 @@ function terrainColor(h,slope,x,z){
  c.offsetHSL(0,0,variation);
  return c;
 }
-const N=300,extent=2300,segments=N;
+const N=360,extent=2200,segments=N;
 const geo=new THREE.PlaneGeometry(extent,extent,segments,segments);
 geo.rotateX(-Math.PI/2);
 const p=geo.attributes.position,colors=[];
@@ -112,44 +85,10 @@ ground.receiveShadow=true;ground.castShadow=true;scene.add(ground);
 
 // A vast, uninterrupted ocean plane. Its horizon and shoreline are determined by the sculpted land, not a rectangular beach prop.
 const sea=new THREE.Mesh(new THREE.PlaneGeometry(9000,9000),new THREE.MeshStandardMaterial({color:0x397f8b,roughness:.24,metalness:.08}));
-sea.rotation.x=-Math.PI/2;sea.position.set(700,-2,300);sea.receiveShadow=true;scene.add(sea);
+sea.rotation.x=-Math.PI/2;sea.position.set(1700,-3,0);sea.receiveShadow=true;scene.add(sea);
 
-// Layered distant mountain silhouettes are terrain meshes, not stretched primitive objects.
-function createRidge(name,baseZ,phase,amplitude,material){
- const verts=[],indices=[],cols=[],steps=180,rows=18;
- for(let i=0;i<=steps;i++){
-  const x=-1550+i*(3100/steps);
-  const n=fbm(x*.003+phase,baseZ*.002);
-  const peak=Math.max(0,Math.sin((x+1550)/3100*Math.PI*5+phase)*.5+.5);
-  const crest=baseZ+amplitude*(.35+n*.45+peak*.35);
-  for(let j=0;j<=rows;j++){
-   const t=j/rows,z=baseZ+ t*260;
-   const y=crest*(1-t)+landHeight(x,z)*t+Math.sin(t*Math.PI)*amplitude*.08;
-   verts.push(x,y,z);
-   const c=new THREE.Color(y>220?0x8b918b:0x71816f);cols.push(c.r,c.g,c.b);
-  }
- }
- for(let i=0;i<steps;i++)for(let j=0;j<rows;j++){const a=i*(rows+1)+j,b=a+rows+1;indices.push(a,b,a+1,b,b+1,a+1)}
- const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(verts,3));g.setAttribute('color',new THREE.Float32BufferAttribute(cols,3));g.setIndex(indices);g.computeVertexNormals();
- const m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({vertexColors:true,roughness:1,side:THREE.DoubleSide}));m.name=name;m.receiveShadow=true;m.castShadow=true;scene.add(m);
-}
-// Atmospheric ridges sit behind the main sculpted northern range, softening into the sky.
-createRidge('far blue mountain chain',-1130,1.7,270);
-createRidge('middle highland shoulders',-1010,3.4,210);
-
-// Sculpted cliff bands along the outer coast, integrated with terrain height.
-function makeCoastalCliffs(){
- const group=new THREE.Group();group.name='coastal cliff strata';
- const mat=new THREE.MeshStandardMaterial({color:0x817f70,roughness:1});
- for(let i=0;i<42;i++){
-  const z=240+i*34,x=coastline(z)-20;
-  const h=24+hash(i,9)*58,w=18+hash(i,3)*36;
-  const g=new THREE.DodecahedronGeometry(1,1);const m=new THREE.Mesh(g,mat);
-  m.position.set(x,landHeight(x,z)+h*.22,z);m.scale.set(w,h,w*.8);m.rotation.set(hash(i,2)*.2,hash(i,4),hash(i,5)*.2);m.castShadow=true;m.receiveShadow=true;group.add(m);
- }
- scene.add(group);
-}
-makeCoastalCliffs();
+// The main heightfield itself carries the distant ridge profile. Avoid detached
+// ribbon meshes and scattered primitive "cliffs": both break the landform silhouette.
 
 // Atmospheric sky dome gives the land a distant horizon without a hard world edge.
 const skyGeo=new THREE.SphereGeometry(5200,32,20);
