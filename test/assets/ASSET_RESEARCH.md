@@ -67,3 +67,26 @@ See `README.md` and `asset-catalog.json`. The 12 local GLBs are from Quaternius 
 - Not approved as final: all village architecture, final Cassidy/resident character models, facial expressions, animation set, premium terrain materials, bespoke props, collision meshes and Android performance budgets.
 
 Do not label the current preview assets as final or highest-fidelity. Continue searching and comparing until the architecture, environment and character assets meet the visual bar. Do not spend paid credits or add assets with unclear licensing.
+
+
+## External asset-first pipeline — 2026-12-11
+
+A reproducible build-time downloader now fetches original external models instead of replacing them with hand-built meshes. It pins source revisions / artifact IDs and writes a SHA-256 provenance manifest beside the downloaded files.
+
+### Downloaded candidate libraries
+
+- **Kenney City Kit Suburban (CC0):** 21 complete GLB building models (building-type-a through building-type-u). Measured at approximately 770–2,062 triangles each, one primitive and one material. Source bundle revision: petroulacl/fps-buildings-env-kit@1dd8e932402deb82422920df2e7fd079391e55d3. Original pack license files are fetched with the models.
+- **Kenney City Kit Roads (CC0):** 18 GLB road pieces: straight, half-straight, bend, curve, intersection, crossroad, crossing, bridge, roundabout, end, side, side-entry/exit, driveways, split, slant and square. Approximately 36–1,636 triangles each. Same pinned source revision and original license file.
+- **Mint CC0 building candidates:** Blue Seaside Cottage, Blue Suburban House, Three-Bedroom Bungalow, Modern Bungalow House, Hospital Building, Modern School Building, Movie Theater Building, Modern Coffee Shop and Supermarket Building. Each is a single embedded-texture GLB, approximately 18.9k–19.9k triangles, one primitive and one material. Each model has its own source page and pinned artifact ID recorded by the downloader. These are external downloadable candidates, not bespoke GoPAL models.
+- **Water:** official Three.js r160 Water.js implementation and its example water-normal texture are downloaded from the Three.js project. The implementation is MIT-licensed. This is an animated reflective water material; it replaces the current flat-colour water treatment. The water surface still needs to follow the authored shore/waterway layout, but its appearance comes from the upstream water implementation rather than a hand-written shader.
+
+### Important limits — not accepted as final yet
+
+- Mint models are static single-mesh exterior assets. Their pages do not claim walkable/furnished interiors, working hinged doors, or collision meshes. Those need separate interior/collision systems or a suitable full building kit.
+- Mint models have a more realistic look; Kenney is simpler stylized game art. They are both in the candidate library for comparison, not permission to mix them randomly. The final scene must settle on one coherent art direction.
+- Download success, file size and triangle counts do not prove visual quality. Actual rendered models must be inspected at overview, street and close-up scales on Android before any asset is promoted to accepted production status.
+- No new buildings or road pieces are placed in the world yet. This commit establishes a reproducible asset library and provenance first.
+
+### Reproduction
+
+Run: bash tools/fetch-verified-world-assets.sh _site/test/assets/external. The script downloads 39 Kenney models, 9 Mint CC0 building models, the official water implementation and water normal map, then writes asset-download-manifest.json with URLs, byte sizes and SHA-256 hashes.
