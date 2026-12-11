@@ -17,14 +17,14 @@
 </head>
 <body>
 <div id="loading">FORMING THE LANDSCAPE</div><div id="rotate">Turn your device sideways to explore the valley.</div>
-<div id="hud"><strong>EMERALD VALLEY</strong><span>Landscape study · natural geography only</span></div>
+<div id="hud"><strong>EMERALD VALLEY</strong><span>Anchor-aligned landscape · natural geography</span></div>
 <div id="status">DRAG TO ORBIT · PINCH / SCROLL TO ZOOM</div>
-<div id="note">Stage 1 review: anchor-aligned highlands, valley basin, carved water corridors and coastal shelf. No buildings or decorative props yet.</div>
+<div id="note">Stage 1 review: highlands, inhabited valley basin, connected stream, river, estuary and harbour water. No buildings or decorative props yet.</div>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
 <script type="module">
 import * as THREE from 'three';
 import {OrbitControls} from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js';
-import {fbm,landHeight,coastline} from './terrain-field.mjs';
+import {fbm,landHeight,coastline,WATERWAYS} from './terrain-field.mjs';
 
 const scene=new THREE.Scene();
 const sky=new THREE.Color(0xa9c9c8);
@@ -89,6 +89,45 @@ sea.rotation.x=-Math.PI/2;sea.position.set(1700,-3,0);sea.receiveShadow=true;sce
 
 // The main heightfield itself carries the distant ridge profile. Avoid detached
 // ribbon meshes and scattered primitive "cliffs": both break the landform silhouette.
+
+// Water is drawn as continuous, terrain-following ribbons over the carved channels.
+const waterMaterial=new THREE.MeshPhysicalMaterial({
+ color:0x397f8b,roughness:.22,metalness:.04,clearcoat:.65,clearcoatRoughness:.18
+});
+function addWaterRibbon(points,width){
+ const curve=new THREE.CatmullRomCurve3(points.map(([x,z])=>new THREE.Vector3(x,0,z)));
+ const steps=120,vertices=[],indices=[];
+ for(let i=0;i<=steps;i++){
+  const t=i/steps,point=curve.getPoint(t),tangent=curve.getTangent(t).normalize();
+  const side=new THREE.Vector3(tangent.z,0,-tangent.x).normalize();
+  for(const sign of [-1,1]){
+   const x=point.x+side.x*width*.5*sign,z=point.z+side.z*width*.5*sign;
+   vertices.push(x,landHeight(x,z)+.45,z);
+  }
+  if(i<steps){const a=i*2;indices.push(a,a+1,a+2,a+1,a+3,a+2)}
+ }
+ const g=new THREE.BufferGeometry();
+ g.setAttribute('position',new THREE.Float32BufferAttribute(vertices,3));
+ g.setIndex(indices);g.computeVertexNormals();
+ const mesh=new THREE.Mesh(g,waterMaterial);mesh.receiveShadow=true;scene.add(mesh);
+}
+function addWaterBasin(cx,cz,rx,rz){
+ const segments=72,vertices=[cx,landHeight(cx,cz)+.55,cz],indices=[];
+ for(let i=0;i<=segments;i++){
+  const a=i/segments*Math.PI*2,x=cx+Math.cos(a)*rx,z=cz+Math.sin(a)*rz;
+  vertices.push(x,landHeight(x,z)+.4,z);
+  if(i<segments)indices.push(0,i+1,i+2);
+ }
+ const g=new THREE.BufferGeometry();
+ g.setAttribute('position',new THREE.Float32BufferAttribute(vertices,3));
+ g.setIndex(indices);g.computeVertexNormals();
+ const mesh=new THREE.Mesh(g,waterMaterial);mesh.receiveShadow=true;scene.add(mesh);
+}
+addWaterRibbon(WATERWAYS.brook,3.8);
+addWaterRibbon(WATERWAYS.river,10);
+addWaterRibbon(WATERWAYS.harbour,15);
+addWaterBasin(-145,580,112,72);
+addWaterBasin(-400,700,145,105);
 
 // Atmospheric sky dome gives the land a distant horizon without a hard world edge.
 const skyGeo=new THREE.SphereGeometry(5200,32,20);
