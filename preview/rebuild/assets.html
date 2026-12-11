@@ -44,7 +44,7 @@ footer{color:var(--muted);border-top:1px solid var(--line);padding:18px clamp(16
 <footer>Each downloaded model has its own CC0 licence text and source manifest. The build also records SHA-256 hashes, byte sizes, triangle counts, texture resolutions and available light LODs. Downloaded does not mean visually accepted.</footer>
 <script type="module">
 import * as THREE from 'three';
-import {WaterPlane} from '../../test/assets/grab3d/water-source/water-plane.js';
+import {WaterPlane} from '../test/assets/grab3d/water-source/water-plane.js';
 const host=document.getElementById('waterPreview');
 const scene=new THREE.Scene();scene.background=new THREE.Color(0x8fb8c8);
 const camera=new THREE.PerspectiveCamera(42,1,.1,1000);camera.position.set(0,54,92);camera.lookAt(0,0,0);
@@ -59,7 +59,7 @@ const resize=()=>{const w=host.clientWidth,h=host.clientHeight;camera.aspect=w/h
 new ResizeObserver(resize).observe(host);resize();
 const start=performance.now();function tick(now){water.update((now-start)/1000);renderer.render(scene,camera);requestAnimationFrame(tick)}requestAnimationFrame(tick);
 host.addEventListener('pointerdown',e=>{const r=host.getBoundingClientRect();const x=((e.clientX-r.left)/r.width-.5)*120;const z=((e.clientY-r.top)/r.height-.5)*120;water.spawnRipple(x,z,(performance.now()-start)/1000,1.2)});
-const manifestUrl='../../test/assets/grab3d/asset-manifest.json';
+const manifestUrl='../test/assets/grab3d/asset-manifest.json';
 const manifest=await fetch(manifestUrl).then(r=>{if(!r.ok)throw new Error('Asset manifest HTTP '+r.status);return r.json()});
 const titles={buildings:'Complete buildings and landmarks',roads:'Real modular roads and sidewalks',nature:'Trees, plants and rocks',terrain:'Terrain and water geometry',harbor:'Harbor and fishing assets',beach:'Beach assets',characters:'Static villager models'};
 const sections=document.getElementById('assetSections');
@@ -70,7 +70,7 @@ for(const [category,heading] of Object.entries(titles)){
  const grid=document.createElement('div');grid.className='grid';
  for(const item of items){
   const card=document.createElement('article');card.className='card';
-  const viewer=document.createElement('model-viewer');viewer.setAttribute('src','../../test/assets/grab3d/'+item.full.file);viewer.setAttribute('camera-controls','');viewer.setAttribute('loading','lazy');viewer.setAttribute('shadow-intensity','1');viewer.setAttribute('alt',item.slug.replaceAll('-',' '));card.appendChild(viewer);
+  const viewer=document.createElement('model-viewer');viewer.setAttribute('src','../test/assets/grab3d/'+item.full.file);viewer.setAttribute('camera-controls','');viewer.setAttribute('loading','lazy');viewer.setAttribute('shadow-intensity','1');viewer.setAttribute('alt',item.slug.replaceAll('-',' '));card.appendChild(viewer);
   const info=document.createElement('div');info.className='info';
   const title=document.createElement('strong');title.textContent=item.slug.replaceAll('-',' ').replace(/\b\w/g,c=>c.toUpperCase());info.appendChild(title);
   const details=document.createElement('small');details.textContent=(item.triangles||0).toLocaleString()+' triangles · '+(item.texturePx?item.texturePx+' px textures':'flat-colour materials')+(item.light?' · light LOD available':'');info.appendChild(details);
