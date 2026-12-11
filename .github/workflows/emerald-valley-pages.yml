@@ -44,6 +44,7 @@ jobs:
           for source, target in [
               ("preview/index.html", "/tmp/emerald-preview.mjs"),
               ("preview/rebuild/index.html", "/tmp/emerald-rebuild.mjs"),
+              ("preview/rebuild/assets.html", "/tmp/emerald-assets.mjs"),
           ]:
               html = pathlib.Path(source).read_text(encoding="utf-8")
               match = re.search(r'<script type="module">(.*?)</script>', html, re.S)
@@ -58,6 +59,7 @@ jobs:
           PY
           node --check /tmp/emerald-preview.mjs
           node --check /tmp/emerald-rebuild.mjs
+          node --check /tmp/emerald-assets.mjs
           node --check preview/rebuild/terrain-field.mjs
           node --check /tmp/asset-manifest.mjs
           node --check /tmp/route-network.mjs
@@ -68,6 +70,18 @@ jobs:
           bash tools/fetch-preview-assets.sh _site/test/assets/quaternius
       - name: Prepare verified external world assets
         run: bash tools/fetch-verified-world-assets.sh _site/test/assets/external
+      - name: Validate downloaded external assets
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          root = pathlib.Path("_site/test/assets/external")
+          manifest = json.loads((root / "asset-download-manifest.json").read_text())
+          assert len(manifest["kenney"]) == 39
+          assert len(manifest["mint"]) == 9
+          assert len(manifest["water"]) == 8
+          assert len(list(root.rglob("*.glb"))) == 30
+          print("External assets validated:", len(manifest["kenney"]), "Kenney,", len(manifest["mint"]), "Mint,", len(manifest["water"]), "water source files")
+          PY
       - name: Bundle external stylized water shader
         run: |
           npx --yes esbuild@0.24.2 _site/test/assets/external/water/stylized/WaterPlane.ts --bundle --format=esm --platform=browser --external:three --outfile=_site/test/assets/external/water/stylized/water-plane.js
