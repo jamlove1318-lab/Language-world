@@ -51,9 +51,17 @@ jobs:
           ]:
               pathlib.Path(target).write_text(pathlib.Path(source).read_text(encoding="utf-8"), encoding="utf-8")
           PY
+          pathlib.Path("/tmp/emerald-rebuild.mjs").write_text(
+              re.search(r'<script type="module">(.*?)</script>', pathlib.Path("preview/rebuild/index.html").read_text(encoding="utf-8"), re.S).group(1),
+              encoding="utf-8"
+          )
+          PY
           node --check /tmp/emerald-preview.mjs
+          node --check /tmp/emerald-rebuild.mjs
+          node --check preview/rebuild/terrain-field.mjs
           node --check /tmp/asset-manifest.mjs
           node --check /tmp/route-network.mjs
+          node --test test/terrain-field.test.mjs
       - name: Prepare pinned CC0 Quaternius assets
         run: |
           python3 -m pip install --user --quiet Pillow
