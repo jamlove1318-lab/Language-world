@@ -65,6 +65,13 @@ for name in ['WaterPlane.ts','WaterMask.ts','WaterNoiseLUT.ts','waterShader.glsl
     rec=fetch(url,D/'water'/'stylized'/name)
     rec.update({'file':'water/stylized/'+name,'license':'MIT (boona13)','role':'external stylized animated water shader source'})
     water.append(rec)
+# Reject incomplete downloads and missing pack licences before writing the manifest.
+for glb in D.rglob('*.glb'):
+    if glb.read_bytes()[:4] != b'glTF':
+        raise RuntimeError(f'Invalid GLB header: {glb}')
+for license_file in [D/'kenney-houses'/'LICENSE.txt', D/'kenney-roads'/'LICENSE.txt']:
+    if 'CC0' not in license_file.read_text(encoding='utf-8',errors='replace'):
+        raise RuntimeError(f'CC0 licence text missing: {license_file}')
 (D/'asset-download-manifest.json').write_text(json.dumps({'sourceRevision':REV,'kenney':kenney,'mint':records,'water':water,'stylizedWaterRevision':WATER_REV},indent=2)+'\\n')
 print(json.dumps({'kenneyModels':len(kenney),'mintModels':len(records),'waterFiles':len(water),'totalBytes':sum(x['bytes'] for x in kenney+records+water)},indent=2))
 PY
