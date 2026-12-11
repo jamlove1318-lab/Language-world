@@ -19,6 +19,20 @@ function gauss(x,z,cx,cz,sx,sz){
   const a=(x-cx)/sx,b=(z-cz)/sz;
   return Math.exp(-.5*(a*a+b*b));
 }
+export const WATERWAYS={
+  brook:[[-180,-660],[-300,-500],[-400,-320],[-430,-160],[-400,-90]],
+  river:[[280,250],[220,400],[40,510],[-140,580]],
+  harbour:[[-140,580],[-260,630],[-390,700],[-410,820]]
+};
+function distanceToPath(x,z,path){
+  let best=Infinity;
+  for(let i=0;i<path.length-1;i++){
+    const [ax,az]=path[i],[bx,bz]=path[i+1],dx=bx-ax,dz=bz-az;
+    const t=clamp(((x-ax)*dx+(z-az)*dz)/(dx*dx+dz*dz),0,1);
+    best=Math.min(best,Math.hypot(x-(ax+dx*t),z-(az+dz*t)));
+  }
+  return best;
+}
 // Eastern shoreline bows around a broad bay; the harbour/estuary remain a separate
 // western inlet system. Positive side of this boundary is open sea.
 export function coastline(z){
@@ -31,7 +45,6 @@ export function coastline(z){
 export function landHeight(x,z){
   const shore=coastline(z);
   const inland=shore-x;
-  const landMask=smooth(-85,175,inland);
 
   // Three summit groups sit along GEO-01's north ridge envelope.
   const northSpine=
@@ -64,21 +77,16 @@ export function landHeight(x,z){
   let elevation=basin+northSpine+westShoulder+eastShoulder+
     westWall+eastWall+southernUplands+gardenRise+macro+meso+micro+ridged;
 
-  // Carve the Brookside stream and the larger Riverwalk-to-estuary drainage.
-  const brookX=-405+0.00018*(z+100)* (z+100);
-  const brookDist=Math.abs(x-brookX);
-  const brookCut=15*Math.exp(-Math.pow(brookDist/28,2))*smooth(-260,100,z)*smooth(560,180,z);
-  const riverX=330-0.0011*(z-290)*(z-290);
-  const riverDist=Math.abs(x-riverX);
-  const riverCut=25*Math.exp(-Math.pow(riverDist/48,2))*smooth(80,300,z)*smooth(650,900,z);
-  const estuaryDist=Math.hypot((x+145)*.82,(z-585)*.72);
+  // Carve connected waterways along the canonical route geometry.
+  const brookDist=distanceToPath(x,z,WATERWAYS.brook);
+  const riverDist=distanceToPath(x,z,WATERWAYS.river);
+  const harbourDist=distanceToPath(x,z,WATERWAYS.harbour);
+  const brookCut=13*Math.exp(-Math.pow(brookDist/10,2));
+  const riverCut=24*Math.exp(-Math.pow(riverDist/22,2));
+  const harbourCut=42*Math.exp(-Math.pow(harbourDist/58,2));
+  const estuaryDist=Math.hypot((x+145)*.82,(z-580)*.72);
   const estuaryCut=34*Math.exp(-Math.pow(estuaryDist/115,2));
-
-  elevation-=brookCut+riverCut+estuaryCut;
-
-  // Harbour inlet is a distinct low-water arm west of the public bay.
-  const harbourInlet=Math.exp(-Math.pow((x+400)/115,2)-Math.pow((z-720)/245,2));
-  elevation-=harbourInlet*48;
+  elevation-=brookCut+riverCut+harbourCut+estuaryCut;
 
   // Natural beach shelf and underwater continental shelf blend from the shoreline.
   const shelf=-4-22*smooth(0,210,x-shore)-34*smooth(210,700,x-shore);
