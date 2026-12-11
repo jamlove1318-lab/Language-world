@@ -22,11 +22,11 @@ function gauss(x,z,cx,cz,sx,sz){
 // Eastern shoreline bows around a broad bay; the harbour/estuary remain a separate
 // western inlet system. Positive side of this boundary is open sea.
 export function coastline(z){
-  return 1010
-    - 0.34*(z+900)
-    - 255*Math.exp(-Math.pow((z-760)/260,2))
-    + 92*Math.sin((z+120)/310)
-    + 28*Math.sin(z/105);
+  return 1000
+    - 1.10*(z-520)
+    - 80*Math.exp(-Math.pow((z-800)/260,2))
+    + 34*Math.sin((z+120)/310)
+    + 16*Math.sin(z/105);
 }
 export function landHeight(x,z){
   const shore=coastline(z);
