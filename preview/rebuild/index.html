@@ -24,7 +24,7 @@
 <script type="module">
 import * as THREE from 'three';
 import {OrbitControls} from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js';
-import {fbm,landHeight,coastline,WATERWAYS} from './terrain-field.mjs';
+import {fbm,landHeight,WATERWAYS} from './terrain-field.mjs';
 
 const scene=new THREE.Scene();
 const sky=new THREE.Color(0xa9c9c8);
@@ -104,7 +104,7 @@ function addWaterRibbon(points,width){
    const x=point.x+side.x*width*.5*sign,z=point.z+side.z*width*.5*sign;
    vertices.push(x,landHeight(x,z)+.45,z);
   }
-  if(i<steps){const a=i*2;indices.push(a,a+1,a+2,a+1,a+3,a+2)}
+  if(i<steps){const a=i*2;indices.push(a,a+2,a+1,a+1,a+2,a+3)}
  }
  const g=new THREE.BufferGeometry();
  g.setAttribute('position',new THREE.Float32BufferAttribute(vertices,3));
@@ -116,7 +116,7 @@ function addWaterBasin(cx,cz,rx,rz){
  for(let i=0;i<=segments;i++){
   const a=i/segments*Math.PI*2,x=cx+Math.cos(a)*rx,z=cz+Math.sin(a)*rz;
   vertices.push(x,landHeight(x,z)+.4,z);
-  if(i<segments)indices.push(0,i+1,i+2);
+  if(i<segments)indices.push(0,i+2,i+1);
  }
  const g=new THREE.BufferGeometry();
  g.setAttribute('position',new THREE.Float32BufferAttribute(vertices,3));
