@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Emerald Valley — External Asset Review</title>
-<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>\n<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
 <style>
 :root{color-scheme:dark;--bg:#111b1a;--panel:#1c2a27;--line:#40534c;--ink:#f3f0e6;--muted:#b3c2b7;--accent:#c7d8a0}
 *{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#15221f,#0d1414 65%);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
@@ -14,7 +14,7 @@ main{padding:20px clamp(12px,3vw,40px) 60px;max-width:1600px;margin:auto}
 section{margin:28px 0 42px}h2{font:500 23px Georgia,serif;margin:0 0 8px}section>p{color:var(--muted);margin:0 0 16px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
 .card{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:15px;overflow:hidden}
-model-viewer{width:100%;height:270px;background:linear-gradient(150deg,#dce3dd,#aebdb5);--poster-color:transparent}
+model-viewer{width:100%;height:270px;background:linear-gradient(150deg,#dce3dd,#aebdb5);--poster-color:transparent}\n#waterPreview{height:330px;width:100%;border:1px solid var(--line);border-radius:15px;overflow:hidden;background:linear-gradient(#8eb5c4,#153d56)}#waterPreview canvas{display:block;width:100%;height:100%}
 .info{padding:12px 14px 14px}.info strong{display:block;font-size:15px}.info small{display:block;color:var(--muted);margin-top:4px}
 .tag{display:inline-block;margin-top:8px;border:1px solid #71866e;border-radius:99px;padding:2px 8px;font-size:11px;color:#d8e5bd}
 .notice{border:1px solid #776d48;background:#322d1d;color:#eee2b7;border-radius:12px;padding:13px 15px;margin:20px 0}
@@ -59,4 +59,24 @@ footer{color:var(--muted);border-top:1px solid var(--line);padding:18px clamp(16
 </div></section>
 </main>
 <footer>Asset downloads are pinned and their SHA-256 hashes are recorded in test/assets/external/asset-download-manifest.json. Downloaded does not mean visually accepted.</footer>
+<script type="module">
+import * as THREE from 'three';
+import {WaterPlane} from '../../test/assets/external/water/stylized/water-plane.js';
+const host=document.getElementById('waterPreview');
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x8fb8c8);
+const camera=new THREE.PerspectiveCamera(42,1,.1,1000);camera.position.set(0,54,92);camera.lookAt(0,0,0);
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:false,powerPreference:'high-performance'});
+renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));host.appendChild(renderer.domElement);
+scene.add(new THREE.HemisphereLight(0xdaf3ff,0x243d48,1.5));
+const sun=new THREE.DirectionalLight(0xfff0d2,2.2);sun.position.set(-35,65,25);scene.add(sun);
+const water=new WaterPlane({size:120,segments:128,deepColor:new THREE.Color('#124c69'),shallowColor:new THREE.Color('#62b8c4'),skyLowColor:new THREE.Color('#7da9b8'),skyHighColor:new THREE.Color('#d9edf0'),sunDirection:new THREE.Vector3(-.4,.8,.3)});
+water.mask.paintCapsule(-50,-24,42,18,8,4);
+water.mask.paintCapsule(42,18,58,38,6,3);
+water.mask.paintCircle(-18,27,17,4);
+scene.add(water.mesh);
+const resize=()=>{const w=host.clientWidth,h=host.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false)};
+new ResizeObserver(resize).observe(host);resize();
+const start=performance.now();function tick(now){water.update((now-start)/1000);renderer.render(scene,camera);requestAnimationFrame(tick)}requestAnimationFrame(tick);
+host.addEventListener('pointerdown',e=>{const r=host.getBoundingClientRect();const x=((e.clientX-r.left)/r.width-.5)*120;const z=((e.clientY-r.top)/r.height-.5)*120;water.spawnRipple(x,z,(performance.now()-start)/1000,1.2)});
+</script>
 </body></html>
