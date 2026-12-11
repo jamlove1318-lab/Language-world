@@ -68,6 +68,10 @@ jobs:
           bash tools/fetch-preview-assets.sh _site/test/assets/quaternius
       - name: Prepare verified external world assets
         run: bash tools/fetch-verified-world-assets.sh _site/test/assets/external
+      - name: Bundle external stylized water shader
+        run: |
+          npx --yes esbuild@0.24.2 _site/test/assets/external/water/stylized/WaterPlane.ts --bundle --format=esm --platform=browser --external:three --outfile=_site/test/assets/external/water/stylized/water-plane.js
+          node --check _site/test/assets/external/water/stylized/water-plane.js
       - name: Upload browser preview
         uses: actions/upload-pages-artifact@v3
         with:
