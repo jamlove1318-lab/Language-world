@@ -22,7 +22,7 @@ function gauss(x,z,cx,cz,sx,sz){
 export const WATERWAYS={
   brook:[[-180,-660],[-300,-500],[-400,-320],[-430,-160],[-400,-90]],
   river:[[280,250],[220,400],[40,510],[-140,580]],
-  harbour:[[-140,580],[-260,630],[-390,700],[-410,820]]
+  harbour:[[-140,580],[-260,630],[-390,700],[-480,760],[-610,800],[-690,790]]
 };
 function distanceToPath(x,z,path){
   let best=Infinity;
@@ -42,9 +42,18 @@ export function coastline(z){
     + 34*Math.sin((z+120)/310)
     + 16*Math.sin(z/105);
 }
+export function westernCoastline(z){
+  return -1000
+    + 360*Math.exp(-Math.pow((z-720)/280,2))
+    + 38*Math.sin(z/125);
+}
 export function landHeight(x,z){
   const shore=coastline(z);
+  const westShore=westernCoastline(z);
   const inland=shore-x;
+  const eastBlend=smooth(-75,45,inland);
+  const westBlend=smooth(-75,45,x-westShore);
+  const coastalBlend=Math.min(eastBlend,westBlend);
 
   // Three summit groups sit along GEO-01's north ridge envelope.
   const northSpine=
@@ -89,8 +98,9 @@ export function landHeight(x,z){
   elevation-=brookCut+riverCut+harbourCut+estuaryCut;
 
   // Natural beach shelf and underwater continental shelf blend from the shoreline.
-  const shelf=-4-22*smooth(0,210,x-shore)-34*smooth(210,700,x-shore);
-  const coastalBlend=smooth(-75,45,inland);
+  const eastShelf=-4-22*smooth(0,210,x-shore)-34*smooth(210,700,x-shore);
+  const westShelf=-4-22*smooth(0,210,westShore-x)-34*smooth(210,700,westShore-x);
+  const shelf=x<(westShore+shore)*.5?westShelf:eastShelf;
   const finalLand=Math.max(-8,elevation);
   return shelf*(1-coastalBlend)+finalLand*coastalBlend;
 }
