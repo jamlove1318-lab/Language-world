@@ -19,7 +19,7 @@
 <div id="loading">FORMING THE LANDSCAPE</div><div id="rotate">Turn your device sideways to explore the valley.</div>
 <div id="hud"><strong>EMERALD VALLEY</strong><span>Anchor-aligned landscape · natural geography</span></div>
 <div id="status">DRAG TO ORBIT · PINCH / SCROLL TO ZOOM</div>
-<div id="note">Stage 1 review: highlands, inhabited valley basin, connected stream, river, estuary and harbour water. No buildings or decorative props yet.</div>
+<div id="note">Terrain review build: sculpted highlands, valley basin, waterways and coast. Geography is still under visual refinement; no buildings or decorative props yet.</div>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
 <script type="module">
 import * as THREE from 'three';
@@ -29,9 +29,9 @@ import {fbm,landHeight,WATERWAYS} from './terrain-field.mjs';
 const scene=new THREE.Scene();
 const sky=new THREE.Color(0xa9c9c8);
 scene.background=sky;
-scene.fog=new THREE.FogExp2(0xa9c9c8,.00043);
+scene.fog=new THREE.FogExp2(0xa9c9c8,.00013);
 const camera=new THREE.PerspectiveCamera(42,innerWidth/innerHeight,1,6500);
-camera.position.set(1480,1120,1660);
+camera.position.set(1550,1900,1750);
 const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
 renderer.setPixelRatio(Math.min(devicePixelRatio,1.6));
 renderer.setSize(innerWidth,innerHeight);
@@ -41,10 +41,10 @@ renderer.toneMapping=THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure=1.12;
 document.body.appendChild(renderer.domElement);
 const controls=new OrbitControls(camera,renderer.domElement);
-controls.target.set(0,90,40);controls.enableDamping=true;controls.dampingFactor=.055;
-controls.minDistance=360;controls.maxDistance=3300;controls.maxPolarAngle=Math.PI*.485;
-scene.add(new THREE.HemisphereLight(0xe8f5ee,0x53604c,1.55));
-const sun=new THREE.DirectionalLight(0xffe5c4,2.6);
+controls.target.set(0,65,35);controls.enableDamping=true;controls.dampingFactor=.055;
+controls.minDistance=300;controls.maxDistance=3600;controls.maxPolarAngle=Math.PI*.46;
+scene.add(new THREE.HemisphereLight(0xe8f5ee,0x3c4938,1.9));
+const sun=new THREE.DirectionalLight(0xffe7c8,3.1);
 sun.position.set(-900,1500,-1050);sun.castShadow=true;
 sun.shadow.mapSize.set(2048,2048);
 sun.shadow.camera.left=-1500;sun.shadow.camera.right=1500;sun.shadow.camera.top=1500;sun.shadow.camera.bottom=-1500;
@@ -56,7 +56,7 @@ const fract=x=>x-Math.floor(x);
 function hash(x,z){return fract(Math.sin(x*127.1+z*311.7+19.19)*43758.5453123)}
 function ridge(x,z){return 1-Math.abs(fbm(x,z))}
 function terrainColor(h,slope,x,z){
- const meadow=new THREE.Color(0x78936a),highMeadow=new THREE.Color(0x9a9a72),rock=new THREE.Color(0x777c78),deepRock=new THREE.Color(0x596762),sand=new THREE.Color(0xc8b58e);
+ const meadow=new THREE.Color(0x557b4b),highMeadow=new THREE.Color(0x91a078),rock=new THREE.Color(0x77786e),deepRock=new THREE.Color(0x505b57),sand=new THREE.Color(0xd5bd91);
  let c=meadow.clone();
  if(h>100)c.lerp(highMeadow,smooth(90,260,h)*.7);
  c.lerp(rock,smooth(.28,.78,slope)*smooth(95,250,h));
@@ -123,9 +123,9 @@ function addWaterBasin(cx,cz,rx,rz){
  g.setIndex(indices);g.computeVertexNormals();
  const mesh=new THREE.Mesh(g,waterMaterial);mesh.receiveShadow=true;scene.add(mesh);
 }
-addWaterRibbon(WATERWAYS.brook,3.8);
-addWaterRibbon(WATERWAYS.river,10);
-addWaterRibbon(WATERWAYS.harbour,15);
+addWaterRibbon(WATERWAYS.brook,6);
+addWaterRibbon(WATERWAYS.river,16);
+addWaterRibbon(WATERWAYS.harbour,24);
 addWaterBasin(-145,580,112,72);
 addWaterBasin(-400,700,145,105);
 
