@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {landHeight,coastline} from '../preview/rebuild/terrain-field.mjs';
+import {landHeight,coastline,WATERWAYS} from '../preview/rebuild/terrain-field.mjs';
 
 const xyz=(east,south)=>[east-1000,south-1000];
 
@@ -28,4 +28,23 @@ test('coastal headland remains landward of the public bay shoreline',()=>{
   const bay=coastline(800);
   assert.ok(headland>900);
   assert.ok(bay<800);
+});
+
+test('waterway geometry connects the surveyed brook, river and harbour anchors',()=>{
+  assert.deepEqual(WATERWAYS.brook.at(-1),[-400,-90]);
+  assert.deepEqual(WATERWAYS.river[0],[280,250]);
+  assert.deepEqual(WATERWAYS.river.at(-1),[-140,580]);
+  assert.ok(Math.hypot(WATERWAYS.harbour.at(-1)[0]+400,WATERWAYS.harbour.at(-1)[1]-700)<130);
+});
+
+test('waterway channels are carved below their adjacent banks',()=>{
+  const brook=landHeight(-400,-320);
+  const brookBank=landHeight(-384,-320);
+  const river=landHeight(40,510);
+  const riverBank=landHeight(72,510);
+  const harbour=landHeight(-390,700);
+  const harbourBank=landHeight(-325,700);
+  assert.ok(brook<brookBank,'brook channel should sit below its bank');
+  assert.ok(river<riverBank,'river channel should sit below its bank');
+  assert.ok(harbour<harbourBank,'harbour channel should sit below its bank');
 });
