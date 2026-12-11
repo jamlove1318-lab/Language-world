@@ -90,3 +90,20 @@ A reproducible build-time downloader now fetches original external models instea
 ### Reproduction
 
 Run: bash tools/fetch-verified-world-assets.sh _site/test/assets/external. The script downloads 39 Kenney models, 9 Mint CC0 building models, the official water implementation and water normal map, then writes asset-download-manifest.json with URLs, byte sizes and SHA-256 hashes.
+
+
+## Primary art direction selected for implementation — Grab3D CC0 (2026-12-11)
+
+The mixed Kenney/Mint candidate set is preserved for comparison but is no longer the primary source. A single cohesive stylized library from Grab3D is now the preferred source for Emerald Valley's buildings, roads, nature, terrain, harbor and beach.
+
+- Source licence: CC0 1.0 per model, with no-login individual GLB downloads. Each selected model's original LICENSE.txt and manifest.json are fetched and retained.
+- 64 selected model families: 20 buildings, 9 road pieces, 7 nature assets, 6 terrain/water models, 10 harbor assets, 6 beach assets and 6 static villager display meshes.
+- 29 models also provide lightweight GLB LOD variants (1K textures / reduced triangles where the source offers them). The downloader preserves both full and light versions.
+- Roads are complete modular meshes with asphalt markings, granite curbs and sidewalks; the road segment is tileable at real-world scale (10.0 × 11.8 m). The road network will be assembled from downloaded straight, curve, four-way, T-junction, crosswalk, dead-end and sidewalk assets.
+- Water: the downloaded Ocean Wave Tile is a separate shoreline-detail asset. Animated water uses the upstream MIT-licensed boona13 WaterPlane shader, pinned to 97fb7ea3135362dbb1ba80cdfa8fb27ec8d0b159 and bundled unchanged for the browser preview.
+- The six Cozy Villager models are static meshes, not rigged characters. Do not use them as moving NPCs. Keep the project's separately sourced rigged character assets for animated residents; Cassidy requires her own accepted character.
+- Most building models are closed static exteriors. Interiors, collision and door interactions must be verified separately; the source manifest/notes must identify any movable parts before we claim an entrance works.
+- Download/validation result from the test run: 64 models, 29 light LOD variants, 93 GLB files including LOD duplicates, approximately 169.3 MB source downloads plus metadata/licences/water source. Every GLB header, CC0 metadata and licence file was checked; the water bundle passed esbuild and Node syntax validation.
+- These are the primary asset candidates, not visually accepted final placements. The model gallery at preview/rebuild/assets.html renders the actual downloaded GLBs. Visual fit in the full world still requires inspection.
+
+Reproduce with: bash tools/fetch-grab3d-world-assets.sh _site/test/assets/grab3d.
