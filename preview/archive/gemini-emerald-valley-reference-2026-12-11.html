@@ -998,3 +998,1516 @@
         });
 
         // Residential Cottages (varied palettes, rotations, and sizes)
+        const cottages = [
+          { x: -24, z: 16, rotY: 2.3,  w: 7.5, d: 6.5, h: 4.5, wallColor: 0xfef3c7, roofColor: 0xb45309 },
+          { x: -38, z: 4,  rotY: 1.4,  w: 8.2, d: 6.8, h: 4.8, wallColor: 0xfce7f3, roofColor: 0x9f1239 },
+          { x: -36, z: -18,rotY: 1.1,  w: 7.8, d: 6.5, h: 4.6, wallColor: 0xe0f2fe, roofColor: 0x1e40af },
+          { x: 38,  z: 4,  rotY: -1.6, w: 8.0, d: 7.0, h: 5.0, wallColor: 0xfef9c3, roofColor: 0xa16207 },
+          { x: 38,  z: -20,rotY: -1.3, w: 7.4, d: 6.2, h: 4.5, wallColor: 0xdcfce7, roofColor: 0x166534 },
+          { x: -8,  z: -38,rotY: 0.1,  w: 8.5, d: 6.5, h: 5.2, wallColor: 0xffedd5, roofColor: 0xc2410c },
+          { x: 10,  z: -42,rotY: -0.15,w: 7.6, d: 6.4, h: 4.6, wallColor: 0xf3e8ff, roofColor: 0x6b21a8 },
+          { x: -12, z: 28, rotY: 2.9,  w: 7.5, d: 6.5, h: 4.4, wallColor: 0xf5ecd9, roofColor: 0x9a3412 }
+        ];
+        cottages.forEach(c => addBuilding(c));
+      }
+
+      // =========================================================================
+      // 9. STREET FURNITURE, LANTERNS, BENCHES & MARKET STALLS
+      // =========================================================================
+      function addBench(x, z, rotY, label) {
+        const y = getTerrainHeight(x, z);
+        const g = new THREE.Group();
+        g.position.set(x, y, z);
+        g.rotation.y = rotY;
+        const wood = new THREE.MeshStandardMaterial({ map: texWood, roughness: 0.8 });
+        const iron = new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.5, metalness: 0.6 });
+        const seat = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.14, 0.65), wood);
+        seat.position.y = 0.55; seat.castShadow = true;
+        const back = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.55, 0.12), wood);
+        back.position.set(0, 0.9, -0.26); back.rotation.x = -0.15; back.castShadow = true;
+        const l1 = new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.55, 0.55), iron);
+        l1.position.set(-0.9, 0.27, 0);
+        const l2 = l1.clone(); l2.position.x = 0.9;
+        g.add(seat, back, l1, l2);
+        exteriorGroup.add(g);
+
+        if (label) {
+          interactables.push({ type: 'sit', id: 'bench_' + x + '_' + z, label, x, z, y, rotY });
+        }
+      }
+
+      function addStreetLamp(x, z) {
+        const y = getTerrainHeight(x, z);
+        const g = new THREE.Group();
+        g.position.set(x, y, z);
+        const pole = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.08, 0.13, 3.8, 8),
+          new THREE.MeshStandardMaterial({ color: 0x1e293b, metalness: 0.6, roughness: 0.4 })
+        );
+        pole.position.y = 1.9; pole.castShadow = true;
+        const bulbMat = new THREE.MeshStandardMaterial({
+          color: 0xfef08a, emissive: 0xf59e0b, emissiveIntensity: 0.2
+        });
+        glowingWindows.push(bulbMat);
+        const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.26, 10, 10), bulbMat);
+        bulb.position.y = 3.95;
+        g.add(pole, bulb);
+
+        const pt = new THREE.PointLight(0xffc966, 0, 14, 1.8);
+        pt.position.set(0, 3.8, 0);
+        g.add(pt);
+        streetLampLights.push(pt);
+        exteriorGroup.add(g);
+      }
+
+      function buildVillageDetails() {
+        // Benches around fountain
+        addBench(-6.5, 4.5, 0.8, 'Rest by the Fountain');
+        addBench(6.5, 4.5, -0.8, 'Rest by the Fountain');
+        addBench(0, -8.5, 0, 'Rest at Village Square');
+
+        // Streetlamps
+        [[-10, 10], [10, 10], [-10, -10], [10, -10], [0, 24], [0, -24], [64, 48], [76, 56]].forEach(([x, z]) => {
+          addStreetLamp(x, z);
+        });
+
+        // Market Stalls
+        [[-11, -13, 0.3, 0xe11d48], [11, -14, -0.3, 0x0284c7]].forEach(([x, z, ry, col]) => {
+          const y = getTerrainHeight(x, z);
+          const g = new THREE.Group();
+          g.position.set(x, y, z); g.rotation.y = ry;
+          const counter = new THREE.Mesh(
+            new THREE.BoxGeometry(3.2, 1.0, 1.4),
+            new THREE.MeshStandardMaterial({ map: texWood, roughness: 0.8 })
+          );
+          counter.position.y = 0.5; counter.castShadow = true;
+          const canopy = new THREE.Mesh(
+            new THREE.BoxGeometry(3.5, 0.16, 1.8),
+            new THREE.MeshStandardMaterial({ color: col, roughness: 0.75 })
+          );
+          canopy.position.y = 2.6; canopy.rotation.x = 0.15; canopy.castShadow = true;
+          g.add(counter, canopy);
+          [-1.4, 1.4].forEach(px => {
+            const p = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 2.5, 6), new THREE.MeshStandardMaterial({ color: 0x78350f }));
+            p.position.set(px, 1.3, 0); g.add(p);
+          });
+          exteriorGroup.add(g);
+          colliders.push({ x, z, r: 1.9 });
+        });
+      }
+
+      // =========================================================================
+      // 10. SEPARATE BEACH (EMERALD COVE) & SEPARATE HARBOUR (PORT AURELIA)
+      // =========================================================================
+      const bobbingBoats = [];
+      let lighthouseBeam = null;
+
+      function buildBeach() {
+        // Beach Umbrellas & Loungers along Emerald Cove (SW)
+        const umbrellas = [
+          { x: -46, z: 62, c: 0xf43f5e },
+          { x: -56, z: 65, c: 0x0ea5e9 },
+          { x: -66, z: 63, c: 0xf59e0b },
+          { x: -38, z: 66, c: 0x10b981 }
+        ];
+        umbrellas.forEach(u => {
+          const y = getTerrainHeight(u.x, u.z);
+          if (y < 0.3) return;
+          const g = new THREE.Group();
+          g.position.set(u.x, y, u.z);
+          const pole = new THREE.Mesh(
+            new THREE.CylinderGeometry(0.05, 0.05, 2.6, 6),
+            new THREE.MeshStandardMaterial({ color: 0xf8fafc })
+          );
+          pole.position.y = 1.3;
+          const top = new THREE.Mesh(
+            new THREE.ConeGeometry(2.1, 0.75, 10),
+            new THREE.MeshStandardMaterial({ color: u.c, roughness: 0.7 })
+          );
+          top.position.y = 2.65; top.castShadow = true;
+          const chair = new THREE.Mesh(
+            new THREE.BoxGeometry(0.9, 0.25, 1.8),
+            new THREE.MeshStandardMaterial({ color: 0xfef3c7, roughness: 0.8 })
+          );
+          chair.position.set(0.9, 0.25, 0.3); chair.rotation.y = 0.25;
+          g.add(pole, top, chair);
+          exteriorGroup.add(g);
+        });
+
+        addBench(-50, 56, 0.2, 'Relax overlooking Emerald Cove');
+
+        // Coastal boulders framing the beach cove
+        [[-78, 68, 3.2], [-82, 74, 2.4], [-22, 69, 2.8], [-27, 73, 1.9]].forEach(([x, z, s]) => {
+          const rock = new THREE.Mesh(
+            new THREE.DodecahedronGeometry(s, 1),
+            new THREE.MeshStandardMaterial({ color: 0x78716c, roughness: 0.92 })
+          );
+          rock.position.set(x, getTerrainHeight(x, z) + s * 0.25, z);
+          rock.scale.set(1.3, 0.75, 1.1);
+          rock.castShadow = true; rock.receiveShadow = true;
+          exteriorGroup.add(rock);
+          colliders.push({ x, z, r: s * 0.9 });
+        });
+      }
+
+      function buildHarbour() {
+        // Stone Quay Wall at Port Aurelia (SE)
+        const quay = new THREE.Mesh(
+          new THREE.BoxGeometry(28, 4.0, 14),
+          new THREE.MeshStandardMaterial({ map: texStone, roughness: 0.85 })
+        );
+        quay.position.set(70, 1.0, 48);
+        quay.receiveShadow = true; quay.castShadow = true;
+        exteriorGroup.add(quay);
+
+        // Harbour Boathouse / Warehouse
+        addBuilding({
+          x: 64, z: 45, rotY: 0.15, w: 9.5, d: 6.5, h: 4.8,
+          wallColor: 0x334155, roofColor: 0x991b1b, accentColor: 0xf8fafc,
+          style: 'cottage'
+        });
+
+        // Wooden Pier extending into Harbour Bay
+        const pierDeck = new THREE.Mesh(
+          new THREE.BoxGeometry(5.4, 0.35, 24),
+          new THREE.MeshStandardMaterial({ map: texWood, roughness: 0.82 })
+        );
+        pierDeck.position.set(76, 2.0, 66);
+        pierDeck.castShadow = true; pierDeck.receiveShadow = true;
+        exteriorGroup.add(pierDeck);
+
+        // Pier pilings & mooring bollards
+        for (let z = 56; z <= 76; z += 5) {
+          [-2.3, 2.3].forEach(ox => {
+            const piling = new THREE.Mesh(
+              new THREE.CylinderGeometry(0.22, 0.24, 5.2, 8),
+              new THREE.MeshStandardMaterial({ color: 0x4a3525, roughness: 0.9 })
+            );
+            piling.position.set(76 + ox, 0.2, z);
+            exteriorGroup.add(piling);
+          });
+        }
+
+        // Secondary Cross-Dock
+        const crossDock = new THREE.Mesh(
+          new THREE.BoxGeometry(14, 0.35, 4.2),
+          new THREE.MeshStandardMaterial({ map: texWood, roughness: 0.82 })
+        );
+        crossDock.position.set(84, 2.0, 68);
+        crossDock.castShadow = true; crossDock.receiveShadow = true;
+        exteriorGroup.add(crossDock);
+
+        // Crates & Barrels on the Quay
+        [[72, 52], [73.4, 52.3], [71.6, 53.5]].forEach(([x, z]) => {
+          const crate = new THREE.Mesh(
+            new THREE.BoxGeometry(1.1, 1.1, 1.1),
+            new THREE.MeshStandardMaterial({ map: texWood, roughness: 0.85 })
+          );
+          crate.position.set(x, 3.45, z); crate.castShadow = true;
+          exteriorGroup.add(crate);
+        });
+
+        // Moored Boats (Fishing Boat + Sailboats)
+        function addBoat(x, z, rotY, hasSail, hullColor) {
+          const b = new THREE.Group();
+          b.position.set(x, SEA_LEVEL + 0.2, z);
+          b.rotation.y = rotY;
+          const hull = new THREE.Mesh(
+            new THREE.BoxGeometry(2.6, 1.1, 6.2),
+            new THREE.MeshStandardMaterial({ color: hullColor, roughness: 0.65 })
+          );
+          hull.position.y = 0.25; hull.castShadow = true;
+          const bow = new THREE.Mesh(
+            new THREE.ConeGeometry(1.85, 2.2, 4),
+            new THREE.MeshStandardMaterial({ color: hullColor, roughness: 0.65 })
+          );
+          bow.rotation.x = Math.PI / 2; bow.rotation.y = Math.PI / 4;
+          bow.position.set(0, 0.25, 4.1);
+          const deck = new THREE.Mesh(
+            new THREE.BoxGeometry(2.2, 0.2, 5.2),
+            new THREE.MeshStandardMaterial({ map: texWood, roughness: 0.8 })
+          );
+          deck.position.y = 0.75;
+          b.add(hull, bow, deck);
+
+          if (hasSail) {
+            const mast = new THREE.Mesh(
+              new THREE.CylinderGeometry(0.08, 0.1, 6.8, 8),
+              new THREE.MeshStandardMaterial({ color: 0x78350f })
+            );
+            mast.position.set(0, 4.0, 0.2);
+            const sail = new THREE.Mesh(
+              new THREE.ConeGeometry(2.3, 5.2, 3),
+              new THREE.MeshStandardMaterial({ color: 0xfefce8, roughness: 0.9, side: THREE.DoubleSide })
+            );
+            sail.position.set(0, 4.2, 0.9); sail.scale.set(0.15, 1, 1);
+            b.add(mast, sail);
+          } else {
+            const cabin = new THREE.Mesh(
+              new THREE.BoxGeometry(1.6, 1.4, 2.0),
+              new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.6 })
+            );
+            cabin.position.set(0, 1.5, -0.6); cabin.castShadow = true;
+            b.add(cabin);
+          }
+          exteriorGroup.add(b);
+          bobbingBoats.push({ mesh: b, phase: Math.random() * Math.PI * 2 });
+        }
+
+        addBoat(83, 61, 0.3, false, 0x1d4ed8);
+        addBoat(89, 75, -0.5, true, 0xf8fafc);
+        addBoat(69, 73, 0.1, true, 0xb91c1c);
+
+        // Harbour Lighthouse on Breakwater Point
+        const lhX = 96, lhZ = 54;
+        const lhGroup = new THREE.Group();
+        lhGroup.position.set(lhX, Math.max(1.2, getTerrainHeight(lhX, lhZ)), lhZ);
+        const lhRock = new THREE.Mesh(
+          new THREE.CylinderGeometry(4.5, 6.0, 3.2, 10),
+          new THREE.MeshStandardMaterial({ map: texStone, roughness: 0.9 })
+        );
+        lhRock.position.y = -0.5;
+        const tower = new THREE.Mesh(
+          new THREE.CylinderGeometry(1.4, 2.2, 12.5, 16),
+          new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.6 })
+        );
+        tower.position.y = 6.8; tower.castShadow = true;
+        const stripe = new THREE.Mesh(
+          new THREE.CylinderGeometry(1.65, 1.85, 2.6, 16),
+          new THREE.MeshStandardMaterial({ color: 0xdc2626, roughness: 0.6 })
+        );
+        stripe.position.y = 8.2;
+        const lantern = new THREE.Mesh(
+          new THREE.CylinderGeometry(1.2, 1.2, 1.6, 12),
+          new THREE.MeshStandardMaterial({ color: 0xfef08a, emissive: 0xf59e0b, emissiveIntensity: 0.9 })
+        );
+        lantern.position.y = 13.7;
+        const roof = new THREE.Mesh(
+          new THREE.ConeGeometry(1.5, 1.8, 12),
+          new THREE.MeshStandardMaterial({ color: 0xb91c1c, roughness: 0.5 })
+        );
+        roof.position.y = 15.4;
+        lhGroup.add(lhRock, tower, stripe, lantern, roof);
+
+        lighthouseBeam = new THREE.SpotLight(0xfef08a, 0, 85, 0.25, 0.5);
+        lighthouseBeam.position.set(0, 13.8, 0);
+        const target = new THREE.Object3D();
+        target.position.set(30, 2, 0);
+        lhGroup.add(target);
+        lighthouseBeam.target = target;
+        lhGroup.add(lighthouseBeam);
+
+        exteriorGroup.add(lhGroup);
+      }
+
+      // =========================================================================
+      // 11. SCENIC HILLTOPS (WHISPERING RIDGE & SOLSTICE OCEAN CLIFF)
+      // =========================================================================
+      function buildScenicHilltops() {
+        // 1) Whispering Ridge (Village Hilltop Viewpoint) at (-70, -68)
+        const rx = -70, rz = -68, ry = getTerrainHeight(rx, rz);
+        const pergola = new THREE.Group();
+        pergola.position.set(rx, ry, rz);
+        const pMat = new THREE.MeshStandardMaterial({ map: texWood, roughness: 0.8 });
+        [[-2.4, -1.6], [2.4, -1.6], [-2.4, 1.6], [2.4, 1.6]].forEach(([px, pz]) => {
+          const post = new THREE.Mesh(new THREE.BoxGeometry(0.24, 3.2, 0.24), pMat);
+          post.position.set(px, 1.6, pz); post.castShadow = true;
+          pergola.add(post);
+        });
+        for (let bx = -2.6; bx <= 2.6; bx += 0.85) {
+          const beam = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.2, 3.8), pMat);
+          beam.position.set(bx, 3.25, 0); beam.castShadow = true;
+          pergola.add(beam);
+        }
+        exteriorGroup.add(pergola);
+        addBench(rx, rz, 0.78, 'Take in the Valley Panorama');
+
+        // 2) Solstice Cliff (Separate Ocean-View Hilltop) at (84, -52)
+        const ox = 84, oz = -52, oy = getTerrainHeight(ox, oz);
+        const stoneDeck = new THREE.Mesh(
+          new THREE.CylinderGeometry(5.5, 6.2, 0.5, 16),
+          new THREE.MeshStandardMaterial({ map: texStone, roughness: 0.88 })
+        );
+        stoneDeck.position.set(ox, oy + 0.1, oz);
+        stoneDeck.receiveShadow = true;
+        exteriorGroup.add(stoneDeck);
+        addBench(ox - 1.2, oz - 1.2, -0.7, 'Watch the Ocean Horizon');
+      }
+
+      // =========================================================================
+      // 12. NATURAL VEGETATION (PINE, BROADLEAF, PALM TREES & WILDFLOWERS)
+      // =========================================================================
+      const swayingTrees = [];
+      function addTree(x, z, type) {
+        const y = getTerrainHeight(x, z);
+        if (y < 0.8) return;
+        const g = new THREE.Group();
+        g.position.set(x, y, z);
+
+        const scale = 0.82 + Math.abs(Math.sin(x * 12.3 + z * 7.1)) * 0.45;
+        const trunkMat = new THREE.MeshStandardMaterial({ color: 0x5c3d28, roughness: 0.92 });
+
+        if (type === 'palm') {
+          const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.18, 0.34, 6.2, 7), trunkMat);
+          trunk.position.y = 3.0; trunk.rotation.z = 0.14; trunk.castShadow = true;
+          g.add(trunk);
+          const frondMat = new THREE.MeshStandardMaterial({ color: 0x2e8b57, roughness: 0.8 });
+          for (let i = 0; i < 6; i++) {
+            const f = new THREE.Mesh(new THREE.ConeGeometry(0.75, 3.2, 4), frondMat);
+            f.position.set(0.4, 6.0, 0);
+            f.rotation.z = Math.PI * 0.38;
+            f.rotation.y = (i / 6) * Math.PI * 2;
+            f.castShadow = true;
+            g.add(f);
+          }
+        } else if (type === 'pine') {
+          const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.36, 3.0, 7), trunkMat);
+          trunk.position.y = 1.5; trunk.castShadow = true;
+          g.add(trunk);
+          const leafMat = new THREE.MeshStandardMaterial({ color: 0x1e5631, roughness: 0.88 });
+          [3.6, 5.2, 6.6].forEach((cy, idx) => {
+            const c = new THREE.Mesh(new THREE.ConeGeometry(2.3 - idx * 0.55, 2.7, 7), leafMat);
+            c.position.y = cy; c.castShadow = true;
+            g.add(c);
+          });
+        } else {
+          // Stylized Mediterranean broadleaf oak/cypress
+          const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.42, 3.2, 7), trunkMat);
+          trunk.position.y = 1.6; trunk.castShadow = true;
+          g.add(trunk);
+          const hueShift = (Math.sin(x * 0.5) * 0.04);
+          const col = new THREE.Color().setHSL(0.32 + hueShift, 0.48, 0.34);
+          const foliageMat = new THREE.MeshStandardMaterial({ color: col, roughness: 0.85 });
+          const c1 = new THREE.Mesh(new THREE.DodecahedronGeometry(2.2, 1), foliageMat);
+          c1.position.set(0, 4.4, 0); c1.castShadow = true;
+          const c2 = new THREE.Mesh(new THREE.DodecahedronGeometry(1.5, 1), foliageMat);
+          c2.position.set(1.1, 3.9, 0.7); c2.castShadow = true;
+          const c3 = new THREE.Mesh(new THREE.DodecahedronGeometry(1.4, 1), foliageMat);
+          c3.position.set(-1.0, 4.1, -0.6); c3.castShadow = true;
+          g.add(c1, c2, c3);
+        }
+
+        g.scale.setScalar(scale);
+        exteriorGroup.add(g);
+        swayingTrees.push({ mesh: g, phase: (x + z) * 0.1 });
+      }
+
+      function buildVegetation() {
+        // Deterministic pseudo-random tree placement avoiding roads & building footprints
+        let seed = 42;
+        function rand() {
+          seed = (seed * 16807) % 2147483647;
+          return (seed - 1) / 2147483646;
+        }
+
+        for (let i = 0; i < 165; i++) {
+          const x = (rand() - 0.5) * 230;
+          const z = (rand() - 0.5) * 210;
+          const y = getTerrainHeight(x, z);
+          if (y < 1.2) continue;
+
+          // Keep central village square & roads open
+          if (Math.hypot(x, z) < 19) continue;
+          if (Math.abs(x) < 4.5 && Math.abs(z) < 38) continue;
+          if (Math.abs(z) < 4.5 && Math.abs(x) < 38) continue;
+
+          // Keep viewpoint clearings open
+          if (Math.hypot(x + 70, z + 68) < 9) continue;
+          if (Math.hypot(x - 84, z + 52) < 9) continue;
+          // Keep harbour quay clear
+          if (x > 52 && x < 98 && z > 36 && z < 80) continue;
+
+          // Avoid overlapping buildings
+          let blocked = false;
+          for (const c of colliders) {
+            if (Math.hypot(x - c.x, z - c.z) < c.r + 3.2) { blocked = true; break; }
+          }
+          if (blocked) continue;
+
+          const type = (z > 42 && x < 5) ? 'palm' : (y > 11 ? 'pine' : (rand() > 0.4 ? 'oak' : 'pine'));
+          addTree(x, z, type);
+        }
+
+        // Wildflower clusters around village & hilltops
+        const flowerColors = [0xf43f5e, 0xfbbf24, 0xa855f7, 0xf8fafc, 0x38bdf8];
+        for (let i = 0; i < 80; i++) {
+          const x = (rand() - 0.5) * 180;
+          const z = (rand() - 0.5) * 160;
+          const y = getTerrainHeight(x, z);
+          if (y < 2.5 || Math.hypot(x, z) < 16) continue;
+          const fl = new THREE.Mesh(
+            new THREE.SphereGeometry(0.28, 6, 6),
+            new THREE.MeshStandardMaterial({ color: flowerColors[i % flowerColors.length], roughness: 0.7 })
+          );
+          fl.position.set(x, y + 0.18, z);
+          exteriorGroup.add(fl);
+        }
+      }
+
+      // =========================================================================
+      // 13. AMBIENT CLOUDS & CIRCLING SEABIRDS
+      // =========================================================================
+      const clouds = [];
+      const birds = [];
+      function buildSkyLife() {
+        const cloudMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.95, transparent: true, opacity: 0.88 });
+        for (let i = 0; i < 16; i++) {
+          const cg = new THREE.Group();
+          const puffs = 3 + (i % 3);
+          for (let p = 0; p < puffs; p++) {
+            const m = new THREE.Mesh(new THREE.DodecahedronGeometry(5 + (p % 2) * 2.5, 1), cloudMat);
+            m.position.set(p * 5.5 - puffs * 2.5, (p % 2) * 1.4, (p % 3) * 1.6);
+            m.scale.set(1.4, 0.55, 1.0);
+            cg.add(m);
+          }
+          cg.position.set((i - 8) * 34, 58 + (i % 4) * 8, -110 + (i % 5) * 55);
+          exteriorGroup.add(cg);
+          clouds.push(cg);
+        }
+
+        // Circling seabirds over coast & harbour
+        const birdMat = new THREE.MeshBasicMaterial({ color: 0xf8fafc, side: THREE.DoubleSide });
+        for (let i = 0; i < 9; i++) {
+          const bg = new THREE.Group();
+          const wL = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.25), birdMat);
+          wL.position.x = -0.45;
+          const wR = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.25), birdMat);
+          wR.position.x = 0.45;
+          bg.add(wL, wR);
+          exteriorGroup.add(bg);
+          birds.push({ group: bg, wL, wR, cx: (i % 2 === 0 ? -45 : 75), cz: 62, r: 18 + i * 3.5, h: 19 + (i % 3) * 4, speed: 0.35 + (i % 4) * 0.08, angle: i * 0.9 });
+        }
+      }
+
+      // =========================================================================
+      // 14. STYLIZED CHARACTERS (PLAYER, CASSIDY & RESIDENTS)
+      // =========================================================================
+      function createCharacterMesh(cfg) {
+        const g = new THREE.Group();
+        const skin = new THREE.MeshStandardMaterial({ color: 0xf1c29b, roughness: 0.65 });
+        const shirt = new THREE.MeshStandardMaterial({ color: cfg.shirt, roughness: 0.75 });
+        const pants = new THREE.MeshStandardMaterial({ color: cfg.pants, roughness: 0.85 });
+        const hair = new THREE.MeshStandardMaterial({ color: cfg.hair, roughness: 0.8 });
+
+        const legL = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.11, 0.75, 8), pants);
+        legL.position.set(-0.16, 0.38, 0); legL.castShadow = true;
+        const legR = legL.clone(); legR.position.x = 0.16;
+
+        const torso = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.24, 0.78, 10), shirt);
+        torso.position.y = 1.12; torso.castShadow = true;
+
+        const head = new THREE.Mesh(new THREE.SphereGeometry(0.27, 14, 14), skin);
+        head.position.y = 1.74; head.castShadow = true;
+
+        const hairCap = new THREE.Mesh(new THREE.SphereGeometry(0.29, 12, 10, 0, Math.PI * 2, 0, Math.PI * 0.58), hair);
+        hairCap.position.y = 1.78;
+
+        const armL = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.08, 0.65, 8), shirt);
+        armL.position.set(-0.36, 1.12, 0); armL.rotation.z = 0.12;
+        const armR = armL.clone(); armR.position.x = 0.36; armR.rotation.z = -0.12;
+
+        g.add(legL, legR, torso, head, hairCap, armL, armR);
+
+        if (cfg.scarf) {
+          const scarf = new THREE.Mesh(
+            new THREE.TorusGeometry(0.21, 0.07, 8, 14),
+            new THREE.MeshStandardMaterial({ color: cfg.scarf, roughness: 0.8 })
+          );
+          scarf.rotation.x = Math.PI / 2;
+          scarf.position.y = 1.48;
+          g.add(scarf);
+        }
+
+        g.userData = { legL, legR, armL, armR, walkPhase: 0 };
+        return g;
+      }
+
+      const player = {
+        mesh: createCharacterMesh({ shirt: 0x2563eb, pants: 0x1e293b, hair: 0x1c1917, scarf: 0x34d399 }),
+        x: 0, z: 12, y: getTerrainHeight(0, 12),
+        rotY: Math.PI, speed: 0, sitting: false
+      };
+      player.mesh.position.set(player.x, player.y, player.z);
+      scene.add(player.mesh);
+
+      const residentObjects = [];
+      let cassidyObj = null;
+      let cassidyFollowing = false;
+
+      function buildResidents() {
+        RESIDENTS_DATA.forEach(r => {
+          const mesh = createCharacterMesh(r);
+          const y = getTerrainHeight(r.x, r.z);
+          mesh.position.set(r.x, y, r.z);
+          exteriorGroup.add(mesh);
+          const obj = { data: r, mesh, x: r.x, z: r.z, y, rotY: 0, homeX: r.x, homeZ: r.z };
+          residentObjects.push(obj);
+          if (r.isCompanion) cassidyObj = obj;
+
+          interactables.push({
+            type: 'npc',
+            id: r.id,
+            label: `Talk to ${r.name}`,
+            npc: obj
+          });
+        });
+      }
+
+      // =========================================================================
+      // 15. EXPLORABLE FURNISHED BUILDING INTERIORS (CINEMA, CAFÉ, SCHOOL)
+      // =========================================================================
+      let activeInterior = null; // null | 'cinema' | 'cafe' | 'school'
+      let interiorBounds = { minX: -8, maxX: 8, minZ: -8, maxZ: 8 };
+      let interiorColliders = [];
+      let returnCoords = { x: 0, z: 12 };
+
+      // Cinema animated screen texture (plus user local video support!)
+      const cinemaCanvas = document.createElement('canvas');
+      cinemaCanvas.width = 512; cinemaCanvas.height = 288;
+      const cinemaCtx = cinemaCanvas.getContext('2d');
+      const cinemaTex = new THREE.CanvasTexture(cinemaCanvas);
+      let cinemaScreenMesh = null;
+      let userVideoEl = null;
+
+      function updateCinemaScreen(time) {
+        if (userVideoEl && !userVideoEl.paused && userVideoEl.readyState >= 2) {
+          cinemaCtx.drawImage(userVideoEl, 0, 0, 512, 288);
+          cinemaTex.needsUpdate = true;
+          return;
+        }
+        const grad = cinemaCtx.createLinearGradient(0, 0, 0, 288);
+        grad.addColorStop(0, '#0f172a');
+        grad.addColorStop(0.55, '#1e3a5f');
+        grad.addColorStop(1, '#065f46');
+        cinemaCtx.fillStyle = grad;
+        cinemaCtx.fillRect(0, 0, 512, 288);
+
+        // Animated glowing moon & drifting waves
+        const mx = 256 + Math.sin(time * 0.4) * 70;
+        cinemaCtx.fillStyle = '#fde68a';
+        cinemaCtx.beginPath(); cinemaCtx.arc(mx, 92, 28, 0, Math.PI * 2); cinemaCtx.fill();
+
+        cinemaCtx.fillStyle = 'rgba(52, 211, 153, 0.25)';
+        for (let i = 0; i < 3; i++) {
+          cinemaCtx.beginPath();
+          cinemaCtx.moveTo(0, 210 + i * 24);
+          for (let x = 0; x <= 512; x += 32) {
+            cinemaCtx.lineTo(x, 210 + i * 24 + Math.sin(x * 0.03 + time * 2 + i) * 7);
+          }
+          cinemaCtx.lineTo(512, 288); cinemaCtx.lineTo(0, 288); cinemaCtx.fill();
+        }
+
+        cinemaCtx.fillStyle = '#ffffff';
+        cinemaCtx.font = 'bold 26px Inter, sans-serif';
+        cinemaCtx.textAlign = 'center';
+        cinemaCtx.fillText('EMERALD VALLEY CINEMA', 256, 156);
+        cinemaCtx.fillStyle = '#a7f3d0';
+        cinemaCtx.font = '15px Inter, sans-serif';
+        cinemaCtx.fillText('Ready for Language Immersion Films • Click "Load Video" above', 256, 186);
+        cinemaTex.needsUpdate = true;
+      }
+
+      function buildInteriorRoom(type) {
+        while (interiorGroup.children.length > 0) {
+          interiorGroup.remove(interiorGroup.children[0]);
+        }
+        interiorColliders = [];
+
+        const amb = new THREE.AmbientLight(0xfff1dc, 0.55);
+        interiorGroup.add(amb);
+
+        if (type === 'cinema') {
+          interiorBounds = { minX: -7.5, maxX: 7.5, minZ: -9.5, maxZ: 7.5 };
+          // Floor, Ceiling, Solid Walls
+          const floor = new THREE.Mesh(
+            new THREE.PlaneGeometry(17, 20),
+            new THREE.MeshStandardMaterial({ map: texCarpet, roughness: 0.92 })
+          );
+          floor.rotation.x = -Math.PI / 2;
+          interiorGroup.add(floor);
+
+          const wallMat = new THREE.MeshStandardMaterial({ color: 0x261420, roughness: 0.85 });
+          const backW = new THREE.Mesh(new THREE.BoxGeometry(17, 7, 0.5), wallMat); backW.position.set(0, 3.5, -10.2);
+          const frontW = new THREE.Mesh(new THREE.BoxGeometry(17, 7, 0.5), wallMat); frontW.position.set(0, 3.5, 8.6);
+          const leftW = new THREE.Mesh(new THREE.BoxGeometry(0.5, 7, 20), wallMat); leftW.position.set(-8.4, 3.5, -0.8);
+          const rightW = new THREE.Mesh(new THREE.BoxGeometry(0.5, 7, 20), wallMat); rightW.position.set(8.4, 3.5, -0.8);
+          const ceil = new THREE.Mesh(new THREE.PlaneGeometry(17, 20), new THREE.MeshStandardMaterial({ color: 0x180d16 }));
+          ceil.rotation.x = Math.PI / 2; ceil.position.y = 7.0;
+          interiorGroup.add(backW, frontW, leftW, rightW, ceil);
+
+          // Cinema Screen + Velvet Curtains
+          const screenFrame = new THREE.Mesh(
+            new THREE.BoxGeometry(11.6, 6.2, 0.25),
+            new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.5 })
+          );
+          screenFrame.position.set(0, 3.6, -9.8);
+          cinemaScreenMesh = new THREE.Mesh(
+            new THREE.PlaneGeometry(10.8, 5.6),
+            new THREE.MeshBasicMaterial({ map: cinemaTex })
+          );
+          cinemaScreenMesh.position.set(0, 3.6, -9.64);
+          interiorGroup.add(screenFrame, cinemaScreenMesh);
+
+          const curtainMat = new THREE.MeshStandardMaterial({ color: 0x881337, roughness: 0.85 });
+          [-6.4, 6.4].forEach(cx => {
+            const c = new THREE.Mesh(new THREE.CylinderGeometry(0.6, 0.65, 6.8, 10), curtainMat);
+            c.position.set(cx, 3.4, -9.5);
+            interiorGroup.add(c);
+          });
+
+          // Tiered Velvet Cinema Seating (3 rows, center aisle open for walking!)
+          const seatMat = new THREE.MeshStandardMaterial({ color: 0x9f1239, roughness: 0.8 });
+          [-4.2, -1.6, 1.0].forEach(rz => {
+            [-5.2, -3.7, -2.2, 2.2, 3.7, 5.2].forEach(rx => {
+              const s = new THREE.Group();
+              s.position.set(rx, 0, rz);
+              const base = new THREE.Mesh(new THREE.BoxGeometry(1.1, 0.55, 0.9), seatMat);
+              base.position.y = 0.28;
+              const back = new THREE.Mesh(new THREE.BoxGeometry(1.1, 1.0, 0.22), seatMat);
+              back.position.set(0, 0.85, 0.36);
+              s.add(base, back);
+              interiorGroup.add(s);
+              interiorColliders.push({ x: rx, z: rz, r: 0.72 });
+            });
+          });
+
+          // Warm wall sconces
+          [[-7.8, -5], [7.8, -5], [-7.8, 2], [7.8, 2]].forEach(([lx, lz]) => {
+            const pt = new THREE.PointLight(0xffb86c, 0.9, 12);
+            pt.position.set(lx, 4.2, lz);
+            interiorGroup.add(pt);
+          });
+        } else if (type === 'cafe') {
+          interiorBounds = { minX: -6.2, maxX: 6.2, minZ: -6.0, maxZ: 6.0 };
+          const floor = new THREE.Mesh(
+            new THREE.PlaneGeometry(14, 14),
+            new THREE.MeshStandardMaterial({ map: texTile, roughness: 0.7 })
+          );
+          floor.rotation.x = -Math.PI / 2;
+          interiorGroup.add(floor);
+
+          const wallMat = new THREE.MeshStandardMaterial({ map: texStucco, color: 0xfef3c7, roughness: 0.85 });
+          const backW = new THREE.Mesh(new THREE.BoxGeometry(14, 5.5, 0.4), wallMat); backW.position.set(0, 2.75, -7);
+          const frontW = new THREE.Mesh(new THREE.BoxGeometry(14, 5.5, 0.4), wallMat); frontW.position.set(0, 2.75, 7);
+          const leftW = new THREE.Mesh(new THREE.BoxGeometry(0.4, 5.5, 14), wallMat); leftW.position.set(-7, 2.75, 0);
+          const rightW = new THREE.Mesh(new THREE.BoxGeometry(0.4, 5.5, 14), wallMat); rightW.position.set(7, 2.75, 0);
+          interiorGroup.add(backW, frontW, leftW, rightW);
+
+          // Bakery Counter + Pastry Case
+          const counter = new THREE.Mesh(
+            new THREE.BoxGeometry(7.2, 1.1, 1.4),
+            new THREE.MeshStandardMaterial({ map: texWood, roughness: 0.7 })
+          );
+          counter.position.set(0, 0.55, -4.6);
+          const glass = new THREE.Mesh(
+            new THREE.BoxGeometry(2.6, 0.8, 0.9),
+            new THREE.MeshStandardMaterial({ color: 0xe0f2fe, transparent: true, opacity: 0.55, roughness: 0.1 })
+          );
+          glass.position.set(-1.5, 1.5, -4.6);
+          interiorGroup.add(counter, glass);
+          interiorColliders.push({ x: 0, z: -4.6, r: 2.2 });
+
+          // Bistro Tables & Chairs
+          [[-3.6, 0.5], [3.6, 0.5], [-3.6, 3.8], [3.6, 3.8]].forEach(([tx, tz]) => {
+            const top = new THREE.Mesh(
+              new THREE.CylinderGeometry(0.9, 0.9, 0.12, 14),
+              new THREE.MeshStandardMaterial({ map: texWood, roughness: 0.6 })
+            );
+            top.position.set(tx, 0.85, tz);
+            const leg = new THREE.Mesh(
+              new THREE.CylinderGeometry(0.1, 0.25, 0.85, 8),
+              new THREE.MeshStandardMaterial({ color: 0x1e293b })
+            );
+            leg.position.set(tx, 0.42, tz);
+            interiorGroup.add(top, leg);
+            interiorColliders.push({ x: tx, z: tz, r: 1.1 });
+          });
+
+          const l1 = new THREE.PointLight(0xffdca8, 1.35, 18); l1.position.set(0, 4.4, -1);
+          const l2 = new THREE.PointLight(0xffdca8, 1.1, 16); l2.position.set(0, 4.4, 3.5);
+          interiorGroup.add(l1, l2);
+        } else if (type === 'school') {
+          interiorBounds = { minX: -6.8, maxX: 6.8, minZ: -6.5, maxZ: 6.5 };
+          const floor = new THREE.Mesh(
+            new THREE.PlaneGeometry(15, 15),
+            new THREE.MeshStandardMaterial({ map: texWood, roughness: 0.8 })
+          );
+          floor.rotation.x = -Math.PI / 2;
+          interiorGroup.add(floor);
+
+          const wallMat = new THREE.MeshStandardMaterial({ color: 0xf1f5f9, roughness: 0.85 });
+          const backW = new THREE.Mesh(new THREE.BoxGeometry(15, 5.8, 0.4), wallMat); backW.position.set(0, 2.9, -7.4);
+          const frontW = new THREE.Mesh(new THREE.BoxGeometry(15, 5.8, 0.4), wallMat); frontW.position.set(0, 2.9, 7.4);
+          const leftW = new THREE.Mesh(new THREE.BoxGeometry(0.4, 5.8, 15), wallMat); leftW.position.set(-7.4, 2.9, 0);
+          const rightW = new THREE.Mesh(new THREE.BoxGeometry(0.4, 5.8, 15), wallMat); rightW.position.set(7.4, 2.9, 0);
+          interiorGroup.add(backW, frontW, leftW, rightW);
+
+          // Chalkboard with Multilingual Welcome
+          const cbCanvas = document.createElement('canvas');
+          cbCanvas.width = 512; cbCanvas.height = 200;
+          const cctx = cbCanvas.getContext('2d');
+          cctx.fillStyle = '#14532d'; cctx.fillRect(0, 0, 512, 200);
+          cctx.strokeStyle = '#92400e'; cctx.lineWidth = 14; cctx.strokeRect(0, 0, 512, 200);
+          cctx.fillStyle = '#f8fafc'; cctx.font = 'bold 26px Inter, sans-serif'; cctx.textAlign = 'center';
+          cctx.fillText('Welcome to Emerald Valley School', 256, 68);
+          cctx.font = '20px Inter, sans-serif'; cctx.fillStyle = '#bbf7d0';
+          cctx.fillText('¡Hola!  •  Bonjour!  •  こんにちは!', 256, 126);
+          const board = new THREE.Mesh(
+            new THREE.PlaneGeometry(7.2, 2.8),
+            new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(cbCanvas) })
+          );
+          board.position.set(0, 2.9, -7.15);
+          interiorGroup.add(board);
+
+          // Student Desks
+          [[-3.6, -1.5], [3.6, -1.5], [-3.6, 2.0], [3.6, 2.0]].forEach(([dx, dz]) => {
+            const desk = new THREE.Mesh(
+              new THREE.BoxGeometry(2.0, 0.82, 1.0),
+              new THREE.MeshStandardMaterial({ map: texWood, roughness: 0.75 })
+            );
+            desk.position.set(dx, 0.41, dz);
+            interiorGroup.add(desk);
+            interiorColliders.push({ x: dx, z: dz, r: 1.15 });
+          });
+
+          const light = new THREE.PointLight(0xffffff, 1.3, 22);
+          light.position.set(0, 4.8, 0);
+          interiorGroup.add(light);
+        }
+      }
+
+      function enterBuilding(id, retX, retZ) {
+        activeInterior = id;
+        returnCoords = { x: retX, z: retZ };
+        buildInteriorRoom(id);
+        exteriorGroup.visible = false;
+        interiorGroup.visible = true;
+        scene.fog.density = 0.0001;
+        scene.background = new THREE.Color(id === 'cinema' ? 0x120a10 : 0x1e293b);
+
+        player.x = 0; player.z = id === 'cinema' ? 5.8 : 4.8; player.y = 0;
+        player.rotY = Math.PI;
+        player.mesh.position.set(player.x, 0, player.z);
+        camYaw = 0; camPitch = 0.25; camDist = 6.2;
+
+        const bar = document.getElementById('interior-bar');
+        bar.classList.remove('hidden'); bar.classList.add('flex');
+        const names = { cinema: 'Inside Emerald Cinema', cafe: 'Inside La Brise Café', school: 'Inside Valley School' };
+        document.getElementById('interior-title').textContent = names[id] || 'Interior';
+        document.getElementById('zone-name').textContent = names[id];
+        document.getElementById('zone-subtitle').textContent = 'Explorable Interior';
+
+        const vidBtn = document.getElementById('btn-cinema-video');
+        if (id === 'cinema') vidBtn.classList.remove('hidden');
+        else vidBtn.classList.add('hidden');
+      }
+
+      function exitBuilding() {
+        if (!activeInterior) return;
+        activeInterior = null;
+        interiorGroup.visible = false;
+        exteriorGroup.visible = true;
+        player.x = returnCoords.x;
+        player.z = returnCoords.z;
+        player.y = getTerrainHeight(player.x, player.z);
+        player.mesh.position.set(player.x, player.y, player.z);
+        camDist = 11.5;
+
+        document.getElementById('interior-bar').classList.add('hidden');
+        document.getElementById('interior-bar').classList.remove('flex');
+        applyLightingAndWeather();
+      }
+
+      // =========================================================================
+      // 16. DAY/NIGHT CYCLE & WEATHER SYSTEM
+      // =========================================================================
+      let timeOfDay = 0.42; // 0=midnight, 0.25=morning, 0.42=afternoon, 0.72=evening, 0.92=night
+      let autoCycle = true;
+      let weatherMode = 'sunny'; // sunny | cloudy | rain | fog
+
+      // Rain Particle System
+      const rainCount = 700;
+      const rainGeo = new THREE.BufferGeometry();
+      const rainPos = new Float32Array(rainCount * 3);
+      for (let i = 0; i < rainCount; i++) {
+        rainPos[i * 3] = (Math.random() - 0.5) * 70;
+        rainPos[i * 3 + 1] = Math.random() * 32;
+        rainPos[i * 3 + 2] = (Math.random() - 0.5) * 70;
+      }
+      rainGeo.setAttribute('position', new THREE.BufferAttribute(rainPos, 3));
+      const rainPoints = new THREE.Points(
+        rainGeo,
+        new THREE.PointsMaterial({ color: 0xcbe8ff, size: 0.24, transparent: true, opacity: 0.7 })
+      );
+      rainPoints.visible = false;
+      exteriorGroup.add(rainPoints);
+
+      function applyLightingAndWeather() {
+        if (activeInterior) return;
+
+        // Sun elevation angle from timeOfDay
+        const sunAngle = (timeOfDay - 0.25) * Math.PI * 2;
+        const sunY = Math.sin(sunAngle);
+        const sunX = Math.cos(sunAngle);
+        sunLight.position.set(sunX * 140, Math.max(12, sunY * 140), 55);
+        sunMesh.position.set(sunX * 260, sunY * 220, 90);
+        sunMesh.visible = sunY > -0.1;
+
+        // Determine Sky & Light Palette
+        const sky = new THREE.Color();
+        const fogCol = new THREE.Color();
+        let sunInt = 1.2, hemiInt = 0.72, glowInt = 0.1, lampInt = 0, starOp = 0;
+        let tLabel = 'Afternoon', tIcon = '☀️';
+
+        if (timeOfDay >= 0.20 && timeOfDay < 0.34) {
+          tLabel = 'Morning'; tIcon = '🌅';
+          sky.setHex(0x9bd7f0); fogCol.setHex(0xcbe8f5);
+          sunLight.color.setHex(0xffe4b5); sunInt = 1.1; hemiInt = 0.72; glowInt = 0.15;
+        } else if (timeOfDay >= 0.34 && timeOfDay < 0.66) {
+          tLabel = 'Afternoon'; tIcon = '☀️';
+          sky.setHex(0x7cc4eb); fogCol.setHex(0xa8d8ef);
+          sunLight.color.setHex(0xfff7e6); sunInt = 1.3; hemiInt = 0.78; glowInt = 0.08;
+        } else if (timeOfDay >= 0.66 && timeOfDay < 0.80) {
+          tLabel = 'Evening'; tIcon = '🌇';
+          sky.setHex(0xe07a5f); fogCol.setHex(0xf2a679);
+          sunLight.color.setHex(0xff9e5e); sunInt = 0.95; hemiInt = 0.55; glowInt = 0.65; lampInt = 1.2; starOp = 0.25;
+        } else {
+          tLabel = 'Night'; tIcon = '🌙';
+          sky.setHex(0x0b162c); fogCol.setHex(0x111d36);
+          sunLight.color.setHex(0x88b0e0); sunInt = 0.32; hemiInt = 0.25; glowInt = 1.1; lampInt = 2.0; starOp = 0.9;
+        }
+
+        // Weather modifiers
+        let fogDensity = 0.0038;
+        if (weatherMode === 'cloudy') {
+          sky.lerp(new THREE.Color(0x8a9aa8), 0.55);
+          fogCol.lerp(new THREE.Color(0x9aa8b4), 0.55);
+          sunInt *= 0.65; fogDensity = 0.0055;
+        } else if (weatherMode === 'rain') {
+          sky.lerp(new THREE.Color(0x475569), 0.72);
+          fogCol.lerp(new THREE.Color(0x546375), 0.72);
+          sunInt *= 0.45; fogDensity = 0.0078;
+        } else if (weatherMode === 'fog') {
+          sky.lerp(new THREE.Color(0xcbd5e1), 0.75);
+          fogCol.lerp(new THREE.Color(0xcbd5e1), 0.82);
+          sunInt *= 0.55; fogDensity = 0.0145;
+        }
+
+        scene.background.copy(sky);
+        scene.fog.color.copy(fogCol);
+        scene.fog.density = fogDensity;
+        sunLight.intensity = sunInt;
+        hemiLight.intensity = hemiInt;
+        starMat.opacity = weatherMode === 'sunny' ? starOp : starOp * 0.2;
+        rainPoints.visible = weatherMode === 'rain';
+
+        glowingWindows.forEach(m => { m.emissiveIntensity = glowInt; });
+        streetLampLights.forEach(l => { l.intensity = lampInt; });
+        if (lighthouseBeam) lighthouseBeam.intensity = lampInt > 0 ? 3.2 : 0;
+
+        document.getElementById('time-label').textContent = tLabel;
+        document.getElementById('time-icon').textContent = tIcon;
+        document.getElementById('weather-label').textContent = weatherMode.charAt(0).toUpperCase() + weatherMode.slice(1);
+      }
+
+      // =========================================================================
+      // 17. AMBIENT WEB AUDIO SYNTHESIS (OCEAN SURF & WIND)
+      // =========================================================================
+      let audioCtx = null, masterGain = null, oceanGain = null, audioEnabled = false;
+
+      function initAudio() {
+        if (audioCtx) return;
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        audioCtx = new AC();
+        masterGain = audioCtx.createGain();
+        masterGain.gain.value = 0.22;
+        masterGain.connect(audioCtx.destination);
+
+        // Pink-ish noise buffer for gentle ocean surf & valley breeze
+        const bufSize = audioCtx.sampleRate * 3;
+        const buf = audioCtx.createBuffer(1, bufSize, audioCtx.sampleRate);
+        const data = buf.getChannelData(0);
+        let last = 0;
+        for (let i = 0; i < bufSize; i++) {
+          const white = Math.random() * 2 - 1;
+          data[i] = (last + 0.02 * white) / 1.02;
+          last = data[i];
+          data[i] *= 2.5;
+        }
+        const noise = audioCtx.createBufferSource();
+        noise.buffer = buf; noise.loop = true;
+
+        const filter = audioCtx.createBiquadFilter();
+        filter.type = 'lowpass'; filter.frequency.value = 340;
+
+        oceanGain = audioCtx.createGain();
+        oceanGain.gain.value = 0.35;
+
+        noise.connect(filter);
+        filter.connect(oceanGain);
+        oceanGain.connect(masterGain);
+        noise.start();
+      }
+
+      // =========================================================================
+      // 18. INPUT, CAMERA (360° ORBIT + AERIAL OVERVIEW) & COLLISION
+      // =========================================================================
+      const keys = {};
+      window.addEventListener('keydown', e => {
+        const k = e.key.toLowerCase();
+        keys[k] = true;
+        if (k === 'e' && currentInteractable) triggerInteract(currentInteractable);
+      });
+      window.addEventListener('keyup', e => { keys[e.key.toLowerCase()] = false; });
+
+      // Camera orbit state
+      let camYaw = 0, camPitch = 0.32, camDist = 11.5;
+      let aerialMode = false;
+      let isDragging = false, lastPointerX = 0, lastPointerY = 0;
+
+      renderer.domElement.addEventListener('pointerdown', e => {
+        isDragging = true; lastPointerX = e.clientX; lastPointerY = e.clientY;
+      });
+      window.addEventListener('pointermove', e => {
+        if (!isDragging) return;
+        const dx = e.clientX - lastPointerX;
+        const dy = e.clientY - lastPointerY;
+        lastPointerX = e.clientX; lastPointerY = e.clientY;
+        camYaw -= dx * 0.0058;
+        camPitch = Math.max(0.08, Math.min(1.15, camPitch + dy * 0.0048));
+      });
+      window.addEventListener('pointerup', () => { isDragging = false; });
+      renderer.domElement.addEventListener('wheel', e => {
+        camDist = Math.max(5.0, Math.min(26.0, camDist + e.deltaY * 0.01));
+      }, { passive: true });
+
+      // Mobile Virtual Joystick
+      const joyBase = document.getElementById('joystick-base');
+      const joyKnob = document.getElementById('joystick-knob');
+      let joyActive = false, joyVecX = 0, joyVecY = 0;
+
+      function updateJoy(clientX, clientY) {
+        const rect = joyBase.getBoundingClientRect();
+        const cx = rect.left + rect.width / 2;
+        const cy = rect.top + rect.height / 2;
+        let dx = clientX - cx, dy = clientY - cy;
+        const maxR = 36;
+        const dist = Math.hypot(dx, dy);
+        if (dist > maxR) { dx = (dx / dist) * maxR; dy = (dy / dist) * maxR; }
+        joyKnob.style.transform = `translate(${dx}px, ${dy}px)`;
+        joyVecX = dx / maxR;
+        joyVecY = dy / maxR;
+      }
+      joyBase.addEventListener('pointerdown', e => {
+        e.stopPropagation(); joyActive = true; joyBase.setPointerCapture(e.pointerId);
+        updateJoy(e.clientX, e.clientY);
+      });
+      joyBase.addEventListener('pointermove', e => {
+        if (!joyActive) return; e.stopPropagation(); updateJoy(e.clientX, e.clientY);
+      });
+      joyBase.addEventListener('pointerup', e => {
+        e.stopPropagation(); joyActive = false; joyVecX = 0; joyVecY = 0;
+        joyKnob.style.transform = 'translate(0px, 0px)';
+      });
+
+      // =========================================================================
+      // 19. INTERACTION & DIALOGUE UI
+      // =========================================================================
+      let currentInteractable = null;
+
+      function openDialogue(npcObj) {
+        const r = npcObj.data;
+        const box = document.getElementById('dialogue-box');
+        document.getElementById('dlg-avatar').textContent = r.avatar;
+        document.getElementById('dlg-name').textContent = r.name;
+        document.getElementById('dlg-role').textContent = r.role;
+        const line = r.greetings[Math.floor(Math.random() * r.greetings.length)];
+        document.getElementById('dlg-text').textContent = line;
+
+        const langBox = document.getElementById('dlg-lang-box');
+        const phr = r.phrases && r.phrases[activeLanguage];
+        if (phr) {
+          langBox.classList.remove('hidden');
+          document.getElementById('dlg-lang-label').textContent = `${LANG_NAMES[activeLanguage]} Everyday Phrase`;
+          document.getElementById('dlg-lang-phrase').textContent = phr.p;
+          document.getElementById('dlg-lang-meaning').textContent = phr.m;
+        } else {
+          langBox.classList.add('hidden');
+        }
+
+        const actions = document.getElementById('dlg-actions');
+        actions.innerHTML = '';
+        if (r.isCompanion) {
+          const btn = document.createElement('button');
+          btn.className = 'pill-btn px-3 py-1.5 rounded-xl bg-emerald-500 text-slate-950 font-semibold text-xs';
+          btn.textContent = cassidyFollowing ? 'Let Cassidy explore the square' : 'Ask Cassidy to walk with you';
+          btn.addEventListener('click', () => {
+            toggleCassidyFollow();
+            box.classList.add('hidden');
+          });
+          actions.appendChild(btn);
+        }
+        const closeBtn = document.createElement('button');
+        closeBtn.className = 'pill-btn px-3 py-1.5 rounded-xl bg-white/10 text-white text-xs';
+        closeBtn.textContent = 'Continue Exploring';
+        closeBtn.addEventListener('click', () => box.classList.add('hidden'));
+        actions.appendChild(closeBtn);
+
+        box.classList.remove('hidden');
+      }
+
+      function triggerInteract(item) {
+        if (item.type === 'enter') {
+          enterBuilding(item.id, item.returnX, item.returnZ);
+        } else if (item.type === 'npc') {
+          openDialogue(item.npc);
+        } else if (item.type === 'sit') {
+          player.sitting = !player.sitting;
+          if (player.sitting) {
+            player.x = item.x; player.z = item.z; player.rotY = item.rotY;
+          }
+        }
+      }
+
+      function toggleCassidyFollow() {
+        cassidyFollowing = !cassidyFollowing;
+        const dot = document.getElementById('cassidy-dot');
+        const txt = document.getElementById('cassidy-btn-text');
+        if (cassidyFollowing) {
+          dot.className = 'w-2 h-2 rounded-full bg-emerald-400';
+          txt.textContent = 'Cassidy: Following';
+        } else {
+          dot.className = 'w-2 h-2 rounded-full bg-amber-400';
+          txt.textContent = 'Cassidy: Village';
+        }
+      }
+
+      // =========================================================================
+      // 20. UI EVENT WIRING
+      // =========================================================================
+      document.getElementById('btn-panel-toggle').addEventListener('click', () => {
+        document.getElementById('world-panel').classList.toggle('hidden');
+      });
+      document.getElementById('btn-cassidy-follow').addEventListener('click', toggleCassidyFollow);
+      document.getElementById('btn-interact').addEventListener('click', () => {
+        if (currentInteractable) triggerInteract(currentInteractable);
+      });
+      document.getElementById('dlg-close').addEventListener('click', () => {
+        document.getElementById('dialogue-box').classList.add('hidden');
+      });
+      document.getElementById('btn-exit-interior').addEventListener('click', exitBuilding);
+
+      document.getElementById('btn-audio').addEventListener('click', () => {
+        initAudio();
+        audioEnabled = !audioEnabled;
+        if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+        if (masterGain) masterGain.gain.value = audioEnabled ? 0.22 : 0.0;
+        document.getElementById('btn-audio').textContent = audioEnabled ? '🔊' : '🔇';
+      });
+
+      document.getElementById('btn-aerial').addEventListener('click', () => {
+        if (activeInterior) exitBuilding();
+        aerialMode = !aerialMode;
+        document.getElementById('btn-aerial').classList.toggle('active', aerialMode);
+      });
+
+      // Fast-Travel Location Buttons
+      document.querySelectorAll('#tp-buttons button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-tp');
+          const loc = LOCATIONS[key];
+          if (!loc) return;
+          if (activeInterior) exitBuilding();
+          aerialMode = false;
+          document.getElementById('btn-aerial').classList.remove('active');
+          player.sitting = false;
+          player.x = loc.x; player.z = loc.z;
+          player.y = getTerrainHeight(loc.x, loc.z);
+          camYaw = loc.camYaw || 0;
+          if (cassidyFollowing && cassidyObj) {
+            cassidyObj.x = loc.x + 2.2; cassidyObj.z = loc.z + 1.5;
+          }
+          document.getElementById('world-panel').classList.add('hidden');
+        });
+      });
+
+      // Time of Day Buttons
+      const TIME_PRESETS = { morning: 0.27, afternoon: 0.44, evening: 0.72, night: 0.94 };
+      document.querySelectorAll('#time-buttons button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const t = btn.getAttribute('data-time');
+          timeOfDay = TIME_PRESETS[t];
+          document.querySelectorAll('#time-buttons button').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          applyLightingAndWeather();
+        });
+      });
+      document.getElementById('chk-daycycle').addEventListener('change', e => {
+        autoCycle = e.target.checked;
+      });
+
+      // Weather Buttons
+      document.querySelectorAll('#weather-buttons button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          weatherMode = btn.getAttribute('data-weather');
+          document.querySelectorAll('#weather-buttons button').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          applyLightingAndWeather();
+        });
+      });
+
+      // Cinema Local Video Loader
+      document.getElementById('btn-cinema-video').addEventListener('click', () => {
+        document.getElementById('cinema-file-input').click();
+      });
+      document.getElementById('cinema-file-input').addEventListener('change', e => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        if (!userVideoEl) {
+          userVideoEl = document.createElement('video');
+          userVideoEl.loop = true;
+          userVideoEl.playsInline = true;
+        }
+        userVideoEl.src = URL.createObjectURL(file);
+        userVideoEl.play().catch(() => {});
+      });
+
+      // Residents Customization Modal
+      function renderResidentsModal() {
+        const list = document.getElementById('residents-list');
+        list.innerHTML = '';
+        RESIDENTS_DATA.forEach(r => {
+          const row = document.createElement('div');
+          row.className = 'flex items-center gap-2.5 bg-white/5 rounded-xl p-2 border border-white/10';
+          row.innerHTML = `
+            <span class="text-lg">${r.avatar}</span>
+            <div class="flex-1">
+              <input type="text" data-rid="${r.id}" value="${r.name}" class="w-full bg-slate-900/70 border border-white/15 rounded-lg px-2.5 py-1 text-xs text-white focus:outline-none focus:border-emerald-400" />
+              <div class="text-[10px] text-slate-400 mt-0.5">${r.role}</div>
+            </div>
+          `;
+          list.appendChild(row);
+        });
+      }
+      document.getElementById('btn-residents').addEventListener('click', () => {
+        renderResidentsModal();
+        const m = document.getElementById('residents-modal');
+        m.classList.remove('hidden'); m.classList.add('flex');
+      });
+      document.getElementById('btn-close-residents').addEventListener('click', () => {
+        const m = document.getElementById('residents-modal');
+        m.classList.add('hidden'); m.classList.remove('flex');
+      });
+      document.querySelectorAll('#lang-selector button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeLanguage = btn.getAttribute('data-lang');
+          document.querySelectorAll('#lang-selector button').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+        });
+      });
+      document.getElementById('btn-save-residents').addEventListener('click', () => {
+        document.querySelectorAll('#residents-list input').forEach(inp => {
+          const id = inp.getAttribute('data-rid');
+          const val = inp.value.trim();
+          const res = RESIDENTS_DATA.find(r => r.id === id);
+          if (res && val) res.name = val;
+        });
+        const m = document.getElementById('residents-modal');
+        m.classList.add('hidden'); m.classList.remove('flex');
+      });
+
+      // =========================================================================
+      // 21. DYNAMIC ZONE DETECTION
+      // =========================================================================
+      function detectZone(x, z) {
+        if (activeInterior) return;
+        let name = 'Emerald Valley Countryside', sub = 'Open Exploration';
+        if (Math.hypot(x, z) < 36) { name = 'Central Village'; sub = 'Heart of Emerald Valley'; }
+        else if (x < -16 && z > 44) { name = 'Emerald Cove Beach'; sub = 'Southwest Shoreline'; }
+        else if (x > 50 && z > 32) { name = 'Port Aurelia Harbour'; sub = 'Eastern Waterfront'; }
+        else if (Math.hypot(x + 70, z + 68) < 26) { name = 'Whispering Ridge'; sub = 'Valley Hilltop Viewpoint'; }
+        else if (Math.hypot(x - 84, z + 52) < 26) { name = 'Solstice Cliff'; sub = 'Ocean-View Hilltop'; }
+        else if (z < -65) { name = 'Northern Meadow'; sub = 'Future Expansion Valley'; }
+
+        document.getElementById('zone-name').textContent = name;
+        document.getElementById('zone-subtitle').textContent = sub;
+      }
+
+      // =========================================================================
+      // 22. BUILD WORLD & MAIN ANIMATION LOOP
+      // =========================================================================
+      const loadBar = document.getElementById('loading-bar');
+      buildTerrain(); loadBar.style.width = '30%';
+      buildOcean(); loadBar.style.width = '45%';
+      buildVillageRoads();
+      buildAllBuildings(); loadBar.style.width = '65%';
+      buildVillageDetails();
+      buildBeach();
+      buildHarbour(); loadBar.style.width = '82%';
+      buildScenicHilltops();
+      buildVegetation();
+      buildSkyLife();
+      buildResidents(); loadBar.style.width = '100%';
+      applyLightingAndWeather();
+
+      setTimeout(() => {
+        const ls = document.getElementById('loading-screen');
+        ls.style.opacity = '0';
+        setTimeout(() => ls.remove(), 700);
+      }, 350);
+
+      const clock = new THREE.Clock();
+      let animTime = 0;
+
+      function animateCharacter(mesh, speed, dt) {
+        const ud = mesh.userData;
+        if (!ud) return;
+        if (speed > 0.2) {
+          ud.walkPhase += dt * speed * 1.4;
+          const s = Math.sin(ud.walkPhase) * 0.55;
+          ud.legL.rotation.x = s;
+          ud.legR.rotation.x = -s;
+          ud.armL.rotation.x = -s * 0.7;
+          ud.armR.rotation.x = s * 0.7;
+        } else {
+          ud.legL.rotation.x *= 0.85;
+          ud.legR.rotation.x *= 0.85;
+          ud.armL.rotation.x *= 0.85;
+          ud.armR.rotation.x *= 0.85;
+        }
+      }
+
+      function animate() {
+        requestAnimationFrame(animate);
+        const dt = Math.min(0.05, clock.getDelta());
+        animTime += dt;
+
+        // 1. Slow Day/Night progression
+        if (autoCycle && !activeInterior) {
+          timeOfDay = (timeOfDay + dt * 0.004) % 1.0;
+          if (Math.floor(animTime * 2) !== Math.floor((animTime - dt) * 2)) {
+            applyLightingAndWeather();
+          }
+        }
+
+        // 2. Player Movement
+        let inX = 0, inZ = 0;
+        if (keys['w'] || keys['arrowup']) inZ -= 1;
+        if (keys['s'] || keys['arrowdown']) inZ += 1;
+        if (keys['a'] || keys['arrowleft']) inX -= 1;
+        if (keys['d'] || keys['arrowright']) inX += 1;
+        if (Math.abs(joyVecX) > 0.08 || Math.abs(joyVecY) > 0.08) {
+          inX = joyVecX; inZ = joyVecY;
+        }
+
+        const mag = Math.hypot(inX, inZ);
+        if (mag > 0.05 && !aerialMode) {
+          player.sitting = false;
+          const moveSpeed = (keys['shift'] ? 14.5 : 8.5) * Math.min(1, mag);
+          const nx = inX / mag, nz = inZ / mag;
+          // Camera-relative movement
+          const sinY = Math.sin(camYaw), cosY = Math.cos(camYaw);
+          const wx = nx * cosY + nz * sinY;
+          const wz = -nx * sinY + nz * cosY;
+
+          let nextX = player.x + wx * moveSpeed * dt;
+          let nextZ = player.z + wz * moveSpeed * dt;
+
+          if (activeInterior) {
+            nextX = Math.max(interiorBounds.minX, Math.min(interiorBounds.maxX, nextX));
+            nextZ = Math.max(interiorBounds.minZ, Math.min(interiorBounds.maxZ, nextZ));
+            for (const c of interiorColliders) {
+              const dx = nextX - c.x, dz = nextZ - c.z;
+              const dist = Math.hypot(dx, dz);
+              if (dist < c.r + 0.45 && dist > 0.001) {
+                nextX = c.x + (dx / dist) * (c.r + 0.45);
+                nextZ = c.z + (dz / dist) * (c.r + 0.45);
+              }
+            }
+            player.x = nextX; player.z = nextZ; player.y = 0;
+          } else {
+            // World boundary & solid building collision
+            nextX = Math.max(-135, Math.min(135, nextX));
+            nextZ = Math.max(-135, Math.min(135, nextZ));
+            for (const c of colliders) {
+              const dx = nextX - c.x, dz = nextZ - c.z;
+              const dist = Math.hypot(dx, dz);
+              if (dist < c.r + 0.5 && dist > 0.001) {
+                nextX = c.x + (dx / dist) * (c.r + 0.5);
+                nextZ = c.z + (dz / dist) * (c.r + 0.5);
+              }
+            }
+            // Allow walking on Harbour Piers over water, otherwise stop at knee-deep ocean
+            const onPier = (nextX > 73 && nextX < 79 && nextZ > 52 && nextZ < 78)
+                        || (nextX > 76 && nextX < 91 && nextZ > 65.8 && nextZ < 70.2);
+            const nextY = onPier ? 2.18 : getTerrainHeight(nextX, nextZ);
+            if (nextY > SEA_LEVEL - 0.35 || onPier) {
+              player.x = nextX; player.z = nextZ; player.y = nextY;
+            }
+          }
+
+          const targetRot = Math.atan2(wx, wz);
+          let diff = targetRot - player.rotY;
+          while (diff > Math.PI) diff -= Math.PI * 2;
+          while (diff < -Math.PI) diff += Math.PI * 2;
+          player.rotY += diff * Math.min(1, dt * 10);
+          player.speed = moveSpeed;
+        } else {
+          player.speed = 0;
+        }
+
+        player.mesh.position.set(player.x, player.sitting ? player.y + 0.32 : player.y, player.z);
+        player.mesh.rotation.y = player.rotY;
+        animateCharacter(player.mesh, player.speed, dt);
+
+        // 3. Cassidy Companion Following & Resident Idle
+        if (!activeInterior && cassidyObj) {
+          let cSpeed = 0;
+          if (cassidyFollowing) {
+            const dx = player.x - cassidyObj.x;
+            const dz = player.z - cassidyObj.z;
+            const dist = Math.hypot(dx, dz);
+            if (dist > 2.8) {
+              const spd = Math.min(9.0, (dist - 2.0) * 3.2);
+              cassidyObj.x += (dx / dist) * spd * dt;
+              cassidyObj.z += (dz / dist) * spd * dt;
+              cassidyObj.rotY = Math.atan2(dx, dz);
+              cSpeed = spd;
+            }
+          }
+          const onPierC = (cassidyObj.x > 73 && cassidyObj.x < 79 && cassidyObj.z > 52 && cassidyObj.z < 78);
+          cassidyObj.y = onPierC ? 2.18 : Math.max(SEA_LEVEL, getTerrainHeight(cassidyObj.x, cassidyObj.z));
+          cassidyObj.mesh.position.set(cassidyObj.x, cassidyObj.y, cassidyObj.z);
+          cassidyObj.mesh.rotation.y = cassidyObj.rotY;
+          animateCharacter(cassidyObj.mesh, cSpeed, dt);
+        }
+
+        residentObjects.forEach((ro, idx) => {
+          if (ro.data.isCompanion && cassidyFollowing) return;
+          ro.mesh.position.y = ro.y + Math.sin(animTime * 2.1 + idx) * 0.03;
+          const distP = Math.hypot(player.x - ro.x, player.z - ro.z);
+          if (distP < 7 && !activeInterior) {
+            ro.mesh.rotation.y = Math.atan2(player.x - ro.x, player.z - ro.z);
+          }
+        });
+
+        // 4. Living Environment Animations
+        if (!activeInterior) {
+          // Ocean waves
+          const wPos = waterGeo.attributes.position;
+          for (let i = 0; i < wPos.count; i++) {
+            const wx = wPos.getX(i), wz = wPos.getZ(i);
+            wPos.setY(i, SEA_LEVEL + Math.sin(wx * 0.09 + animTime * 1.6) * 0.18 + Math.cos(wz * 0.08 + animTime * 1.2) * 0.14);
+          }
+          wPos.needsUpdate = true;
+
+          // Bobbing boats
+          bobbingBoats.forEach(b => {
+            b.mesh.position.y = SEA_LEVEL + 0.18 + Math.sin(animTime * 1.7 + b.phase) * 0.14;
+            b.mesh.rotation.z = Math.sin(animTime * 1.3 + b.phase) * 0.04;
+          });
+
+          // Gentle tree wind sway
+          swayingTrees.forEach(t => {
+            t.mesh.rotation.z = Math.sin(animTime * 1.1 + t.phase) * 0.018;
+          });
+
+          // Drifting clouds
+          clouds.forEach(c => {
+            c.position.x += dt * 1.2;
+            if (c.position.x > 220) c.position.x = -220;
+          });
+
+          // Circling seabirds
+          birds.forEach(b => {
+            b.angle += b.speed * dt;
+            b.group.position.set(b.cx + Math.cos(b.angle) * b.r, b.h + Math.sin(animTime * 2 + b.angle) * 0.8, b.cz + Math.sin(b.angle) * b.r);
+            b.group.rotation.y = -b.angle;
+            const flap = Math.sin(animTime * 8 + b.angle) * 0.45;
+            b.wL.rotation.z = flap; b.wR.rotation.z = -flap;
+          });
+
+          // Lighthouse rotating beam
+          if (lighthouseBeam && lighthouseBeam.intensity > 0) {
+            lighthouseBeam.target.position.set(Math.cos(animTime * 0.9) * 35, 2, Math.sin(animTime * 0.9) * 35);
+          }
+
+          // Falling Rain
+          if (rainPoints.visible) {
+            const rp = rainGeo.attributes.position.array;
+            for (let i = 0; i < rainCount; i++) {
+              rp[i * 3 + 1] -= dt * 28;
+              if (rp[i * 3 + 1] < 0) {
+                rp[i * 3] = player.x + (Math.random() - 0.5) * 65;
+                rp[i * 3 + 1] = 28 + Math.random() * 6;
+                rp[i * 3 + 2] = player.z + (Math.random() - 0.5) * 65;
+              }
+            }
+            rainGeo.attributes.position.needsUpdate = true;
+          }
+
+          // Proximity ocean sound scaling
+          if (oceanGain && audioEnabled) {
+            const coastalDist = Math.min(Math.max(0, 75 - player.z), Math.max(0, 90 - player.x));
+            oceanGain.gain.value = 0.12 + (1 - Math.min(1, coastalDist / 80)) * 0.45;
+          }
+        } else if (activeInterior === 'cinema') {
+          updateCinemaScreen(animTime);
+        }
+
+        // 5. Camera Follow / Aerial Overview
+        if (aerialMode && !activeInterior) {
+          const a = animTime * 0.12 + camYaw;
+          camera.position.lerp(new THREE.Vector3(Math.sin(a) * 125, 76, Math.cos(a) * 125), 0.05);
+          camera.lookAt(0, 6, 8);
+        } else {
+          const target = new THREE.Vector3(player.x, player.y + 1.9, player.z);
+          const cx = target.x + Math.sin(camYaw) * Math.cos(camPitch) * camDist;
+          const cy = target.y + Math.sin(camPitch) * camDist;
+          const cz = target.z + Math.cos(camYaw) * Math.cos(camPitch) * camDist;
+          const minCamY = activeInterior ? 0.6 : Math.max(SEA_LEVEL + 0.8, getTerrainHeight(cx, cz) + 0.9);
+          camera.position.lerp(new THREE.Vector3(cx, Math.max(minCamY, cy), cz), 0.16);
+          camera.lookAt(target);
+        }
+
+        // 6. Nearby Interactables Check
+        let best = null, bestDist = 3.8;
+        if (!activeInterior && !aerialMode) {
+          for (const it of interactables) {
+            const ix = it.npc ? it.npc.x : it.x;
+            const iz = it.npc ? it.npc.z : it.z;
+            const d = Math.hypot(player.x - ix, player.z - iz);
+            if (d < bestDist) { bestDist = d; best = it; }
+          }
+        }
+        currentInteractable = best;
+        const promptEl = document.getElementById('interact-prompt');
+        if (best) {
+          document.getElementById('interact-label').textContent = best.npc ? `Talk to ${best.npc.data.name}` : best.label;
+          promptEl.classList.remove('hidden');
+        } else {
+          promptEl.classList.add('hidden');
+        }
+
+        // 7. HUD Updates
+        detectZone(player.x, player.z);
+        const dirs = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'];
+        const normYaw = ((-camYaw % (Math.PI * 2)) + Math.PI * 2) % (Math.PI * 2);
+        document.getElementById('compass-dir').textContent = dirs[Math.round(normYaw / (Math.PI / 4)) % 8];
+        document.getElementById('coords-display').textContent = `X: ${Math.round(player.x)} • Z: ${Math.round(player.z)} • Elev: ${Math.round(player.y)}m`;
+
+        renderer.render(scene, camera);
+      }
+
+      window.addEventListener('resize', () => {
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+      });
+
+      animate();
+    })();
+  </script>
+</body>
+</html>
