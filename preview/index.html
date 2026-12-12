@@ -409,14 +409,14 @@ function buildInterior(place){
  }
  box('door threshold',0,.12,7.35,3.6,.22,.9,M(0xd4c39e),interior);
 }
-const player={x:-12,z:25,yaw:0,pitch:-.12,speed:8.5,inside:false};
+const player={x:-12,z:25,yaw:0,pitch:-.12,speed:1.7,inside:false};
 const playerAvatar=new THREE.Group();playerAvatar.name='Learner avatar';
 const avatarBody=new THREE.Mesh(new THREE.CapsuleGeometry(.42,.82,4,8),M(0x2c7c70));avatarBody.position.y=1.15;avatarBody.castShadow=true;playerAvatar.add(avatarBody);
 const avatarHead=new THREE.Mesh(new THREE.SphereGeometry(.34,16,12),M(0xe5b995));avatarHead.position.y=2.05;avatarHead.castShadow=true;playerAvatar.add(avatarHead);
 const avatarHair=new THREE.Mesh(new THREE.SphereGeometry(.36,14,10,0,Math.PI*2,0,Math.PI*.58),M(0x493326));avatarHair.position.y=2.18;playerAvatar.add(avatarHair);
 const avatarPack=new THREE.Mesh(new THREE.BoxGeometry(.62,.72,.28),M(0xd6a85d));avatarPack.position.set(0,1.28,.42);playerAvatar.add(avatarPack);
 playerAvatar.scale.set(.2,1,.2);world.add(playerAvatar);let keys={},drag=false,last={x:0,y:0},activePlace=null,exteriorReturn={x:player.x,z:player.z,yaw:player.yaw};const joystick={x:0,y:0};let aerialMode=false;
-camera.position.set((player.x+Math.sin(player.yaw)*7)*5,heightAt(player.x,player.z)+4,(player.z+Math.cos(player.yaw)*7)*5);camera.lookAt(player.x*5,heightAt(player.x,player.z)+1.35,player.z*5);
+camera.position.set((player.x+Math.sin(player.yaw)*1.4)*5,heightAt(player.x,player.z)+4,(player.z+Math.cos(player.yaw)*1.4)*5);camera.lookAt(player.x*5,heightAt(player.x,player.z)+1.35,player.z*5);
 const ui={panel:document.querySelector('#panel'),title:document.querySelector('#panelTitle'),text:document.querySelector('#panelText'),action:document.querySelector('#panelAction'),prompt:document.querySelector('#prompt'),toast:document.querySelector('#toast')};
 function showToast(s){ui.toast.textContent=s;ui.toast.style.display='block';setTimeout(()=>ui.toast.style.display='none',2300)}
 function showPlace(data){activePlace=data;ui.title.textContent=data.name;ui.text.textContent=data.description;ui.action.textContent=data.key==='cassidy'?'Visit when invited':'Explore inside / learn more';ui.action.style.display='inline-block';ui.action.onclick=()=>{if(!activePlace)return;if(activePlace.key==='cassidy'||activePlace.key==='cassidyMeeting'){showToast('Cassidy’s home is private, but she can meet you around the village.');return}enterInterior(activePlace)};ui.panel.style.display='block'}
@@ -437,7 +437,7 @@ function exitInterior(){
  player.x=exteriorReturn.x;player.z=exteriorReturn.z;player.yaw=exteriorReturn.yaw;
  document.querySelector('#area').textContent='Emerald Valley · free exploration';
 }
-function nearestPlace(){let best=null,dist=Infinity;for(const o of world.children){if(o.userData?.kind==='place'){const p=o.position,d=Math.hypot(player.x-p.x,player.z-p.z);if(d<dist){best=o.userData;dist=d}}}return dist<18?best:null}
+function nearestPlace(){let best=null,dist=Infinity;for(const o of world.children){if(o.userData?.kind==='place'){const p=o.position,d=Math.hypot(player.x-p.x,player.z-p.z);if(d<dist){best=o.userData;dist=d}}}return dist<3.6?best:null}
 function interact(){if(player.inside){exitInterior();return}const p=nearestPlace();if(p){if(p.key==='cassidyMeeting'){showPlace({key:'cassidyMeeting',name:'Cassidy',description:'“I’m glad you made it. The village is full of little places and people worth meeting. Where shall we wander first?”'});ui.action.textContent='Let’s explore';ui.action.onclick=()=>{ui.panel.style.display='none';showToast('Cassidy: The square is just ahead. Follow the stream whenever you like.')};}else showPlace(p)}else showToast('Explore the lanes and walk closer to a landmark to interact.')}
 addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=true;if(e.key.toLowerCase()==='e')interact();if(e.key.toLowerCase()==='m')toggleMap()});addEventListener('keyup',e=>keys[e.key.toLowerCase()]=false);
 const stick=document.querySelector('#controls'),stickKnob=document.querySelector('#joystickKnob');let stickPointer=null;
@@ -456,7 +456,7 @@ canvas.addEventListener('click',e=>{if(drag)return;const r=canvas.getBoundingCli
 // Collision predicates are shared with the Node regression tests.
 function blocked(x,z){
  if(Math.abs(x)>985||Math.abs(z)>985)return true;
- if(isBuildingCollision(x,z,worldColliders,.65))return true;
+ if(isBuildingCollision(x,z,worldColliders,.13))return true;
  // Water is a physical boundary, not a blue floor. Keep the public quay and dry beach walkable.
  if(x>820&&z>585)return true;
  if(x<-505&&z>575&&z<825)return true;
@@ -527,7 +527,7 @@ if(cassidyFollowing&&cassidyAvatar&&!player.inside){
  cassidyAvatar.rotation.y=player.yaw;
 }
 if(aerialMode){camera.position.set(0,1400,1600);camera.lookAt(0,0,0)}
-else{const followDistance=7.2,groundY=heightAt(player.x,player.z);
+else{const followDistance=1.44,groundY=heightAt(player.x,player.z);
 camera.position.set((player.x+Math.sin(player.yaw)*followDistance)*5,groundY+3.6-player.pitch*3,(player.z+Math.cos(player.yaw)*followDistance)*5);
 camera.lookAt(player.x*5,groundY+1.35,player.z*5);}const near=nearestPlace();ui.prompt.style.display=near?'block':'none';if(near)ui.prompt.textContent='E / tap · '+near.name}else{let ix=player.x,iz=player.z;if(keys.w||keys.arrowup)iz-=player.speed*dt;if(keys.s||keys.arrowdown)iz+=player.speed*dt;if(keys.a||keys.arrowleft)ix-=player.speed*dt;if(keys.d||keys.arrowright)ix+=player.speed*dt;if(!blockedInterior(ix,player.z))player.x=ix;if(!blockedInterior(player.x,iz))player.z=iz;playerAvatar.position.set(player.x,0,player.z);playerAvatar.rotation.y=player.yaw;
 camera.position.set(player.x+Math.sin(player.yaw)*6,4,player.z+Math.cos(player.yaw)*6);
