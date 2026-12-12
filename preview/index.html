@@ -526,7 +526,7 @@ if(cassidyFollowing&&cassidyAvatar&&!player.inside){
  cassidyAvatar.position.set(followX,heightAt(followX,followZ),followZ);
  cassidyAvatar.rotation.y=player.yaw;
 }
-if(aerialMode){camera.position.set(0,1280,0.01);camera.lookAt(0,0,0)}
+if(aerialMode){camera.position.set(0,1400,1600);camera.lookAt(0,0,0)}
 else{const followDistance=7.2,groundY=heightAt(player.x,player.z);
 camera.position.set(player.x+Math.sin(player.yaw)*followDistance,groundY+3.6-player.pitch*3,player.z+Math.cos(player.yaw)*followDistance);
 camera.lookAt(player.x,groundY+1.35,player.z);}const near=nearestPlace();ui.prompt.style.display=near?'block':'none';if(near)ui.prompt.textContent='E / tap · '+near.name}else{let ix=player.x,iz=player.z;if(keys.w||keys.arrowup)iz-=player.speed*dt;if(keys.s||keys.arrowdown)iz+=player.speed*dt;if(keys.a||keys.arrowleft)ix-=player.speed*dt;if(keys.d||keys.arrowright)ix+=player.speed*dt;if(!blockedInterior(ix,player.z))player.x=ix;if(!blockedInterior(player.x,iz))player.z=iz;playerAvatar.position.set(player.x,0,player.z);playerAvatar.rotation.y=player.yaw;
