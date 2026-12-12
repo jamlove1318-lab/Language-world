@@ -23,6 +23,16 @@
 #toast{position:fixed;top:68px;left:50%;transform:translateX(-50%);padding:8px 13px;background:#102e29e8;color:white;border-radius:20px;font-size:12px;display:none;z-index:12}
 @media(max-width:520px){#topActions button{padding:8px 10px;font-size:11px}#hint{max-width:120px;bottom:128px}#panel{top:auto;bottom:12px;right:10px;width:min(300px,calc(100vw - 20px));max-height:42vh}#placeList{grid-template-columns:1fr 1fr}}
 @media(orientation:portrait){#rotateNotice{display:flex;position:fixed;inset:0;z-index:60;background:#172b2b;color:#fff4dc;align-items:center;justify-content:center;text-align:center;padding:32px;font:600 20px/1.5 system-ui}#rotateNotice:after{content:'  ↻';font-size:28px}}
+
+#cinemaBar{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:18;display:none;flex-direction:column;gap:10px;width:min(760px,90vw);padding:14px;border-radius:18px;background:#10251fef;border:1px solid #ffffff55;box-shadow:0 18px 70px #081b18aa}
+#cinemaBar video{display:block;width:100%;max-height:58vh;background:#050807;border-radius:10px}
+#cinemaBar .cinemaActions{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#cinemaBar button{border:1px solid #ffffff44;border-radius:20px;padding:9px 13px;background:#e7c98d;color:#26382f;font-weight:800}
+#placeList button{display:flex;flex-direction:column;gap:3px}
+#placeList button strong{font-size:12px}
+#placeList button small{font-size:10px;color:#64776b}
+#worldBadge{position:fixed;right:14px;bottom:72px;padding:7px 10px;border-radius:12px;background:#153c35a8;color:#fff4dc;border:1px solid #ffffff40;font-size:10px;letter-spacing:.08em;pointer-events:none}
+@media(max-width:520px){#worldBadge{bottom:135px;right:10px}}
 </style>
 </head>
 <body>
@@ -32,6 +42,16 @@
 <div id="controls"><button class="up" data-key="w">▲</button><button class="left" data-key="a">◀</button><button class="down" data-key="s">▼</button><button class="right" data-key="d">▶</button></div>
 <div id="hint">Drag to look · move with pad or WASD<br>Walk up to a place and tap it / press E</div>
 <div id="prompt"></div><div id="toast"></div>
+<div id="worldBadge">2 km × 2 km · 56 PLACES · 16 LANDSCAPES · 23 ROUTES</div>
+<input id="cinemaFile" type="file" accept="video/*" hidden>
+<div id="cinemaBar">
+  <video id="cinemaVideo" controls playsinline preload="metadata"></video>
+  <div class="cinemaActions">
+    <button id="loadCinemaVideo">Choose a video on this device</button>
+    <button id="closeCinemaVideo">Return to the cinema</button>
+  </div>
+  <small style="color:#f4ead9">Personal theatre: the selected video plays locally in this browser. It is not uploaded.</small>
+</div>
 <div id="panel"><button class="close" id="closePanel">×</button><h2 id="panelTitle"></h2><p id="panelText"></p><button class="primary" id="panelAction">Explore inside</button></div>
 <div id="mapPanel"><button class="close" id="closeMap">×</button><h2>Explore Emerald Valley</h2><p>Choose a discovered landmark to travel there. The map is a navigation aid, not a separate level.</p><div id="placeList"></div></div>
 <div id="intro"><div id="introCard"><div id="eyebrow">YOUR FIRST DAY IN THE VALLEY</div><h1 id="introTitle">A place to return to.</h1><p id="introText">Before meeting Cassidy, choose the language you would like to use in Emerald Valley. Your learning language will be chosen later, together with Cassidy.</p><div id="languageRow"><label for="homeLanguage">Your preferred language in Emerald Valley</label><select id="homeLanguage"><option value="">Choose your language</option><option value="en">English</option><option value="hi">Hindi</option><option value="gu">Gujarati</option><option value="bn">Bengali</option><option value="mr">Marathi</option><option value="ta">Tamil</option><option value="te">Telugu</option><option value="fr">French</option><option value="es">Spanish</option><option value="de">German</option><option value="it">Italian</option><option value="pt">Portuguese</option><option value="ja">Japanese</option><option value="ar">Arabic</option><option value="zh">Chinese</option><option value="other">Another language</option></select></div><button class="primary" id="begin">Meet Cassidy</button></div></div>
@@ -337,9 +357,64 @@ loadModel('fishingBoat',src=>placeCopies(src,[[-390,690,1,Math.PI/2],[-500,730,.
 loadModel('sailboat',src=>placeCopies(src,[[650,920,1,-.5]]));
 loadModel('cargoShip',src=>placeCopies(src,[[-430,700,1,Math.PI/2]]));
 // Simple interior set: a real separate navigable room space, not a flat dialogue card.
-function buildInterior(){const floor=box('interior floor',0,0,0,18,.5,14,M(0xc9b895),interior);box('back wall',0,4,-7,18,8,.5,M(0xe2d3b8),interior);box('left wall',-9,4,0,.5,8,14,M(0xd5c4a6),interior);box('right wall',9,4,0,.5,8,14,M(0xd5c4a6),interior);box('front wall left',-6,4,7,.5,8,.5,M(0xe2d3b8),interior);box('front wall right',6,4,7,.5,8,.5,M(0xe2d3b8),interior);box('counter',0,1.5,-3,8,2.5,1.4,M(0x765039),interior);box('counter top',0,2.85,-3,8,.25,1.8,M(0xc6a779),interior);for(let i=0;i<4;i++){cylinder('interior table leg',-5+i*3,1,-.5,.12,.12,2,M(0x674832),interior);cylinder('interior table top',-5+i*3,2,-.5,1.1,1.1,.18,M(0x9a704c),interior)}box('interior window',-3,4.8,-6.7,4,2.5,.15,M(0x8bbdb8),interior);box('door exit marker',0,2.5,6.7,2.2,5,.4,M(0x765039),interior)}
-buildInterior();
-const player={x:-5,z:10,yaw:0,pitch:-.12,speed:6.5,inside:false};camera.position.set(player.x,heightAt(player.x,player.z)+1.7,player.z);let keys={},drag=false,last={x:0,y:0},activePlace=null;
+function buildInterior(place){
+ while(interior.children.length)interior.remove(interior.children[0]);
+ const wall=M(0xe6d8bf),trim=M(0x70503a),floorMat=M(0xc5b18d),glass=M(0x8bbdb8,.25);
+ box('interior floor',0,0,0,18,.5,14,floorMat,interior);
+ box('back wall',0,4,-7,18,8,.5,wall,interior);
+ box('left wall',-9,4,0,.5,8,14,wall,interior);
+ box('right wall',9,4,0,.5,8,14,wall,interior);
+ box('front wall left',-6.2,4,7,.5,8,.5,wall,interior);
+ box('front wall right',6.2,4,7,.5,8,.5,wall,interior);
+ box('door lintel',0,7.5,7,12,.5,.5,trim,interior);
+ box('interior window',-5,4.8,-6.7,3.4,2.4,.15,glass,interior);
+ const key=place?.key||'community';
+ const table=(x,z,w=2.4)=>{box('table top',x,1.8,z,w,.22,1.5,M(0x9b744e),interior);for(const dx of [-w*.38,w*.38])for(const dz of [-.5,.5])box('table leg',x+dx,.9,z+dz,.13,1.7,.13,trim,interior)};
+ const seat=(x,z)=>{box('chair seat',x,.9,z,1.05,.2,.95,M(0x76513b),interior);box('chair back',x,1.55,z-.38,1.05,1.15,.18,M(0x76513b),interior)};
+ if(key==='cinema'){
+   box('cinema screen frame',0,4.8,-6.35,12,6.2,.45,trim,interior);
+   box('cinema screen',0,4.8,-6.08,11.2,5.35,.12,M(0x101a20,.2),interior);
+   for(let row=0;row<3;row++)for(let col=0;col<5;col++){const x=(col-2)*2.05,z=-1.5+row*2.35;box('cinema seat base',x,1.05,z,1.35,.5,1.15,M(0x8b3442),interior);box('cinema seat back',x,1.85,z-.48,1.35,1.35,.32,M(0x9f4050),interior)}
+   box('cinema aisle runner',0,.28,1.1,2,.08,7,M(0x7d3340),interior);
+ }else if(key==='cafe'||key==='bakery'){
+   box('cafe service counter',0,1.55,-4,8,2.5,1.25,trim,interior);
+   box('cafe counter stone top',0,2.85,-4,8.3,.2,1.5,M(0xd6c5a6),interior);
+   for(const [x,z] of [[-5,-1],[0,-1],[5,-1],[-3,3],[3,3]]){table(x,z,2);seat(x-1.4,z);seat(x+1.4,z)}
+   box('espresso machine',-2,3.55,-4,1.5,1.2,.9,M(0x536b68,.35),interior);
+ }else if(key==='school'){
+   box('classroom blackboard',0,4.1,-6.55,8,2.2,.18,M(0x234d43),interior);
+   for(let row=0;row<3;row++)for(let col=0;col<3;col++){const x=(col-1)*4,z=-2+row*2.7;table(x,z,1.6);seat(x,z+1.15)}
+   box('teacher desk',0,1.4,4,4,1.8,1.2,trim,interior);
+ }else if(key==='hospital'){
+   box('hospital reception',0,1.55,-4,9,2.5,1.3,M(0xe7e9e4),interior);
+   for(let i=0;i<4;i++){const x=-6+i*4;box('waiting seat',x,1.1,1,2.8,.45,1,M(0x4e8581),interior);box('waiting seat back',x,1.9,.55,2.8,1.4,.3,M(0x4e8581),interior)}
+   box('clinic information panel',-5,4,-6.6,3,2,.12,M(0x9dc6bf),interior);
+ }else if(key==='mall'||key==='market'){
+   for(let i=0;i<3;i++){const x=-6+i*6;box('shop kiosk',x,1.7,-3,4.2,2.8,2.1,M([0x9b6d52,0x5d8a78,0x9b8b61][i]),interior);box('shop canopy',x,3.4,-1.8,4.5,.3,1.2,M([0xc66e59,0x5b8f8a,0xd0aa66][i]),interior)}
+   for(let i=0;i<4;i++)table(-6+i*4,3,1.8);
+ }else if(key==='library'||key==='museum'){
+   for(const x of [-7,7]){box('bookcase',x,3.4,-2,1.2,6.4,8,trim,interior);for(let y=1.2;y<6;y+=1.25)box('book shelf',x,y,-2,1.4,.12,8,M(0x9b754f),interior)}
+   table(-2,1,2.8);table(2,1,2.8);seat(-3.7,1);seat(3.7,1);
+ }else if(key==='station'||key==='terminal'){
+   for(let i=0;i<3;i++){const x=-5+i*5;box('station bench',x,1.1,-1,3.6,.4,1.1,trim,interior);box('station bench back',x,1.9,-1.4,3.6,1.4,.22,trim,interior)}
+   box('departure board',0,5,-6.6,7,1.8,.16,M(0x243a38),interior);
+ }else if(key==='theatre'){
+   box('stage',0,.75,-4.5,13,1.2,3.5,trim,interior);box('stage curtain',0,4,-6.6,13,6,.2,M(0x743449),interior);
+   for(let row=0;row<3;row++)for(let col=0;col<5;col++)seat((col-2)*2,-.5+row*2);
+ }else{
+   box('community counter',0,1.45,-4,7,2.3,1.2,trim,interior);
+   table(-4,1,2.4);table(4,1,2.4);seat(-5.5,1);seat(5.5,1);
+ }
+ box('door threshold',0,.12,7.35,3.6,.22,.9,M(0xd4c39e),interior);
+}
+const player={x:-12,z:25,yaw:0,pitch:-.12,speed:8.5,inside:false};
+const playerAvatar=new THREE.Group();playerAvatar.name='Learner avatar';
+const avatarBody=new THREE.Mesh(new THREE.CapsuleGeometry(.42,.82,4,8),M(0x2c7c70));avatarBody.position.y=1.15;avatarBody.castShadow=true;playerAvatar.add(avatarBody);
+const avatarHead=new THREE.Mesh(new THREE.SphereGeometry(.34,16,12),M(0xe5b995));avatarHead.position.y=2.05;avatarHead.castShadow=true;playerAvatar.add(avatarHead);
+const avatarHair=new THREE.Mesh(new THREE.SphereGeometry(.36,14,10,0,Math.PI*2,0,Math.PI*.58),M(0x493326));avatarHair.position.y=2.18;playerAvatar.add(avatarHair);
+const avatarPack=new THREE.Mesh(new THREE.BoxGeometry(.62,.72,.28),M(0xd6a85d));avatarPack.position.set(0,1.28,.42);playerAvatar.add(avatarPack);
+scene.add(playerAvatar);let keys={},drag=false,last={x:0,y:0},activePlace=null,exteriorReturn={x:player.x,z:player.z,yaw:player.yaw};
+camera.position.set(player.x+Math.sin(player.yaw)*7,heightAt(player.x,player.z)+4,player.z+Math.cos(player.yaw)*7);camera.lookAt(player.x,heightAt(player.x,player.z)+1.35,player.z);
 const ui={panel:document.querySelector('#panel'),title:document.querySelector('#panelTitle'),text:document.querySelector('#panelText'),action:document.querySelector('#panelAction'),prompt:document.querySelector('#prompt'),toast:document.querySelector('#toast')};
 function showToast(s){ui.toast.textContent=s;ui.toast.style.display='block';setTimeout(()=>ui.toast.style.display='none',2300)}
 function showPlace(data){activePlace=data;ui.title.textContent=data.name;ui.text.textContent=data.description;ui.action.textContent=data.key==='cassidy'?'Visit when invited':'Explore inside / learn more';ui.action.style.display='inline-block';ui.action.onclick=()=>{if(!activePlace)return;if(activePlace.key==='cassidy'||activePlace.key==='cassidyMeeting'){showToast('Cassidy’s home is private, but she can meet you around the village.');return}enterInterior(activePlace)};ui.panel.style.display='block'}
