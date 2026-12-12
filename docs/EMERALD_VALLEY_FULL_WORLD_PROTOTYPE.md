@@ -17,7 +17,8 @@ The 2 km × 2 km dimensions are the current canonical world plan. The user’s �
 - Continuous 2 km × 2 km terrain with the northern ridge, western/eastern uplands, garden plateau, village terrace, Brookside water corridor, riverwalk, estuary, protected harbour, sheltered bay and coastal headland.
 - All 23 authored route corridors rendered from the route network data.
 - A complete world atlas generated from all 56 canonical place anchors, with coordinates and waypoint travel.
-- Third-person learner avatar and free movement using keyboard or on-screen directional controls; drag to orbit the camera.
+- Third-person learner avatar and free movement using keyboard or an on-screen analog joystick; drag to orbit the camera.
+- Cassidy can be asked to walk alongside the learner, then asked to wait again.
 - Building-footprint collision plus explicit river, estuary, harbour, spring-pool and sea boundaries.
 - Distinct first-pass interiors for cinema, café/bakery, school, hospital, mall/market, library/museum, station/terminal and theatre.
 - Personal cinema video selection from the current device. Playback uses a local object URL in the browser; the video is not uploaded by this prototype.
@@ -51,5 +52,6 @@ The GitHub Pages workflow validates JavaScript syntax, terrain/world-transform r
 
 - `preview/baseline-2026-12-10.html` — preserved earlier scene baseline.
 - `preview/archive/first-prototype-2026-12-11.html` — preserved earlier first exploration prototype.
+- `preview/archive/gemini-emerald-valley-reference-2026-12-11.html` — complete user-supplied Gemini HTML reference, preserved unchanged.
 - `preview/index.html` — active whole-world prototype entry point.
 - `test/data/place-anchors.js`, `landscape-anchors.js`, `route-network.js` — canonical spatial data sources.
