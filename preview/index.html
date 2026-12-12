@@ -40,7 +40,7 @@
 <body>
 <div id="loading">SHAPING THE VALLEY…</div><div id="rotateNotice">Turn your device sideways to explore Emerald Valley in landscape.</div><canvas id="view"></canvas>
 <div id="hud"><div id="title">EMERALD VALLEY</div><div id="area">A living coastal village · free exploration</div></div>
-<div id="topActions"><button id="cassidyFollowBtn">Ask Cassidy to walk</button><button id="mapBtn">World atlas</button><button id="moodBtn">Day / night</button><button id="helpBtn">How to explore</button></div>
+<div id="topActions"><button id="cassidyFollowBtn">Ask Cassidy to walk</button><button id="mapBtn">World atlas</button><button id="overviewBtn">Aerial view</button><button id="moodBtn">Day / night</button><button id="helpBtn">How to explore</button></div>
 <div id="controls" aria-label="Movement joystick"><div id="joystickKnob"></div></div>
 <div id="hint">Drag to look · move with pad or WASD<br>Walk up to a place and tap it / press E</div>
 <div id="prompt"></div><div id="toast"></div>
@@ -415,7 +415,7 @@ const avatarBody=new THREE.Mesh(new THREE.CapsuleGeometry(.42,.82,4,8),M(0x2c7c7
 const avatarHead=new THREE.Mesh(new THREE.SphereGeometry(.34,16,12),M(0xe5b995));avatarHead.position.y=2.05;avatarHead.castShadow=true;playerAvatar.add(avatarHead);
 const avatarHair=new THREE.Mesh(new THREE.SphereGeometry(.36,14,10,0,Math.PI*2,0,Math.PI*.58),M(0x493326));avatarHair.position.y=2.18;playerAvatar.add(avatarHair);
 const avatarPack=new THREE.Mesh(new THREE.BoxGeometry(.62,.72,.28),M(0xd6a85d));avatarPack.position.set(0,1.28,.42);playerAvatar.add(avatarPack);
-scene.add(playerAvatar);let keys={},drag=false,last={x:0,y:0},activePlace=null,exteriorReturn={x:player.x,z:player.z,yaw:player.yaw};const joystick={x:0,y:0};
+scene.add(playerAvatar);let keys={},drag=false,last={x:0,y:0},activePlace=null,exteriorReturn={x:player.x,z:player.z,yaw:player.yaw};const joystick={x:0,y:0};let aerialMode=false;
 camera.position.set(player.x+Math.sin(player.yaw)*7,heightAt(player.x,player.z)+4,player.z+Math.cos(player.yaw)*7);camera.lookAt(player.x,heightAt(player.x,player.z)+1.35,player.z);
 const ui={panel:document.querySelector('#panel'),title:document.querySelector('#panelTitle'),text:document.querySelector('#panelText'),action:document.querySelector('#panelAction'),prompt:document.querySelector('#prompt'),toast:document.querySelector('#toast')};
 function showToast(s){ui.toast.textContent=s;ui.toast.style.display='block';setTimeout(()=>ui.toast.style.display='none',2300)}
@@ -473,6 +473,7 @@ function blocked(x,z){
 function blockedInterior(x,z){return isInteriorCollision(x,z,.35)}
 function toggleMap(){const el=document.querySelector('#mapPanel');el.style.display=el.style.display==='block'?'none':'block'}
 document.querySelector('#mapBtn').onclick=toggleMap;document.querySelector('#closeMap').onclick=toggleMap;
+document.querySelector('#overviewBtn').onclick=()=>{aerialMode=!aerialMode;document.querySelector('#overviewBtn').textContent=aerialMode?'Return to walking view':'Aerial view';showToast(aerialMode?'Full-valley aerial overview':'Back to ground exploration')};
 // Register every canonical place as an interaction anchor and expose all of them in the atlas.
 const registeredKeys=new Set(world.children.filter(o=>o.userData?.kind==='place').map(o=>o.userData.key));
 for(const [key,coords] of Object.entries(P)){
@@ -525,9 +526,10 @@ if(cassidyFollowing&&cassidyAvatar&&!player.inside){
  cassidyAvatar.position.set(followX,heightAt(followX,followZ),followZ);
  cassidyAvatar.rotation.y=player.yaw;
 }
-const followDistance=7.2,groundY=heightAt(player.x,player.z);
+if(aerialMode){camera.position.set(0,1280,0.01);camera.lookAt(0,0,0)}
+else{const followDistance=7.2,groundY=heightAt(player.x,player.z);
 camera.position.set(player.x+Math.sin(player.yaw)*followDistance,groundY+3.6-player.pitch*3,player.z+Math.cos(player.yaw)*followDistance);
-camera.lookAt(player.x,groundY+1.35,player.z);const near=nearestPlace();ui.prompt.style.display=near?'block':'none';if(near)ui.prompt.textContent='E / tap · '+near.name}else{let ix=player.x,iz=player.z;if(keys.w||keys.arrowup)iz-=player.speed*dt;if(keys.s||keys.arrowdown)iz+=player.speed*dt;if(keys.a||keys.arrowleft)ix-=player.speed*dt;if(keys.d||keys.arrowright)ix+=player.speed*dt;if(!blockedInterior(ix,player.z))player.x=ix;if(!blockedInterior(player.x,iz))player.z=iz;playerAvatar.position.set(player.x,0,player.z);playerAvatar.rotation.y=player.yaw;
+camera.lookAt(player.x,groundY+1.35,player.z);}const near=nearestPlace();ui.prompt.style.display=near?'block':'none';if(near)ui.prompt.textContent='E / tap · '+near.name}else{let ix=player.x,iz=player.z;if(keys.w||keys.arrowup)iz-=player.speed*dt;if(keys.s||keys.arrowdown)iz+=player.speed*dt;if(keys.a||keys.arrowleft)ix-=player.speed*dt;if(keys.d||keys.arrowright)ix+=player.speed*dt;if(!blockedInterior(ix,player.z))player.x=ix;if(!blockedInterior(player.x,iz))player.z=iz;playerAvatar.position.set(player.x,0,player.z);playerAvatar.rotation.y=player.yaw;
 camera.position.set(player.x+Math.sin(player.yaw)*6,4,player.z+Math.cos(player.yaw)*6);
 camera.lookAt(player.x,1.3,player.z);ui.prompt.style.display='block';ui.prompt.textContent='E · Leave interior'}renderer.render(scene,camera)}
 const clock=new THREE.Clock();
