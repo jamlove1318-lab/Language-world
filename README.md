@@ -248,3 +248,13 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 **Latest Emerald Valley inventory checkpoint (9 December 2026):** 56 candidate places, 16 landscape anchors, 23 route corridors and 658 unique semantic object proposals across 13 inventory batches. These are blueprint coverage counts, not production approval or implementation status.
+
+
+## Emerald Valley world scale
+
+The active `emerald-valley-prototype` branch is the canonical working branch for the browser prototype. Its world planning envelope is now **10,000 m × 10,000 m (100 km²)**. Place and landscape coordinates use the expanded metric grid; the existing authored buildings, paths and interactable objects retain their real-world dimensions as the geography expands.
+
+The 10 km world is a prototype planning space, not a claim that every square metre has final art or authored activities. Continue adding neighbourhoods, natural regions, roads, water, resident homes and user-placeable lots across the expanded map.
+
+- [Open the Emerald Valley prototype](https://jamlove1318-lab.github.io/Language-world/)
+- [Browse the canonical working branch](https://github.com/jamlove1318-lab/Language-world/tree/emerald-valley-prototype)
