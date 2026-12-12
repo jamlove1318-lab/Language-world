@@ -1,7 +1,7 @@
 # Emerald Valley — Full-World Prototype (prototype branch)
 
-**Branch:** `prototype`  
-**Parent baseline:** `emerald-valley-prototype`  
+**Canonical branch:** `emerald-valley-prototype`  
+**World envelope:** 10,000 m × 10,000 m (100 km²)  
 **World envelope:** 2,000 m × 2,000 m (4 km² planning footprint)  
 **Design registry:** 56 candidate places, 16 macro-landscape anchors, 23 route corridors  
 **Runtime:** Three.js browser prototype; not the production Android client
@@ -10,7 +10,7 @@
 
 This branch carries the complete canonical Emerald Valley planning envelope into one continuous, freely explorable browser scene. It is not a village-only slice. The map uses the authored place, landscape and route registries and retains the coastal, harbour, estuary, river, woodland, orchard, highland and culture-quarter geography.
 
-The 2 km × 2 km dimensions are the current canonical world plan. The user’s “100 km” wording is treated as a request for a genuinely large, connected world—not as permission to distort the approved coordinate atlas.
+The canonical world envelope is 10 km × 10 km (100 km²). The existing authored settlement, terrain features, routes and landmark footprints have been repositioned across the expanded coordinate grid while keeping building and path dimensions at their authored real-world sizes. The 100 km² envelope is a planning and exploration space; it does not imply every square metre already has final art or bespoke activities.
 
 ## Included in this pass
 
@@ -47,7 +47,7 @@ The personal cinema is local-device playback only. No selected video is uploaded
 
 ## Validation status
 
-The GitHub Pages workflow validates JavaScript syntax, terrain/world-transform regression tests and the pinned asset build before deployment. A successful workflow does not replace real-device visual, frame-time, memory, thermal, touch-control, accessibility or full collision testing.
+The GitHub Pages workflow validates JavaScript syntax, terrain/world-transform regression tests and the pinned asset build before deployment. The 10 km coordinate transform has been applied to the canonical place, landscape and route registries. A successful workflow does not replace real-device visual, frame-time, memory, thermal, touch-control, accessibility or full collision testing.
 
 ## Preserved references
 
