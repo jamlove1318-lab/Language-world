@@ -3,7 +3,7 @@ name: Publish Emerald Valley web preview
 on:
   push:
     branches:
-      - emerald-valley-prototype
+      - prototype
     paths:
       - "preview/**"
       - "test/**"
