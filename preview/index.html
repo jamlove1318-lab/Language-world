@@ -9,7 +9,9 @@
 #loading{position:fixed;inset:0;z-index:30;display:grid;place-items:center;background:linear-gradient(145deg,#d5e3d3,#c0d9d6 55%,#e6d3ad);color:#173d32;font-weight:800;letter-spacing:.08em}
 #hud{position:fixed;left:14px;top:12px;color:white;text-shadow:0 2px 10px #102b28;font-size:12px;pointer-events:none}#title{font-size:18px;font-weight:900;letter-spacing:.14em}#area{font-size:12px;margin-top:3px}
 #topActions{position:fixed;right:12px;top:12px;display:flex;gap:7px}button{font:inherit;cursor:pointer}#topActions button,.action{border:1px solid #ffffff55;border-radius:22px;padding:9px 13px;background:var(--glass);color:white;backdrop-filter:blur(10px);font-weight:650}
-#controls{position:fixed;left:15px;bottom:16px;display:grid;grid-template-columns:48px 48px 48px;grid-template-rows:48px 48px;gap:5px}#controls button{border:1px solid #ffffff66;background:#183d35b8;color:white;border-radius:14px;font-size:20px;touch-action:none}#controls .up{grid-column:2}#controls .left{grid-column:1;grid-row:2}#controls .down{grid-column:2;grid-row:2}#controls .right{grid-column:3;grid-row:2}
+#controls{position:fixed;left:18px;bottom:18px;width:124px;height:124px;display:block;border-radius:50%;background:#183d357a;border:2px solid #ffffff66;backdrop-filter:blur(8px);touch-action:none;z-index:20}
+#joystickKnob{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:#f4ead9;border:2px solid #ffffffaa;box-shadow:0 5px 18px #081b1888;pointer-events:none}
+@media(max-width:520px){#controls{left:14px;bottom:14px;width:112px;height:112px}#joystickKnob{width:44px;height:44px;margin:-22px 0 0 -22px}}
 #hint{position:fixed;right:14px;bottom:18px;max-width:175px;text-align:right;color:white;text-shadow:0 2px 8px #18352d;font-size:11px;pointer-events:none}
 #prompt{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);padding:9px 14px;border-radius:20px;background:#102e29e8;color:white;font-size:12px;display:none;max-width:90%;text-align:center}
 #panel{position:fixed;right:14px;top:68px;width:min(310px,calc(100vw - 28px));padding:16px;border-radius:18px;background:#f4eddfed;color:var(--ink);box-shadow:0 12px 38px #102b2838;display:none;backdrop-filter:blur(12px);max-height:65vh;overflow:auto}
@@ -23,15 +25,35 @@
 #toast{position:fixed;top:68px;left:50%;transform:translateX(-50%);padding:8px 13px;background:#102e29e8;color:white;border-radius:20px;font-size:12px;display:none;z-index:12}
 @media(max-width:520px){#topActions button{padding:8px 10px;font-size:11px}#hint{max-width:120px;bottom:128px}#panel{top:auto;bottom:12px;right:10px;width:min(300px,calc(100vw - 20px));max-height:42vh}#placeList{grid-template-columns:1fr 1fr}}
 @media(orientation:portrait){#rotateNotice{display:flex;position:fixed;inset:0;z-index:60;background:#172b2b;color:#fff4dc;align-items:center;justify-content:center;text-align:center;padding:32px;font:600 20px/1.5 system-ui}#rotateNotice:after{content:'  ↻';font-size:28px}}
+
+#cinemaBar{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:18;display:none;flex-direction:column;gap:10px;width:min(760px,90vw);padding:14px;border-radius:18px;background:#10251fef;border:1px solid #ffffff55;box-shadow:0 18px 70px #081b18aa}
+#cinemaBar video{display:block;width:100%;max-height:58vh;background:#050807;border-radius:10px}
+#cinemaBar .cinemaActions{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#cinemaBar button{border:1px solid #ffffff44;border-radius:20px;padding:9px 13px;background:#e7c98d;color:#26382f;font-weight:800}
+#placeList button{display:flex;flex-direction:column;gap:3px}
+#placeList button strong{font-size:12px}
+#placeList button small{font-size:10px;color:#64776b}
+#worldBadge{position:fixed;right:14px;bottom:72px;padding:7px 10px;border-radius:12px;background:#153c35a8;color:#fff4dc;border:1px solid #ffffff40;font-size:10px;letter-spacing:.08em;pointer-events:none}
+@media(max-width:520px){#worldBadge{bottom:135px;right:10px}}
 </style>
 </head>
 <body>
 <div id="loading">SHAPING THE VALLEY…</div><div id="rotateNotice">Turn your device sideways to explore Emerald Valley in landscape.</div><canvas id="view"></canvas>
 <div id="hud"><div id="title">EMERALD VALLEY</div><div id="area">A living coastal village · free exploration</div></div>
-<div id="topActions"><button id="mapBtn">World map</button><button id="moodBtn">Day / night</button><button id="helpBtn">How to explore</button></div>
-<div id="controls"><button class="up" data-key="w">▲</button><button class="left" data-key="a">◀</button><button class="down" data-key="s">▼</button><button class="right" data-key="d">▶</button></div>
+<div id="topActions"><button id="cassidyFollowBtn">Ask Cassidy to walk</button><button id="mapBtn">World atlas</button><button id="overviewBtn">Aerial view</button><button id="moodBtn">Day / night</button><button id="helpBtn">How to explore</button></div>
+<div id="controls" aria-label="Movement joystick"><div id="joystickKnob"></div></div>
 <div id="hint">Drag to look · move with pad or WASD<br>Walk up to a place and tap it / press E</div>
 <div id="prompt"></div><div id="toast"></div>
+<div id="worldBadge">2 km × 2 km · 56 PLACES · 16 LANDSCAPES · 23 ROUTES</div>
+<input id="cinemaFile" type="file" accept="video/*" hidden>
+<div id="cinemaBar">
+  <video id="cinemaVideo" controls playsinline preload="metadata"></video>
+  <div class="cinemaActions">
+    <button id="loadCinemaVideo">Choose a video on this device</button>
+    <button id="closeCinemaVideo">Return to the cinema</button>
+  </div>
+  <small style="color:#f4ead9">Personal theatre: the selected video plays locally in this browser. It is not uploaded.</small>
+</div>
 <div id="panel"><button class="close" id="closePanel">×</button><h2 id="panelTitle"></h2><p id="panelText"></p><button class="primary" id="panelAction">Explore inside</button></div>
 <div id="mapPanel"><button class="close" id="closeMap">×</button><h2>Explore Emerald Valley</h2><p>Choose a discovered landmark to travel there. The map is a navigation aid, not a separate level.</p><div id="placeList"></div></div>
 <div id="intro"><div id="introCard"><div id="eyebrow">YOUR FIRST DAY IN THE VALLEY</div><h1 id="introTitle">A place to return to.</h1><p id="introText">Before meeting Cassidy, choose the language you would like to use in Emerald Valley. Your learning language will be chosen later, together with Cassidy.</p><div id="languageRow"><label for="homeLanguage">Your preferred language in Emerald Valley</label><select id="homeLanguage"><option value="">Choose your language</option><option value="en">English</option><option value="hi">Hindi</option><option value="gu">Gujarati</option><option value="bn">Bengali</option><option value="mr">Marathi</option><option value="ta">Tamil</option><option value="te">Telugu</option><option value="fr">French</option><option value="es">Spanish</option><option value="de">German</option><option value="it">Italian</option><option value="pt">Portuguese</option><option value="ja">Japanese</option><option value="ar">Arabic</option><option value="zh">Chinese</option><option value="other">Another language</option></select></div><button class="primary" id="begin">Meet Cassidy</button></div></div>
@@ -45,18 +67,18 @@ import {LANDSCAPE_ANCHORS} from './test/data/landscape-anchors.js';
 import {CHARACTER_SPAWNS} from './test/data/character-spawn-slots.js';
 import {ROUTE_NETWORK,ROUTE_ATLAS_SCALE_METRES} from './test/data/route-network.js';
 import {isBuildingCollision,isInteriorCollision} from './world-collision.mjs';
-const canvas=document.querySelector('#view'),scene=new THREE.Scene();scene.background=new THREE.Color(0xb8d2d0);scene.fog=new THREE.Fog(0xb8d2d0,520,1900);
-const camera=new THREE.PerspectiveCamera(68,innerWidth/innerHeight,.1,2600);
+const canvas=document.querySelector('#view'),scene=new THREE.Scene();scene.background=new THREE.Color(0xb8d2d0);scene.fog=new THREE.Fog(0xb8d2d0,2600,9500);
+const camera=new THREE.PerspectiveCamera(68,innerWidth/innerHeight,.1,13000);
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.08;
 scene.add(new THREE.HemisphereLight(0xe5f3ed,0x53634a,1.9));const sun=new THREE.DirectionalLight(0xffe4bd,2.6);sun.position.set(-260,430,-360);sun.castShadow=true;sun.shadow.mapSize.set(1536,1536);scene.add(sun);
-const world=new THREE.Group(),interior=new THREE.Group();scene.add(world,interior);interior.visible=false;
+const world=new THREE.Group(),interior=new THREE.Group();world.scale.set(5,1,5);scene.add(world,interior);interior.visible=false;
 const M=(c,r=.9)=>new THREE.MeshStandardMaterial({color:c,roughness:r});
 const mats={grass:M(0x718d5c),meadow:M(0x9cad75),darkGrass:M(0x496b49),soil:M(0x8b7655),rock:M(0x969487),sand:M(0xd8c69f),water:M(0x347e8b,.25),river:M(0x438e9a,.22),stone:M(0xbab19b),road:M(0xb6a783),path:M(0xc8b995),wood:M(0x674832),plaster:[M(0xe8d9bc),M(0xd9c4a0),M(0xc8b18d),M(0xe2d0b2)],roof:[M(0x795448),M(0x9a674f),M(0x59665b),M(0x4d5960)],glass:M(0x8ab9b5,.22),leaf:[M(0x47764d),M(0x628650),M(0x80975b),M(0x3e684b)]};
-const add=(obj,parent=world)=>{parent.add(obj);return obj};
+const add=(obj,parent=world)=>{if(parent===world&&obj.name!=='continuous sculpted valley terrain'){obj.scale.x*=.2;obj.scale.z*=.2}parent.add(obj);return obj};
 function box(name,x,y,z,w,h,d,material,parent=world){const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);o.name=name;o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;return add(o,parent)}
 function cylinder(name,x,y,z,rt,rb,h,material,parent=world){const o=new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,12),material);o.name=name;o.position.set(x,y,z);o.castShadow=true;return add(o,parent)}
 function sphere(name,x,y,z,r,material,parent=world){const o=new THREE.Mesh(new THREE.SphereGeometry(r,12,9),material);o.name=name;o.position.set(x,y,z);o.castShadow=true;return add(o,parent)}
-const toWorld=(mx,my)=>({x:mx-1000,z:my-1000});
+const toWorld=(mx,my)=>({x:(mx-5000)/5,z:(my-5000)/5});
 const placeAnchor=(id)=>{const a=PLACE_ANCHORS[id];return [a.metric.east,a.metric.south]};
 const P={
  square:placeAnchor('PLA-001'),
@@ -117,8 +139,8 @@ const P={
  cinema:placeAnchor('PLA-056')
 };
 function pos(key){return toWorld(...P[key])}
-function geoWorld(id){const a=LANDSCAPE_ANCHORS[id];return {x:a.metric.east-1000,z:a.metric.south-1000}}
-function spawnWorld(slot){const anchor=PLACE_ANCHORS[slot.anchor];if(!anchor)throw new Error('Unknown canonical spawn anchor: '+slot.anchor);const o=slot.offsetEastSouth||[0,0];return [anchor.metric.east+o[0]-1000,anchor.metric.south+o[1]-1000,slot.scale??1,slot.rotation??0]}
+function geoWorld(id){const a=LANDSCAPE_ANCHORS[id];return {x:(a.metric.east-5000)/5,z:(a.metric.south-5000)/5}}
+function spawnWorld(slot){const anchor=PLACE_ANCHORS[slot.anchor];if(!anchor)throw new Error('Unknown canonical spawn anchor: '+slot.anchor);const o=slot.offsetEastSouth||[0,0];return [(anchor.metric.east-5000)/5+o[0],(anchor.metric.south-5000)/5+o[1],slot.scale??1,slot.rotation??0]}
 function heightAt(x,z){
  let h=16;
  const g=(cx,cz,sx,sz,amp)=>amp*Math.exp(-(((x-cx)/sx)**2+((z-cz)/sz)**2));
@@ -137,7 +159,7 @@ function heightAt(x,z){
  return Math.max(0,Math.min(345,h));
 }
 function terrain(){
- const n=140,size=2000,geo=new THREE.PlaneGeometry(size,size,n,n);geo.rotateX(-Math.PI/2);const a=geo.attributes.position;
+ const n=320,size=2000,geo=new THREE.PlaneGeometry(size,size,n,n);geo.rotateX(-Math.PI/2);const a=geo.attributes.position;
  for(let i=0;i<a.count;i++){const x=a.getX(i),z=a.getZ(i);a.setY(i,heightAt(x,z))}
  geo.computeVertexNormals();const mesh=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:0x82986a,roughness:1,vertexColors:false}));mesh.name='continuous sculpted valley terrain';mesh.receiveShadow=true;add(mesh);
  // material terraces: highland rock shelves and upland meadows
@@ -179,7 +201,7 @@ const roadMat=new THREE.MeshStandardMaterial({color:0xb7a985,roughness:1});
 const trailMat=new THREE.MeshStandardMaterial({color:0xc5b38e,roughness:1});
 const trailRoutes=new Set(['RTE-02','RTE-04','RTE-06','RTE-15','RTE-16','RTE-21','RTE-22']);
 for(const route of ROUTE_NETWORK){
- const points=route.waypointsAtlas.map(([east,south])=>[east*ROUTE_ATLAS_SCALE_METRES-1000,south*ROUTE_ATLAS_SCALE_METRES-1000]);
+ const points=route.waypointsAtlas.map(([east,south])=>[(east*ROUTE_ATLAS_SCALE_METRES-5000)/5,(south*ROUTE_ATLAS_SCALE_METRES-5000)/5]);
  ribbon(route.id+' · '+route.name,points,route.widthM,trailRoutes.has(route.id)?trailMat:roadMat,1.05);
 }
 const treePlacements=[];
@@ -277,7 +299,7 @@ for(let i=0;i<24;i++){const x=510+i*12,z=740+(i%4)*18;tree(x,z,.55+(i%3)*.1,i%4)
 // Label major zones for spatial orientation
 for(const [key,label] of [['square','OLD VILLAGE'],['bridge','BROOKSIDE'],['orchard','GARDEN & ORCHARD LANES'],['station','STATION QUARTER'],['quay','HARBOUR'],['beach','SHELTERED BAY'],['highridge','NORTHERN HIGHLANDS']]){const p=pos(key);addLabel(label,p.x,p.z)}
 // Temporary CC0 model layer, placed only in authored habitat/site zones. All files can be swapped in asset-manifest.js.
-const loader=new GLTFLoader();
+const loader=new GLTFLoader();let cassidyAvatar=null,cassidyFollowing=false;
 function loadModel(key,placeFn,fallbackKey=null){const cfg=ASSETS[key];if(!cfg)return;loader.load(ASSET_BASE+cfg.path,gltf=>{const model=gltf.scene;model.updateMatrixWorld(true);const bounds=new THREE.Box3().setFromObject(model),size=bounds.getSize(new THREE.Vector3()),center=bounds.getCenter(new THREE.Vector3());let scale;if(cfg.fit==='horizontal'){scale=cfg.length/Math.max(size.x,size.z,.001)}else scale=cfg.height/Math.max(size.y,.001);model.scale.setScalar(scale);model.position.set(-center.x*scale,-bounds.min.y*scale,-center.z*scale);model.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});const slotRoot=new THREE.Group();slotRoot.name='asset-slot:'+key;slotRoot.add(model);placeFn(slotRoot)},undefined,e=>{console.warn('Asset load failed:',key,e);if(fallbackKey)loadModel(fallbackKey,placeFn)})}
 
 function loadSceneTemplate(key){return new Promise((resolve,reject)=>{const cfg=ASSETS[key];if(!cfg)return reject(new Error('Missing asset config: '+key));loader.load(ASSET_BASE+cfg.path,gltf=>resolve(gltf.scene),undefined,reject)})}
@@ -332,46 +354,198 @@ loadModel('quaterniusGrass',src=>placeCopies(src,[[420,760,1],[470,780,.8],[520,
 loadModel('bench',src=>placeCopies(src,[[-450,-130,1,0],[-180,590,1,Math.PI/2],[0,0,1,0],[640,790,1,0],[200,-280,1,.3]]));
 loadModel('residentA',src=>placeCopies(src,CHARACTER_SPAWNS.femaleResidents.map(spawnWorld)));
 loadModel('residentB',src=>placeCopies(src,CHARACTER_SPAWNS.maleResidents.map(spawnWorld)));
-loadModel('cassidy',src=>{const [x,z,scale,rotation]=spawnWorld(CHARACTER_SPAWNS.cassidy);src.name='Cassidy — replaceable character slot';src.position.set(x,heightAt(x,z),z);src.scale.multiplyScalar(scale);src.rotation.y=rotation;src.userData={kind:'place',key:'cassidyMeeting',name:'Cassidy',description:'Cassidy is your first companion in Emerald Valley. Talk with her, then explore the village together.'};add(src)});
+loadModel('cassidy',src=>{const [x,z,scale,rotation]=spawnWorld(CHARACTER_SPAWNS.cassidy);src.name='Cassidy — replaceable character slot';src.position.set(x,heightAt(x,z),z);src.scale.multiplyScalar(scale);src.rotation.y=rotation;src.userData={kind:'place',key:'cassidyMeeting',name:'Cassidy',description:'Cassidy is your first companion in Emerald Valley. Talk with her, then explore the village together.'};cassidyAvatar=src;add(src)});
 loadModel('fishingBoat',src=>placeCopies(src,[[-390,690,1,Math.PI/2],[-500,730,.9,Math.PI/2]]));
 loadModel('sailboat',src=>placeCopies(src,[[650,920,1,-.5]]));
 loadModel('cargoShip',src=>placeCopies(src,[[-430,700,1,Math.PI/2]]));
 // Simple interior set: a real separate navigable room space, not a flat dialogue card.
-function buildInterior(){const floor=box('interior floor',0,0,0,18,.5,14,M(0xc9b895),interior);box('back wall',0,4,-7,18,8,.5,M(0xe2d3b8),interior);box('left wall',-9,4,0,.5,8,14,M(0xd5c4a6),interior);box('right wall',9,4,0,.5,8,14,M(0xd5c4a6),interior);box('front wall left',-6,4,7,.5,8,.5,M(0xe2d3b8),interior);box('front wall right',6,4,7,.5,8,.5,M(0xe2d3b8),interior);box('counter',0,1.5,-3,8,2.5,1.4,M(0x765039),interior);box('counter top',0,2.85,-3,8,.25,1.8,M(0xc6a779),interior);for(let i=0;i<4;i++){cylinder('interior table leg',-5+i*3,1,-.5,.12,.12,2,M(0x674832),interior);cylinder('interior table top',-5+i*3,2,-.5,1.1,1.1,.18,M(0x9a704c),interior)}box('interior window',-3,4.8,-6.7,4,2.5,.15,M(0x8bbdb8),interior);box('door exit marker',0,2.5,6.7,2.2,5,.4,M(0x765039),interior)}
-buildInterior();
-const player={x:-5,z:10,yaw:0,pitch:-.12,speed:6.5,inside:false};camera.position.set(player.x,heightAt(player.x,player.z)+1.7,player.z);let keys={},drag=false,last={x:0,y:0},activePlace=null;
+function buildInterior(place){
+ while(interior.children.length)interior.remove(interior.children[0]);
+ const wall=M(0xe6d8bf),trim=M(0x70503a),floorMat=M(0xc5b18d),glass=M(0x8bbdb8,.25);
+ box('interior floor',0,0,0,18,.5,14,floorMat,interior);
+ box('back wall',0,4,-7,18,8,.5,wall,interior);
+ box('left wall',-9,4,0,.5,8,14,wall,interior);
+ box('right wall',9,4,0,.5,8,14,wall,interior);
+ box('front wall left',-6.2,4,7,.5,8,.5,wall,interior);
+ box('front wall right',6.2,4,7,.5,8,.5,wall,interior);
+ box('door lintel',0,7.5,7,12,.5,.5,trim,interior);
+ box('interior window',-5,4.8,-6.7,3.4,2.4,.15,glass,interior);
+ const key=place?.key||'community';
+ const table=(x,z,w=2.4)=>{box('table top',x,1.8,z,w,.22,1.5,M(0x9b744e),interior);for(const dx of [-w*.38,w*.38])for(const dz of [-.5,.5])box('table leg',x+dx,.9,z+dz,.13,1.7,.13,trim,interior)};
+ const seat=(x,z)=>{box('chair seat',x,.9,z,1.05,.2,.95,M(0x76513b),interior);box('chair back',x,1.55,z-.38,1.05,1.15,.18,M(0x76513b),interior)};
+ if(key==='cinema'){
+   box('cinema screen frame',0,4.8,-6.35,12,6.2,.45,trim,interior);
+   box('cinema screen',0,4.8,-6.08,11.2,5.35,.12,M(0x101a20,.2),interior);
+   for(let row=0;row<3;row++)for(let col=0;col<5;col++){const x=(col-2)*2.05,z=-1.5+row*2.35;box('cinema seat base',x,1.05,z,1.35,.5,1.15,M(0x8b3442),interior);box('cinema seat back',x,1.85,z-.48,1.35,1.35,.32,M(0x9f4050),interior)}
+   box('cinema aisle runner',0,.28,1.1,2,.08,7,M(0x7d3340),interior);
+ }else if(key==='cafe'||key==='bakery'){
+   box('cafe service counter',0,1.55,-4,8,2.5,1.25,trim,interior);
+   box('cafe counter stone top',0,2.85,-4,8.3,.2,1.5,M(0xd6c5a6),interior);
+   for(const [x,z] of [[-5,-1],[0,-1],[5,-1],[-3,3],[3,3]]){table(x,z,2);seat(x-1.4,z);seat(x+1.4,z)}
+   box('espresso machine',-2,3.55,-4,1.5,1.2,.9,M(0x536b68,.35),interior);
+ }else if(key==='school'){
+   box('classroom blackboard',0,4.1,-6.55,8,2.2,.18,M(0x234d43),interior);
+   for(let row=0;row<3;row++)for(let col=0;col<3;col++){const x=(col-1)*4,z=-2+row*2.7;table(x,z,1.6);seat(x,z+1.15)}
+   box('teacher desk',0,1.4,4,4,1.8,1.2,trim,interior);
+ }else if(key==='hospital'){
+   box('hospital reception',0,1.55,-4,9,2.5,1.3,M(0xe7e9e4),interior);
+   for(let i=0;i<4;i++){const x=-6+i*4;box('waiting seat',x,1.1,1,2.8,.45,1,M(0x4e8581),interior);box('waiting seat back',x,1.9,.55,2.8,1.4,.3,M(0x4e8581),interior)}
+   box('clinic information panel',-5,4,-6.6,3,2,.12,M(0x9dc6bf),interior);
+ }else if(key==='mall'||key==='market'){
+   for(let i=0;i<3;i++){const x=-6+i*6;box('shop kiosk',x,1.7,-3,4.2,2.8,2.1,M([0x9b6d52,0x5d8a78,0x9b8b61][i]),interior);box('shop canopy',x,3.4,-1.8,4.5,.3,1.2,M([0xc66e59,0x5b8f8a,0xd0aa66][i]),interior)}
+   for(let i=0;i<4;i++)table(-6+i*4,3,1.8);
+ }else if(key==='library'||key==='museum'){
+   for(const x of [-7,7]){box('bookcase',x,3.4,-2,1.2,6.4,8,trim,interior);for(let y=1.2;y<6;y+=1.25)box('book shelf',x,y,-2,1.4,.12,8,M(0x9b754f),interior)}
+   table(-2,1,2.8);table(2,1,2.8);seat(-3.7,1);seat(3.7,1);
+ }else if(key==='station'||key==='terminal'){
+   for(let i=0;i<3;i++){const x=-5+i*5;box('station bench',x,1.1,-1,3.6,.4,1.1,trim,interior);box('station bench back',x,1.9,-1.4,3.6,1.4,.22,trim,interior)}
+   box('departure board',0,5,-6.6,7,1.8,.16,M(0x243a38),interior);
+ }else if(key==='theatre'){
+   box('stage',0,.75,-4.5,13,1.2,3.5,trim,interior);box('stage curtain',0,4,-6.6,13,6,.2,M(0x743449),interior);
+   for(let row=0;row<3;row++)for(let col=0;col<5;col++)seat((col-2)*2,-.5+row*2);
+ }else{
+   box('community counter',0,1.45,-4,7,2.3,1.2,trim,interior);
+   table(-4,1,2.4);table(4,1,2.4);seat(-5.5,1);seat(5.5,1);
+ }
+ box('door threshold',0,.12,7.35,3.6,.22,.9,M(0xd4c39e),interior);
+}
+const player={x:-12,z:25,yaw:0,pitch:-.12,speed:8.5,inside:false};
+const playerAvatar=new THREE.Group();playerAvatar.name='Learner avatar';
+const avatarBody=new THREE.Mesh(new THREE.CapsuleGeometry(.42,.82,4,8),M(0x2c7c70));avatarBody.position.y=1.15;avatarBody.castShadow=true;playerAvatar.add(avatarBody);
+const avatarHead=new THREE.Mesh(new THREE.SphereGeometry(.34,16,12),M(0xe5b995));avatarHead.position.y=2.05;avatarHead.castShadow=true;playerAvatar.add(avatarHead);
+const avatarHair=new THREE.Mesh(new THREE.SphereGeometry(.36,14,10,0,Math.PI*2,0,Math.PI*.58),M(0x493326));avatarHair.position.y=2.18;playerAvatar.add(avatarHair);
+const avatarPack=new THREE.Mesh(new THREE.BoxGeometry(.62,.72,.28),M(0xd6a85d));avatarPack.position.set(0,1.28,.42);playerAvatar.add(avatarPack);
+playerAvatar.scale.set(.2,1,.2);world.add(playerAvatar);let keys={},drag=false,last={x:0,y:0},activePlace=null,exteriorReturn={x:player.x,z:player.z,yaw:player.yaw};const joystick={x:0,y:0};let aerialMode=false;
+camera.position.set((player.x+Math.sin(player.yaw)*7)*5,heightAt(player.x,player.z)+4,(player.z+Math.cos(player.yaw)*7)*5);camera.lookAt(player.x*5,heightAt(player.x,player.z)+1.35,player.z*5);
 const ui={panel:document.querySelector('#panel'),title:document.querySelector('#panelTitle'),text:document.querySelector('#panelText'),action:document.querySelector('#panelAction'),prompt:document.querySelector('#prompt'),toast:document.querySelector('#toast')};
 function showToast(s){ui.toast.textContent=s;ui.toast.style.display='block';setTimeout(()=>ui.toast.style.display='none',2300)}
 function showPlace(data){activePlace=data;ui.title.textContent=data.name;ui.text.textContent=data.description;ui.action.textContent=data.key==='cassidy'?'Visit when invited':'Explore inside / learn more';ui.action.style.display='inline-block';ui.action.onclick=()=>{if(!activePlace)return;if(activePlace.key==='cassidy'||activePlace.key==='cassidyMeeting'){showToast('Cassidy’s home is private, but she can meet you around the village.');return}enterInterior(activePlace)};ui.panel.style.display='block'}
 document.querySelector('#closePanel').onclick=()=>ui.panel.style.display='none';
 ui.action.onclick=()=>{if(!activePlace)return;if(activePlace.key==='cassidy'){showToast('Cassidy’s home is private for now — meet her in the welcome scene.');return}enterInterior(activePlace)};
-function enterInterior(place){ui.panel.style.display='none';world.visible=false;interior.visible=true;player.inside=true;player.x=0;player.z=5;player.yaw=Math.PI;camera.position.set(0,1.7,5);showToast(place.name+' · interior preview');document.querySelector('#area').textContent=place.name+' · interior';}
-function exitInterior(){interior.visible=false;world.visible=true;player.inside=false;player.x=-5;player.z=10;camera.position.set(player.x,heightAt(player.x,player.z)+1.7,player.z);document.querySelector('#area').textContent='Old Village · free exploration';}
+function enterInterior(place){
+ ui.panel.style.display='none';exteriorReturn={x:player.x,z:player.z,yaw:player.yaw};
+ buildInterior(place);world.visible=false;interior.visible=true;player.inside=true;player.x=0;player.z=5;player.yaw=Math.PI;
+ playerAvatar.position.set(0,0,5);playerAvatar.rotation.y=player.yaw;
+ document.querySelector('#area').textContent=place.name+' · interior';
+ if(place.key==='cinema')document.querySelector('#cinemaBar').style.display='flex';
+ showToast('Entered '+place.name+' · explore the room and press E to leave');
+}
+function exitInterior(){
+ document.querySelector('#cinemaBar').style.display='none';
+ const v=document.querySelector('#cinemaVideo');v.pause();
+ interior.visible=false;world.visible=true;player.inside=false;
+ player.x=exteriorReturn.x;player.z=exteriorReturn.z;player.yaw=exteriorReturn.yaw;
+ document.querySelector('#area').textContent='Emerald Valley · free exploration';
+}
 function nearestPlace(){let best=null,dist=Infinity;for(const o of world.children){if(o.userData?.kind==='place'){const p=o.position,d=Math.hypot(player.x-p.x,player.z-p.z);if(d<dist){best=o.userData;dist=d}}}return dist<18?best:null}
 function interact(){if(player.inside){exitInterior();return}const p=nearestPlace();if(p){if(p.key==='cassidyMeeting'){showPlace({key:'cassidyMeeting',name:'Cassidy',description:'“I’m glad you made it. The village is full of little places and people worth meeting. Where shall we wander first?”'});ui.action.textContent='Let’s explore';ui.action.onclick=()=>{ui.panel.style.display='none';showToast('Cassidy: The square is just ahead. Follow the stream whenever you like.')};}else showPlace(p)}else showToast('Explore the lanes and walk closer to a landmark to interact.')}
 addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=true;if(e.key.toLowerCase()==='e')interact();if(e.key.toLowerCase()==='m')toggleMap()});addEventListener('keyup',e=>keys[e.key.toLowerCase()]=false);
-for(const b of document.querySelectorAll('#controls button')){const k=b.dataset.key;b.addEventListener('pointerdown',e=>{e.preventDefault();keys[k]=true});for(const ev of ['pointerup','pointerleave','pointercancel'])b.addEventListener(ev,()=>keys[k]=false)}
+const stick=document.querySelector('#controls'),stickKnob=document.querySelector('#joystickKnob');let stickPointer=null;
+function updateStick(e){
+ const rect=stick.getBoundingClientRect(),cx=rect.left+rect.width/2,cy=rect.top+rect.height/2,max=rect.width*.34;
+ const dx=e.clientX-cx,dy=e.clientY-cy,len=Math.hypot(dx,dy),scale=len>max?max/len:1;
+ const x=dx*scale,y=dy*scale;joystick.x=x/max;joystick.y=y/max;
+ stickKnob.style.transform='translate('+x+'px,'+y+'px)';
+}
+stick.addEventListener('pointerdown',e=>{e.preventDefault();stickPointer=e.pointerId;stick.setPointerCapture(e.pointerId);updateStick(e)});
+stick.addEventListener('pointermove',e=>{if(e.pointerId===stickPointer)updateStick(e)});
+function releaseStick(e){if(e.pointerId!==stickPointer)return;stickPointer=null;joystick.x=0;joystick.y=0;stickKnob.style.transform='translate(0,0)'}
+stick.addEventListener('pointerup',releaseStick);stick.addEventListener('pointercancel',releaseStick);
 canvas.addEventListener('pointerdown',e=>{drag=true;last={x:e.clientX,y:e.clientY};canvas.setPointerCapture(e.pointerId)});canvas.addEventListener('pointerup',e=>{drag=false});canvas.addEventListener('pointermove',e=>{if(!drag)return;player.yaw-=(e.clientX-last.x)*.004;player.pitch=Math.max(-.75,Math.min(.25,player.pitch-(e.clientY-last.y)*.0025));last={x:e.clientX,y:e.clientY}});
 canvas.addEventListener('click',e=>{if(drag)return;const r=canvas.getBoundingClientRect(),mouse=new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),ray=new THREE.Raycaster();ray.setFromCamera(mouse,camera);const hits=ray.intersectObjects(world.children,true);for(const hit of hits){let o=hit.object;while(o&& !o.userData?.kind)o=o.parent;if(o?.userData?.kind==='place'){showPlace(o.userData);return}}});
 // Collision predicates are shared with the Node regression tests.
-function blocked(x,z){return isBuildingCollision(x,z,worldColliders,.45)}
+function blocked(x,z){
+ if(Math.abs(x)>985||Math.abs(z)>985)return true;
+ if(isBuildingCollision(x,z,worldColliders,.65))return true;
+ // Water is a physical boundary, not a blue floor. Keep the public quay and dry beach walkable.
+ if(x>820&&z>585)return true;
+ if(x<-505&&z>575&&z<825)return true;
+ if(x>-295&&x<-215&&z>575&&z<825)return true;
+ if(x>-230&&x<-50&&z>565&&z<675)return true;
+ if(Math.abs(x+180)<34&&Math.abs(z+660)<25)return true;
+ for(let i=0;i<riverPts.length-1;i++){
+   const [ax,az]=riverPts[i],[bx,bz]=riverPts[i+1],dx=bx-ax,dz=bz-az;
+   const t=Math.max(0,Math.min(1,((x-ax)*dx+(z-az)*dz)/(dx*dx+dz*dz)));
+   if(Math.hypot(x-(ax+t*dx),z-(az+t*dz))<8.5)return true;
+ }
+ return false;
+}
 function blockedInterior(x,z){return isInteriorCollision(x,z,.35)}
 function toggleMap(){const el=document.querySelector('#mapPanel');el.style.display=el.style.display==='block'?'none':'block'}
 document.querySelector('#mapBtn').onclick=toggleMap;document.querySelector('#closeMap').onclick=toggleMap;
-const mapPlaces=[['Village Green','square'],['Corner Café','cafe'],['Market Court','market'],['Brookside Bridge','bridge'],['Cassidy’s Home','cassidy'],['Community Orchard','orchard'],['Garden Sanctuary','sanctuary'],['Village Library','library'],['Community School','school'],['Railway Station','station'],['Public Harbour Quay','quay'],['Passenger Terminal','terminal'],['Estuary Viewpoint','estuary'],['Main Public Beach','beach'],['Quiet Shoreline','quietShore'],['Highridge Overlook','highridge'],['Ocean Crown Overlook','oceanOverlook'],['Village Cinema','cinema']];
-const list=document.querySelector('#placeList');for(const [label,key] of mapPlaces){const b=document.createElement('button');b.textContent=label;b.onclick=()=>{const p=pos(key);player.x=p.x;player.z=p.z+20;camera.position.set(player.x,heightAt(player.x,player.z)+1.7,player.z);player.yaw=0;toggleMap();document.querySelector('#area').textContent=label;showToast('Arrived near '+label)};list.appendChild(b)}
+document.querySelector('#overviewBtn').onclick=()=>{aerialMode=!aerialMode;document.querySelector('#overviewBtn').textContent=aerialMode?'Return to walking view':'Aerial view';showToast(aerialMode?'Full-valley aerial overview':'Back to ground exploration')};
+// Register every canonical place as an interaction anchor and expose all of them in the atlas.
+const registeredKeys=new Set(world.children.filter(o=>o.userData?.kind==='place').map(o=>o.userData.key));
+for(const [key,coords] of Object.entries(P)){
+ if(registeredKeys.has(key))continue;
+ const anchor=Object.values(PLACE_ANCHORS).find(a=>a.metric.east===coords[0]&&a.metric.south===coords[1]);
+ if(!anchor)continue;
+ const marker=new THREE.Object3D();marker.name='place interaction anchor '+anchor.id;
+ marker.position.set(coords[0]-1000,heightAt(coords[0]-1000,coords[1]-1000)+1,coords[1]-1000);
+ marker.userData={kind:'place',key,name:anchor.name,description:anchor.name+' · part of the wider Emerald Valley landscape. Explore the surrounding paths and discover what makes this place unique.',placeId:anchor.id};
+ world.add(marker);
+}
+const mapPlaces=Object.entries(P).map(([key,coords])=>{
+ const anchor=Object.values(PLACE_ANCHORS).find(a=>a.metric.east===coords[0]&&a.metric.south===coords[1]);
+ return [anchor?.name||key,key,anchor?.id||''];
+});
+const list=document.querySelector('#placeList');
+function safeArrival(key){
+ const p=pos(key),offsets=[[0,20],[20,0],[-20,0],[0,-20],[16,16],[-16,16],[16,-16],[-16,-16],[0,30]];
+ for(const [dx,dz] of offsets)if(!blocked(p.x+dx,p.z+dz))return {x:p.x+dx,z:p.z+dz};
+ return {x:p.x+36,z:p.z+36};
+}
+for(const [label,key,id] of mapPlaces){
+ const b=document.createElement('button'),strong=document.createElement('strong'),small=document.createElement('small');
+ strong.textContent=label;small.textContent=id+' · '+Math.round(P[key][0])+'m E / '+Math.round(P[key][1])+'m S';
+ b.append(strong,small);
+ b.onclick=()=>{const p=safeArrival(key);player.x=p.x;player.z=p.z;player.yaw=0;toggleMap();document.querySelector('#area').textContent=label;showToast('Waypoint reached · '+label)};
+ list.appendChild(b);
+}
+document.querySelector('#mapBtn').textContent='World atlas · '+mapPlaces.length;
 // Lightweight environment preview: day, golden hour, night and rain. This is a visual cycle, not a full climate simulation.
 const moods=[
  {name:'Daylight',bg:0xb8d2d0,fog:0xb8d2d0,sun:2.6,hemi:1.9},
  {name:'Golden hour',bg:0xd9b99a,fog:0xd9b99a,sun:2.1,hemi:1.25},
  {name:'Night',bg:0x182b3a,fog:0x182b3a,sun:.18,hemi:.42},
  {name:'Rain',bg:0x738c91,fog:0x738c91,sun:.8,hemi:.85}
-];let moodIndex=0;const rainGeo=new THREE.BufferGeometry(),rainPositions=new Float32Array(900*3);for(let i=0;i<900;i++){rainPositions[i*3]=(Math.random()-.5)*1100;rainPositions[i*3+1]=Math.random()*260;rainPositions[i*3+2]=(Math.random()-.5)*1100}rainGeo.setAttribute('position',new THREE.BufferAttribute(rainPositions,3));const rain=new THREE.Points(rainGeo,new THREE.PointsMaterial({color:0xd8e5e8,size:1.15,transparent:true,opacity:.5}));rain.visible=false;scene.add(rain);
+];let moodIndex=0;const rainGeo=new THREE.BufferGeometry(),rainPositions=new Float32Array(900*3);for(let i=0;i<900;i++){rainPositions[i*3]=(Math.random()-.5)*5500;rainPositions[i*3+1]=Math.random()*260;rainPositions[i*3+2]=(Math.random()-.5)*5500}rainGeo.setAttribute('position',new THREE.BufferAttribute(rainPositions,3));const rain=new THREE.Points(rainGeo,new THREE.PointsMaterial({color:0xd8e5e8,size:1.15,transparent:true,opacity:.5}));rain.visible=false;scene.add(rain);
 document.querySelector('#moodBtn').onclick=()=>{moodIndex=(moodIndex+1)%moods.length;const m=moods[moodIndex];scene.background.setHex(m.bg);scene.fog.color.setHex(m.fog);sun.intensity=m.sun;scene.children.find(o=>o.isHemisphereLight).intensity=m.hemi;rain.visible=moodIndex===3;document.querySelector('#moodBtn').textContent=m.name;showToast('World atmosphere: '+m.name)};
-document.querySelector('#helpBtn').onclick=()=>{document.querySelector('#panelTitle').textContent='How to explore';document.querySelector('#panelText').textContent='Move with WASD or the direction pad. Drag the world to look around. Walk close to a landmark and press E, or tap it. Use World map to jump to major places. In an interior, press E to step back outside.';document.querySelector('#panelAction').style.display='none';document.querySelector('#panel').style.display='block'};
+document.querySelector('#helpBtn').onclick=()=>{document.querySelector('#panelTitle').textContent='How to explore';document.querySelector('#panelText').textContent='Move with WASD or the movement joystick. Drag the world to orbit the camera. Walk close to a landmark and press E, or tap it. Use the World atlas to set a waypoint. In an interior, press E to step back outside.';document.querySelector('#panelAction').style.display='none';document.querySelector('#panel').style.display='block'};
+document.querySelector('#cassidyFollowBtn').onclick=()=>{
+ cassidyFollowing=!cassidyFollowing;
+ document.querySelector('#cassidyFollowBtn').textContent=cassidyFollowing?'Cassidy: Following':'Ask Cassidy to walk';
+ showToast(cassidyFollowing?'Cassidy is walking with you.':'Cassidy will wait nearby.');
+};
 const intro=document.querySelector('#intro');let homeLanguageCode=null;document.querySelector('#begin').onclick=()=>{const homeSelect=document.querySelector('#homeLanguage'),home=homeSelect?.value;if(!home){showToast('Choose the language you would like to use in Emerald Valley first.');return}homeLanguageCode=home;const homeNames={en:'English',hi:'Hindi',gu:'Gujarati',bn:'Bengali',mr:'Marathi',ta:'Tamil',te:'Telugu',fr:'French',es:'Spanish',de:'German',it:'Italian',pt:'Portuguese',ja:'Japanese',ar:'Arabic',zh:'Chinese',other:'your chosen language'};document.querySelector('#introTitle').textContent='Bonjour! I’m Cassidy.';document.querySelector('#introText').textContent='Welcome to my home valley. We’ll use '+(homeNames[home]||'your chosen language')+' here. Now, what language would you like to learn together?';document.querySelector('#languageRow').innerHTML='<label for="learnLanguage">Which language would you like to learn?</label><select id="learnLanguage"><option value="fr" selected>French</option><option value="en">English</option><option value="es">Spanish</option><option value="de">German</option><option value="it">Italian</option><option value="pt">Portuguese</option><option value="ja">Japanese</option><option value="ar">Arabic</option><option value="zh">Chinese</option></select>';document.querySelector('#begin').textContent='Enter the valley';document.querySelector('#begin').onclick=()=>{const chosen=document.querySelector('#learnLanguage')?.value||'fr',learnNames={fr:'French',en:'English',es:'Spanish',de:'German',it:'Italian',pt:'Portuguese',ja:'Japanese',ar:'Arabic',zh:'Chinese'};intro.style.display='none';player.x=-12;player.z=25;player.yaw=0;camera.position.set(player.x,heightAt(player.x,player.z)+1.7,player.z);document.querySelector('#area').textContent='Village Green · first visit';showToast('Cassidy: Great! We’ll learn '+(learnNames[chosen]||'French')+' together. I’ll use '+(homeNames[homeLanguageCode]||'your chosen language')+' in the valley. Take your time.')};};
-function animate(){requestAnimationFrame(animate);const dt=Math.min(clock.getDelta(),.05);if(rain.visible){const a=rain.geometry.attributes.position;for(let i=0;i<a.count;i++){let y=a.getY(i)-42*dt;if(y<0)y=220;a.setY(i,y)}a.needsUpdate=true;}if(!player.inside){const f=new THREE.Vector3(-Math.sin(player.yaw),0,-Math.cos(player.yaw)),r=new THREE.Vector3(Math.cos(player.yaw),0,-Math.sin(player.yaw)),v=new THREE.Vector3();if(keys.w||keys.arrowup)v.add(f);if(keys.s||keys.arrowdown)v.sub(f);if(keys.d||keys.arrowright)v.add(r);if(keys.a||keys.arrowleft)v.sub(r);if(v.lengthSq()){v.normalize().multiplyScalar(player.speed*dt);const nx=Math.max(-985,Math.min(985,player.x+v.x)),nz=Math.max(-985,Math.min(985,player.z+v.z));if(!blocked(nx,player.z))player.x=nx;if(!blocked(player.x,nz))player.z=nz}camera.position.set(player.x,heightAt(player.x,player.z)+1.7,player.z);camera.rotation.order='YXZ';camera.rotation.set(player.pitch,player.yaw,0);const near=nearestPlace();ui.prompt.style.display=near?'block':'none';if(near)ui.prompt.textContent='E / tap · '+near.name}else{let ix=player.x,iz=player.z;if(keys.w||keys.arrowup)iz-=player.speed*dt;if(keys.s||keys.arrowdown)iz+=player.speed*dt;if(keys.a||keys.arrowleft)ix-=player.speed*dt;if(keys.d||keys.arrowright)ix+=player.speed*dt;if(!blockedInterior(ix,player.z))player.x=ix;if(!blockedInterior(player.x,iz))player.z=iz;camera.position.set(player.x,1.7,player.z);camera.rotation.order='YXZ';camera.rotation.set(player.pitch,player.yaw,0);ui.prompt.style.display='block';ui.prompt.textContent='E · Leave interior'}renderer.render(scene,camera)}
-const clock=new THREE.Clock();animate();document.querySelector('#loading').style.display='none';
+function animate(){requestAnimationFrame(animate);const dt=Math.min(clock.getDelta(),.05);if(rain.visible){const a=rain.geometry.attributes.position;for(let i=0;i<a.count;i++){let y=a.getY(i)-42*dt;if(y<0)y=220;a.setY(i,y)}a.needsUpdate=true;}if(!player.inside){const f=new THREE.Vector3(-Math.sin(player.yaw),0,-Math.cos(player.yaw)),r=new THREE.Vector3(Math.cos(player.yaw),0,-Math.sin(player.yaw)),v=new THREE.Vector3();if(keys.w||keys.arrowup)v.add(f);if(keys.s||keys.arrowdown)v.sub(f);if(keys.d||keys.arrowright)v.add(r);if(keys.a||keys.arrowleft)v.sub(r);if(Math.abs(joystick.y)>.12)v.addScaledVector(f,-joystick.y);if(Math.abs(joystick.x)>.12)v.addScaledVector(r,joystick.x);if(v.lengthSq()){v.normalize().multiplyScalar(player.speed*dt);const nx=Math.max(-985,Math.min(985,player.x+v.x)),nz=Math.max(-985,Math.min(985,player.z+v.z));if(!blocked(nx,player.z))player.x=nx;if(!blocked(player.x,nz))player.z=nz}playerAvatar.position.set(player.x,heightAt(player.x,player.z)+(Math.sin(clock.elapsedTime*9)*.045),player.z);
+playerAvatar.rotation.y=player.yaw;
+if(cassidyFollowing&&cassidyAvatar&&!player.inside){
+ const sideX=Math.cos(player.yaw)*2.2,sideZ=-Math.sin(player.yaw)*2.2;
+ const followX=player.x+Math.sin(player.yaw)*2.8+sideX,followZ=player.z+Math.cos(player.yaw)*2.8+sideZ;
+ cassidyAvatar.position.set(followX,heightAt(followX,followZ),followZ);
+ cassidyAvatar.rotation.y=player.yaw;
+}
+if(aerialMode){camera.position.set(0,1400,1600);camera.lookAt(0,0,0)}
+else{const followDistance=7.2,groundY=heightAt(player.x,player.z);
+camera.position.set((player.x+Math.sin(player.yaw)*followDistance)*5,groundY+3.6-player.pitch*3,(player.z+Math.cos(player.yaw)*followDistance)*5);
+camera.lookAt(player.x*5,groundY+1.35,player.z*5);}const near=nearestPlace();ui.prompt.style.display=near?'block':'none';if(near)ui.prompt.textContent='E / tap · '+near.name}else{let ix=player.x,iz=player.z;if(keys.w||keys.arrowup)iz-=player.speed*dt;if(keys.s||keys.arrowdown)iz+=player.speed*dt;if(keys.a||keys.arrowleft)ix-=player.speed*dt;if(keys.d||keys.arrowright)ix+=player.speed*dt;if(!blockedInterior(ix,player.z))player.x=ix;if(!blockedInterior(player.x,iz))player.z=iz;playerAvatar.position.set(player.x,0,player.z);playerAvatar.rotation.y=player.yaw;
+camera.position.set(player.x+Math.sin(player.yaw)*6,4,player.z+Math.cos(player.yaw)*6);
+camera.lookAt(player.x,1.3,player.z);ui.prompt.style.display='block';ui.prompt.textContent='E · Leave interior'}renderer.render(scene,camera)}
+const clock=new THREE.Clock();
+const cinemaFile=document.querySelector('#cinemaFile'),cinemaVideo=document.querySelector('#cinemaVideo'),cinemaBar=document.querySelector('#cinemaBar');
+document.querySelector('#loadCinemaVideo').onclick=()=>cinemaFile.click();
+document.querySelector('#closeCinemaVideo').onclick=()=>{cinemaVideo.pause();cinemaBar.style.display='none'};
+cinemaFile.addEventListener('change',()=>{
+ const file=cinemaFile.files?.[0];if(!file)return;
+ if(!file.type.startsWith('video/')){showToast('Please choose a video file.');return}
+ if(cinemaVideo.dataset.localUrl)URL.revokeObjectURL(cinemaVideo.dataset.localUrl);
+ const localUrl=URL.createObjectURL(file);cinemaVideo.dataset.localUrl=localUrl;cinemaVideo.src=localUrl;
+ cinemaBar.style.display='flex';cinemaVideo.play().catch(()=>showToast('Press play to start your local video.'));
+ showToast('Your video is playing locally · nothing was uploaded.');
+});
+addEventListener('beforeunload',()=>{if(cinemaVideo.dataset.localUrl)URL.revokeObjectURL(cinemaVideo.dataset.localUrl)});
+animate();document.querySelector('#loading').style.display='none';
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
 </script>
 </body></html>
