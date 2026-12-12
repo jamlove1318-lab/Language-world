@@ -17,7 +17,7 @@ The 2 km × 2 km dimensions are the current canonical world plan. The user’s �
 - Continuous 2 km × 2 km terrain with the northern ridge, western/eastern uplands, garden plateau, village terrace, Brookside water corridor, riverwalk, estuary, protected harbour, sheltered bay and coastal headland.
 - All 23 authored route corridors rendered from the route network data.
 - A complete world atlas generated from all 56 canonical place anchors, with coordinates and waypoint travel.
-- Third-person learner avatar and free movement using keyboard or an on-screen analog joystick; drag to orbit the camera.
+- Third-person learner avatar and free movement using keyboard or an on-screen analog joystick; drag to orbit the camera; optional aerial overview of the entire valley.
 - Cassidy can be asked to walk alongside the learner, then asked to wait again.
 - Building-footprint collision plus explicit river, estuary, harbour, spring-pool and sea boundaries.
 - Distinct first-pass interiors for cinema, café/bakery, school, hospital, mall/market, library/museum, station/terminal and theatre.
@@ -31,6 +31,7 @@ The 2 km × 2 km dimensions are the current canonical world plan. The user’s �
 - **Drag:** orbit the third-person camera.
 - **E:** interact with a nearby place or leave an interior.
 - **World atlas:** browse all 56 place anchors and set a waypoint.
+- **Aerial view:** switch between ground exploration and a full-valley overview.
 - **Day / night:** cycle the current visual atmosphere.
 - **Cinema:** enter Emerald Cinema, choose a local video, and play it in the personal-theatre overlay.
 
