@@ -248,3 +248,15 @@ The product direction also includes a fixed but varied learning progression (cha
 
 
 **Latest Emerald Valley inventory checkpoint (9 December 2026):** 56 candidate places, 16 landscape anchors, 23 route corridors and 658 unique semantic object proposals across 13 inventory batches. These are blueprint coverage counts, not production approval or implementation status.
+
+
+## Playable Emerald Valley prototype
+
+The separate `prototype` branch contains the current whole-world browser prototype. It is based on the 2 km × 2 km Emerald Valley planning footprint and keeps the earlier prototype and Gemini HTML reference archived.
+
+- [Open the prototype branch](https://github.com/jamlove1318-lab/Language-world/tree/prototype)
+- [Read the full-world prototype notes](docs/EMERALD_VALLEY_FULL_WORLD_PROTOTYPE.md)
+- [Open the active preview source](preview/index.html)
+- [View the preserved Gemini reference](preview/archive/gemini-emerald-valley-reference-2026-12-11.html)
+
+The browser scene is a playable prototype, not the final production Android world. Some locations remain spatial anchors or first-pass interiors; production art, full physics, Android performance and accessibility validation remain open.
