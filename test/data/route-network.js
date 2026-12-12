@@ -1,5 +1,5 @@
 // Generated from the canonical 23-route waypoint atlas and dimensioned route schedule. Do not hand-edit.
-export const ROUTE_ATLAS_SCALE_METRES = 2;
+export const ROUTE_ATLAS_SCALE_METRES = 10;
 export const ROUTE_NETWORK = [
   {
     "id": "RTE-01",
