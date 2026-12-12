@@ -420,8 +420,21 @@ function showToast(s){ui.toast.textContent=s;ui.toast.style.display='block';setT
 function showPlace(data){activePlace=data;ui.title.textContent=data.name;ui.text.textContent=data.description;ui.action.textContent=data.key==='cassidy'?'Visit when invited':'Explore inside / learn more';ui.action.style.display='inline-block';ui.action.onclick=()=>{if(!activePlace)return;if(activePlace.key==='cassidy'||activePlace.key==='cassidyMeeting'){showToast('Cassidy’s home is private, but she can meet you around the village.');return}enterInterior(activePlace)};ui.panel.style.display='block'}
 document.querySelector('#closePanel').onclick=()=>ui.panel.style.display='none';
 ui.action.onclick=()=>{if(!activePlace)return;if(activePlace.key==='cassidy'){showToast('Cassidy’s home is private for now — meet her in the welcome scene.');return}enterInterior(activePlace)};
-function enterInterior(place){ui.panel.style.display='none';world.visible=false;interior.visible=true;player.inside=true;player.x=0;player.z=5;player.yaw=Math.PI;camera.position.set(0,1.7,5);showToast(place.name+' · interior preview');document.querySelector('#area').textContent=place.name+' · interior';}
-function exitInterior(){interior.visible=false;world.visible=true;player.inside=false;player.x=-5;player.z=10;camera.position.set(player.x,heightAt(player.x,player.z)+1.7,player.z);document.querySelector('#area').textContent='Old Village · free exploration';}
+function enterInterior(place){
+ ui.panel.style.display='none';exteriorReturn={x:player.x,z:player.z,yaw:player.yaw};
+ buildInterior(place);world.visible=false;interior.visible=true;player.inside=true;player.x=0;player.z=5;player.yaw=Math.PI;
+ playerAvatar.position.set(0,0,5);playerAvatar.rotation.y=player.yaw;
+ document.querySelector('#area').textContent=place.name+' · interior';
+ if(place.key==='cinema')document.querySelector('#cinemaBar').style.display='flex';
+ showToast('Entered '+place.name+' · explore the room and press E to leave');
+}
+function exitInterior(){
+ document.querySelector('#cinemaBar').style.display='none';
+ const v=document.querySelector('#cinemaVideo');v.pause();
+ interior.visible=false;world.visible=true;player.inside=false;
+ player.x=exteriorReturn.x;player.z=exteriorReturn.z;player.yaw=exteriorReturn.yaw;
+ document.querySelector('#area').textContent='Emerald Valley · free exploration';
+}
 function nearestPlace(){let best=null,dist=Infinity;for(const o of world.children){if(o.userData?.kind==='place'){const p=o.position,d=Math.hypot(player.x-p.x,player.z-p.z);if(d<dist){best=o.userData;dist=d}}}return dist<18?best:null}
 function interact(){if(player.inside){exitInterior();return}const p=nearestPlace();if(p){if(p.key==='cassidyMeeting'){showPlace({key:'cassidyMeeting',name:'Cassidy',description:'“I’m glad you made it. The village is full of little places and people worth meeting. Where shall we wander first?”'});ui.action.textContent='Let’s explore';ui.action.onclick=()=>{ui.panel.style.display='none';showToast('Cassidy: The square is just ahead. Follow the stream whenever you like.')};}else showPlace(p)}else showToast('Explore the lanes and walk closer to a landmark to interact.')}
 addEventListener('keydown',e=>{keys[e.key.toLowerCase()]=true;if(e.key.toLowerCase()==='e')interact();if(e.key.toLowerCase()==='m')toggleMap()});addEventListener('keyup',e=>keys[e.key.toLowerCase()]=false);
@@ -429,12 +442,54 @@ for(const b of document.querySelectorAll('#controls button')){const k=b.dataset.
 canvas.addEventListener('pointerdown',e=>{drag=true;last={x:e.clientX,y:e.clientY};canvas.setPointerCapture(e.pointerId)});canvas.addEventListener('pointerup',e=>{drag=false});canvas.addEventListener('pointermove',e=>{if(!drag)return;player.yaw-=(e.clientX-last.x)*.004;player.pitch=Math.max(-.75,Math.min(.25,player.pitch-(e.clientY-last.y)*.0025));last={x:e.clientX,y:e.clientY}});
 canvas.addEventListener('click',e=>{if(drag)return;const r=canvas.getBoundingClientRect(),mouse=new THREE.Vector2((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1),ray=new THREE.Raycaster();ray.setFromCamera(mouse,camera);const hits=ray.intersectObjects(world.children,true);for(const hit of hits){let o=hit.object;while(o&& !o.userData?.kind)o=o.parent;if(o?.userData?.kind==='place'){showPlace(o.userData);return}}});
 // Collision predicates are shared with the Node regression tests.
-function blocked(x,z){return isBuildingCollision(x,z,worldColliders,.45)}
+function blocked(x,z){
+ if(Math.abs(x)>985||Math.abs(z)>985)return true;
+ if(isBuildingCollision(x,z,worldColliders,.65))return true;
+ // Water is a physical boundary, not a blue floor. Keep the public quay and dry beach walkable.
+ if(x>820&&z>585)return true;
+ if(x<-505&&z>575&&z<825)return true;
+ if(x>-295&&x<-215&&z>575&&z<825)return true;
+ if(x>-230&&x<-50&&z>565&&z<675)return true;
+ if(Math.abs(x+180)<34&&Math.abs(z+660)<25)return true;
+ for(let i=0;i<riverPts.length-1;i++){
+   const [ax,az]=riverPts[i],[bx,bz]=riverPts[i+1],dx=bx-ax,dz=bz-az;
+   const t=Math.max(0,Math.min(1,((x-ax)*dx+(z-az)*dz)/(dx*dx+dz*dz)));
+   if(Math.hypot(x-(ax+t*dx),z-(az+t*dz))<8.5)return true;
+ }
+ return false;
+}
 function blockedInterior(x,z){return isInteriorCollision(x,z,.35)}
 function toggleMap(){const el=document.querySelector('#mapPanel');el.style.display=el.style.display==='block'?'none':'block'}
 document.querySelector('#mapBtn').onclick=toggleMap;document.querySelector('#closeMap').onclick=toggleMap;
-const mapPlaces=[['Village Green','square'],['Corner Café','cafe'],['Market Court','market'],['Brookside Bridge','bridge'],['Cassidy’s Home','cassidy'],['Community Orchard','orchard'],['Garden Sanctuary','sanctuary'],['Village Library','library'],['Community School','school'],['Railway Station','station'],['Public Harbour Quay','quay'],['Passenger Terminal','terminal'],['Estuary Viewpoint','estuary'],['Main Public Beach','beach'],['Quiet Shoreline','quietShore'],['Highridge Overlook','highridge'],['Ocean Crown Overlook','oceanOverlook'],['Village Cinema','cinema']];
-const list=document.querySelector('#placeList');for(const [label,key] of mapPlaces){const b=document.createElement('button');b.textContent=label;b.onclick=()=>{const p=pos(key);player.x=p.x;player.z=p.z+20;camera.position.set(player.x,heightAt(player.x,player.z)+1.7,player.z);player.yaw=0;toggleMap();document.querySelector('#area').textContent=label;showToast('Arrived near '+label)};list.appendChild(b)}
+// Register every canonical place as an interaction anchor and expose all of them in the atlas.
+const registeredKeys=new Set(world.children.filter(o=>o.userData?.kind==='place').map(o=>o.userData.key));
+for(const [key,coords] of Object.entries(P)){
+ if(registeredKeys.has(key))continue;
+ const anchor=Object.values(PLACE_ANCHORS).find(a=>a.metric.east===coords[0]&&a.metric.south===coords[1]);
+ if(!anchor)continue;
+ const marker=new THREE.Object3D();marker.name='place interaction anchor '+anchor.id;
+ marker.position.set(coords[0]-1000,heightAt(coords[0]-1000,coords[1]-1000)+1,coords[1]-1000);
+ marker.userData={kind:'place',key,name:anchor.name,description:anchor.name+' · part of the wider Emerald Valley landscape. Explore the surrounding paths and discover what makes this place unique.',placeId:anchor.id};
+ world.add(marker);
+}
+const mapPlaces=Object.entries(P).map(([key,coords])=>{
+ const anchor=Object.values(PLACE_ANCHORS).find(a=>a.metric.east===coords[0]&&a.metric.south===coords[1]);
+ return [anchor?.name||key,key,anchor?.id||''];
+});
+const list=document.querySelector('#placeList');
+function safeArrival(key){
+ const p=pos(key),offsets=[[0,20],[20,0],[-20,0],[0,-20],[16,16],[-16,16],[16,-16],[-16,-16],[0,30]];
+ for(const [dx,dz] of offsets)if(!blocked(p.x+dx,p.z+dz))return {x:p.x+dx,z:p.z+dz};
+ return {x:p.x+36,z:p.z+36};
+}
+for(const [label,key,id] of mapPlaces){
+ const b=document.createElement('button'),strong=document.createElement('strong'),small=document.createElement('small');
+ strong.textContent=label;small.textContent=id+' · '+Math.round(P[key][0])+'m E / '+Math.round(P[key][1])+'m S';
+ b.append(strong,small);
+ b.onclick=()=>{const p=safeArrival(key);player.x=p.x;player.z=p.z;player.yaw=0;toggleMap();document.querySelector('#area').textContent=label;showToast('Waypoint reached · '+label)};
+ list.appendChild(b);
+}
+document.querySelector('#mapBtn').textContent='World atlas · '+mapPlaces.length;
 // Lightweight environment preview: day, golden hour, night and rain. This is a visual cycle, not a full climate simulation.
 const moods=[
  {name:'Daylight',bg:0xb8d2d0,fog:0xb8d2d0,sun:2.6,hemi:1.9},
@@ -445,8 +500,27 @@ const moods=[
 document.querySelector('#moodBtn').onclick=()=>{moodIndex=(moodIndex+1)%moods.length;const m=moods[moodIndex];scene.background.setHex(m.bg);scene.fog.color.setHex(m.fog);sun.intensity=m.sun;scene.children.find(o=>o.isHemisphereLight).intensity=m.hemi;rain.visible=moodIndex===3;document.querySelector('#moodBtn').textContent=m.name;showToast('World atmosphere: '+m.name)};
 document.querySelector('#helpBtn').onclick=()=>{document.querySelector('#panelTitle').textContent='How to explore';document.querySelector('#panelText').textContent='Move with WASD or the direction pad. Drag the world to look around. Walk close to a landmark and press E, or tap it. Use World map to jump to major places. In an interior, press E to step back outside.';document.querySelector('#panelAction').style.display='none';document.querySelector('#panel').style.display='block'};
 const intro=document.querySelector('#intro');let homeLanguageCode=null;document.querySelector('#begin').onclick=()=>{const homeSelect=document.querySelector('#homeLanguage'),home=homeSelect?.value;if(!home){showToast('Choose the language you would like to use in Emerald Valley first.');return}homeLanguageCode=home;const homeNames={en:'English',hi:'Hindi',gu:'Gujarati',bn:'Bengali',mr:'Marathi',ta:'Tamil',te:'Telugu',fr:'French',es:'Spanish',de:'German',it:'Italian',pt:'Portuguese',ja:'Japanese',ar:'Arabic',zh:'Chinese',other:'your chosen language'};document.querySelector('#introTitle').textContent='Bonjour! I’m Cassidy.';document.querySelector('#introText').textContent='Welcome to my home valley. We’ll use '+(homeNames[home]||'your chosen language')+' here. Now, what language would you like to learn together?';document.querySelector('#languageRow').innerHTML='<label for="learnLanguage">Which language would you like to learn?</label><select id="learnLanguage"><option value="fr" selected>French</option><option value="en">English</option><option value="es">Spanish</option><option value="de">German</option><option value="it">Italian</option><option value="pt">Portuguese</option><option value="ja">Japanese</option><option value="ar">Arabic</option><option value="zh">Chinese</option></select>';document.querySelector('#begin').textContent='Enter the valley';document.querySelector('#begin').onclick=()=>{const chosen=document.querySelector('#learnLanguage')?.value||'fr',learnNames={fr:'French',en:'English',es:'Spanish',de:'German',it:'Italian',pt:'Portuguese',ja:'Japanese',ar:'Arabic',zh:'Chinese'};intro.style.display='none';player.x=-12;player.z=25;player.yaw=0;camera.position.set(player.x,heightAt(player.x,player.z)+1.7,player.z);document.querySelector('#area').textContent='Village Green · first visit';showToast('Cassidy: Great! We’ll learn '+(learnNames[chosen]||'French')+' together. I’ll use '+(homeNames[homeLanguageCode]||'your chosen language')+' in the valley. Take your time.')};};
-function animate(){requestAnimationFrame(animate);const dt=Math.min(clock.getDelta(),.05);if(rain.visible){const a=rain.geometry.attributes.position;for(let i=0;i<a.count;i++){let y=a.getY(i)-42*dt;if(y<0)y=220;a.setY(i,y)}a.needsUpdate=true;}if(!player.inside){const f=new THREE.Vector3(-Math.sin(player.yaw),0,-Math.cos(player.yaw)),r=new THREE.Vector3(Math.cos(player.yaw),0,-Math.sin(player.yaw)),v=new THREE.Vector3();if(keys.w||keys.arrowup)v.add(f);if(keys.s||keys.arrowdown)v.sub(f);if(keys.d||keys.arrowright)v.add(r);if(keys.a||keys.arrowleft)v.sub(r);if(v.lengthSq()){v.normalize().multiplyScalar(player.speed*dt);const nx=Math.max(-985,Math.min(985,player.x+v.x)),nz=Math.max(-985,Math.min(985,player.z+v.z));if(!blocked(nx,player.z))player.x=nx;if(!blocked(player.x,nz))player.z=nz}camera.position.set(player.x,heightAt(player.x,player.z)+1.7,player.z);camera.rotation.order='YXZ';camera.rotation.set(player.pitch,player.yaw,0);const near=nearestPlace();ui.prompt.style.display=near?'block':'none';if(near)ui.prompt.textContent='E / tap · '+near.name}else{let ix=player.x,iz=player.z;if(keys.w||keys.arrowup)iz-=player.speed*dt;if(keys.s||keys.arrowdown)iz+=player.speed*dt;if(keys.a||keys.arrowleft)ix-=player.speed*dt;if(keys.d||keys.arrowright)ix+=player.speed*dt;if(!blockedInterior(ix,player.z))player.x=ix;if(!blockedInterior(player.x,iz))player.z=iz;camera.position.set(player.x,1.7,player.z);camera.rotation.order='YXZ';camera.rotation.set(player.pitch,player.yaw,0);ui.prompt.style.display='block';ui.prompt.textContent='E · Leave interior'}renderer.render(scene,camera)}
-const clock=new THREE.Clock();animate();document.querySelector('#loading').style.display='none';
+function animate(){requestAnimationFrame(animate);const dt=Math.min(clock.getDelta(),.05);if(rain.visible){const a=rain.geometry.attributes.position;for(let i=0;i<a.count;i++){let y=a.getY(i)-42*dt;if(y<0)y=220;a.setY(i,y)}a.needsUpdate=true;}if(!player.inside){const f=new THREE.Vector3(-Math.sin(player.yaw),0,-Math.cos(player.yaw)),r=new THREE.Vector3(Math.cos(player.yaw),0,-Math.sin(player.yaw)),v=new THREE.Vector3();if(keys.w||keys.arrowup)v.add(f);if(keys.s||keys.arrowdown)v.sub(f);if(keys.d||keys.arrowright)v.add(r);if(keys.a||keys.arrowleft)v.sub(r);if(v.lengthSq()){v.normalize().multiplyScalar(player.speed*dt);const nx=Math.max(-985,Math.min(985,player.x+v.x)),nz=Math.max(-985,Math.min(985,player.z+v.z));if(!blocked(nx,player.z))player.x=nx;if(!blocked(player.x,nz))player.z=nz}playerAvatar.position.set(player.x,heightAt(player.x,player.z)+(Math.sin(clock.elapsedTime*9)*.045),player.z);
+playerAvatar.rotation.y=player.yaw;
+const followDistance=7.2,groundY=heightAt(player.x,player.z);
+camera.position.set(player.x+Math.sin(player.yaw)*followDistance,groundY+3.6-player.pitch*3,player.z+Math.cos(player.yaw)*followDistance);
+camera.lookAt(player.x,groundY+1.35,player.z);const near=nearestPlace();ui.prompt.style.display=near?'block':'none';if(near)ui.prompt.textContent='E / tap · '+near.name}else{let ix=player.x,iz=player.z;if(keys.w||keys.arrowup)iz-=player.speed*dt;if(keys.s||keys.arrowdown)iz+=player.speed*dt;if(keys.a||keys.arrowleft)ix-=player.speed*dt;if(keys.d||keys.arrowright)ix+=player.speed*dt;if(!blockedInterior(ix,player.z))player.x=ix;if(!blockedInterior(player.x,iz))player.z=iz;playerAvatar.position.set(player.x,0,player.z);playerAvatar.rotation.y=player.yaw;
+camera.position.set(player.x+Math.sin(player.yaw)*6,4,player.z+Math.cos(player.yaw)*6);
+camera.lookAt(player.x,1.3,player.z);ui.prompt.style.display='block';ui.prompt.textContent='E · Leave interior'}renderer.render(scene,camera)}
+const clock=new THREE.Clock();
+const cinemaFile=document.querySelector('#cinemaFile'),cinemaVideo=document.querySelector('#cinemaVideo'),cinemaBar=document.querySelector('#cinemaBar');
+document.querySelector('#loadCinemaVideo').onclick=()=>cinemaFile.click();
+document.querySelector('#closeCinemaVideo').onclick=()=>{cinemaVideo.pause();cinemaBar.style.display='none'};
+cinemaFile.addEventListener('change',()=>{
+ const file=cinemaFile.files?.[0];if(!file)return;
+ if(!file.type.startsWith('video/')){showToast('Please choose a video file.');return}
+ if(cinemaVideo.dataset.localUrl)URL.revokeObjectURL(cinemaVideo.dataset.localUrl);
+ const localUrl=URL.createObjectURL(file);cinemaVideo.dataset.localUrl=localUrl;cinemaVideo.src=localUrl;
+ cinemaBar.style.display='flex';cinemaVideo.play().catch(()=>showToast('Press play to start your local video.'));
+ showToast('Your video is playing locally · nothing was uploaded.');
+});
+addEventListener('beforeunload',()=>{if(cinemaVideo.dataset.localUrl)URL.revokeObjectURL(cinemaVideo.dataset.localUrl)});
+animate();document.querySelector('#loading').style.display='none';
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
 </script>
 </body></html>
