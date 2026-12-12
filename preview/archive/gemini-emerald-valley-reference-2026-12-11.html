@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>GoPAL-AI: Emerald Valley — 3D Explorable World Prototype</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <style>
+    * { box-sizing: border-box; user-select: none; -webkit-user-select: none; }
+    html, body {
+      margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden;
+      background: #0f172a; font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      touch-action: none;
+    }
+    #canvas-container { position: fixed; inset: 0; width: 100%; height: 100%; }
+    canvas { display: block; width: 100%; height: 100%; }
+    .glass {
+      background: rgba(15, 23, 42, 0.62);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .glass-light {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+    }
+    .pill-btn {
+      transition: all 0.18s ease;
+    }
+    .pill-btn:hover { background: rgba(255, 255, 255, 0.18); }
+    .pill-btn.active {
+      background: rgba(16, 185, 129, 0.85);
+      color: #ffffff;
+      border-color: rgba(110, 231, 183, 0.6);
+    }
+    #joystick-base {
+      position: fixed; bottom: 24px; left: 24px; width: 112px; height: 112px;
+      border-radius: 50%; background: rgba(15, 23, 42, 0.38);
+      border: 2px solid rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(6px); z-index: 30; touch-action: none;
+    }
+    #joystick-knob {
+      position: absolute; top: 50%; left: 50%; width: 46px; height: 46px;
+      margin: -23px 0 0 -23px; border-radius: 50%;
+      background: rgba(255, 255, 255, 0.82);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+      pointer-events: none; transition: transform 0.05s linear;
+    }
+    .fade-in { animation: fadeIn 0.28s ease-out; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Custom scrollbar for drawers */
+    ::-webkit-scrollbar { width: 5px; height: 5px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.25); border-radius: 99px; }
+  </style>
+</head>
+<body class="text-slate-100">
+  <div id="canvas-container"></div>
+
+  <!-- Loading Splash -->
+  <div id="loading-screen" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-slate-950 transition-opacity duration-700">
+    <div class="text-emerald-400 text-xs uppercase tracking-[0.28em] font-semibold mb-2">GoPAL-AI • Language World</div>
+    <h1 class="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-3">Emerald Valley</h1>
+    <p class="text-slate-400 text-sm mb-6">Sculpting terrain, coastal waters, village architecture &amp; interiors...</p>
+    <div class="w-56 h-1.5 bg-slate-800 rounded-full overflow-hidden">
+      <div id="loading-bar" class="h-full bg-emerald-400 rounded-full transition-all duration-300" style="width: 15%"></div>
+    </div>
+  </div>
+
+  <!-- Top Left: Zone & Compass Pill -->
+  <div class="fixed top-3 left-3 z-30 flex items-center gap-2 pointer-events-auto">
+    <div class="glass rounded-2xl px-3.5 py-2 flex items-center gap-3 shadow-lg">
+      <div class="w-8 h-8 rounded-xl bg-emerald-500/25 border border-emerald-400/40 flex items-center justify-center text-emerald-300 font-bold text-sm" id="compass-dir">N</div>
+      <div>
+        <div class="text-[10px] uppercase tracking-widest text-emerald-300/90 font-semibold leading-tight" id="zone-subtitle">Emerald Valley</div>
+        <div class="text-sm font-semibold text-white leading-tight" id="zone-name">Central Village Square</div>
+      </div>
+    </div>
+    <div class="glass rounded-2xl px-3 py-2 hidden sm:flex items-center gap-2 text-xs text-slate-200 shadow-lg">
+      <span id="time-icon">☀️</span>
+      <span id="time-label" class="font-medium">Afternoon</span>
+      <span class="text-slate-500">•</span>
+      <span id="weather-label" class="text-slate-300">Sunny</span>
+    </div>
+  </div>
+
+  <!-- Top Right: Compact Controls -->
+  <div class="fixed top-3 right-3 z-30 flex items-center gap-1.5 pointer-events-auto">
+    <button id="btn-cassidy-follow" class="glass pill-btn rounded-xl px-3 py-2 text-xs font-medium text-white flex items-center gap-1.5 shadow-lg" title="Ask Cassidy to walk with you">
+      <span class="w-2 h-2 rounded-full bg-amber-400" id="cassidy-dot"></span>
+      <span id="cassidy-btn-text">Cassidy: Village</span>
+    </button>
+    <button id="btn-audio" class="glass pill-btn rounded-xl px-2.5 py-2 text-xs font-medium text-white shadow-lg" title="Toggle Ambient Sound">🔇</button>
+    <button id="btn-residents" class="glass pill-btn rounded-xl px-2.5 py-2 text-xs font-medium text-white shadow-lg" title="Residents &amp; Language">👥</button>
+    <button id="btn-panel-toggle" class="glass pill-btn rounded-xl px-3 py-2 text-xs font-semibold text-emerald-300 shadow-lg">World Menu ▾</button>
+  </div>
+
+  <!-- Collapsible World Controls Drawer -->
+  <div id="world-panel" class="fixed top-14 right-3 z-30 w-72 max-h-[78vh] overflow-y-auto glass rounded-2xl p-3.5 shadow-2xl hidden fade-in">
+    <div class="mb-3">
+      <div class="text-[10px] uppercase tracking-wider text-slate-400 font-semibold mb-1.5">Locations &amp; Viewpoints</div>
+      <div class="grid grid-cols-2 gap-1.5" id="tp-buttons">
+        <button data-tp="village" class="pill-btn text-left px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-white">🏡 Central Village</button>
+        <button data-tp="beach" class="pill-btn text-left px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-white">🏖️ Emerald Beach</button>
+        <button data-tp="harbour" class="pill-btn text-left px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-white">⚓ Port Harbour</button>
+        <button data-tp="hilltop" class="pill-btn text-left px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-white">⛰️ Valley Hilltop</button>
+        <button data-tp="oceanhill" class="pill-btn text-left px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-white">🌊 Ocean Hilltop</button>
+        <button data-tp="cinema" class="pill-btn text-left px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-white">🎬 Emerald Cinema</button>
+        <button data-tp="cafe" class="pill-btn text-left px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-white">☕ La Brise Café</button>
+        <button data-tp="school" class="pill-btn text-left px-2.5 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs text-white">🏫 Valley School</button>
+      </div>
+      <button id="btn-aerial" class="mt-1.5 w-full pill-btn px-2.5 py-1.5 rounded-lg bg-emerald-500/20 border border-emerald-400/30 text-xs font-medium text-emerald-200">🦅 Toggle Aerial Overview Camera</button>
+    </div>
+
+    <div class="mb-3">
+      <div class="flex items-center justify-between mb-1.5">
+        <span class="text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Time of Day</span>
+        <label class="flex items-center gap-1 text-[11px] text-slate-300 cursor-pointer">
+          <input type="checkbox" id="chk-daycycle" class="accent-emerald-400" checked /> Auto-Cycle
+        </label>
+      </div>
+      <div class="grid grid-cols-4 gap-1" id="time-buttons">
+        <button data-time="morning" class="pill-btn py-1.5 rounded-lg bg-white/5 border border-white/10 text-[11px]">🌅 Morn</button>
+        <button data-time="afternoon" class="pill-btn active py-1.5 rounded-lg bg-white/5 border border-white/10 text-[11px]">☀️ Day</button>
+        <button data-time="evening" class="pill-btn py-1.5 rounded-lg bg-white/5 border border-white/10 text-[11px]">🌇 Eve</button>
+        <button data-time="night" class="pill-btn py-1.5 rounded-lg bg-white/5 border border-white/10 text-[11px]">🌙 Night</button>
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <div class="text-[10px] uppercase tracking-wider text-slate-400 font-semibold mb-1.5">Weather</div>
+      <div class="grid grid-cols-4 gap-1" id="weather-buttons">
+        <button data-weather="sunny" class="pill-btn active py-1.5 rounded-lg bg-white/5 border border-white/10 text-[11px]">☀️ Clear</button>
+        <button data-weather="cloudy" class="pill-btn py-1.5 rounded-lg bg-white/5 border border-white/10 text-[11px]">⛅ Cloud</button>
+        <button data-weather="rain" class="pill-btn py-1.5 rounded-lg bg-white/5 border border-white/10 text-[11px]">🌧️ Rain</button>
+        <button data-weather="fog" class="pill-btn py-1.5 rounded-lg bg-white/5 border border-white/10 text-[11px]">🌫️ Fog</button>
+      </div>
+    </div>
+
+    <div class="text-[11px] text-slate-400 leading-relaxed border-t border-white/10 pt-2.5">
+      <strong class="text-slate-200">Controls:</strong> WASD / Arrows or Joystick to walk • Drag to rotate 360° • Scroll to zoom • <kbd class="px-1 py-0.5 bg-white/10 rounded text-slate-200">E</kbd> or tap button to interact / enter buildings.
+    </div>
+  </div>
+
+  <!-- Interior Exit / Cinema Controls Bar -->
+  <div id="interior-bar" class="fixed top-16 left-1/2 -translate-x-1/2 z-30 glass rounded-2xl px-4 py-2 hidden items-center gap-3 shadow-xl fade-in">
+    <span id="interior-title" class="text-xs font-semibold text-emerald-300">Inside Emerald Cinema</span>
+    <button id="btn-cinema-video" class="hidden pill-btn px-2.5 py-1 rounded-lg bg-amber-500/25 border border-amber-400/40 text-xs text-amber-200">🎞️ Load Video</button>
+    <input type="file" id="cinema-file-input" accept="video/*" class="hidden" />
+    <button id="btn-exit-interior" class="pill-btn px-3 py-1 rounded-lg bg-white/15 hover:bg-white/25 text-xs font-semibold text-white">Exit to Village</button>
+  </div>
+
+  <!-- Context Interaction Prompt (Bottom Center) -->
+  <div id="interact-prompt" class="fixed bottom-24 sm:bottom-8 left-1/2 -translate-x-1/2 z-30 hidden fade-in">
+    <button id="btn-interact" class="glass rounded-full px-5 py-2.5 flex items-center gap-2.5 shadow-2xl border-emerald-400/50 hover:bg-emerald-600/40 transition">
+      <span class="w-6 h-6 rounded-full bg-emerald-500 text-white text-xs font-bold flex items-center justify-center">E</span>
+      <span id="interact-label" class="text-sm font-medium text-white">Talk to Cassidy</span>
+    </button>
+  </div>
+
+  <!-- Dialogue / Companion Card -->
+  <div id="dialogue-box" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-40 w-[92%] max-w-lg glass rounded-2xl p-4 shadow-2xl hidden fade-in">
+    <div class="flex items-start justify-between gap-3 mb-2">
+      <div class="flex items-center gap-2.5">
+        <div id="dlg-avatar" class="w-9 h-9 rounded-full bg-emerald-500/30 border border-emerald-300/50 flex items-center justify-center text-base">🌿</div>
+        <div>
+          <div id="dlg-name" class="text-sm font-bold text-white">Cassidy</div>
+          <div id="dlg-role" class="text-[11px] text-emerald-300">Your Companion</div>
+        </div>
+      </div>
+      <button id="dlg-close" class="text-slate-400 hover:text-white text-sm px-2 py-0.5 rounded-lg bg-white/5">✕</button>
+    </div>
+    <p id="dlg-text" class="text-sm text-slate-100 leading-relaxed mb-2"></p>
+    <div id="dlg-lang-box" class="rounded-xl bg-emerald-500/15 border border-emerald-400/25 px-3 py-2 mb-3 hidden">
+      <div class="text-[10px] uppercase tracking-wider text-emerald-300 font-semibold" id="dlg-lang-label">Spanish Immersion</div>
+      <div class="text-sm font-medium text-white" id="dlg-lang-phrase"></div>
+      <div class="text-xs text-slate-300" id="dlg-lang-meaning"></div>
+    </div>
+    <div class="flex flex-wrap gap-2" id="dlg-actions"></div>
+  </div>
+
+  <!-- Residents & Language Modal -->
+  <div id="residents-modal" class="fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm hidden items-center justify-center p-4">
+    <div class="glass rounded-2xl w-full max-w-md p-5 shadow-2xl fade-in max-h-[85vh] overflow-y-auto">
+      <div class="flex items-center justify-between mb-3">
+        <div>
+          <h2 class="text-base font-bold text-white">Emerald Valley Residents</h2>
+          <p class="text-xs text-slate-400">Customize resident names &amp; immersion language</p>
+        </div>
+        <button id="btn-close-residents" class="text-slate-400 hover:text-white px-2 py-1 rounded-lg bg-white/5 text-sm">✕</button>
+      </div>
+      <div class="mb-4">
+        <label class="block text-[11px] uppercase tracking-wider text-slate-400 font-semibold mb-1.5">Immersion Language</label>
+        <div class="grid grid-cols-3 gap-1.5" id="lang-selector">
+          <button data-lang="es" class="pill-btn active py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs">🇪🇸 Spanish</button>
+          <button data-lang="fr" class="pill-btn py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs">🇫🇷 French</button>
+          <button data-lang="ja" class="pill-btn py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs">🇯🇵 Japanese</button>
+        </div>
+      </div>
+      <div id="residents-list" class="space-y-2 mb-4"></div>
+      <button id="btn-save-residents" class="w-full py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold text-sm transition">Save Changes</button>
+    </div>
+  </div>
+
+  <!-- Mobile Virtual Joystick -->
+  <div id="joystick-base" aria-label="Movement Joystick">
+    <div id="joystick-knob"></div>
+  </div>
+
+  <!-- Subtle Bottom Right Mini-Map / Coordinates -->
+  <div class="fixed bottom-4 right-4 z-30 glass rounded-xl px-3 py-1.5 text-[11px] text-slate-300 hidden md:flex items-center gap-2 pointer-events-none">
+    <span id="coords-display">X: 0 • Z: 0 • Elev: 5m</span>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // =========================================================================
+      // 1. WORLD CONFIGURATION & MODULAR DATA (SEPARATE FROM VISUALS)
+      // =========================================================================
+      const WORLD_SIZE = 320;
+      const SEA_LEVEL = 0.0;
+
+      const LOCATIONS = {
+        village:   { name: 'Central Village Square', subtitle: 'Heart of Emerald Valley', x: 0, z: 12, camYaw: 0 },
+        beach:     { name: 'Emerald Cove Beach',     subtitle: 'Southwest Shoreline',     x: -54, z: 66, camYaw: 0.4 },
+        harbour:   { name: 'Port Aurelia Harbour',   subtitle: 'Eastern Waterfront',      x: 74, z: 54, camYaw: -0.9 },
+        hilltop:   { name: 'Whispering Ridge',       subtitle: 'Valley Hilltop Viewpoint', x: -70, z: -68, camYaw: -2.3 },
+        oceanhill: { name: 'Solstice Cliff',         subtitle: 'Ocean-View Hilltop',      x: 84, z: -52, camYaw: 2.3 },
+        cinema:    { name: 'Emerald Cinema',         subtitle: 'Village Theatre',         x: 24, z: -2, camYaw: 0 },
+        cafe:      { name: 'La Brise Café',          subtitle: 'Village Bakery',          x: -20, z: 2, camYaw: 0 },
+        school:    { name: 'Emerald Valley School',  subtitle: 'Community Academy',       x: -24, z: -24, camYaw: 0 }
+      };
+
+      let activeLanguage = 'es';
+      const LANG_NAMES = { es: 'Spanish', fr: 'French', ja: 'Japanese' };
+
+      const RESIDENTS_DATA = [
+        {
+          id: 'cassidy', name: 'Cassidy', role: 'Your Companion', avatar: '🌿',
+          x: 5, z: 5, shirt: 0x0d9488, pants: 0x334155, hair: 0x451a03, scarf: 0xf59e0b,
+          isCompanion: true,
+          greetings: [
+            "The valley air feels wonderful today. Want to wander down to Emerald Cove or climb up to Whispering Ridge?",
+            "No rush at all—we can grab a coffee at La Brise, watch something at the Cinema, or just sit by the water.",
+            "Every time I look out over the harbour from Solstice Cliff, I notice something new."
+          ],
+          phrases: {
+            es: { p: '¡Qué hermoso día para caminar juntos!', m: 'What a lovely day to walk together!' },
+            fr: { p: 'Quelle belle journée pour se promener ensemble !', m: 'What a lovely day to walk together!' },
+            ja: { p: '一緒に歩くのに最高の天気だね！', m: 'What a lovely day to walk together!' }
+          }
+        },
+        {
+          id: 'elena', name: 'Elena', role: 'Café Baker • La Brise', avatar: '🥐',
+          x: -17, z: -2, shirt: 0xe11d48, pants: 0x1e293b, hair: 0x29150b, scarf: 0xfef3c7,
+          greetings: [
+            "Fresh sourdough and cardamom buns just came out of the oven! Step inside La Brise Café whenever you'd like to sit.",
+            "The morning light hits the village square so warmly from our terrace."
+          ],
+          phrases: {
+            es: { p: 'Un café con leche y un pan recién horneado, por favor.', m: 'A latte and freshly baked bread, please.' },
+            fr: { p: 'Un café crème et un croissant tout chaud, s’il vous plaît.', m: 'A coffee with cream and a warm croissant, please.' },
+            ja: { p: '焼きたてのパンとコーヒーを一つください。', m: 'Freshly baked bread and a coffee, please.' }
+          }
+        },
+        {
+          id: 'nora', name: 'Nora', role: 'Projectionist • Emerald Cinema', avatar: '🎬',
+          x: 21, z: -4, shirt: 0x7c3aed, pants: 0x0f172a, hair: 0x1c1917, scarf: 0xf43f5e,
+          greetings: [
+            "Welcome to Emerald Cinema! You can head right through the doors to explore the screening room—and even load your own video onto the big screen.",
+            "Watching stories in another language is one of my favourite ways to unwind."
+          ],
+          phrases: {
+            es: { p: 'La película empieza en cinco minutos.', m: 'The movie starts in five minutes.' },
+            fr: { p: 'Le film commence dans cinq minutes.', m: 'The movie starts in five minutes.' },
+            ja: { p: '映画はあと五分で始まります。', m: 'The movie starts in five minutes.' }
+          }
+        },
+        {
+          id: 'marco', name: 'Captain Marco', role: 'Harbour Master • Port Aurelia', avatar: '⚓',
+          x: 75, z: 51, shirt: 0x1d4ed8, pants: 0x334155, hair: 0x94a3b8, scarf: 0xfbbf24,
+          greetings: [
+            "Tide's calm in Port Aurelia today. The boats are moored along the timber pier, and the lighthouse lamp turns on at dusk.",
+            "If you want soft sand for an afternoon nap, head west across the coastal path to Emerald Cove Beach."
+          ],
+          phrases: {
+            es: { p: 'El mar está tranquilo y la brisa es suave.', m: 'The sea is calm and the breeze is gentle.' },
+            fr: { p: 'La mer est calme et la brise est douce.', m: 'The sea is calm and the breeze is gentle.' },
+            ja: { p: '海は穏やかで、そよ風が気持ちいいです。', m: 'The sea is calm and the breeze is gentle.' }
+          }
+        },
+        {
+          id: 'mateo', name: 'Mateo', role: 'Teacher • Valley School', avatar: '📚',
+          x: -21, z: -26, shirt: 0x047857, pants: 0x44403c, hair: 0x3f2305, scarf: 0xe2e8f0,
+          greetings: [
+            "Our classroom doors are always open. Come inside to browse the bookshelves or practice a few everyday phrases.",
+            "Remember—in Emerald Valley, there's no pressure to study. Just living here teaches you plenty."
+          ],
+          phrases: {
+            es: { p: 'Aprender un idioma es descubrir un nuevo mundo.', m: 'Learning a language is discovering a new world.' },
+            fr: { p: 'Apprendre une langue, c’est découvrir un nouveau monde.', m: 'Learning a language is discovering a new world.' },
+            ja: { p: '言葉を学ぶことは、新しい世界を見つけることです。', m: 'Learning a language is discovering a new world.' }
+          }
+        },
+        {
+          id: 'sora', name: 'Sora', role: 'Botanist • Whispering Ridge', avatar: '🌲',
+          x: -66, z: -65, shirt: 0xd97706, pants: 0x1e293b, hair: 0x0f172a, scarf: 0x34d399,
+          greetings: [
+            "Worth the climb, isn't it? From Whispering Ridge you can see the village rooftops, the harbour lighthouse, and the beach cove all at once.",
+            "Take a seat under the pergola and watch how the valley light shifts toward evening."
+          ],
+          phrases: {
+            es: { p: 'Desde la colina se ve todo el valle.', m: 'From the hill you can see the whole valley.' },
+            fr: { p: 'Depuis la colline, on voit toute la vallée.', m: 'From the hill you can see the whole valley.' },
+            ja: { p: '丘の上から谷全体が見渡せます。', m: 'From the hill you can see the whole valley.' }
+          }
+        }
+      ];
+
+      // =========================================================================
+      // 2. CONTINUOUS GEOGRAPHICAL TERRAIN HEIGHT FUNCTION
+      // =========================================================================
+      function smoothstep(edge0, edge1, x) {
+        const t = Math.max(0, Math.min(1, (x - edge0) / (edge1 - edge0)));
+        return t * t * (3 - 2 * t);
+      }
+
+      function gaussian(x, z, cx, cz, rx, rz, amp) {
+        const dx = (x - cx) / rx;
+        const dz = (z - cz) / rz;
+        return amp * Math.exp(-(dx * dx + dz * dz));
+      }
+
+      function getTerrainHeight(x, z) {
+        // Base gently undulating valley floor
+        let h = 5.0
+          + Math.sin(x * 0.028) * Math.cos(z * 0.026) * 1.4
+          + Math.sin(x * 0.07 + z * 0.05) * 0.35;
+
+        // North-West Hilltop Viewpoint (Whispering Ridge)
+        h += gaussian(x, z, -74, -72, 34, 32, 20.5);
+        // Gentle approach ramp from village to Whispering Ridge
+        h += gaussian(x, z, -46, -48, 22, 22, 6.0);
+
+        // North-East Ocean-View Hilltop (Solstice Cliff)
+        h += gaussian(x, z, 86, -54, 28, 30, 18.5);
+        h += gaussian(x, z, 58, -36, 20, 20, 4.5);
+
+        // Northern rolling green hills (future expansion backdrop)
+        h += gaussian(x, z, 8, -112, 48, 28, 12.0);
+        h += gaussian(x, z, -120, -10, 28, 46, 11.5);
+
+        // Flatten Central Village plateau smoothly around (0, -8)
+        const villageDist = Math.hypot(x * 0.92, (z + 6) * 0.95);
+        const villageFlat = 1 - smoothstep(26, 52, villageDist);
+        h = h * (1 - villageFlat) + 5.2 * villageFlat;
+
+        // Coastal drop-off to South Ocean (Emerald Cove Beach & Open Sea)
+        const southCoast = smoothstep(42, 86, z);
+        h = h * (1 - southCoast) + (-3.4) * southCoast;
+
+        // Sculpt Emerald Cove Beach (gentle sandy bay around x: -55, z: 62)
+        const beachBlend = Math.exp(-Math.pow((x + 54) / 36, 2) - Math.pow((z - 62) / 24, 2));
+        const beachSlope = 3.2 - smoothstep(48, 86, z) * 5.8;
+        h = h * (1 - beachBlend * 0.85) + beachSlope * (beachBlend * 0.85);
+
+        // Coastal headland separating Beach (SW) from Harbour (SE) around (15, 62)
+        h += gaussian(x, z, 14, 58, 20, 18, 5.2);
+
+        // Sculpt Port Aurelia Harbour Bay (deep sheltered water around x: 88, z: 64)
+        const harbourWater = Math.exp(-Math.pow((x - 94) / 28, 2) - Math.pow((z - 68) / 24, 2));
+        h -= harbourWater * 7.5;
+
+        // Flat Harbour Quay Embankment around (72, 48)
+        const quayMask = Math.exp(-Math.pow((x - 70) / 16, 2) - Math.pow((z - 46) / 14, 2));
+        h = h * (1 - quayMask * 0.9) + 2.8 * (quayMask * 0.9);
+
+        // Eastern open ocean drop-off
+        const eastCoast = smoothstep(92, 132, x);
+        h = h * (1 - eastCoast) + (-4.2) * eastCoast;
+
+        // Flatten hilltop viewpoints slightly so benches/pergolas sit level
+        const ridgeTop = 1 - smoothstep(6, 15, Math.hypot(x + 70, z + 68));
+        h = h * (1 - ridgeTop) + 24.5 * ridgeTop;
+
+        const oceanTop = 1 - smoothstep(6, 15, Math.hypot(x - 84, z + 52));
+        h = h * (1 - oceanTop) + 22.8 * oceanTop;
+
+        return h;
+      }
+
+      // =========================================================================
+      // 3. PROCEDURAL PBR-STYLE CANVAS TEXTURES
+      // =========================================================================
+      function createProceduralTexture(type, repeatX, repeatY) {
+        const c = document.createElement('canvas');
+        c.width = 256; c.height = 256;
+        const ctx = c.getContext('2d');
+
+        if (type === 'cobble') {
+          ctx.fillStyle = '#9b9387';
+          ctx.fillRect(0, 0, 256, 256);
+          const rows = 8, cols = 8;
+          for (let r = 0; r < rows; r++) {
+            for (let col = 0; col < cols; col++) {
+              const ox = (r % 2) * 16;
+              const x = (col * 32 + ox) % 256;
+              const y = r * 32;
+              const shade = 155 + ((r * 17 + col * 31) % 36);
+              ctx.fillStyle = `rgb(${shade}, ${shade - 6}, ${shade - 14})`;
+              ctx.beginPath();
+              ctx.roundRect ? ctx.roundRect(x + 2, y + 2, 27, 27, 6) : ctx.rect(x + 2, y + 2, 27, 27);
+              ctx.fill();
+            }
+          }
+        } else if (type === 'roof') {
+          ctx.fillStyle = '#a84432';
+          ctx.fillRect(0, 0, 256, 256);
+          for (let y = 0; y < 256; y += 16) {
+            ctx.fillStyle = y % 32 === 0 ? '#b94e3a' : '#963b2a';
+            ctx.fillRect(0, y, 256, 14);
+            for (let x = 0; x < 256; x += 24) {
+              ctx.fillStyle = 'rgba(0,0,0,0.14)';
+              ctx.fillRect(x + ((y / 16) % 2) * 12, y, 2, 16);
+            }
+          }
+        } else if (type === 'wood') {
+          ctx.fillStyle = '#7c5638';
+          ctx.fillRect(0, 0, 256, 256);
+          for (let y = 0; y < 256; y += 32) {
+            const v = 110 + ((y * 13) % 28);
+            ctx.fillStyle = `rgb(${v}, ${Math.floor(v * 0.72)}, ${Math.floor(v * 0.48)})`;
+            ctx.fillRect(0, y + 1, 256, 30);
+            ctx.strokeStyle = 'rgba(40,20,8,0.28)';
+            ctx.beginPath();
+            ctx.moveTo(0, y); ctx.lineTo(256, y); ctx.stroke();
+          }
+        } else if (type === 'stucco') {
+          ctx.fillStyle = '#f3ead8';
+          ctx.fillRect(0, 0, 256, 256);
+          for (let i = 0; i < 1600; i++) {
+            const rx = (i * 73) % 256;
+            const ry = (i * 137) % 256;
+            ctx.fillStyle = i % 2 === 0 ? 'rgba(180,165,140,0.12)' : 'rgba(255,255,255,0.16)';
+            ctx.fillRect(rx, ry, 3, 3);
+          }
+        } else if (type === 'stone') {
+          ctx.fillStyle = '#6c727a';
+          ctx.fillRect(0, 0, 256, 256);
+          for (let r = 0; r < 8; r++) {
+            for (let col = 0; col < 4; col++) {
+              const x = (col * 64 + (r % 2) * 32) % 256;
+              const y = r * 32;
+              const s = 112 + ((r * 23 + col * 19) % 35);
+              ctx.fillStyle = `rgb(${s}, ${s + 2}, ${s + 6})`;
+              ctx.fillRect(x + 2, y + 2, 60, 28);
+            }
+          }
+        } else if (type === 'carpet') {
+          ctx.fillStyle = '#581c2c';
+          ctx.fillRect(0, 0, 256, 256);
+          ctx.strokeStyle = 'rgba(245, 198, 108, 0.22)';
+          ctx.lineWidth = 2;
+          for (let y = 0; y < 256; y += 32) {
+            for (let x = 0; x < 256; x += 32) {
+              ctx.strokeRect(x + 6, y + 6, 20, 20);
+            }
+          }
+        } else if (type === 'tile') {
+          for (let r = 0; r < 8; r++) {
+            for (let col = 0; col < 8; col++) {
+              ctx.fillStyle = (r + col) % 2 === 0 ? '#f4efe6' : '#d6cbb8';
+              ctx.fillRect(col * 32, r * 32, 32, 32);
+            }
+          }
+        }
+
+        const tex = new THREE.CanvasTexture(c);
+        tex.wrapS = THREE.RepeatWrapping;
+        tex.wrapT = THREE.RepeatWrapping;
+        tex.repeat.set(repeatX || 1, repeatY || 1);
+        return tex;
+      }
+
+      // =========================================================================
+      // 4. SCENE, RENDERER & LIGHTING SETUP
+      // =========================================================================
+      const container = document.getElementById('canvas-container');
+      const scene = new THREE.Scene();
+      scene.background = new THREE.Color(0x87ceeb);
+      scene.fog = new THREE.FogExp2(0x9fd8ec, 0.0042);
+
+      const camera = new THREE.PerspectiveCamera(58, window.innerWidth / window.innerHeight, 0.2, 650);
+      const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.08;
+      container.appendChild(renderer.domElement);
+
+      const exteriorGroup = new THREE.Group();
+      scene.add(exteriorGroup);
+
+      const interiorGroup = new THREE.Group();
+      interiorGroup.visible = false;
+      scene.add(interiorGroup);
+
+      // Lights
+      const hemiLight = new THREE.HemisphereLight(0xdff4ff, 0x3b5e3b, 0.72);
+      scene.add(hemiLight);
+
+      const sunLight = new THREE.DirectionalLight(0xfff5e0, 1.25);
+      sunLight.position.set(80, 110, 50);
+      sunLight.castShadow = true;
+      sunLight.shadow.mapSize.width = 2048;
+      sunLight.shadow.mapSize.height = 2048;
+      sunLight.shadow.camera.near = 10;
+      sunLight.shadow.camera.far = 360;
+      const d = 125;
+      sunLight.shadow.camera.left = -d;
+      sunLight.shadow.camera.right = d;
+      sunLight.shadow.camera.top = d;
+      sunLight.shadow.camera.bottom = -d;
+      sunLight.shadow.bias = -0.0005;
+      scene.add(sunLight);
+
+      // Sun & Moon Visual Spheres + Stars
+      const sunMesh = new THREE.Mesh(
+        new THREE.SphereGeometry(8, 20, 20),
+        new THREE.MeshBasicMaterial({ color: 0xfff3b0 })
+      );
+      exteriorGroup.add(sunMesh);
+
+      const starGeo = new THREE.BufferGeometry();
+      const starPositions = [];
+      for (let i = 0; i < 450; i++) {
+        const theta = Math.random() * Math.PI * 2;
+        const phi = Math.random() * Math.PI * 0.45;
+        const r = 340;
+        starPositions.push(r * Math.sin(phi) * Math.cos(theta), r * Math.cos(phi) + 20, r * Math.sin(phi) * Math.sin(theta));
+      }
+      starGeo.setAttribute('position', new THREE.Float32BufferAttribute(starPositions, 3));
+      const starMat = new THREE.PointsMaterial({ color: 0xffffff, size: 1.8, transparent: true, opacity: 0 });
+      const starField = new THREE.Points(starGeo, starMat);
+      exteriorGroup.add(starField);
+
+      // Shared procedural textures
+      const texCobble = createProceduralTexture('cobble', 4, 4);
+      const texRoof = createProceduralTexture('roof', 3, 2);
+      const texWood = createProceduralTexture('wood', 2, 2);
+      const texStucco = createProceduralTexture('stucco', 2, 2);
+      const texStone = createProceduralTexture('stone', 2, 2);
+      const texCarpet = createProceduralTexture('carpet', 6, 6);
+      const texTile = createProceduralTexture('tile', 5, 5);
+
+      const glowingWindows = [];
+      const streetLampLights = [];
+      const colliders = []; // { x, z, r } or { minX, maxX, minZ, maxZ }
+      const interactables = []; // { type, id, label, x, z, y, data }
+
+      // =========================================================================
+      // 5. TERRAIN MESH WITH VERTEX-COLORED BIOMES
+      // =========================================================================
+      function buildTerrain() {
+        const segs = 128;
+        const geo = new THREE.PlaneGeometry(WORLD_SIZE, WORLD_SIZE, segs, segs);
+        geo.rotateX(-Math.PI / 2);
+
+        const pos = geo.attributes.position;
+        const colors = [];
+        const cSand = new THREE.Color(0xe6d2a2);
+        const cWetSand = new THREE.Color(0xc2a978);
+        const cGrass = new THREE.Color(0x4f8f47);
+        const cLush = new THREE.Color(0x3a773c);
+        const cHill = new THREE.Color(0x63944c);
+        const cRock = new THREE.Color(0x7d807a);
+        const cRoad = new THREE.Color(0xb8a992);
+        const tmp = new THREE.Color();
+
+        for (let i = 0; i < pos.count; i++) {
+          const x = pos.getX(i);
+          const z = pos.getZ(i);
+          const y = getTerrainHeight(x, z);
+          pos.setY(i, y);
+
+          // Biome vertex coloring
+          const noise = Math.sin(x * 0.11) * Math.cos(z * 0.11) * 0.5 + 0.5;
+          if (y < 0.35) {
+            tmp.copy(cWetSand);
+          } else if (y < 2.4 && z > 34) {
+            tmp.copy(cSand).lerp(cGrass, smoothstep(1.2, 2.5, y));
+          } else if (y > 16.5) {
+            tmp.copy(cHill).lerp(cRock, smoothstep(18, 25, y) * 0.35);
+          } else {
+            tmp.copy(cGrass).lerp(cLush, noise * 0.65);
+          }
+
+          // Subtle sandy tint in Emerald Cove Beach
+          if (x < -18 && x > -92 && z > 44 && z < 84 && y < 3.6) {
+            tmp.lerp(cSand, 0.85);
+          }
+
+          // Blend walking trails visually into terrain
+          const dVillageToBeach = Math.abs((x + 0.85 * z) + 4);
+          if (z > 10 && z < 56 && x < 0 && x > -56 && dVillageToBeach < 3.2) {
+            tmp.lerp(cRoad, 0.65);
+          }
+          const dVillageToHarbour = Math.abs((z - 0.62 * x) - 2);
+          if (x > 12 && x < 68 && z > 6 && z < 48 && dVillageToHarbour < 3.2) {
+            tmp.lerp(cRoad, 0.65);
+          }
+          const dRidgeTrail = Math.abs(x - z);
+          if (x < -14 && x > -72 && z < -14 && z > -72 && dRidgeTrail < 3.0) {
+            tmp.lerp(cRoad, 0.55);
+          }
+          const dOceanTrail = Math.abs(x + z * 1.45 - 10);
+          if (x > 22 && x < 84 && z < -6 && z > -56 && dOceanTrail < 3.5) {
+            tmp.lerp(cRoad, 0.55);
+          }
+
+          colors.push(tmp.r, tmp.g, tmp.b);
+        }
+
+        geo.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3));
+        geo.computeVertexNormals();
+
+        const mat = new THREE.MeshStandardMaterial({
+          vertexColors: true,
+          roughness: 0.92,
+          metalness: 0.02
+        });
+        const mesh = new THREE.Mesh(geo, mat);
+        mesh.receiveShadow = true;
+        exteriorGroup.add(mesh);
+      }
+
+      // =========================================================================
+      // 6. ANIMATED OCEAN WATER WITH DEPTH & WAVES
+      // =========================================================================
+      let waterGeo, waterBaseY;
+      function buildOcean() {
+        waterGeo = new THREE.PlaneGeometry(520, 520, 72, 72);
+        waterGeo.rotateX(-Math.PI / 2);
+        waterBaseY = new Float32Array(waterGeo.attributes.position.count);
+
+        const pos = waterGeo.attributes.position;
+        const colors = [];
+        const cShallow = new THREE.Color(0x2dd4bf);
+        const cMid = new THREE.Color(0x0284c7);
+        const cDeep = new THREE.Color(0x0f3b6e);
+        const tmp = new THREE.Color();
+
+        for (let i = 0; i < pos.count; i++) {
+          const x = pos.getX(i);
+          const z = pos.getZ(i);
+          waterBaseY[i] = SEA_LEVEL;
+          const th = getTerrainHeight(x, z);
+          const depth = Math.max(0, SEA_LEVEL - th);
+          if (depth < 1.6) {
+            tmp.copy(cShallow).lerp(cMid, depth / 1.6);
+          } else {
+            tmp.copy(cMid).lerp(cDeep, Math.min(1, (depth - 1.6) / 3.5));
+          }
+          colors.push(tmp.r, tmp.g, tmp.b);
+        }
+        waterGeo.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3));
+
+        const waterMat = new THREE.MeshStandardMaterial({
+          vertexColors: true,
+          roughness: 0.16,
+          metalness: 0.25,
+          transparent: true,
+          opacity: 0.88
+        });
+        const water = new THREE.Mesh(waterGeo, waterMat);
+        water.position.y = SEA_LEVEL;
+        water.receiveShadow = true;
+        exteriorGroup.add(water);
+      }
+
+      // =========================================================================
+      // 7. INTEGRATED COBBLESTONE PLAZA & PATHWAYS
+      // =========================================================================
+      function buildVillageRoads() {
+        // Central cobblestone village square
+        const square = new THREE.Mesh(
+          new THREE.CylinderGeometry(16.5, 17, 0.22, 32),
+          new THREE.MeshStandardMaterial({ map: texCobble, roughness: 0.88 })
+        );
+        square.position.set(0, getTerrainHeight(0, 0) + 0.04, 0);
+        square.receiveShadow = true;
+        exteriorGroup.add(square);
+
+        // Stone fountain centerpiece
+        const fBaseY = getTerrainHeight(0, 0) + 0.15;
+        const fGroup = new THREE.Group();
+        fGroup.position.set(0, fBaseY, 0);
+
+        const rim = new THREE.Mesh(
+          new THREE.CylinderGeometry(3.2, 3.5, 0.85, 20),
+          new THREE.MeshStandardMaterial({ map: texStone, roughness: 0.78 })
+        );
+        rim.position.y = 0.42; rim.castShadow = true; rim.receiveShadow = true;
+        fGroup.add(rim);
+
+        const fWater = new THREE.Mesh(
+          new THREE.CylinderGeometry(2.7, 2.7, 0.15, 20),
+          new THREE.MeshStandardMaterial({ color: 0x38bdf8, roughness: 0.12, metalness: 0.2 })
+        );
+        fWater.position.y = 0.76;
+        fGroup.add(fWater);
+
+        const pillar = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.45, 0.65, 2.2, 12),
+          new THREE.MeshStandardMaterial({ map: texStone, roughness: 0.7 })
+        );
+        pillar.position.y = 1.4; pillar.castShadow = true;
+        fGroup.add(pillar);
+
+        const bowl = new THREE.Mesh(
+          new THREE.CylinderGeometry(1.4, 0.5, 0.45, 16),
+          new THREE.MeshStandardMaterial({ map: texStone, roughness: 0.7 })
+        );
+        bowl.position.y = 2.4; bowl.castShadow = true;
+        fGroup.add(bowl);
+
+        exteriorGroup.add(fGroup);
+        colliders.push({ x: 0, z: 0, r: 3.6 });
+
+        // Cobblestone road segments radiating from the square
+        function addRoadStrip(x1, z1, x2, z2, width) {
+          const steps = Math.max(4, Math.ceil(Math.hypot(x2 - x1, z2 - z1) / 3.5));
+          for (let i = 0; i < steps; i++) {
+            const t1 = i / steps, t2 = (i + 1) / steps;
+            const mx = x1 + (x2 - x1) * (t1 + t2) * 0.5;
+            const mz = z1 + (z2 - z1) * (t1 + t2) * 0.5;
+            const len = Math.hypot(x2 - x1, z2 - z1) / steps + 0.5;
+            const ang = Math.atan2(x2 - x1, z2 - z1);
+            const seg = new THREE.Mesh(
+              new THREE.BoxGeometry(width, 0.16, len),
+              new THREE.MeshStandardMaterial({ map: texCobble, roughness: 0.9 })
+            );
+            seg.position.set(mx, getTerrainHeight(mx, mz) + 0.03, mz);
+            seg.rotation.y = ang;
+            seg.receiveShadow = true;
+            exteriorGroup.add(seg);
+          }
+        }
+
+        addRoadStrip(0, 14, 0, 34, 4.4);
+        addRoadStrip(-14, 0, -34, 0, 4.0);
+        addRoadStrip(14, 0, 34, 0, 4.0);
+        addRoadStrip(0, -14, 0, -38, 4.2);
+      }
+
+      // =========================================================================
+      // 8. ARCHITECTURAL BUILDINGS (COMPLETE ROOFS, WINDOWS, PORCHES, DETAILS)
+      // =========================================================================
+      function addBuilding(opts) {
+        const {
+          x, z, rotY = 0, w = 8, d = 7, h = 5,
+          wallColor = 0xf5ecd9, roofColor = 0xb44c3a, accentColor = 0x5c4033,
+          style = 'cottage', enterableId = null, label = ''
+        } = opts;
+
+        const baseY = getTerrainHeight(x, z);
+        const g = new THREE.Group();
+        g.position.set(x, baseY, z);
+        g.rotation.y = rotY;
+
+        // Stone foundation plinth (extends underground so terrain slope never shows gaps)
+        const found = new THREE.Mesh(
+          new THREE.BoxGeometry(w + 0.5, 2.4, d + 0.5),
+          new THREE.MeshStandardMaterial({ map: texStone, roughness: 0.88 })
+        );
+        found.position.y = -0.7;
+        found.receiveShadow = true; found.castShadow = true;
+        g.add(found);
+
+        // Main architectural body
+        const wallMat = new THREE.MeshStandardMaterial({
+          map: texStucco, color: wallColor, roughness: 0.85
+        });
+        const body = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), wallMat);
+        body.position.y = 0.5 + h / 2;
+        body.castShadow = true; body.receiveShadow = true;
+        g.add(body);
+
+        // Corner timber / stone pilasters for architectural definition
+        const pilMat = new THREE.MeshStandardMaterial({ color: accentColor, roughness: 0.8 });
+        [[-w/2, -d/2], [w/2, -d/2], [-w/2, d/2], [w/2, d/2]].forEach(([px, pz]) => {
+          const pil = new THREE.Mesh(new THREE.BoxGeometry(0.45, h + 0.1, 0.45), pilMat);
+          pil.position.set(px, 0.5 + h / 2, pz);
+          g.add(pil);
+        });
+
+        // Roof
+        const roofMat = new THREE.MeshStandardMaterial({
+          map: texRoof, color: roofColor, roughness: 0.78
+        });
+        if (style === 'cinema') {
+          // Art Deco stepped parapet + illuminated marquee
+          const parapet = new THREE.Mesh(
+            new THREE.BoxGeometry(w + 0.6, 1.4, d + 0.6),
+            new THREE.MeshStandardMaterial({ color: 0x581c2c, roughness: 0.6 })
+          );
+          parapet.position.y = 0.5 + h + 0.7;
+          parapet.castShadow = true;
+          g.add(parapet);
+
+          const crown = new THREE.Mesh(
+            new THREE.BoxGeometry(w * 0.55, 1.3, 1.2),
+            new THREE.MeshStandardMaterial({ color: 0xd97706, roughness: 0.4, metalness: 0.3 })
+          );
+          crown.position.set(0, 0.5 + h + 1.8, d / 2 - 0.5);
+          g.add(crown);
+
+          // Glowing Marquee canopy
+          const marquee = new THREE.Mesh(
+            new THREE.BoxGeometry(w * 0.72, 1.15, 2.2),
+            new THREE.MeshStandardMaterial({
+              color: 0xfef3c7, emissive: 0xf59e0b, emissiveIntensity: 0.55, roughness: 0.3
+            })
+          );
+          marquee.position.set(0, 4.1, d / 2 + 1.0);
+          marquee.castShadow = true;
+          g.add(marquee);
+          glowingWindows.push(marquee.material);
+        } else if (style === 'school') {
+          // Pitched roof + bell cupola
+          const roof = new THREE.Mesh(new THREE.ConeGeometry(Math.max(w, d) * 0.76, 3.6, 4), roofMat);
+          roof.position.y = 0.5 + h + 1.8;
+          roof.rotation.y = Math.PI / 4;
+          roof.castShadow = true;
+          g.add(roof);
+
+          const cupola = new THREE.Mesh(
+            new THREE.CylinderGeometry(0.9, 1.0, 2.2, 8),
+            new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.7 })
+          );
+          cupola.position.y = 0.5 + h + 3.8;
+          g.add(cupola);
+          const cap = new THREE.Mesh(
+            new THREE.ConeGeometry(1.15, 1.3, 8),
+            new THREE.MeshStandardMaterial({ color: 0x0f766e, roughness: 0.5 })
+          );
+          cap.position.y = 0.5 + h + 5.4;
+          g.add(cap);
+        } else {
+          // Classic pitched overhanging roof + stone chimney
+          const roofH = Math.max(2.4, w * 0.34);
+          const roof = new THREE.Mesh(new THREE.ConeGeometry(Math.max(w, d) * 0.78, roofH, 4), roofMat);
+          roof.position.y = 0.5 + h + roofH / 2 - 0.15;
+          roof.rotation.y = Math.PI / 4;
+          roof.scale.set(w / Math.max(w, d), 1, d / Math.max(w, d));
+          roof.castShadow = true;
+          g.add(roof);
+
+          const chimney = new THREE.Mesh(
+            new THREE.BoxGeometry(0.9, 2.2, 0.9),
+            new THREE.MeshStandardMaterial({ map: texStone, roughness: 0.88 })
+          );
+          chimney.position.set(w * 0.25, 0.5 + h + roofH * 0.45, -d * 0.18);
+          chimney.castShadow = true;
+          g.add(chimney);
+        }
+
+        // Front Entrance Door + Porch Steps + Awning
+        const doorFrame = new THREE.Mesh(
+          new THREE.BoxGeometry(1.8, 2.7, 0.3),
+          new THREE.MeshStandardMaterial({ color: accentColor, roughness: 0.75 })
+        );
+        doorFrame.position.set(0, 1.85, d / 2 + 0.05);
+        g.add(doorFrame);
+
+        const doorLeaf = new THREE.Mesh(
+          new THREE.BoxGeometry(1.45, 2.45, 0.34),
+          new THREE.MeshStandardMaterial({ map: texWood, color: enterableId ? 0x92400e : 0x78350f, roughness: 0.65 })
+        );
+        doorLeaf.position.set(0, 1.75, d / 2 + 0.08);
+        g.add(doorLeaf);
+
+        // Porch steps
+        const step = new THREE.Mesh(
+          new THREE.BoxGeometry(2.6, 0.5, 1.3),
+          new THREE.MeshStandardMaterial({ map: texStone, roughness: 0.85 })
+        );
+        step.position.set(0, 0.25, d / 2 + 0.65);
+        step.receiveShadow = true;
+        g.add(step);
+
+        // Striped awning for café or shop
+        if (style === 'cafe' || style === 'shop') {
+          const awning = new THREE.Mesh(
+            new THREE.BoxGeometry(w * 0.82, 0.22, 1.9),
+            new THREE.MeshStandardMaterial({ color: style === 'cafe' ? 0xdc2626 : 0x0d9488, roughness: 0.8 })
+          );
+          awning.position.set(0, 3.3, d / 2 + 0.95);
+          awning.rotation.x = 0.28;
+          awning.castShadow = true;
+          g.add(awning);
+        }
+
+        // Recessed glowing windows on front, sides, and back
+        const winMat = new THREE.MeshStandardMaterial({
+          color: 0xbae6fd, emissive: 0xffd166, emissiveIntensity: 0.12, roughness: 0.2, metalness: 0.3
+        });
+        glowingWindows.push(winMat);
+        const frameMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.6 });
+
+        function placeWindow(wx, wy, wz, ry) {
+          const wg = new THREE.Group();
+          wg.position.set(wx, wy, wz);
+          wg.rotation.y = ry;
+          const fr = new THREE.Mesh(new THREE.BoxGeometry(1.35, 1.45, 0.18), frameMat);
+          const gl = new THREE.Mesh(new THREE.BoxGeometry(1.08, 1.18, 0.22), winMat);
+          wg.add(fr, gl);
+          g.add(wg);
+        }
+
+        // Front side windows
+        if (w >= 7) {
+          placeWindow(-w * 0.3, 2.5, d / 2 + 0.04, 0);
+          placeWindow(w * 0.3, 2.5, d / 2 + 0.04, 0);
+        }
+        // Upper floor windows
+        if (h >= 5.5) {
+          placeWindow(-w * 0.26, h - 0.9, d / 2 + 0.04, 0);
+          placeWindow(0, h - 0.9, d / 2 + 0.04, 0);
+          placeWindow(w * 0.26, h - 0.9, d / 2 + 0.04, 0);
+        }
+        // Side windows
+        placeWindow(-w / 2 - 0.04, 2.6, 0, -Math.PI / 2);
+        placeWindow(w / 2 + 0.04, 2.6, 0, Math.PI / 2);
+
+        exteriorGroup.add(g);
+
+        // Solid collision bounding cylinder/box (conservative radius)
+        colliders.push({ x, z, r: Math.max(w, d) * 0.56 });
+
+        // Register enterable door trigger
+        if (enterableId) {
+          const dx = Math.sin(rotY) * (d / 2 + 2.2);
+          const dz = Math.cos(rotY) * (d / 2 + 2.2);
+          interactables.push({
+            type: 'enter',
+            id: enterableId,
+            label: `Enter ${label}`,
+            x: x + dx,
+            z: z + dz,
+            y: getTerrainHeight(x + dx, z + dz),
+            returnX: x + dx * 1.15,
+            returnZ: z + dz * 1.15
+          });
+        }
+      }
+
+      function buildAllBuildings() {
+        // Important Landmarks (3 Enterable!)
+        addBuilding({
+          x: 24, z: -12, rotY: -0.35, w: 12, d: 10, h: 7.2,
+          wallColor: 0xf7ead2, roofColor: 0x581c2c, accentColor: 0x7c2d12,
+          style: 'cinema', enterableId: 'cinema', label: 'Emerald Cinema'
+        });
+        addBuilding({
+          x: -20, z: -8, rotY: 0.45, w: 9.5, d: 7.5, h: 5.0,
+          wallColor: 0xfde8c8, roofColor: 0xc2410c, accentColor: 0x78350f,
+          style: 'cafe', enterableId: 'cafe', label: 'La Brise Café'
+        });
+        addBuilding({
+          x: -24, z: -34, rotY: 0.25, w: 13, d: 8.5, h: 6.4,
+          wallColor: 0xf1f5f9, roofColor: 0x0f766e, accentColor: 0x334155,
+          style: 'school', enterableId: 'school', label: 'Emerald Valley School'
+        });
+
+        // Valley Clinic / Hospital
+        addBuilding({
+          x: 26, z: -36, rotY: -0.3, w: 12, d: 8, h: 6.2,
+          wallColor: 0xffffff, roofColor: 0x0284c7, accentColor: 0x0f766e,
+          style: 'cottage'
+        });
+
+        // Market / Community Shop
+        addBuilding({
+          x: 19, z: 14, rotY: -2.4, w: 8.5, d: 6.5, h: 4.8,
+          wallColor: 0xecfdf5, roofColor: 0x059669, accentColor: 0x065f46,
+          style: 'shop'
+        });
+
+        // Residential Cottages (varied palettes, rotations, and sizes)
